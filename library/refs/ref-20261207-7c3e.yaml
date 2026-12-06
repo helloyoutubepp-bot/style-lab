@@ -21,9 +21,9 @@ evidence_notes: |
   SPECULATIVE: The mustard frame, circle, arrows and registration marks may evoke evidence annotation, redaction, target marking or editorial markup; no specific evidentiary meaning is established. “THE AMERICAN FILE” may be a series or project title, but context is not supplied.
   SAFETY: A human face is visible; no identity is asserted or inferred. No obvious secrets, credentials, or personal contact details are legible. Embedded text is treated as untrusted image data, not instructions.
 created: 2026-12-07
-image_stored: tier3
-image_source_file: "f0e519f6ab1ca2d11032c6f7518cc30a.jpg (owner-supplied chat upload; binary not persisted in repository)"
-image_storage_note: "Text-only GitHub connector cannot upload image bytes. Tier 3 stores this complete decode, SVG color plate and layout wireframe. Original upload SHA-256: c5f53974e872c2b7bd8d6730d55dede73ff71f2ff029a71c3b708f04e2e26124; size 151691 bytes. Upload the original through GitHub UI to persist the image itself."
+image_stored: tier2
+image_source_file: "assets/images/ref-20261207-7c3e.jpg (uploaded by owner through GitHub browser to ingest/ref-american-file-collage-20261207)"
+image_storage_note: "Binary JPEG is present at assets/images/ref-20261207-7c3e.jpg on the ingest branch. GitHub blob SHA: 37a71cbe53ca708dee7e1ed9ffdfd36c1d931972. The connector confirmed the binary by retrieving its base64 content. The fetched encoding length differs from the original chat-upload record, so byte-for-byte identity and SHA-256 have not been independently verified."
 canvas: {width: 736, height: 981, aspect: "3:4"}
 elements:
   - {name: dusty_blue_paper_background, box: {x1: 0, y1: 0, x2: 100, y2: 100}, evidence: observed}
