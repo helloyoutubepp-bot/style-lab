@@ -1,0 +1,39 @@
+# Running and reviewing Style Lab validation
+
+Style Lab validation runs automatically on pull requests that change repository content and on pushes to `main`. No local command-line setup is required.
+
+## What a green check means
+
+The workflow checks YAML syntax and duplicate keys, manifest-to-skill coverage, index integrity, library-card structure, Bible token requirements, palette contrast sanity, SVG validity, and selected high-confidence data-safety patterns. It also renders the SVG previews and synthetic visual test frames.
+
+A green check means these automated checks passed for the commit. It does **not** approve a Style Bible or prove that the design is aesthetically good.
+
+## Where to find the visual files
+
+1. Open the pull request in GitHub.
+2. Open the **Checks** tab and select **Style Lab validation**.
+3. Open the completed workflow run.
+4. Find **Artifacts** near the bottom and download `style-lab-visual-review-<run number>`.
+5. Open the general preview sheet and the six per-Bible/aspect sheets:
+   - `swiss-clean-seven-beat-16x9-contact-sheet.png`
+   - `swiss-clean-seven-beat-9x16-contact-sheet.png`
+   - `maximal-pop-seven-beat-16x9-contact-sheet.png`
+   - `maximal-pop-seven-beat-9x16-contact-sheet.png`
+   - `dark-editorial-seven-beat-16x9-contact-sheet.png`
+   - `dark-editorial-seven-beat-9x16-contact-sheet.png`
+
+The artifact also contains individual full-resolution PNGs and SVG source fixtures.
+
+## Human review is still required
+
+The 42 beat fixtures are synthetic test compositions with placeholder data. They are not finished storyboard frames, do not represent a real case, and do not establish narrative or evidence accuracy.
+
+Before a Bible is approved for production, a human reviewer must inspect the frames at full resolution, record pass/revise/not-tested findings against the seven-beat rubric, and check real story-specific frames. Independent viewer review must be identified as such; do not imply it happened when it did not.
+
+## If a check fails
+
+Read the failed step and its error message, fix the source on the working branch, and push a new commit. The validator is read-only and never repairs files automatically. Do not bypass a failure by changing the expected result without documenting why.
+
+## Owner-only decisions
+
+Passing checks do not change Bible status. Only the owner may approve, lock, or activate a Bible. Repository branch rules, CODEOWNERS identity, and license selection remain separate owner tasks.
