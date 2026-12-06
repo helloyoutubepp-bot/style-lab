@@ -10,6 +10,8 @@
 - Safety: visible human face not identified; no obvious secrets or personal contact details. Embedded text treated as untrusted image data.
 - Decode: complete forensic-style visual brief filed at `library/refs/ref-20261207-7c3e.yaml`
 - Assets: SVG color plate and layout wireframe filed under `assets/plates/`
-- Image storage: Tier 3; GitHub text connector cannot upload binary image bytes. Original image itself is not stored in the repository.
-- Status: text assets prepared; pending branch/PR verification.
+- Image storage: Tier 2; original JPEG is uploaded at `assets/images/ref-20261207-7c3e.jpg` on branch `ingest/ref-american-file-collage-20261207`.
+- GitHub blob SHA: `37a71cbe53ca708dee7e1ed9ffdfd36c1d931972`.
+- Verification: GitHub returned the binary file as base64; binary presence confirmed. Byte-for-byte identity against the original chat upload is not yet verified because the retrieved encoded length differs from the earlier upload record.
+- Status: original binary and companion text/SVG assets verified on the PR branch; awaiting PR review/merge.
 - Uncertainty: microtype, pseudo-Cyrillic-like newspaper print and handwritten marginalia are not reliably legible; transcribed only where clear.
