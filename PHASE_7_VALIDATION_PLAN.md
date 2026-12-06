@@ -37,7 +37,7 @@ Required checks:
 3. Build labeled preview and per-Bible/aspect contact sheets and upload the PNGs as a workflow artifact.
 4. Fail if a required preview or fixture cannot be rendered or has invalid SVG structure.
 
-The 42 generated fixtures are test compositions with placeholder data, not production storyboards and not evidence from a real case. They exercise the Bible's tokens and basic safe-area composition. This proves that previews and test frames can be rendered; it does **not** prove good typography, visual hierarchy, composition, legibility at actual video size, or visual consistency in a finished frame.
+The 42 generated fixtures are test compositions with placeholder data, not production storyboards and not evidence from a real case. They exercise the Bible's tokens and basic safe-area composition. The runner may substitute system fonts when the requested family is not installed, so exact font-family rendering is not certified by this check. This proves that previews and test frames can be rendered; it does **not** prove good typography, visual hierarchy, composition, legibility at actual video size, or visual consistency in a finished frame.
 
 ### C. Human visual review
 
