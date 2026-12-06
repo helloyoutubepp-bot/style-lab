@@ -6,6 +6,8 @@ import argparse
 import re
 import sys
 import xml.etree.ElementTree as ET
+from html import escape as xml_escape
+from textwrap import wrap
 from collections import Counter
 from pathlib import Path
 
@@ -297,23 +299,135 @@ def render_previews(output_dir: Path):
     if not rendered:
         fail("No visual previews were rendered")
         return
-    tile_w, tile_h, label_h = 640, 300, 34
-    cols = 2
-    rows = (len(rendered) + cols - 1) // cols
-    sheet = Image.new("RGB", (cols * tile_w, rows * (tile_h + label_h)), "white")
-    draw = ImageDraw.Draw(sheet)
-    try:
-        font = ImageFont.truetype("DejaVuSans.ttf", 17)
-    except Exception:
-        font = ImageFont.load_default()
-    for i, (source, png_path) in enumerate(rendered):
-        x, y = (i % cols) * tile_w, (i // cols) * (tile_h + label_h)
-        draw.text((x + 12, y + 8), rel(source), fill="black", font=font)
-        with Image.open(png_path).convert("RGB") as im:
-            im.thumbnail((tile_w - 24, tile_h - 24))
-            sheet.paste(im, (x + 12, y + label_h + 8))
-    sheet.save(output_dir / "style-lab-visual-contact-sheet.png")
+
+    def contact_sheet(items, destination: Path, tile_w: int, tile_h: int):
+        cols = 2
+        label_h = 34
+        rows = (len(items) + cols - 1) // cols
+        sheet = Image.new("RGB", (cols * tile_w, rows * (tile_h + label_h)), "white")
+        draw = ImageDraw.Draw(sheet)
+        try:
+            font = ImageFont.truetype("DejaVuSans.ttf", 16)
+        except Exception:
+            font = ImageFont.load_default()
+        for i, (label, png_path) in enumerate(items):
+            x, y = (i % cols) * tile_w, (i // cols) * (tile_h + label_h)
+            draw.text((x + 10, y + 8), label, fill="black", font=font)
+            with Image.open(png_path) as source_image:
+                im = source_image.convert("RGB")
+                im.thumbnail((tile_w - 20, tile_h - 20))
+                sheet.paste(im, (x + 10, y + label_h + 8))
+        sheet.save(destination)
+
+    contact_sheet(
+        [(rel(source), png) for source, png in rendered],
+        output_dir / "style-lab-visual-contact-sheet.png", 640, 300
+    )
     counts["rendered_previews"] = len(rendered)
+
+    # Generate synthetic, non-factual test frames from each Bible's role tokens.
+    # These fixtures test rendering and aspect-safe composition; they are not production storyboards.
+    beats = ["hook", "dialogue", "action", "emotional", "reveal", "title_card", "end_card"]
+    frame_groups = {}
+    for token_path in sorted((ROOT / "bibles/presets").glob("*/1.0.0/tokens.yaml")):
+        tokens = yaml.load(token_path.read_text(encoding="utf-8"), Loader=UniqueKeyLoader)
+        if not isinstance(tokens, dict):
+            continue
+        slug = str(tokens.get("bible", token_path.parent.parent.name))
+        palette = tokens.get("palette_roles", {})
+        bg = palette.get("bg", "#F1EBDD")
+        surface = palette.get("surface", "#FFFFFF")
+        text_color = palette.get("text", "#17191C")
+        primary = palette.get("primary", "#244A5C")
+        accent = palette.get("accent", "#A8322B")
+        shadow = palette.get("shadow", "#B7B0A3")
+        highlight = palette.get("highlight", "#F2C14E")
+        type_tokens = tokens.get("type", {})
+        heading_font = xml_escape(str(type_tokens.get("heading", {}).get("family", "sans-serif")))
+        body_font = xml_escape(str(type_tokens.get("body", {}).get("family", "sans-serif")))
+        beat_map = tokens.get("beat_map", {})
+        for aspect, width, height in [("16x9", 1920, 1080), ("9x16", 1080, 1920)]:
+            group_items = []
+            for beat in beats:
+                concept = str(beat_map.get(beat, beat.replace("_", " ").title()))
+                max_chars = 36 if aspect == "16x9" else 22
+                lines = wrap(concept, width=max_chars)[:3] or [beat.title()]
+                margin = int(width * (0.075 if aspect == "16x9" else 0.10))
+                title_size = 72 if aspect == "16x9" else 66
+                line_gap = int(title_size * 1.18)
+                title_y = int(height * (0.29 if aspect == "16x9" else 0.27))
+                title_x = margin
+                title_svg = "".join(
+                    f'<text x="{title_x}" y="{title_y + i * line_gap}" font-family="{heading_font},Arial,sans-serif" font-size="{title_size}" font-weight="700" fill="{text_color}">{xml_escape(line)}</text>'
+                    for i, line in enumerate(lines)
+                )
+                if aspect == "16x9":
+                    card_x, card_y = int(width * 0.57), int(height * 0.27)
+                    card_w, card_h = int(width * 0.34), int(height * 0.48)
+                    meta_y = int(height * 0.12)
+                    footer_y = int(height * 0.91)
+                else:
+                    card_x, card_y = int(width * 0.10), int(height * 0.52)
+                    card_w, card_h = int(width * 0.80), int(height * 0.27)
+                    meta_y = int(height * 0.10)
+                    footer_y = int(height * 0.92)
+                shapes = [
+                    f'<rect width="{width}" height="{height}" fill="{bg}"/>',
+                    f'<rect x="{margin}" y="{int(height*0.055)}" width="{int(width*0.075)}" height="14" fill="{accent}"/>',
+                    f'<text x="{margin}" y="{meta_y}" font-family="{body_font},Arial,sans-serif" font-size="24" letter-spacing="3" fill="{primary}">STYLE LAB / {xml_escape(slug.upper())}</text>',
+                    title_svg,
+                    f'<rect x="{card_x}" y="{card_y}" width="{card_w}" height="{card_h}" rx="10" fill="{shadow}" opacity=".35"/>',
+                    f'<rect x="{card_x}" y="{card_y-12}" width="{card_w}" height="{card_h}" rx="10" fill="{surface}" stroke="{primary}" stroke-opacity=".45" stroke-width="3"/>',
+                    f'<text x="{card_x+42}" y="{card_y+70}" font-family="{body_font},Arial,sans-serif" font-size="28" font-weight="700" fill="{primary}">{xml_escape(beat.replace("_"," ").upper())} / TEST FRAME</text>',
+                    f'<rect x="{card_x+42}" y="{card_y+100}" width="{int(card_w*.70)}" height="8" fill="{shadow}" opacity=".65"/>',
+                    f'<rect x="{card_x+42}" y="{card_y+138}" width="{int(card_w*.83)}" height="7" fill="{shadow}" opacity=".55"/>',
+                    f'<rect x="{card_x+42}" y="{card_y+170}" width="{int(card_w*.58)}" height="7" fill="{shadow}" opacity=".55"/>',
+                    f'<rect x="{card_x+42}" y="{card_y+int(card_h*.61)}" width="{int(card_w*.28)}" height="{int(card_h*.18)}" rx="5" fill="{primary}"/>',
+                    f'<rect x="{card_x+int(card_w*.73)}" y="{card_y+int(card_h*.61)}" width="{int(card_w*.17)}" height="{int(card_h*.18)}" rx="5" fill="{highlight}"/>',
+                    f'<text x="{margin}" y="{footer_y}" font-family="{body_font},Arial,sans-serif" font-size="22" fill="{text_color}">SYNTHETIC TEST FRAME · PLACEHOLDER DATA · NOT PRODUCTION ART</text>',
+                ]
+                if beat == "dialogue":
+                    shapes.append(f'<text x="{card_x+60}" y="{card_y+int(card_h*.48)}" font-family="{heading_font},Georgia,serif" font-size="76" fill="{accent}">“ ”</text>')
+                    shapes.append(f'<text x="{card_x+60}" y="{card_y+int(card_h*.90)}" font-family="{body_font},Arial,sans-serif" font-size="20" fill="{text_color}">ATTRIBUTION / SOURCE LABEL</text>')
+                elif beat == "action":
+                    for step in range(3):
+                        cx = card_x + int(card_w*(.22 + step*.28))
+                        cy = card_y + int(card_h*.48)
+                        shapes.append(f'<circle cx="{cx}" cy="{cy}" r="30" fill="{accent if step == 1 else primary}"/>')
+                        shapes.append(f'<text x="{cx}" y="{cy+9}" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="{surface}">{step+1}</text>')
+                elif beat == "emotional":
+                    shapes.append(f'<circle cx="{card_x+int(card_w*.82)}" cy="{card_y+int(card_h*.32)}" r="{int(card_h*.16)}" fill="{highlight}" opacity=".8"/>')
+                elif beat == "reveal":
+                    shapes.append(f'<rect x="{card_x+int(card_w*.68)}" y="{card_y+int(card_h*.20)}" width="{int(card_w*.20)}" height="12" fill="{accent}"/>')
+                    shapes.append(f'<text x="{card_x+42}" y="{card_y+int(card_h*.90)}" font-family="{body_font},Arial,sans-serif" font-size="20" fill="{text_color}">SOURCE / RECORD IDENTIFIER</text>')
+                elif beat == "title_card":
+                    shapes.append(f'<rect x="{margin}" y="{int(height*.76)}" width="{int(width*.16)}" height="12" fill="{accent}"/>')
+                svg = (
+                    f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">'
+                    + "".join(shapes) + "</svg>"
+                )
+                frame_dir = output_dir / "frames" / slug / aspect
+                frame_dir.mkdir(parents=True, exist_ok=True)
+                svg_path = frame_dir / f"{beat}.svg"
+                png_path = frame_dir / f"{beat}.png"
+                svg_path.write_text(svg, encoding="utf-8")
+                try:
+                    svg2png(bytestring=svg.encode("utf-8"), write_to=str(png_path))
+                    with Image.open(png_path) as im:
+                        im.verify()
+                    group_items.append((f"{slug} · {beat} · {aspect}", png_path))
+                    counts["generated_test_frames"] += 1
+                except Exception as exc:
+                    fail(f"synthetic frame render failed ({slug}/{beat}/{aspect}): {exc}")
+            frame_groups[(slug, aspect)] = group_items
+
+    for (slug, aspect), items in frame_groups.items():
+        if len(items) != len(beats):
+            fail(f"{slug} {aspect}: expected {len(beats)} rendered beat frames, found {len(items)}")
+            continue
+        sheet_path = output_dir / f"{slug}-seven-beat-{aspect}-contact-sheet.png"
+        contact_sheet(items, sheet_path, 640, 360)
+        counts["beat_contact_sheets"] += 1
 
 def main():
     parser = argparse.ArgumentParser()
