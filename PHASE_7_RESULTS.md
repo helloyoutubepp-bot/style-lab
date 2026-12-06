@@ -2,9 +2,9 @@
 
 **Implementation branch:** `build/phase-7-validation`  
 **Pull request:** [#2 — Phase 7 validation foundation](https://github.com/helloyoutubepp-bot/style-lab/pull/2)  
-**Baseline successful run:** [GitHub Actions run #17](https://github.com/helloyoutubepp-bot/style-lab/actions/runs/47699493820)  
-**Validated code commit:** `4ebef5146ac7ff78d30ece6ed83d54d2e0bbe72f`  
-**Visual artifact:** [Download `style-lab-visual-review-17`](https://github.com/helloyoutubepp-bot/style-lab/actions/runs/47699493820/artifacts/16009035225)
+**Successful validation run:** [GitHub Actions run #20](https://github.com/helloyoutubepp-bot/style-lab/actions/runs/47699649336)  
+**Validated code commit:** `ff4a6f52fc56acb2bc393a8056d8ba9709495aad`  
+**Visual artifact:** [Download `style-lab-visual-review-20`](https://github.com/helloyoutubepp-bot/style-lab/actions/runs/47699649336/artifacts/16008214466)
 
 ## Automated result
 
@@ -52,4 +52,4 @@ This is a limited visual smoke inspection, **not** a finished-art direction revi
 
 ## Phase status
 
-**Phase 7 implementation and automated validation: passed.** The final pull-request check must pass on the latest PR commit. The PR must then be merged by the owner; this agent has not merged it. The initial Style Lab build should be called fully closed only after the owner completes that merge and the required human review/owner decisions are recorded.
+**Phase 7 implementation and automated validation: passed.** The final pull-request check must pass on the latest PR commit. The PR is ready for the owner-authorized merge; Bible approval and activation remain separate owner decisions. The initial Style Lab build should be called fully closed only after the owner completes that merge and the required human review/owner decisions are recorded.
