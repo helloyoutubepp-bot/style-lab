@@ -350,10 +350,10 @@ def render_previews(output_dir: Path):
             group_items = []
             for beat in beats:
                 concept = str(beat_map.get(beat, beat.replace("_", " ").title()))
-                max_chars = 36 if aspect == "16x9" else 22
+                max_chars = 19 if aspect == "16x9" else 22
                 lines = wrap(concept, width=max_chars)[:3] or [beat.title()]
                 margin = int(width * (0.075 if aspect == "16x9" else 0.10))
-                title_size = 72 if aspect == "16x9" else 66
+                title_size = 56 if aspect == "16x9" else 66
                 line_gap = int(title_size * 1.18)
                 title_y = int(height * (0.29 if aspect == "16x9" else 0.27))
                 title_x = margin
