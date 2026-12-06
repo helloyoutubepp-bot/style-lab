@@ -350,10 +350,10 @@ def render_previews(output_dir: Path):
             group_items = []
             for beat in beats:
                 concept = str(beat_map.get(beat, beat.replace("_", " ").title()))
-                max_chars = 19 if aspect == "16x9" else 22
+                max_chars = 19 if aspect == "16x9" else 20
                 lines = wrap(concept, width=max_chars)[:3] or [beat.title()]
-                margin = int(width * (0.075 if aspect == "16x9" else 0.10))
-                title_size = 56 if aspect == "16x9" else 66
+                margin = int(width * (0.08 if aspect == "16x9" else 0.10))
+                title_size = 56 if aspect == "16x9" else 60
                 line_gap = int(title_size * 1.18)
                 title_y = int(height * (0.29 if aspect == "16x9" else 0.27))
                 title_x = margin
@@ -365,12 +365,26 @@ def render_previews(output_dir: Path):
                     card_x, card_y = int(width * 0.57), int(height * 0.27)
                     card_w, card_h = int(width * 0.34), int(height * 0.48)
                     meta_y = int(height * 0.12)
-                    footer_y = int(height * 0.91)
+                    footer_y = int(height * 0.88)
                 else:
                     card_x, card_y = int(width * 0.10), int(height * 0.52)
                     card_w, card_h = int(width * 0.80), int(height * 0.27)
                     meta_y = int(height * 0.10)
-                    footer_y = int(height * 0.92)
+                    footer_y = int(height * 0.88)
+
+                # Explicit geometry checks for the declared aspect-safe margins.
+                estimated_title_width = max(len(line) for line in lines) * title_size * 0.62
+                estimated_title_bottom = title_y + (len(lines) - 1) * line_gap + title_size
+                if card_x < margin or card_x + card_w > width - margin:
+                    fail(f"synthetic frame safe-area failure ({slug}/{beat}/{aspect}): artifact exceeds horizontal inset")
+                if footer_y + 26 > height - int(height * (0.08 if aspect == "16x9" else 0.10)):
+                    fail(f"synthetic frame safe-area failure ({slug}/{beat}/{aspect}): footer exceeds bottom reserve")
+                if aspect == "16x9" and title_x + estimated_title_width > card_x - int(width * 0.025):
+                    fail(f"synthetic frame collision ({slug}/{beat}/{aspect}): title enters artifact column")
+                if aspect == "9x16" and estimated_title_bottom > card_y - int(height * 0.03):
+                    fail(f"synthetic frame collision ({slug}/{beat}/{aspect}): title enters artifact zone")
+                counts["safe_area_checks"] += 1
+
                 shapes = [
                     f'<rect width="{width}" height="{height}" fill="{bg}"/>',
                     f'<rect x="{margin}" y="{int(height*0.055)}" width="{int(width*0.075)}" height="14" fill="{accent}"/>',
