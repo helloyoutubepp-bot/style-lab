@@ -1,0 +1,7 @@
+name: Soft Minimal
+slug: soft-minimal
+intent: "Gentle tonal transitions, calm whitespace, soft forms, and restrained warmth."
+spectrum_target: [2, 3, 4, 1, 2, 2]
+status: draft
+needs_build: true
+note: "Stub only; not a complete or selectable production Bible."

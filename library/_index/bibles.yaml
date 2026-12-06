@@ -1,2 +1,9 @@
 schema_version: 1
-rows: []
+rows:
+  - {id: bible-swiss-clean-1.0.0, summary: "Swiss Clean complete preset, draft 1.0.0", school: [], beats: [], mood: [precise, calm, authoritative], quality: {rating: null, uses: 0}, path: bibles/presets/swiss-clean/1.0.0/bible.md}
+  - {id: bible-maximal-pop-1.0.0, summary: "Maximal Pop complete preset, draft 1.0.0", school: [], beats: [], mood: [urgent, playful, bold], quality: {rating: null, uses: 0}, path: bibles/presets/maximal-pop/1.0.0/bible.md}
+  - {id: bible-dark-editorial-1.0.0, summary: "Dark Editorial complete preset, draft 1.0.0", school: [], beats: [], mood: [mysterious, serious, cinematic], quality: {rating: null, uses: 0}, path: bibles/presets/dark-editorial/1.0.0/bible.md}
+  - {id: bible-retro-print-stub, summary: "Retro Print draft stub; needs-build", school: [], beats: [], mood: [], quality: {rating: null, uses: 0}, path: bibles/presets/retro-print/stub.yaml}
+  - {id: bible-brutalist-raw-stub, summary: "Brutalist Raw draft stub; needs-build", school: [], beats: [], mood: [], quality: {rating: null, uses: 0}, path: bibles/presets/brutalist-raw/stub.yaml}
+  - {id: bible-soft-minimal-stub, summary: "Soft Minimal draft stub; needs-build", school: [], beats: [], mood: [], quality: {rating: null, uses: 0}, path: bibles/presets/soft-minimal/stub.yaml}
+  - {id: bible-cinematic-noir-stub, summary: "Cinematic Noir draft stub; needs-build", school: [], beats: [], mood: [], quality: {rating: null, uses: 0}, path: bibles/presets/cinematic-noir/stub.yaml}

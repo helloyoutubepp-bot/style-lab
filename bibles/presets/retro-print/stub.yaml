@@ -1,0 +1,7 @@
+name: Retro Print
+slug: retro-print
+intent: "Print-era texture, halftone, ink misregistration, and archival paper language."
+spectrum_target: [6, 6, 7, 7, 4, 5]
+status: draft
+needs_build: true
+note: "Stub only; not a complete or selectable production Bible."
