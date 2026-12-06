@@ -1,2 +1,3 @@
 schema_version: 1
-rows: []
+rows:
+  - {id: ref-20261207-6e2a, summary: "Grayscale suited portrait over archival paper collage with yellow-highlighted serif documentary title", school: [editorial, retro-print], beats: [title_card, setup], mood: [authoritative, mysterious, nostalgic], quality: {rating: null, uses: 0}, path: library/refs/ref-20261207-6e2a.yaml}
