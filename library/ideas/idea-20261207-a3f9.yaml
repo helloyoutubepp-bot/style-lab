@@ -2,7 +2,7 @@ id: idea-20261207-a3f9
 schema_version: 1
 type: idea
 title: Evidence constellation
-summary: Evidence constellation: connect documents, dates, and locations with editorial paper threads
+summary: "Evidence constellation: connect documents, dates, and locations with editorial paper threads"
 status: candidate
 school: [editorial, swiss]
 beats: [reveal, setup]
