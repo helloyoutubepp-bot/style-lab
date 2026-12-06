@@ -1,0 +1,3 @@
+schema_version: 1
+rows:
+  - {id: layout-20261207-9c10, summary: "Layered evidence dossier with clear headline, central artifact, and source rail", school: [editorial, swiss], beats: [reveal, title_card], mood: [clinical, authoritative], quality: {rating: null, uses: 0}, path: library/layouts/layout-20261207-9c10.yaml}

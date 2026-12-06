@@ -1,0 +1,52 @@
+schema_version: 1
+bible: maximal-pop
+version: 1.0.0
+status: draft
+extends: null
+spectrum: {density: 9, color_count: 8, contrast: 8, ornament: 8, type_variety: 7, motion_energy: 8}
+palette_roles: {bg: "#FFF4D6", surface: "#FFFFFF", text: "#17121F", primary: "#16324F", accent: "#B00020", shadow: "#6D5A7B", highlight: "#F2C14E"}
+palette_source: estimated
+supporting_swatches: ["#00A6A6", "#6B2D5C", "#F26B38"]
+color_ratios: {bg: 35, surface: 20, text: 15, primary: 10, accent: 20}
+forbidden_pairs: ["accent as small text on surface", "highlight as small text on surface", "low-opacity text on bg"]
+type:
+  heading: {family: "Archivo Black", weight: 700, fallback: ["Arial", "sans-serif"]}
+  body: {family: "Space Grotesk", weight: 400, fallback: ["Arial", "sans-serif"]}
+  accent: {family: "Space Grotesk", weight: 600, fallback: ["Arial", "sans-serif"]}
+  scale: ["display 64px", "h1 48px", "h2 36px", "body 24px", "caption 16px"]
+  line_height: 1.35
+composition:
+  grid: "Flexible modular grid with overlapping planes, varied scales, and clear focal anchors; retain safe zones for key text."
+  title_card: {headline: "dominant title in primary grid zone", context: "secondary context line", safe_inset: "8%"}
+  lower_third: {position: "bottom safe zone", height: "12%", padding: "2%"}
+  scene_frame: {focal_point: "one primary artifact", annotations: "secondary and legible", negative_space: "clear gutters"}
+  thumbnail: {focal_point: "one dominant idea", title: "short readable phrase", claim_policy: "no unsupported claim"}
+  safe_area:
+    "16:9": {inset: "8%", bottom_reserve: "10%"}
+    "9:16": {horizontal_inset: "10%", focal_region: "central 70%", side_rail: "stack below focal"}
+shot_light:
+  shot_sizes: ["wide context", "medium evidence", "close detail"]
+  angles: ["eye-level", "top-down document", "selective low angle"]
+  lighting: "Graphic, punchy illumination with crisp shadows and tactile print texture; avoid realistic spectacle that obscures evidence."
+  depth: "Separate background, focal artifact, and annotation layer; never conceal evidence text."
+motion:
+  style: "Energetic kinetic type, layered entrances, quick but readable transitions, and purposeful parallax."
+  easing: "ease-in-out for explanatory movement; linear for data traces"
+  transition_rules: ["Cut on narrative beat", "Use a wipe only when it explains a change of place or evidence state", "Hold factual labels long enough to read"]
+beat_map:
+  hook: "Oversized headline, bold collage layers, immediate focal contrast."
+  dialogue: "Quote fragments arranged as a controlled typographic collage."
+  action: "Directional arrows and layered cutouts clarify movement."
+  emotional: "Reduce density temporarily so the emotion can land."
+  reveal: "Build layers toward one central artifact; hold long enough to read."
+  title_card: "Large display type with stacked shapes and high-contrast palette."
+  end_card: "A compact energetic signature that resolves into a clear next step."
+do:
+  - "Compose dense frames around one unmistakable focal point."
+  - "Use repeated colors and shapes to unify collage layers."
+  - "Keep evidence labels and key text readable."
+  - "Reserve the brightest accent for a clear story purpose."
+dont:
+  - "Do not let ornament obscure the evidence."
+  - "Do not use random motion without narrative function."
+  - "Do not make every element compete at equal intensity."

@@ -1,0 +1,12 @@
+beats: [hook, setup, dialogue, action, tension, emotional, reveal, payoff, transition, title_card, end_card]
+beat_aliases:
+  cold open: hook
+  intro: hook
+  twist: reveal
+  climax: payoff
+  outro: end_card
+  conversation: dialogue
+roles: [bg, surface, text, primary, accent, shadow, highlight, danger, success]
+schools: [minimal, maximal, swiss, brutalist, editorial, retro-print, cinematic-noir, soft, pop]
+moods: [calm, dread, clinical, playful, urgent, warm, cold, nostalgic, authoritative, mysterious]
+rule: Unknown terms map to the nearest vocabulary entry, state the mapping, and add a proposal to vocab-proposals.md; never silently invent a canonical term.

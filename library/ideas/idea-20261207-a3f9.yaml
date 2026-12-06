@@ -1,0 +1,28 @@
+id: idea-20261207-a3f9
+schema_version: 1
+type: idea
+title: Evidence constellation
+summary: Evidence constellation: connect documents, dates, and locations with editorial paper threads
+status: candidate
+school: [editorial, swiss]
+beats: [reveal, setup]
+mood: [authoritative, mysterious]
+spectrum: {density: 5, color_count: 3, contrast: 7, ornament: 3, type_variety: 3, motion_energy: 3}
+color_by_role: true
+source: {ref: "Style Lab synthetic seed; not a real reference", kind: ai-generated}
+rights: reusable
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Speculative seed concept created to exercise retrieval; not an analysis of an existing artifact."
+created: 2026-12-07
+concept: Build a visual map of evidence relationships without implying causation that the evidence does not establish.
+visual_metaphor: A paper evidence board where each document is a node and thin rules show verified relationships.
+story_function: Help a viewer understand how separate records connect during setup or reveal.
+composition: {focal_point: "central primary document", layers: [background grid, source documents, relationship rules, source labels], negative_space: "clear gutters around the primary document", eye_path: "headline to primary document to linked records"}
+elements: [paper document cutouts, date tabs, thin connector lines, restrained annotation labels]
+palette_roles: {bg: bg, paper: surface, text: text, connector: primary, key_fact: accent}
+type_treatment: Strong editorial headline with compact source labels; avoid decorative display type for evidence.
+lighting: Flat editorial paper treatment with subtle cast shadows.
+motion: Reveal nodes sequentially; connector rules draw only after both linked nodes are visible.
+adaptation_notes: [Use only relationships supported by the script's evidence map, keep source labels legible, reduce node count for mobile.]
+avoid: [Do not use red connector lines to imply guilt, do not fabricate document text, do not make speculative links look established.]

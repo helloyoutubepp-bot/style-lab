@@ -1,0 +1,12 @@
+schema_version: 1
+project_id: <video-id>
+beats: []
+# Example beat item:
+# - id: beat-001
+#   type: hook
+#   emotion: ""
+#   intensity: 0
+#   duration_s: 0
+#   script_excerpt: ""
+#   chosen_card_ids: []
+#   visual_direction: ""

@@ -1,0 +1,52 @@
+schema_version: 1
+bible: dark-editorial
+version: 1.0.0
+status: draft
+extends: null
+spectrum: {density: 5, color_count: 3, contrast: 8, ornament: 3, type_variety: 4, motion_energy: 4}
+palette_roles: {bg: "#17191C", surface: "#292C31", text: "#F7F4EC", primary: "#E2C27A", accent: "#F06A5F", shadow: "#090A0C", highlight: "#F1D7A1"}
+palette_source: estimated
+supporting_swatches: ["#6F7782", "#A8A29A", "#8E3A3A"]
+color_ratios: {bg: 60, surface: 15, text: 15, primary: 5, accent: 5}
+forbidden_pairs: ["accent as small text on surface", "highlight as small text on surface", "low-opacity text on bg"]
+type:
+  heading: {family: "Playfair Display", weight: 700, fallback: ["Arial", "sans-serif"]}
+  body: {family: "Source Serif 4", weight: 400, fallback: ["Arial", "sans-serif"]}
+  accent: {family: "Inter", weight: 600, fallback: ["Arial", "sans-serif"]}
+  scale: ["display 64px", "h1 48px", "h2 36px", "body 24px", "caption 16px"]
+  line_height: 1.35
+composition:
+  grid: "Editorial column grid with deep margins, layered document planes, and deliberate asymmetry."
+  title_card: {headline: "dominant title in primary grid zone", context: "secondary context line", safe_inset: "8%"}
+  lower_third: {position: "bottom safe zone", height: "12%", padding: "2%"}
+  scene_frame: {focal_point: "one primary artifact", annotations: "secondary and legible", negative_space: "clear gutters"}
+  thumbnail: {focal_point: "one dominant idea", title: "short readable phrase", claim_policy: "no unsupported claim"}
+  safe_area:
+    "16:9": {inset: "8%", bottom_reserve: "10%"}
+    "9:16": {horizontal_inset: "10%", focal_region: "central 70%", side_rail: "stack below focal"}
+shot_light:
+  shot_sizes: ["wide context", "medium evidence", "close detail"]
+  angles: ["eye-level", "top-down document", "selective low angle"]
+  lighting: "Low-key directional light, controlled falloff, subtle practical highlights, and visible separation between foreground and background."
+  depth: "Separate background, focal artifact, and annotation layer; never conceal evidence text."
+motion:
+  style: "Slow purposeful reveals, restrained camera drift, soft parallax, and deliberate pauses around evidence."
+  easing: "ease-in-out for explanatory movement; linear for data traces"
+  transition_rules: ["Cut on narrative beat", "Use a wipe only when it explains a change of place or evidence state", "Hold factual labels long enough to read"]
+beat_map:
+  hook: "A restrained question emerges from darkness with a single warm highlight."
+  dialogue: "Serif quote treatment with clear speaker attribution."
+  action: "Silhouette or directional diagram with readable labels."
+  emotional: "Hold on a quiet composition with minimal motion."
+  reveal: "Document emerges in a controlled pool of light with source label."
+  title_card: "Elegant serif title on charcoal with sparse annotation."
+  end_card: "Low-motion closing frame with clear source and next-step hierarchy."
+do:
+  - "Use serif display typography for editorial emphasis and sans-serif for utility."
+  - "Keep text contrast high against charcoal surfaces."
+  - "Use warm highlights to guide attention, not to imply proof."
+  - "Let darkness frame rather than hide evidence."
+dont:
+  - "Do not sacrifice legibility for atmosphere."
+  - "Do not turn reenactment or inference into apparent archival fact."
+  - "Do not overuse red as a danger signal."

@@ -1,0 +1,27 @@
+id: school-20261207-b808
+schema_version: 1
+type: school
+title: Soft
+summary: "Soft: stub awaiting principles and examples"
+status: candidate
+school: [soft]
+beats: []
+mood: []
+spectrum: {density: 0, color_count: 0, contrast: 0, ornament: 0, type_variety: 0, motion_energy: 0}
+color_by_role: true
+source: {ref: "Unbuilt placeholder", kind: ai-generated}
+rights: reusable
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Stub only; no design rules are asserted yet."
+created: 2026-12-07
+principles: []
+layout_rules: []
+type_behavior: []
+color_behavior: []
+material_language: []
+what_it_feels_like: "Needs definition"
+when_to_use: []
+when_to_avoid: []
+related_schools: []
+needs_build: true

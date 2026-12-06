@@ -1,0 +1,29 @@
+id: color-20261207-4b2e
+schema_version: 1
+type: color
+title: Graphite, paper, evidence red
+summary: Restrained graphite, warm paper, and evidence-red editorial palette seed
+status: candidate
+school: [editorial, swiss]
+beats: [reveal, setup]
+mood: [clinical, authoritative]
+spectrum: {density: 3, color_count: 3, contrast: 8, ornament: 1, type_variety: 2, motion_energy: 2}
+color_by_role: true
+source: {ref: "Style Lab synthetic seed; not a real reference", kind: ai-generated}
+rights: reusable
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Speculative design seed. Hex values are estimated design choices, not measured from a reference."
+created: 2026-12-07
+palette_source: estimated
+swatches:
+  - {hex: "#17191C", pct: 58, role: bg, confidence: inferred}
+  - {hex: "#F1EBDD", pct: 27, role: surface, confidence: inferred}
+  - {hex: "#F7F4EC", pct: 10, role: text, confidence: inferred}
+  - {hex: "#B63A32", pct: 5, role: accent, confidence: inferred}
+temperature: neutral-warm
+harmony: Neutral graphite and warm paper with a restrained single red accent.
+contrast_notes: "Estimated high contrast; validate actual rendered text combinations before production."
+usage_guidance: "Use graphite for dark frames, paper for document surfaces, off-white for text on graphite, and red only for verified emphasis or navigation."
+forbidden_pairs: ["accent on surface for small text", "text on surface without contrast validation"]
+svg_plate: assets/plates/seed-editorial-color-plate.svg

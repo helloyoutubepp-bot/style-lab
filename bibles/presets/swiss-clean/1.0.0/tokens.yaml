@@ -1,0 +1,52 @@
+schema_version: 1
+bible: swiss-clean
+version: 1.0.0
+status: draft
+extends: null
+spectrum: {density: 3, color_count: 2, contrast: 7, ornament: 1, type_variety: 2, motion_energy: 3}
+palette_roles: {bg: "#F1EBDD", surface: "#FFFDF8", text: "#17191C", primary: "#244A5C", accent: "#A8322B", shadow: "#B7B0A3", highlight: "#F2C14E"}
+palette_source: estimated
+supporting_swatches: ["#D8D1C4", "#6B7780", "#DCE5E8"]
+color_ratios: {bg: 60, surface: 20, text: 12, primary: 5, accent: 3}
+forbidden_pairs: ["accent as small text on surface", "highlight as small text on surface", "low-opacity text on bg"]
+type:
+  heading: {family: "Inter", weight: 700, fallback: ["Arial", "sans-serif"]}
+  body: {family: "IBM Plex Sans", weight: 400, fallback: ["Arial", "sans-serif"]}
+  accent: {family: "IBM Plex Sans", weight: 600, fallback: ["Arial", "sans-serif"]}
+  scale: ["display 64px", "h1 48px", "h2 36px", "body 24px", "caption 16px"]
+  line_height: 1.35
+composition:
+  grid: "12-column Swiss editorial grid with consistent baselines, asymmetric balance, and generous outer margins."
+  title_card: {headline: "dominant title in primary grid zone", context: "secondary context line", safe_inset: "8%"}
+  lower_third: {position: "bottom safe zone", height: "12%", padding: "2%"}
+  scene_frame: {focal_point: "one primary artifact", annotations: "secondary and legible", negative_space: "clear gutters"}
+  thumbnail: {focal_point: "one dominant idea", title: "short readable phrase", claim_policy: "no unsupported claim"}
+  safe_area:
+    "16:9": {inset: "8%", bottom_reserve: "10%"}
+    "9:16": {horizontal_inset: "10%", focal_region: "central 70%", side_rail: "stack below focal"}
+shot_light:
+  shot_sizes: ["wide context", "medium evidence", "close detail"]
+  angles: ["eye-level", "top-down document", "selective low angle"]
+  lighting: "Mostly even editorial illumination; soft directional shadows separate paper layers without theatrical spectacle."
+  depth: "Separate background, focal artifact, and annotation layer; never conceal evidence text."
+motion:
+  style: "Measured, low-energy transitions: restrained cuts, short position shifts, and line reveals only when they explain relationships."
+  easing: "ease-in-out for explanatory movement; linear for data traces"
+  transition_rules: ["Cut on narrative beat", "Use a wipe only when it explains a change of place or evidence state", "Hold factual labels long enough to read"]
+beat_map:
+  hook: "One strong question in a clean high-contrast frame."
+  dialogue: "Speaker or quote card with restrained attribution."
+  action: "Simple directional diagram with one highlighted action."
+  emotional: "Quiet composition with more negative space."
+  reveal: "Primary artifact centered with source rail and one restrained accent."
+  title_card: "Large editorial title, small context line, disciplined grid."
+  end_card: "Minimal closing title and source/next-step space."
+do:
+  - "Use one dominant focal point per frame."
+  - "Keep source labels legible and visually subordinate."
+  - "Use accent red for navigation or verified emphasis only."
+  - "Preserve negative space around documents."
+dont:
+  - "Do not decorate evidence for its own sake."
+  - "Do not use accent color to imply guilt or certainty."
+  - "Do not compress text to fit; simplify instead."

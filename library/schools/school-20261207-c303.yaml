@@ -1,0 +1,26 @@
+id: school-20261207-c303
+schema_version: 1
+type: school
+title: Swiss
+summary: "Swiss: disciplined grids, typographic hierarchy, and purposeful asymmetry"
+status: candidate
+school: [swiss]
+beats: [setup, reveal]
+mood: [clinical, authoritative]
+spectrum: {density: 3, color_count: 2, contrast: 7, ornament: 1, type_variety: 2, motion_energy: 3}
+color_by_role: true
+source: {ref: "General design principles; authored seed definition", kind: ai-generated}
+rights: reusable
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Generalized design-school definition; not a historical survey."
+created: 2026-12-07
+principles: ["Grid-based clarity", "strong typographic hierarchy", "asymmetry with balance", "functional communication."]
+layout_rules: ["Consistent modular grid", "aligned edges", "generous whitespace", "deliberate offset focal elements."]
+type_behavior: ["Sans-serif hierarchy", "disciplined scale", "strong legibility", "restrained weights."]
+color_behavior: ["Limited palette", "functional accent", "contrast organizes information."]
+material_language: ["Flat color fields", "clean geometry", "restrained paper or print texture."]
+what_it_feels_like: "Rational, precise, modern, confident, and editorial."
+when_to_use: ["Evidence-led explainers", "maps", "timelines", "document breakdowns", "title cards."]
+when_to_avoid: ["When raw emotional texture or expressive disorder is the primary storytelling need."]
+related_schools: [minimal, editorial]

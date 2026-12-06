@@ -1,0 +1,7 @@
+project_id: <video-id>
+channel: proofline
+bible: swiss-clean
+version: 1.0.0
+pinned_at: <YYYY-MM-DD>
+pin_status: provisional
+note: "Template default only. Confirm the exact Bible version with the owner before production; never silently repin an in-progress project."

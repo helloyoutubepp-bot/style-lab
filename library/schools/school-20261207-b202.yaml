@@ -1,0 +1,26 @@
+id: school-20261207-b202
+schema_version: 1
+type: school
+title: Maximal
+summary: "Maximal: orchestrate dense layers, expressive type, and energetic visual abundance"
+status: candidate
+school: [maximal]
+beats: [hook, payoff]
+mood: [urgent, playful]
+spectrum: {density: 9, color_count: 8, contrast: 8, ornament: 8, type_variety: 7, motion_energy: 8}
+color_by_role: true
+source: {ref: "General design principles; authored seed definition", kind: ai-generated}
+rights: reusable
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Generalized design-school definition; not a historical survey."
+created: 2026-12-07
+principles: ["Layer many elements with deliberate hierarchy", "use contrast and repetition to create rhythm", "make abundance feel composed."]
+layout_rules: ["Overlapping planes", "varied scales", "dense clusters balanced by clear focal anchors."]
+type_behavior: ["Expressive display roles paired with stable supporting text", "hierarchy must remain unmistakable."]
+color_behavior: ["Broad palette with role discipline", "repeated accents unify varied hues."]
+material_language: ["Collage", "print textures", "cutouts", "patterns", "layered surfaces."]
+what_it_feels_like: "Energetic, expressive, saturated, and visually abundant."
+when_to_use: ["High-energy hooks", "montages", "payoff moments", "intentionally chaotic passages."]
+when_to_avoid: ["Dense evidence reading, sensitive tragedy, or moments where clarity and restraint are paramount."]
+related_schools: [pop, retro-print]

@@ -1,0 +1,3 @@
+schema_version: 1
+rows:
+  - {id: idea-20261207-a3f9, summary: "Evidence constellation: connect documents, dates, and locations with editorial paper threads", school: [editorial, swiss], beats: [reveal, setup], mood: [authoritative, mysterious], quality: {rating: null, uses: 0}, path: library/ideas/idea-20261207-a3f9.yaml}
