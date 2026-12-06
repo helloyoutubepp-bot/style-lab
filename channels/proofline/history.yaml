@@ -1,0 +1,7 @@
+eras:
+  - date: 2026-12-07
+    bible: swiss-clean
+    version: 1.0.0
+    status: draft
+    event: initial_candidate
+    note: "Initial Style Lab candidate pointer; awaiting owner confirmation. Not an activation."

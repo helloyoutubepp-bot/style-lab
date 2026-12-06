@@ -1,0 +1,6 @@
+channel: proofline
+candidate_bible: swiss-clean
+version: 1.0.0
+status: draft
+activation: pending_owner_confirmation
+note: "Provisional default candidate only. This is not an owner-approved active Bible. Owner must explicitly confirm activation."
