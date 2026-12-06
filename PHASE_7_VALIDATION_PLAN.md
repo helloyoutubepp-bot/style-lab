@@ -33,7 +33,7 @@ Required checks:
 ### B. Visual smoke validation
 
 1. Render each complete preset's `preview.svg` and every SVG in `assets/plates/` to PNG.
-2. Generate seven synthetic, non-factual beat fixtures for each complete preset (hook, dialogue, action, emotional moment, reveal, title card, end card) at 1920×1080 and 1080×1920, using that Bible's palette roles and type tokens.
+2. Generate seven synthetic, non-factual beat fixtures for each complete preset (hook, dialogue, action, emotional moment, reveal, title card, end card) at 1920×1080 and 1080×1920, using that Bible's palette roles and type tokens; assert title/artifact separation and configured horizontal/bottom safe margins.
 3. Build labeled preview and per-Bible/aspect contact sheets and upload the PNGs as a workflow artifact.
 4. Fail if a required preview or fixture cannot be rendered or has invalid SVG structure.
 
