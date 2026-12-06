@@ -5,32 +5,9 @@ library_repo: self
 channel_repo: self
 assets_repo: self
 entry: ENTRY.md
-read_order:
-  - ENTRY.md
-  - manifest.yaml
-  - library/_index/<shard>
-  - cards<=5
-  - images<=2
+read_order: [ENTRY.md, manifest.yaml, library/_index/<shard>, cards<=5, images<=2]
 index_shard_max_rows: 200
-ops:
-  - lab.capabilities
-  - retrieve.beat
-  - retrieve.by_id
-  - retrieve.palette
-  - retrieve.layout
-  - retrieve.idea
-  - idea.adapt
-  - ingest.image
-  - bible.list
-  - bible.get
-  - bible.clone
-  - bible.build
-  - bible.remix
-  - bible.test
-  - bible.activate
-  - bible.lock
-  - feedback.record
-  - repair.run
+ops: [lab.capabilities, retrieve.beat, retrieve.by_id, retrieve.palette, retrieve.layout, retrieve.idea, idea.adapt, ingest.image, bible.list, bible.get, bible.clone, bible.build, bible.remix, bible.test, bible.activate, bible.lock, feedback.record, repair.run]
 shards:
   colors: library/_index/colors.yaml
   ideas: library/_index/ideas.yaml
@@ -39,4 +16,5 @@ shards:
   light_shot: library/_index/light-shot.yaml
   motion: library/_index/motion.yaml
   refs: library/_index/refs.yaml
+  schools: library/_index/schools.yaml
   bibles: library/_index/bibles.yaml

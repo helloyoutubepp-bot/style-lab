@@ -1,0 +1,26 @@
+id: school-20261207-a101
+schema_version: 1
+type: school
+title: Minimal
+summary: "Minimal: reduce elements to essentials and preserve generous negative space"
+status: candidate
+school: [minimal]
+beats: [setup, transition]
+mood: [calm, clinical]
+spectrum: {density: 1, color_count: 2, contrast: 5, ornament: 0, type_variety: 1, motion_energy: 1}
+color_by_role: true
+source: {ref: "General design principles; authored seed definition", kind: ai-generated}
+rights: reusable
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Generalized design-school definition; not a historical survey."
+created: 2026-12-07
+principles: ["Remove nonessential elements", "prioritize hierarchy", "use restraint intentionally", "let spacing carry structure."]
+layout_rules: ["One dominant focal point", "generous margins", "consistent alignment", "few competing zones."]
+type_behavior: ["One primary family", "limited weights", "clear size hierarchy", "high legibility."]
+color_behavior: ["Small role-based palette", "restrained accent", "tonal separation before decoration."]
+material_language: ["Clean surfaces", "minimal texture", "crisp edges."]
+what_it_feels_like: "Quiet, focused, deliberate, and easy to scan."
+when_to_use: ["Calm setup", "clear explanations", "transitions", "moments where evidence should speak for itself."]
+when_to_avoid: ["When the story requires visual chaos, urgency, or multiple simultaneous evidence layers."]
+related_schools: [swiss]

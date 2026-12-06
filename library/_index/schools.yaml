@@ -1,0 +1,11 @@
+schema_version: 1
+rows:
+  - {id: school-20261207-a101, summary: "Minimal: reduce elements to essentials and preserve generous negative space", school: [minimal], beats: [setup, transition], mood: [calm, clinical], quality: {rating: null, uses: 0}, path: library/schools/school-20261207-a101.yaml}
+  - {id: school-20261207-b202, summary: "Maximal: orchestrate dense layers, expressive type, and energetic visual abundance", school: [maximal], beats: [hook, payoff], mood: [urgent, playful], quality: {rating: null, uses: 0}, path: library/schools/school-20261207-b202.yaml}
+  - {id: school-20261207-c303, summary: "Swiss: disciplined grids, typographic hierarchy, and purposeful asymmetry", school: [swiss], beats: [setup, reveal], mood: [clinical, authoritative], quality: {rating: null, uses: 0}, path: library/schools/school-20261207-c303.yaml}
+  - {id: school-20261207-d404, summary: "Brutalist: stub awaiting principles and examples", school: [brutalist], beats: [], mood: [], quality: {rating: null, uses: 0}, path: library/schools/school-20261207-d404.yaml}
+  - {id: school-20261207-e505, summary: "Editorial: stub awaiting principles and examples", school: [editorial], beats: [], mood: [], quality: {rating: null, uses: 0}, path: library/schools/school-20261207-e505.yaml}
+  - {id: school-20261207-f606, summary: "Retro-print: stub awaiting principles and examples", school: [retro-print], beats: [], mood: [], quality: {rating: null, uses: 0}, path: library/schools/school-20261207-f606.yaml}
+  - {id: school-20261207-a707, summary: "Cinematic-noir: stub awaiting principles and examples", school: [cinematic-noir], beats: [], mood: [], quality: {rating: null, uses: 0}, path: library/schools/school-20261207-a707.yaml}
+  - {id: school-20261207-b808, summary: "Soft: stub awaiting principles and examples", school: [soft], beats: [], mood: [], quality: {rating: null, uses: 0}, path: library/schools/school-20261207-b808.yaml}
+  - {id: school-20261207-c909, summary: "Pop: stub awaiting principles and examples", school: [pop], beats: [], mood: [], quality: {rating: null, uses: 0}, path: library/schools/school-20261207-c909.yaml}

@@ -1,0 +1,3 @@
+schema_version: 1
+rows:
+  - {id: color-20261207-4b2e, summary: "Restrained graphite, warm paper, and evidence-red editorial palette seed", school: [editorial, swiss], beats: [reveal, setup], mood: [clinical, authoritative], quality: {rating: null, uses: 0}, path: library/colors/color-20261207-4b2e.yaml}

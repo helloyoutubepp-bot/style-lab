@@ -1,0 +1,30 @@
+id: layout-20261207-9c10
+schema_version: 1
+type: layout
+title: Evidence dossier frame
+summary: Layered evidence dossier with clear headline, central artifact, and source rail
+status: candidate
+school: [editorial, swiss]
+beats: [reveal, title_card]
+mood: [clinical, authoritative]
+spectrum: {density: 4, color_count: 3, contrast: 7, ornament: 2, type_variety: 3, motion_energy: 2}
+color_by_role: true
+source: {ref: "Style Lab synthetic seed; not a real reference", kind: ai-generated}
+rights: reusable
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Speculative layout seed, authored to test card and retrieval behavior."
+created: 2026-12-07
+canvas: {aspect: "16:9", width: 1920, height: 1080}
+grid: "12-column editorial grid with generous outer margins"
+safe_areas: {title: "8% inset", lower_third: "10% inset", mobile_crop: "keep focal artifact within central 70%"}
+zones:
+  - {name: headline, box: {x1: 7, y1: 7, x2: 93, y2: 20}, purpose: "State the beat's central question or finding"}
+  - {name: primary_artifact, box: {x1: 22, y1: 25, x2: 76, y2: 83}, purpose: "Show the key document or object"}
+  - {name: source_rail, box: {x1: 79, y1: 26, x2: 93, y2: 82}, purpose: "List short source identifiers"}
+hierarchy: [headline, primary_artifact, source_rail, annotations]
+eye_path: "Headline to primary artifact to one highlighted detail to source rail."
+depth_layers: [flat paper background, cutout artifact, subtle shadow, annotation layer]
+negative_space: "Keep clear gutters between the artifact and source rail."
+responsive_notes: [For 9:16, stack source rail beneath artifact and shorten headline; do not shrink text below readable size.]
+wireframe_svg: assets/plates/seed-layout-wireframe.svg
