@@ -8,7 +8,7 @@
 
 ## Automated result
 
-<badge>PASS — 0 errors, 0 warnings</badge>
+**Result: PASS — 0 errors, 0 warnings.**
 
 | Check | Result |
 |---|---:|
