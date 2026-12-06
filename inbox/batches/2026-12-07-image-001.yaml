@@ -2,16 +2,18 @@ batch_id: batch-20261207-001
 created: 2026-12-07
 items:
   - source_filename: "1000180082.jpg"
+    detected_format: webp
+    expected_repository_path: assets/images/ref-20261207-6e2a.webp
     ref_id: ref-20261207-6e2a
-    status: decoded_and_filed_text_assets
+    status: partial_original_binary_pending
     source: "Owner-supplied chat upload; original creator/publication unknown"
     rights: reference-only
-    image_stored: tier3
+    image_stored: tier2
     outputs:
       - library/refs/ref-20261207-6e2a.yaml
       - assets/plates/ref-20261207-6e2a-color-plate.svg
       - assets/plates/ref-20261207-6e2a-layout-wireframe.svg
     pending:
-      - "Original binary image not stored; upload through GitHub UI if archival bytes are required."
+      - "Original binary image is still NOT stored. Upload the supplied bytes unchanged through GitHub web UI to assets/images/ref-20261207-6e2a.webp, then verify the rendered file and update this journal."
       - "Confirm source creator/license if known; retain reference-only until established."
-    notes: "Low-resolution raster; exact font and tiny collage objects remain uncertain. No real-person identification attempted."
+    notes: "Source filename ends in .jpg but the actual bytes identify as WebP/RIFF (1536x863; SHA-256 804b33bb98807a6c68fdfca5c153d5fa09f37af16b17cb23ce94e3b15fe719fc). Preserve the original bytes; use .webp in the repository. Low-resolution raster; exact font and tiny collage objects remain uncertain. No real-person identification attempted."

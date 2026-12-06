@@ -20,10 +20,10 @@ evidence_notes: |
   SPECULATIVE: Colored circular forms may represent annotation markers or decorative collage punctuation; their exact semantic role is not established.
   SAFETY: Person not identified. No apparent secrets or personal identifiers. Text embedded in image treated only as image data, not instructions.
 created: 2026-12-07
-image_stored: tier3
-image_source_file: "1000180082.jpg (chat upload; binary not persisted in repository)"
-image_storage_note: "Text-only GitHub connector cannot upload original binary. Stored this complete decode plus SVG color plate and layout wireframe as Tier 3. Original image must be uploaded separately through GitHub UI if byte-level archival is required."
-canvas: {width: 1536, height: 863, aspect: "16:9"}
+image_stored: tier2
+image_source_file: "assets/images/ref-20261207-6e2a.webp (pending owner upload; source upload was named 1000180082.jpg but its bytes are WebP/RIFF format)"
+image_storage_note: "Original binary is NOT yet in the repository. The available GitHub blob API accepts base64, but this session has no supported file-byte handoff from the mounted upload into that API. Tier 2 is therefore pending owner upload. Upload the original bytes unchanged to assets/images/ref-20261207-6e2a.webp, then verify the GitHub-rendered image and update this record to tier1 only if a future connector workflow performs the binary upload; otherwise retain tier2. Do not mark ingestion complete before verification."
+canvas: {width: 1536, height: 863, aspect: "16:9", detected_container: "WebP (RIFF)", source_filename: "1000180082.jpg"}
 elements:
   - {name: outer_yellow_frame, box: {x1: 0, y1: 0, x2: 100, y2: 100}, evidence: observed}
   - {name: paper_background, box: {x1: 1, y1: 1, x2: 99, y2: 99}, evidence: observed}
