@@ -10,7 +10,7 @@ on:
       - "**/*.svg"
       - ".github/**"
   push:
-    branches: [build/phase-7-validation]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
