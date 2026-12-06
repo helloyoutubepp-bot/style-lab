@@ -33,10 +33,11 @@ Required checks:
 ### B. Visual smoke validation
 
 1. Render each complete preset's `preview.svg` and every SVG in `assets/plates/` to PNG.
-2. Build a labeled contact sheet and upload all PNGs as a workflow artifact.
-3. Fail if a required preview cannot be rendered or has invalid SVG structure.
+2. Generate seven synthetic, non-factual beat fixtures for each complete preset (hook, dialogue, action, emotional moment, reveal, title card, end card) at 1920×1080 and 1080×1920, using that Bible's palette roles and type tokens.
+3. Build labeled preview and per-Bible/aspect contact sheets and upload the PNGs as a workflow artifact.
+4. Fail if a required preview or fixture cannot be rendered or has invalid SVG structure.
 
-This proves that previews can be rendered; it does **not** prove good typography, visual hierarchy, composition, legibility at actual video size, or visual consistency in a finished frame.
+The 42 generated fixtures are test compositions with placeholder data, not production storyboards and not evidence from a real case. They exercise the Bible's tokens and basic safe-area composition. This proves that previews and test frames can be rendered; it does **not** prove good typography, visual hierarchy, composition, legibility at actual video size, or visual consistency in a finished frame.
 
 ### C. Human visual review
 
@@ -78,7 +79,8 @@ Phase 7 is complete only when all of the following are true:
 - [ ] A real GitHub Actions run executes against the PR branch.
 - [ ] All automated structural/integrity checks pass on the current repository state.
 - [ ] All complete preset previews and plate SVGs render successfully.
-- [ ] The workflow produces a downloadable visual contact-sheet artifact.
+- [ ] All 42 synthetic beat/aspect fixtures render (3 Bibles × 7 beats × 2 aspect ratios).
+- [ ] Six per-Bible/aspect contact sheets and the general preview sheet are uploaded as a downloadable artifact.
 - [ ] The test report clearly distinguishes automated checks from human visual review.
 - [ ] Any remaining limitations are recorded without overstating validation.
 - [ ] The PR is reviewed and merged by the owner.
