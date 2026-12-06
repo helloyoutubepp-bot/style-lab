@@ -111,7 +111,7 @@ def validate_manifest():
     readme = ROOT / "skills/README.md"
     text = readme.read_text(encoding="utf-8") if readme.exists() else ""
     for op in manifest["ops"]:
-        if f"\`{op}\`" not in text:
+        if f"`{op}`" not in text:
             fail(f"manifest operation is not mapped in skills/README.md: {op}")
     for name, shard_path in manifest["shards"].items():
         target = ROOT / str(shard_path)
