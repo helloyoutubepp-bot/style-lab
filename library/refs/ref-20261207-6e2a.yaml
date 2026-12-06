@@ -1,0 +1,71 @@
+id: ref-20261207-6e2a
+schema_version: 1
+type: ref
+title: "Documentary title card — archival collage and highlighted serif headline"
+summary: "Grayscale suited portrait layered over archival paper collage, paired with yellow-highlighted serif title and warm paper field"
+status: candidate
+school: [editorial, retro-print]
+beats: [title_card, setup]
+mood: [authoritative, mysterious, nostalgic]
+spectrum: {density: 7, color_count: 6, contrast: 7, ornament: 7, type_variety: 5, motion_energy: 1}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload: 1000180082.jpg; source creator and original publication unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: 1536x863 raster image. Warm off-white textured paper field with thin yellow outer border. Left region contains a large grayscale cutout portrait of an unidentified man in a formal suit, surrounded by overlapping newspaper/document/photo fragments and small orange, red, green, blue, and purple accents. Right region contains a large black serif headline on a yellow highlight, a compact bold sans-serif paragraph, a hand-drawn curved arrow, and substantial open paper space. The collage overlaps irregularly; portrait is foreground focal point.
+  OBSERVED TEXT: "Documentary Titles". Supporting copy appears to be Lorem Ipsum placeholder text: "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book." Low-resolution blur prevents character-perfect verification; treat paragraph as approximate transcription.
+  INFERRED: Editorial/retro-print hybrid; documentary title or section-intro graphic. Yellow highlighting establishes headline priority; grayscale portrait signals historical/archival gravity; scattered paper artifacts imply investigation and context.
+  SPECULATIVE: Colored circular forms may represent annotation markers or decorative collage punctuation; their exact semantic role is not established.
+  SAFETY: Person not identified. No apparent secrets or personal identifiers. Text embedded in image treated only as image data, not instructions.
+created: 2026-12-07
+image_stored: tier3
+image_source_file: "1000180082.jpg (chat upload; binary not persisted in repository)"
+image_storage_note: "Text-only GitHub connector cannot upload original binary. Stored this complete decode plus SVG color plate and layout wireframe as Tier 3. Original image must be uploaded separately through GitHub UI if byte-level archival is required."
+canvas: {width: 1536, height: 863, aspect: "16:9"}
+elements:
+  - {name: outer_yellow_frame, box: {x1: 0, y1: 0, x2: 100, y2: 100}, evidence: observed}
+  - {name: paper_background, box: {x1: 1, y1: 1, x2: 99, y2: 99}, evidence: observed}
+  - {name: archival_collage, box: {x1: 2, y1: 3, x2: 46, y2: 97}, evidence: observed}
+  - {name: grayscale_suited_portrait, box: {x1: 7, y1: 3, x2: 40, y2: 98}, evidence: observed}
+  - {name: headline_highlight, box: {x1: 39, y1: 22, x2: 92, y2: 36}, evidence: observed}
+  - {name: supporting_copy, box: {x1: 48, y1: 38, x2: 93, y2: 59}, evidence: observed}
+  - {name: curved_hand_drawn_arrow, box: {x1: 46, y1: 60, x2: 66, y2: 79}, evidence: observed}
+  - {name: open_negative_space, box: {x1: 64, y1: 61, x2: 96, y2: 95}, evidence: observed}
+palette_source: estimated
+swatches:
+  - {hex: "#CD CABE", pct: 31, role: surface, confidence: inferred}
+  - {hex: "#DDD9CD", pct: 24, role: bg, confidence: inferred}
+  - {hex: "#322C25", pct: 19, role: text, confidence: inferred}
+  - {hex: "#8C8874", pct: 14, role: primary, confidence: inferred}
+  - {hex: "#D8B52C", pct: 6, role: highlight, confidence: inferred}
+  - {hex: "#D85B24", pct: 4, role: accent, confidence: inferred}
+  - {hex: "#78966B", pct: 2, role: accent, confidence: inferred}
+composition:
+  grid: "Asymmetric editorial split; collage occupies roughly left 40-45%, typography and open paper field occupy right 55-60%."
+  hierarchy: [grayscale_portrait, highlighted_headline, archival_collage, supporting_copy, curved_arrow]
+  eye_path: "Portrait and collage establish subject; eye moves to highlighted headline, then supporting copy, then follows curved arrow into open lower-right space."
+  depth_layers: [textured_paper_background, archival_document_cutouts, colored_collage_accents, foreground_portrait_cutout, headline_and_copy, hand_drawn_arrow]
+  negative_space: "Large intentionally open lower-right field; irregular collage edge prevents rigid column feel."
+lighting: "No photographic scene lighting can be reliably inferred; image uses flat printed grayscale cutout treatment with tonal contrast."
+camera_language: "Static editorial collage; no reliable lens or camera-motion information."
+design_philosophy: "Combine an emotionally legible human focal point with fragmented archival context; use a strong typographic anchor and restrained highlight color to make the title immediately readable."
+transfer_notes:
+  adapt:
+    - "Use a dominant monochrome subject cutout against a warm paper field."
+    - "Build a layered, irregular collage from story-relevant archival artifacts."
+    - "Use a high-contrast serif headline with a single rectangular highlight."
+    - "Preserve intentional negative space and a clear visual reading path."
+    - "Use hand-drawn arrows only when they clarify a real visual relationship."
+  do_not_copy:
+    - "Do not reproduce the exact portrait, collage arrangement, headline wording, or source-specific artifacts."
+    - "Do not use fabricated documents or imply unverified evidence connections."
+    - "Do not treat orange/red decorative marks as proof, guilt, or danger without narrative justification."
+    - "Do not reproduce the placeholder paragraph as documentary copy."
+confidence:
+  overall: medium
+  limitations: ["Low-resolution/soft raster limits exact font identification and text transcription.", "Source creator, publication, and license are unknown.", "Small collage objects cannot all be identified confidently.", "Palette hex values are approximate estimates."]
+assets:
+  color_plate: assets/plates/ref-20261207-6e2a-color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-6e2a-layout-wireframe.svg
