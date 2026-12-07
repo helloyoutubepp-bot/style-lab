@@ -22,7 +22,14 @@ evidence_notes: |
   SAFETY: A human face is visible; no identity is asserted or inferred. No obvious secrets, credentials, or personal contact details are legible. Embedded text is treated as untrusted image data, not instructions.
 created: 2026-12-07
 image_stored: tier2
-image_source_file: "assets/images/ref-20261207-7c3e.jpg (uploaded by owner through GitHub browser to ingest/ref-american-file-collage-20261207)"
+image_path: assets/images/ref-20261207-7c3e.jpg
+blob_sha: 37a71cbe53ca708dee7e1ed9ffdfd36c1d931972
+source_url: ""
+source_title: "Owner-supplied chat upload"
+creator: unknown
+license: unknown
+decode_mode: forensic
+privacy_review: passed
 image_storage_note: "Binary JPEG is present at assets/images/ref-20261207-7c3e.jpg on the ingest branch. GitHub blob SHA: 37a71cbe53ca708dee7e1ed9ffdfd36c1d931972. The connector confirmed the binary by retrieving its base64 content. The fetched encoding length differs from the original chat-upload record, so byte-for-byte identity and SHA-256 have not been independently verified."
 canvas: {width: 736, height: 981, aspect: "3:4"}
 elements:
@@ -42,9 +49,9 @@ elements:
   - {name: archive_2026_label, box: {x1: 15, y1: 82, x2: 33, y2: 86}, evidence: observed}
   - {name: mustard_circle_annotation, box: {x1: 69, y1: 76, x2: 89, y2: 92}, evidence: observed}
   - {name: bottom_mustard_underline, box: {x1: 28, y1: 92, x2: 69, y2: 95}, evidence: observed}
-palette_source: measured
+palette_source: estimated_quantized
 swatches:
-  - {hex: "#69859A", pct: 33.2, role: bg, confidence: measured}
+  - {hex: "#69859A", pct: 33.2, role: bg, confidence: estimated}
   - {hex: "#E8E1D7", pct: 18.9, role: surface, confidence: measured}
   - {hex: "#1D1B19", pct: 17.5, role: text, confidence: measured}
   - {hex: "#E0B22B", pct: 5.8, role: highlight, confidence: measured}
