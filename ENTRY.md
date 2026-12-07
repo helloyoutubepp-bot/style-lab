@@ -49,5 +49,8 @@ A library card never overrides the applicable Bible. If a requested treatment co
 - Use a branch and PR for changes; never push directly to `main`, force-push, or merge your own PR.
 - Only the owner may approve, lock, or activate a Bible.
 
+## Git operations
+Read docs/DEVOPS.md before creating branches, PRs, or cleaning up branches.
+
 ## No-connector fallback
 Use `exports/proofline-active-bible.md` as the portable channel digest. Check its source path and version before relying on it; if stale or missing, report that limitation rather than guessing.
