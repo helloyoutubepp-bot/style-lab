@@ -12,6 +12,6 @@
 - Color plate: `assets/plates/ref-20261207-a91c-color-plate.svg`.
 - Layout wireframe: `assets/plates/ref-20261207-a91c-layout-wireframe.svg`.
 - Palette: measured by 12-color median-cut quantization; pixel proportions are approximate.
-- Image storage: Tier 3 for this commit. The original JPEG binary is not present in the repository. Upload the original file through GitHub UI to `assets/images/ref-20261207-a91c.jpg` on branch `ingest/ref-20261207-a91c` if byte-level archival is required. Then update the card to Tier 2 and record the verified GitHub blob SHA.
+- Image storage: Tier 2. Original JPEG verified at `assets/images/ref-20261207-a91c.jpg`; GitHub blob SHA: `ee14fadded6dd0fda097892c059401daac00050a`. The fetched JPEG was visually checked against the supplied reference.
 - Uncertainty: visible vertical display text is only partially legible as "PLE"; no missing letters have been inferred.
-- Status: text assets prepared; awaiting PR review. Original image binary remains pending.
+- Status: complete; original JPEG, forensic card, SVG assets, and index are prepared for PR review.
