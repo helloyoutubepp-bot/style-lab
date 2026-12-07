@@ -1,0 +1,80 @@
+id: ref-20261207-5a2f
+schema_version: 1
+type: ref
+title: "Anonymized archival correspondence portrait collage"
+summary: "Monochrome fictional portrait layered with typewritten notes, torn archival paper, institutional architecture and restrained evidence-red annotations"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, reveal, title_card]
+mood: [authoritative, mysterious, clinical, nostalgic]
+spectrum: {density: 8, color_count: 3, contrast: 9, ornament: 8, type_variety: 3, motion_energy: 0}
+color_by_role: true
+source: {ref: "AI-generated anonymized visual study based on the owner's supplied Image 2 layout; original image's person and correspondence excluded", kind: ai-generated}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+created: 2026-12-07
+image_path: ""
+image_stored: tier3
+blob_sha: null
+source_url: ""
+source_title: "Anonymized archival correspondence portrait collage"
+creator: "OpenAI image generation"
+license: unknown
+decode_mode: forensic
+privacy_review: passed
+visual_brief:
+  identity: "Investigative editorial collage built around a large monochrome fictional professional portrait, overlapping typewritten correspondence, torn archival paper, institutional building photographs and sparse red evidence marks."
+  medium: "AI-generated photographic-style portrait and architectural fragments combined with paper collage, halftone grain, typewriter text, rough torn edges and printed graphic annotations."
+  purpose: "A reusable visual template for presenting a fictional subject alongside correspondence and institutional context in a documentary or investigative title card."
+  elements:
+    - {name: warm_ivory_textured_ground, box: {x1: 0, y1: 0, x2: 100, y2: 100}, evidence: observed}
+    - {name: monochrome_fictional_portrait, box: {x1: 3, y1: 7, x2: 87, y2: 91}, evidence: observed}
+    - {name: upper_left_black_halftone_panel, box: {x1: 19, y1: 16, x2: 64, y2: 40}, evidence: observed}
+    - {name: left_typewritten_letter, box: {x1: 7, y1: 28, x2: 62, y2: 57}, evidence: observed}
+    - {name: upper_right_architecture_fragment, box: {x1: 67, y1: 25, x2: 96, y2: 47}, evidence: observed}
+    - {name: lower_right_correspondence_panel, box: {x1: 50, y1: 54, x2: 98, y2: 76}, evidence: observed}
+    - {name: lower_architecture_fragment, box: {x1: 48, y1: 76, x2: 96, y2: 96}, evidence: observed}
+    - {name: red_annotation_marks, box: {x1: 7, y1: 25, x2: 92, y2: 92}, evidence: observed}
+  exact_text:
+    - "Dear Mara,"
+    - "Thank you for your note. The project schedule is on track."
+    - "1. Project schedule:"
+    - "Review draft"
+    - "Finalize report"
+    - "Share with team"
+    - "Best regards, Elise Rowan, Archive Coordinator, Northbridge Institute"
+    - "Hi Mara,"
+    - "Hope this message finds you well. Please review the attached documents and confirm the next steps at your convenience."
+    - "Regards, Elise Rowan, Archive Coordinator | Northbridge Institute"
+  palette:
+    - {hex: "#E7E0D1", role: bg, share: "dominant", confidence: estimated}
+    - {hex: "#242321", role: text, share: "high", confidence: estimated}
+    - {hex: "#77736B", role: primary, share: "medium", confidence: estimated}
+    - {hex: "#F2EEE5", role: surface, share: "medium", confidence: estimated}
+    - {hex: "#D92D32", role: danger, share: "low", confidence: estimated}
+  lighting: "The portrait and architecture are rendered in high-contrast monochrome with soft diffuse tonal transitions, while the paper collage is evenly lit. Subtle grain and edge shadows suggest printed and physically layered material."
+  composition: "Portrait-oriented asymmetrical collage. A large cutout portrait dominates the center and left, overlapping a black patterned panel, a left-side letter, an upper-right architectural photograph, a lower-right correspondence panel and a bottom building fragment. Wide warm-ivory negative space frames the collage. Eye path moves from the face to the left letter, across the right document, then down to the architecture. Paper overlaps establish depth; torn edges remain irregular and tactile."
+  camera_language: "Front-facing medium-to-three-quarter portrait crop with the subject seated or leaning into the lower-left foreground. Architectural fragments are straight-on archival-photo inserts. These are compositional observations; actual camera and lens metadata are unavailable."
+  design_philosophy: "Make a person the visual anchor of an evidence dossier. Surround the portrait with fragments of correspondence and institutional architecture so the image feels like an assembled case file. Use red as a sparse annotation color to direct attention rather than decorate every panel."
+  transfer_notes:
+    - "Preserve the large monochrome portrait as the dominant foreground cutout."
+    - "Layer two distinct typewritten document fragments at different depths; keep their text fictional, generic and non-sensitive."
+    - "Use a dark halftone or wave-pattern panel behind the portrait to increase tonal separation."
+    - "Add one or two monochrome architectural photographs as context modules, not as claims about a real institution."
+    - "Use torn edges, paper grain, restrained contact shadows and small red circles, crosses, bars or arrows to create an investigative dossier language."
+    - "Maintain broad warm-ivory negative space around the collage so the dense center remains legible."
+    - "For each new use, generate a fictional portrait and invented organization; do not reuse the real person, names, letter contents, institutional identifiers, seals or exact wording from the source image."
+    - "Treat all correspondence and institutional details as fictional props unless independently verified outside the artwork."
+  avoid:
+    - "Do not infer or identify the person in the source reference."
+    - "Do not reproduce source correspondence, names, employment details, institutional affiliations or seals."
+    - "Do not present generated letters as authentic evidence."
+overlays_excluded: []
+confidence:
+  overall: medium
+  limitations:
+    - "The saved record describes a generalized anonymized template, not the source image's private content."
+    - "Palette values are estimated visually, not measured from the generated raster."
+    - "Exact institution, location, photographer and original publication are unknown and intentionally not retained."
+    - "The generated raster is present in this conversation but has not been uploaded as a binary asset to GitHub; storage is Tier 3."
