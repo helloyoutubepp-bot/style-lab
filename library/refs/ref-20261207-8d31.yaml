@@ -1,0 +1,76 @@
+id: ref-20261207-8d31
+schema_version: 1
+type: ref
+title: "Neoclassical estate courtyard architectural collage"
+summary: "Sepia neoclassical mansion and landscaped courtyard framed in a large circular crop, with small visitor figures and a dark vehicle on textured ivory paper"
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal, title_card, transition]
+mood: [warm, authoritative, nostalgic, calm]
+spectrum: {density: 7, color_count: 3, contrast: 6, ornament: 7, type_variety: 0, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied Image 5 in this conversation; original creator and publication unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: 736x711 RGB near-square image. A large circular or oval-edged architectural photograph dominates the upper and central area, showing a symmetrical multi-storey neoclassical stone mansion with a dark mansard roof, dormers, central pediment, columns/pilasters, repeated tall windows and balcony railings. Mature trees frame the building; small birds appear in the pale sky. The foreground shows a formal courtyard with low stone walls, patio seating and parasols, landscaped lawn, several small human figures, and a dark SUV parked at the right. The photographic scene is desaturated and warm sepia/gray, set against a pale textured paper background. A faint pale outline around the circular crop and a soft ground shadow help the scene read as a cutout collage.
+  OBSERVED TEXT: No legible typography or written text.
+  INFERRED: The composition evokes an estate, heritage residence, hotel, or institutional property presentation. The large circular crop acts as a contained window into the location, while small people and the vehicle establish scale and a sense of lived-in use.
+  SPECULATIVE: The building's precise location, owner, function, architectural date, and identity are unknown. The style may be described as neoclassical-inspired from visible symmetry, pediment, pilasters and classical detailing, but no formal architectural attribution is verified.
+created: 2026-12-07
+image_path: ""
+image_stored: tier3
+blob_sha: null
+source_url: ""
+source_title: "Neoclassical row housing"
+creator: unknown
+license: unknown
+decode_mode: forensic
+privacy_review: passed
+visual_brief:
+  identity: "Architectural heritage editorial collage centered on a large circular photographic window containing a neoclassical-style residence and courtyard."
+  medium: "Desaturated architectural photography with a soft circular mask, paper-texture background, subtle cutout shadow and layered collage framing."
+  purpose: "A property, place-history, heritage or institutional-estate title card that communicates setting and scale without relying on headline text."
+  elements:
+    - {name: pale_textured_paper_ground, box: {x1: 0, y1: 0, x2: 100, y2: 100}, evidence: observed}
+    - {name: large_circular_architectural_photo, box: {x1: 13, y1: 9, x2: 95, y2: 92}, evidence: observed}
+    - {name: neoclassical_mansion_facade, box: {x1: 34, y1: 27, x2: 90, y2: 72}, evidence: observed}
+    - {name: left_mature_tree, box: {x1: 12, y1: 12, x2: 45, y2: 76}, evidence: observed}
+    - {name: right_mature_tree, box: {x1: 78, y1: 37, x2: 99, y2: 79}, evidence: observed}
+    - {name: courtyard_terrace_and_low_walls, box: {x1: 14, y1: 63, x2: 83, y2: 87}, evidence: observed}
+    - {name: small_visitor_figures, box: {x1: 7, y1: 67, x2: 86, y2: 94}, evidence: observed}
+    - {name: dark_parked_vehicle, box: {x1: 71, y1: 72, x2: 94, y2: 88}, evidence: observed}
+    - {name: small_birds_in_sky, box: {x1: 51, y1: 14, x2: 64, y2: 22}, evidence: observed}
+  exact_text: []
+  palette:
+    - {hex: "#E8E4E0", pct: 12.1, role: bg, confidence: measured}
+    - {hex: "#70675D", pct: 10.8, role: primary, confidence: measured}
+    - {hex: "#302C25", pct: 10.6, role: text, confidence: measured}
+    - {hex: "#EBE7E4", pct: 9.7, role: surface, confidence: measured}
+    - {hex: "#C4B5A7", pct: 9.0, role: highlight, confidence: measured}
+    - {hex: "#49433B", pct: 7.9, role: shadow, confidence: measured}
+    - {hex: "#EDE9E6", pct: 7.6, role: bg, confidence: measured}
+    - {hex: "#AC9F93", pct: 7.6, role: accent, confidence: measured}
+  lighting: "Soft diffuse daylight with low-to-moderate contrast. The sky is bright and overcast or lightly hazy; shadows are soft and subdued. Architectural relief is legible through gentle tonal separation across stonework, roof planes, window recesses and balcony details. The paper background is evenly lit with subtle fiber texture."
+  composition: "Near-square composition. A large circular/oval photographic window begins near the upper-left quadrant and occupies most of the canvas, with its curved lower boundary cutting across the foreground lawn. The building sits centrally within the circular frame and is balanced by mature trees at both sides. The courtyard, visitor figures and vehicle create a shallow foreground band and establish scale. The eye moves from the roofline and central pediment down the facade to the terrace and small human figures. The pale paper margin creates negative space and separates the photographic scene from the canvas edge."
+  camera_language: "The mansion is shown in a wide frontal architectural view, close to symmetrical, at approximately eye-level or slightly elevated viewpoint. The foreground courtyard is included to establish depth and scale. The source lens, camera, focal length and capture date are unknown."
+  design_philosophy: "Contain a detailed architectural scene inside one oversized circular window, then use the paper ground and soft cutout edge to make the photograph feel like an archival clipping. Keep the building as the hero while using trees, visitors and a vehicle as secondary scale cues. Muted sepia-gray tonality unifies the architecture and the paper surface."
+  transfer_notes:
+    - "Use a single oversized circular or oval image mask as the primary framing device."
+    - "Center a symmetrical facade or landmark inside the circular window and preserve enough roofline and ground to establish place."
+    - "Add foreground scale cues sparingly: tiny visitors, patio furniture, a parked vehicle or low boundary walls."
+    - "Frame the building with trees or other organic silhouettes to soften the rigid architecture."
+    - "Use a restrained warm-gray/stone palette with desaturated photographic treatment and a pale textured paper ground."
+    - "Preserve broad paper margins and a subtle soft shadow around the circular crop; avoid adding unnecessary labels or decorative text when the source design is text-free."
+    - "Treat the building as an unidentified architectural subject unless its location and identity are independently established."
+    - "Do not infer the identity of the small people shown in the scene."
+  overlays_excluded: []
+confidence:
+  overall: medium
+  limitations:
+    - "The source filename says 'Neoclassical row housing', but the visible structure reads as a single large residence or estate; filename wording is metadata, not conclusive visual evidence."
+    - "Architectural style is a visual interpretation, not a verified heritage classification."
+    - "No legible text is present."
+    - "Palette values were measured by 12-color median-cut quantization of the supplied 736x711 raster; semantic roles are interpreted."
+    - "Creator, publication, location and license are unknown; rights remain reference-only."

@@ -1,0 +1,19 @@
+batch_id: batch-20261207-five-refs
+created: 2026-12-07
+items:
+  - source_filename: "download(1).jpg"
+    ref_id: ref-20261207-c4e8
+    sequence: 3
+    status: decoded_text_assets_filed
+    source: "Owner-supplied image in this conversation"
+    dimensions: "735x490 RGB, 3:2 landscape"
+    rights: reference-only
+    image_stored: tier3
+    outputs:
+      - library/refs/ref-20261207-c4e8.yaml
+      - assets/plates/ref-20261207-c4e8-color-plate.svg
+      - assets/plates/ref-20261207-c4e8-layout-wireframe.svg
+    pending:
+      - "Original binary image is not archived in GitHub; text-only connector supports Tier 3."
+      - "Creator, publication and license remain unknown."
+    notes: "Forensic decode; no clearly legible text; no personal data or identifiable face is being identified. Historical/artifact interpretations remain explicitly tentative."
