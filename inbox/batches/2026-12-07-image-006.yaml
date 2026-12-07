@@ -24,5 +24,5 @@ validation:
   privacy_review: passed
   decode_mode: forensic
   palette_status: estimated
-  index_written: pending
+  index_written: complete
 notes: "No person was identified. The reference is treated as reference-only; transferable principles are recorded, not a reproduction."
