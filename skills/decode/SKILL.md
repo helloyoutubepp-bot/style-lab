@@ -3,6 +3,9 @@
 ## Purpose
 Convert a supplied visual reference into a structured, evidence-aware description that can be searched, compared, and transferred into original designs. When reconstruction is intended, spatial fidelity is a first-class requirement: composition and negative space must be mapped, not merely described.
 
+## Mandatory operational checklist
+Before every decode, read and complete `docs/DECODE-CHECKLIST.md`. Do not consider a decode filed or complete until its applicable safety, evidence, storage, sidecar, indexing, journaling, and verification items are checked.
+
 ## Inputs
 - One image, a batch of images, a PDF, or a GIF.
 - Mode: `quick`, `standard`, or `forensic`.
