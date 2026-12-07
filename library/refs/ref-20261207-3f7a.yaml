@@ -1,0 +1,76 @@
+id: ref-20261207-3f7a
+schema_version: 1
+type: ref
+title: "Vintage travel-history collage with oversized year typography"
+summary: "Monochrome walking figure and travel suitcase layered over archival city architecture, passenger ship and oversized ochre year numerals"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, title_card, transition]
+mood: [nostalgic, authoritative, warm, playful]
+spectrum: {density: 7, color_count: 3, contrast: 7, ornament: 6, type_variety: 3, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied Image 4 in this conversation; original creator and publication unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: 735x413 RGB landscape image (approximately 16:9). Off-white lightly textured paper background. Oversized ochre/yellow numerals reading "1925" occupy the upper middle and right background. A grayscale cutout of a woman in a long coat walks toward the right while carrying a large vintage travel suitcase with travel-label graphics. Behind and around the figure are layered monochrome city architecture, a statue on a pedestal, a U.S. flag, and a large passenger ship. A tall dark streetlamp with two globes rises near the right-center foreground and extends beyond the top frame. The collage is grounded by a thin horizontal city/ship silhouette and soft paper-like shadows.
+  OBSERVED TEXT: "1925" (large background numerals; legibility high).
+  INFERRED: The image evokes a historical travel or biography title card. The year is the main typographic identifier, while the walking figure, suitcase, city landmarks, flag and ship create a migration/travel narrative. The precise city, event and identity of the depicted figure are not established by visual inspection.
+  SPECULATIVE: The skyline and ship may reference a particular historical port or city, but no precise location can be confirmed from this image alone. The oversized year may be a date marker for a story segment; the image does not independently verify the associated historical event.
+created: 2026-12-07
+image_path: ""
+image_stored: tier3
+blob_sha: null
+source_url: ""
+source_title: "Owner-supplied Image 4"
+creator: unknown
+license: unknown
+decode_mode: forensic
+privacy_review: passed
+visual_brief:
+  identity: "Vintage travel-history editorial collage combining oversized date typography, a monochrome walking figure, travel luggage and layered urban/transport landmarks."
+  medium: "Photographic cutout collage with archival grayscale imagery, lightly textured paper, large flat-color numerals and restrained drop shadows."
+  purpose: "A historical title card or narrative transition that anchors a story to a year and suggests movement between places."
+  elements:
+    - {name: off_white_paper_background, box: {x1: 0, y1: 0, x2: 100, y2: 100}, evidence: observed}
+    - {name: oversized_ochre_1925_numerals, box: {x1: 14, y1: 11, x2: 81, y2: 56}, evidence: observed}
+    - {name: grayscale_walking_figure, box: {x1: 36, y1: 15, x2: 57, y2: 80}, evidence: observed}
+    - {name: vintage_travel_suitcase, box: {x1: 27, y1: 43, x2: 46, y2: 65}, evidence: observed}
+    - {name: layered_city_architecture_and_statue, box: {x1: 9, y1: 13, x2: 62, y2: 76}, evidence: observed}
+    - {name: passenger_ship, box: {x1: 48, y1: 46, x2: 84, y2: 75}, evidence: observed}
+    - {name: us_flag, box: {x1: 22, y1: 29, x2: 37, y2: 47}, evidence: observed}
+    - {name: double_globe_streetlamp, box: {x1: 53, y1: 0, x2: 72, y2: 100}, evidence: observed}
+    - {name: baseline_city_and_ship_silhouette, box: {x1: 8, y1: 54, x2: 85, y2: 76}, evidence: observed}
+  exact_text:
+    - "1925"
+  palette:
+    - {hex: "#F8F7F8", pct: 13.7, role: bg, confidence: measured}
+    - {hex: "#4E4946", pct: 10.9, role: text, confidence: measured}
+    - {hex: "#F4C675", pct: 8.7, role: highlight, confidence: measured}
+    - {hex: "#858380", pct: 7.8, role: primary, confidence: measured}
+    - {hex: "#DEDBD5", pct: 6.3, role: surface, confidence: measured}
+    - {hex: "#D3B077", pct: 2.6, role: accent, confidence: measured}
+  lighting: "The collage is presented in soft, even light against a matte paper ground. The photographic cutouts are predominantly grayscale with moderate-to-strong tonal separation. The figure and streetlamp read as foreground elements through overlap and subtle shadowing; no dramatic directional studio light is evident."
+  composition: "Wide landscape composition. Large year numerals form a broad upper-background anchor. A walking figure and suitcase occupy the center-left, crossing in front of a layered skyline and ship. A tall streetlamp forms a vertical counterweight near the right-center and intersects the top edge. Architecture and transport imagery create a low horizontal band across the lower middle. The eye moves from the large year to the figure and luggage, then across the ship and streetlamp. The uncluttered pale ground keeps the collage legible."
+  camera_language: "The central figure and architectural elements appear to be archival photographic cutouts with differing original perspectives. The city and ship are presented in a low, wide profile, while the figure is shown in side-facing full-body stride. Source camera, lens and dates are unknown."
+  design_philosophy: "Use a large year as an immediate historical anchor, then build a compact visual narrative from a human figure, a portable object and recognizable transport/urban motifs. Layering creates a sense of movement through time and place without requiring explanatory paragraphs."
+  transfer_notes:
+    - "Use oversized year numerals as a strong historical title-card device."
+    - "Let one full-body monochrome figure cross the composition to create narrative motion in a static frame."
+    - "Pair the figure with one story-bearing prop, such as a suitcase, document case or travel object."
+    - "Build a low horizontal strip from independently sourced architectural and transport imagery."
+    - "Use a single tall vertical landmark to counterbalance wide horizontal elements."
+    - "Keep the background pale and low-detail so the figure, date and landmarks remain distinct."
+    - "Use a limited ochre, charcoal and grayscale palette; reserve the warm accent for the date and a few supporting details."
+    - "For new work, source or create each landmark and photographic cutout independently; do not imply the collage is documentary proof of a particular journey or event."
+    - "Do not infer or identify the depicted person from facial appearance."
+  overlays_excluded: []
+confidence:
+  overall: medium
+  limitations:
+    - "Exact identity of the depicted person is not established and is not inferred."
+    - "The city, ship, statue and historical event are not independently identified by the image."
+    - "The text '1925' is legible; no other clear text is visible."
+    - "Palette swatches and percentages are quantized from the supplied raster; semantic roles are interpreted."
+    - "Original creator, publication, and license are unknown; rights remain reference-only."
