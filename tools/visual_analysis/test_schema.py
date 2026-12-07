@@ -1,4 +1,4 @@
-"""Smoke-test the Visual Blueprint JSON Schema and required tool imports."""
+"""Executable smoke tests for the Visual Blueprint schema and tool stack."""
 import json
 from pathlib import Path
 
@@ -9,16 +9,46 @@ import numpy
 import skimage
 
 ROOT = Path(__file__).resolve().parents[2]
-SCHEMA = ROOT / "schema" / "visual-blueprint.schema.json"
+SCHEMA_PATH = ROOT / "schema" / "visual-blueprint.schema.json"
 
 
-def test_schema_is_valid():
-    schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
+def main() -> None:
+    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
     Draft202012Validator.check_schema(schema)
+    validator = Draft202012Validator(schema)
+    valid = {
+        "schema_version": "1.0",
+        "reference": {"filename": "fixture.png", "sha256": "a" * 64, "source_path": "fixture.png"},
+        "canvas": {"width_px": 100, "height_px": 100, "aspect_ratio": 1.0, "orientation": "square"},
+        "positive_space_map": [],
+        "negative_space_map": [],
+        "density_and_geometry": {
+            "occupied_empty_ratio_estimate": None,
+            "regional_density": [{"region": "r1c1", "density": 0.0, "basis": "test"}],
+            "margins": "review",
+            "alignment_axes": [],
+            "focal_hierarchy": []
+        },
+        "palette": [{"hex": "#FFFFFF", "role": "unclassified", "measurement": "sampled", "share_estimate": 1.0}],
+        "layer_stack": [],
+        "confidence_notes": ["test fixture"]
+    }
+    validator.validate(valid)
+    invalid = json.loads(json.dumps(valid))
+    invalid["positive_space_map"] = [{
+        "element": "invalid box",
+        "description": "test",
+        "normalized_box": {"x1": -1, "y1": 0, "x2": 20, "y2": 20},
+        "orientation_alignment": "none",
+        "overlaps_layers": [],
+        "importance": "dominant",
+        "confidence": "high"
+    }]
+    if validator.is_valid(invalid):
+        raise AssertionError("Schema accepted an out-of-bounds normalized coordinate.")
+    assert Image is not None and cv2.__version__ and numpy.__version__ and skimage.__version__
+    print("Visual Blueprint schema and core image dependencies: OK")
 
 
-def test_visual_dependencies_import():
-    assert Image is not None
-    assert cv2.__version__
-    assert numpy.__version__
-    assert skimage.__version__
+if __name__ == "__main__":
+    main()
