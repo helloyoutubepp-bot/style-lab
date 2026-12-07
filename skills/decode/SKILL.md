@@ -4,7 +4,7 @@
 Convert a supplied visual reference into a structured, evidence-aware description that can be searched, compared, and transferred into original designs. When reconstruction is intended, spatial fidelity is a first-class requirement: composition and negative space must be mapped, not merely described.
 
 ## Mandatory operational checklist
-Before every decode, read and complete `docs/DECODE-CHECKLIST.md`. Do not consider a decode filed or complete until its applicable safety, evidence, storage, sidecar, indexing, journaling, and verification items are checked.
+Before every decode, read and complete `docs/DECODE-CHECKLIST.md`. Use `docs/DECODE-AGENT-SELF-CHECK.md` as the agent's save/verify/PR closeout gate. Do not consider a decode filed or complete until its applicable safety, evidence, storage, sidecar, indexing, journaling, verification, and Git/PR items are checked.
 
 ## Inputs
 - One image, a batch of images, a PDF, or a GIF.
