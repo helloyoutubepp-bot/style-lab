@@ -1,0 +1,17 @@
+batch_id: batch-20261207-002
+created: 2026-12-07
+items:
+  - source_filename: "download (1).jpg"
+    ref_id: ref-20261207-b6d1
+    status: decoded_text_assets_filed
+    source: "Owner-supplied chat upload in this session; original creator/publication unknown"
+    rights: reference-only
+    image_stored: tier3
+    outputs:
+      - library/refs/ref-20261207-b6d1.yaml
+      - assets/plates/ref-20261207-b6d1-color-plate.svg
+      - assets/plates/ref-20261207-b6d1-layout-wireframe.svg
+    pending:
+      - "Original binary image is not archived in GitHub; current connector supports UTF-8 text writes only."
+      - "Confirm creator/license if known; retain reference-only until established."
+    notes: "734x410 RGB landscape image. Forensic decode includes normalized region boxes, exact legible text, measured dominant-color quantization, evidence labels, confidence limitations and transfer notes. No identifiable person or sensitive information observed."
