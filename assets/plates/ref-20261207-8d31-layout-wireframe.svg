@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="870" viewBox="0 0 900 870">
+<rect width="900" height="870" fill="#F8F6F3"/>
+<circle cx="450" cy="395" r="340" fill="#C4B5A7" stroke="#70675D" stroke-width="4"/>
+<path d="M175 460 L250 290 L320 330 L380 230 L450 260 L520 210 L610 260 L700 340 L750 475 Z" fill="#70675D" stroke="#302C25" stroke-width="4"/>
+<path d="M280 365 L620 365 L620 550 L280 550 Z" fill="#AC9F93" stroke="#302C25" stroke-width="4"/>
+<path d="M360 365 L450 300 L540 365 Z" fill="#E8E4E0" stroke="#302C25" stroke-width="4"/>
+<g fill="#302C25"><rect x="325" y="410" width="35" height="80"/><rect x="395" y="410" width="35" height="80"/><rect x="470" y="410" width="35" height="80"/><rect x="540" y="410" width="35" height="80"/></g>
+<path d="M130 580 Q450 660 780 580" fill="none" stroke="#70675D" stroke-width="5"/>
+<g fill="#49433B"><circle cx="210" cy="625" r="13"/><circle cx="380" cy="635" r="13"/><circle cx="465" cy="635" r="13"/><circle cx="690" cy="620" r="13"/></g>
+<g fill="#302C25" font-family="Arial,sans-serif" font-size="22" text-anchor="middle">
+<text x="450" y="45">CIRCULAR ARCHITECTURAL WINDOW</text>
+<text x="450" y="745">COURTYARD / FIGURES / VEHICLE</text>
+<text x="450" y="790">TEXTURED PAPER MARGIN</text>
+</g></svg>

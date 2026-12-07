@@ -1,0 +1,17 @@
+batch_id: batch-20261207-image-02
+created: 2026-12-07
+items:
+  - source: "Owner-supplied Image 2 in this conversation"
+    ref_id: ref-20261207-5a2f
+    status: anonymized_template_filed
+    safety_action: "Original image contained a recognizable person and personal correspondence. Original portrait identity, correspondence names, and personal details were not retained. Owner requested a fictionalized reusable template."
+    derivative: "AI-generated fictional portrait collage using fictional names Mara and Elise Rowan and fictional organization Northbridge Institute."
+    rights: reference-only
+    image_stored: tier3
+    outputs:
+      - library/refs/ref-20261207-5a2f.yaml
+      - assets/plates/ref-20261207-5a2f-color-plate.svg
+      - assets/plates/ref-20261207-5a2f-layout-wireframe.svg
+    pending:
+      - "Generated raster has not been uploaded as a binary GitHub asset; only reusable visual knowledge and SVG assets are stored."
+      - "No original source image or personal correspondence is archived."

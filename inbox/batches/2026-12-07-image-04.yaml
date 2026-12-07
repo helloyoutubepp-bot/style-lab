@@ -1,0 +1,20 @@
+batch_id: batch-20261207-five-reference
+created: 2026-12-07
+items:
+  - source: "Owner-supplied Image 4 in this conversation"
+    source_filename: "Uploaded Image 4; filename contains descriptive post text"
+    ref_id: ref-20261207-3f7a
+    status: decoded_text_assets_filed
+    source_kind: client
+    creator: unknown
+    license: unknown
+    rights: reference-only
+    image_stored: tier3
+    outputs:
+      - library/refs/ref-20261207-3f7a.yaml
+      - assets/plates/ref-20261207-3f7a-color-plate.svg
+      - assets/plates/ref-20261207-3f7a-layout-wireframe.svg
+    notes: "735x413 RGB. Forensic visual brief, normalized region boxes, exact visible text, measured palette quantization, evidence labels, transfer notes and limitations recorded. No person identification attempted. Filename metadata is not treated as visual evidence."
+    pending:
+      - "Original binary image is not archived in GitHub; connector writes UTF-8 text only."
+      - "Creator/publication/license unknown; keep reference-only."

@@ -1,0 +1,21 @@
+batch_id: batch-20261207-five-reference
+created: 2026-12-07
+items:
+  - source: "Owner-supplied Image 5 in this conversation"
+    source_filename: "Neoclassical row housing.jpg"
+    dimensions: "736x711 RGB"
+    ref_id: ref-20261207-8d31
+    status: decoded_text_assets_filed
+    source_kind: client
+    creator: unknown
+    license: unknown
+    rights: reference-only
+    image_stored: tier3
+    outputs:
+      - library/refs/ref-20261207-8d31.yaml
+      - assets/plates/ref-20261207-8d31-color-plate.svg
+      - assets/plates/ref-20261207-8d31-layout-wireframe.svg
+    notes: "Forensic visual brief, normalized region boxes, empty exact_text field (no legible text), observed/inferred/speculative evidence notes, measured palette quantization, transfer notes and confidence limits recorded. Source filename retained as provenance metadata, not treated as proof of building type."
+    pending:
+      - "Original binary image is not archived in GitHub; connector supports UTF-8 text writes only."
+      - "Creator, publication, location and license unknown; keep reference-only."
