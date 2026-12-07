@@ -1,0 +1,66 @@
+id: ref-20261207-c91d
+schema_version: 1
+type: ref
+title: "Let's Rewind — archival VHS and city collage"
+summary: "Portrait mixed-media collage with oversized VHS cassette, archival city cutouts, technical drafting tools and mustard-yellow vintage car"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, title_card, transition]
+mood: [nostalgic, playful, curious, authoritative]
+spectrum: {density: 8, color_count: 5, contrast: 6, ornament: 8, type_variety: 4, motion_energy: 2}
+color_by_role: true
+source: {ref: "owner-upload-2026-12-07", kind: owner-supplied}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed: all listed objects, overlaps, portrait format, visible words and paper texture. Inferred: educational/time-travel metaphor, archival intent, collage assembly method and likely use as an opening/title graphic. Spectrum scores are reasoned estimates; motion energy is inferred from a static still. Colors are estimated, not sampled."
+created: 2026-12-07
+image_path: "assets/images/ref-20261207-c91d.jpg"
+image_stored: verified
+blob_sha: "c66fd7bb5c1346f49722a4802c14c40cf617f96191e4f8fec35b3c6dd09cc327"
+source_url: ""
+source_title: "User-uploaded image in ChatGPT conversation"
+creator: unknown
+license: unknown
+decode_mode: forensic
+visual_brief:
+  identity: "A portrait-oriented, tactile editorial collage built around a dark VHS cassette labelled LET'S REWIND. Archival monochrome city and human cutouts, technical drafting objects and a bright yellow vintage car create a playful historical-investigation mood."
+  medium: "Digital mixed-media photomontage simulating cut-paper collage; photographic cutouts, paper grain, grid overlay, and realistic object shadows."
+  purpose: "Inferred: evoke looking back in time, memory, history, or a rewind/retrospective segment."
+  elements:
+    - {name: "Textured pale gray paper background", box: [0, 0, 100, 100], evidence: observed, confidence: high}
+    - {name: "Thin cyan graph-paper grid", box: [17, 20, 83, 76], evidence: observed, confidence: high}
+    - {name: "Monochrome city skyline", box: [12, 19, 76, 40], evidence: observed, confidence: high}
+    - {name: "Small television vignette with seated scooter rider", box: [39, 27, 69, 42], evidence: observed, confidence: high}
+    - {name: "Leafy green tree", box: [67, 28, 82, 41], evidence: observed, confidence: high}
+    - {name: "Large grayscale hand holding cassette", box: [0, 30, 36, 51], evidence: observed, confidence: high}
+    - {name: "Dark VHS cassette with blue-gray reels", box: [16, 39, 83, 62], evidence: observed, confidence: high}
+    - {name: "White cassette label with handwritten black lettering", box: [34, 46, 64, 55], evidence: observed, confidence: high}
+    - {name: "Compass, protractor, pencil and technical geometry", box: [10, 53, 51, 71], evidence: observed, confidence: high}
+    - {name: "Monochrome standing older figure", box: [58, 57, 79, 77], evidence: observed, confidence: high}
+    - {name: "Yellow vintage compact car", box: [26, 72, 69, 83], evidence: observed, confidence: high}
+  exact_text:
+    - {text: "LET'S REWIND", location: "center label on VHS cassette", confidence: high}
+  palette:
+    - {name: "Cool paper gray", hex: "#E6E5E2", share_percent: 52, role: "background", status: estimated}
+    - {name: "Graphite charcoal", hex: "#292B30", share_percent: 16, role: "cassette body and dark cutouts", status: estimated}
+    - {name: "Dusty blue gray", hex: "#839DA7", share_percent: 8, role: "cassette reel windows", status: estimated}
+    - {name: "Pale cyan", hex: "#A6C6C8", share_percent: 5, role: "technical grid and drafting marks", status: estimated}
+    - {name: "Mustard yellow", hex: "#E5A719", share_percent: 5, role: "vintage car and pencil accent", status: estimated}
+    - {name: "Muted leaf green", hex: "#477A42", share_percent: 2, role: "tree accent", status: estimated}
+    - {name: "Archival grayscale", hex: "#92918C", share_percent: 9, role: "photographic cutouts", status: estimated}
+    - {name: "Warm label cream", hex: "#F2EDE1", share_percent: 3, role: "cassette label", status: estimated}
+  lighting: "Observed: broad soft illumination with low-contrast background and subtle object shadows. Inferred: composite cutouts retain source-photo shading while the paper field is evenly lit."
+  composition: "Portrait 9:16 canvas. The cassette spans most of the central width and anchors the hierarchy. A hand enters from the left and physically supports it. The upper skyline and television vignette establish setting; the lower drafting tools and standing figure create a secondary layer; the yellow car closes the eye path near the bottom. Cyan grid provides a quiet geometric scaffold behind irregular cutout silhouettes."
+  camera_language: "Flat poster-like presentation rather than a single photographic camera view; individual cutouts preserve varied photographic perspectives and scales."
+  design_philosophy: "Build a readable central metaphor from a large recognizable artifact, then surround it with smaller contextual clues. Mix monochrome archival imagery with two controlled color accents. Use technical geometry to imply research and measurement without making the composition feel sterile."
+  transfer_notes:
+    - "Adapt the central-artifact-plus-contextual-cutouts hierarchy for history, timeline, investigation or retrospective beats."
+    - "Use a subtle technical grid as a scaffold behind irregular archival cutouts."
+    - "Reserve saturated mustard/yellow for one or two meaningful anchors rather than distributing it evenly."
+    - "Combine grayscale people and architecture with one or two restrained color objects to distinguish temporal or narrative layers."
+    - "Use physical overlap and scale changes to create depth without boxed panels."
+    - "Keep the primary label short, legible and placed on the central artifact."
+    - "Do not copy the exact cassette composition, car, person, or source cutout arrangement; treat this as reference-only."
+overlays_excluded: ["No obvious watermark or UI overlay observed."]
+privacy_review: "passed; no secrets or personal data apparent. Human figures are described only by visible role/appearance and are not identified."
