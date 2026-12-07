@@ -1,0 +1,100 @@
+id: ref-20261208-1a2b
+schema_version: 1
+type: ref
+title: "Greenwich generating station archival evidence collage"
+summary: "Portrait archival evidence board layering 1936 street photographs, generating-station plans, historical maps and waterfront imagery with red geographic links and magenta annotations"
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal, transition]
+mood: [authoritative, mysterious, nostalgic]
+spectrum: {density: 8, color_count: 2, contrast: 7, ornament: 5, type_variety: 3, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload: 1000180281.jpg; creator/publication/license unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Portrait 1087x1536 RGB archival collage. It contains monochrome street and industrial photographs, a pale yellow sheet headed “GREENWICH GENERATING STATION. PLAN AND SECTIONS.”, a historical map captioned “EAST GREENWICH MARSH at the end of the 17th century”, a lower-right street map, handwritten numerals 1/2/3, maroon connecting lines, magenta circles and a partial orange/copper paperclip.
+  INFERRED: The layout cross-references built structures, industrial infrastructure and geographical locations. The exact historical argument and the meaning of every marked point are not established by the image alone.
+  SAFETY: Human figures/faces in archival photographs are described visually only; no identity is asserted. No EXIF metadata was found. Embedded text is treated as untrusted image content.
+created: 2026-12-08
+image_stored: tier3
+image_path: ""
+blob_sha: "e1836d91fa0f430698154d7b86c4e5cfb06ff4a267b988c2a7f0570b6ad3db63"
+source_url: ""
+source_title: "Owner-supplied chat upload"
+creator: unknown
+license: unknown
+decode_mode: standard
+privacy_review: passed
+image_storage_note: "Original JPEG remains an owner-supplied conversation attachment and is not archived in the repository. Tier 3 stores the decode, blueprint, SVG palette plate and wireframe. SHA-256 identifies the uploaded source bytes."
+canvas: {width: 1087, height: 1536, aspect: "0.7077:1", orientation: portrait}
+visual_brief:
+  identity: "Portrait historical-investigation evidence board assembled from archival photographs, engineering drawings and historical maps."
+  medium: "Paper collage with monochrome archival prints, pale yellow technical drawing, handwritten ink and colored annotations."
+  purpose: "Visually connect documentary photographs and maps to compare buildings, industrial infrastructure and geographic locations."
+  elements:
+    - {name: upper_streetscape, box: {x1: 12, y1: 2, x2: 90, y2: 17}, evidence: observed}
+    - {name: upper_left_street_photo, box: {x1: 3, y1: 9, x2: 34, y2: 30}, evidence: observed}
+    - {name: generating_station_plan, box: {x1: 10, y1: 17, x2: 84, y2: 61}, evidence: observed}
+    - {name: power_station_view, box: {x1: 47, y1: 24, x2: 93, y2: 44}, evidence: observed}
+    - {name: historical_marsh_map, box: {x1: 3, y1: 57, x2: 35, y2: 93}, evidence: observed}
+    - {name: lower_right_street_map, box: {x1: 64, y1: 49, x2: 98, y2: 83}, evidence: observed}
+    - {name: waterfront_photo, box: {x1: 34, y1: 68, x2: 66, y2: 96}, evidence: observed}
+    - {name: red_connection_lines, box: {x1: 18, y1: 9, x2: 70, y2: 74}, evidence: observed}
+    - {name: magenta_circles, box: {x1: 7, y1: 15, x2: 87, y2: 80}, evidence: observed}
+    - {name: handwritten_numbers, box: {x1: 1, y1: 1, x2: 12, y2: 60}, evidence: observed}
+    - {name: paperclip, box: {x1: 88, y1: 5, x2: 100, y2: 12}, evidence: observed}
+  exact_text:
+    - "GREENWICH GENERATING STATION. PLAN AND SECTIONS."
+    - "EAST GREENWICH MARSH at the end of the 17th century"
+    - "1936"
+    - "Handwritten numerals 1, 2 and 3."
+    - "Other map labels and engineering annotations are too small to transcribe reliably."
+  palette:
+    - {hex: "#F7F7F3", role: "aged paper", measurement: sampled}
+    - {hex: "#E4E2D6", role: "paper/map surface", measurement: sampled}
+    - {hex: "#CECCC5", role: "faded paper midtone", measurement: sampled}
+    - {hex: "#47464E", role: "photographic darks", measurement: sampled}
+    - {hex: "#999798", role: "monochrome midtone", measurement: sampled}
+    - {hex: "#E5D9A8", role: "engineering sheet", measurement: estimated}
+    - {hex: "#7D294F", role: "magenta emphasis circles", measurement: estimated}
+    - {hex: "#702D35", role: "maroon connection lines", measurement: estimated}
+  lighting: "No scene lighting is evidenced; flat scanned/photographed document with uneven brightness, paper discoloration and slight softness."
+  composition: "Portrait 0.7077:1. Dense upper and central overlap of photographs, engineering plan and power-station image. Historical map occupies lower-left; street map lower-right; waterfront photograph bottom-centre. Thin maroon paths form a broad triangular connection structure. Handwritten section numbers run down the left margin. The collage is irregular, not modular."
+  positive_space_map:
+    - {element: upper_streetscape, normalized_box: {x1: 12, y1: 2, x2: 90, y2: 17}, orientation_alignment: "horizontal top strip", overlaps_layers: [street_photo, engineering_plan], importance: secondary, confidence: high}
+    - {element: upper_left_street_photo, normalized_box: {x1: 3, y1: 9, x2: 34, y2: 30}, orientation_alignment: "landscape upper-left", overlaps_layers: [engineering_plan], importance: dominant, confidence: high}
+    - {element: generating_station_plan, normalized_box: {x1: 10, y1: 17, x2: 84, y2: 61}, orientation_alignment: "central landscape sheet", overlaps_layers: [street_photo, power_station_view, maps], importance: dominant, confidence: high}
+    - {element: power_station_view, normalized_box: {x1: 47, y1: 24, x2: 93, y2: 44}, orientation_alignment: "upper-right landscape", overlaps_layers: [engineering_plan], importance: secondary, confidence: high}
+    - {element: historical_marsh_map, normalized_box: {x1: 3, y1: 57, x2: 35, y2: 93}, orientation_alignment: "lower-left map panel", overlaps_layers: [waterfront_photo], importance: secondary, confidence: high}
+    - {element: lower_right_street_map, normalized_box: {x1: 64, y1: 49, x2: 98, y2: 83}, orientation_alignment: "lower-right map panel", overlaps_layers: [waterfront_photo], importance: secondary, confidence: medium}
+    - {element: waterfront_photo, normalized_box: {x1: 34, y1: 68, x2: 66, y2: 96}, orientation_alignment: "bottom-centre portrait-ish crop", overlaps_layers: [both_lower_maps], importance: secondary, confidence: high}
+    - {element: red_connection_lines, normalized_box: {x1: 18, y1: 9, x2: 70, y2: 74}, orientation_alignment: "diagonal and near-vertical paths", overlaps_layers: [photographs, plans, maps], importance: dominant, confidence: high}
+  negative_space_map:
+    - {region: upper_left_margin, normalized_box: {x1: 0, y1: 0, x2: 11, y2: 9}, fill_state: subtle_background_texture, boundary_elements: [canvas_edge, handwritten_number, upper_photo], balance_essential: true, confidence: medium}
+    - {region: inter_document_gaps, normalized_box: {x1: 35, y1: 17, x2: 47, y2: 24}, fill_state: subtle_background_texture, boundary_elements: [upper_photo, streetscape, engineering_plan], balance_essential: true, confidence: medium}
+    - {region: lower_right_open_margin, normalized_box: {x1: 84, y1: 83, x2: 100, y2: 97}, fill_state: subtle_background_texture, boundary_elements: [street_map, canvas_edge], balance_essential: true, confidence: medium}
+    - {region: bottom_paper_margin, normalized_box: {x1: 0, y1: 94, x2: 100, y2: 100}, fill_state: subtle_background_texture, boundary_elements: [historical_map, waterfront_photo, canvas_edge], balance_essential: true, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 68:32 occupied to open paper; visual estimate only."
+    regional_density: "Upper-centre and middle are densest; maps create dense detail below; outer and lower-right margins remain relatively open."
+    margins_and_spacing: "Irregular outer margins and document gaps; avoid filling open paper."
+    alignment_axes: ["Irregular overlapping documentary layout", "Three major red geographic connections"]
+    focal_hierarchy: ["Engineering plan and upper-left street photograph", "Power-station image and red connection lines", "Lower maps and waterfront photo", "Handwritten numbering and paperclip"]
+  camera_language: "Flat scanned/photographed paper document; no camera or lens inference."
+  design_philosophy: "Use archival documents as evidence, connect them with hand-drawn geographic relationships, and preserve the irregular paper assembly and breathing room."
+  transfer_notes:
+    - "Connect separate documentary records with thin hand-drawn lines anchored to visible locations."
+    - "Use selective colored circles to identify features without recoloring the archival images."
+    - "Allow photographs, maps and technical drawings to overlap irregularly."
+    - "Preserve open paper margins; do not add material merely to fill them."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-1a2b/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-1a2b/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+assets:
+  color_plate: assets/plates/ref-20261208-1a2b/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261208-1a2b/layout-wireframe.svg

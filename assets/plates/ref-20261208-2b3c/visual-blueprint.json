@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "1000180282.jpg",
+    "sha256": "584b19007cffc83ba9fadce8d1dea59322a3431eb3633f92aada1163434d3b3c",
+    "source_path": "owner-supplied conversation upload"
+  },
+  "canvas": {
+    "width_px": 1536,
+    "height_px": 864,
+    "aspect_ratio": 1.777778,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "left portrait",
+      "description": "Cropped monochrome profile portrait at far left",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 21,
+        "y2": 48
+      },
+      "orientation_alignment": "vertical crop flush to top and left",
+      "overlaps_layers": [
+        "grid background"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "upper photo collage",
+      "description": "Overlapping monochrome photo fragments cropped by top edge",
+      "normalized_box": {
+        "x1": 45,
+        "y1": 0,
+        "x2": 74,
+        "y2": 29
+      },
+      "orientation_alignment": "horizontal upper-centre cluster",
+      "overlaps_layers": [
+        "photos overlap"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "upper-left text",
+      "description": "Narrow typewritten evidence statement",
+      "normalized_box": {
+        "x1": 22,
+        "y1": 18,
+        "x2": 37,
+        "y2": 37
+      },
+      "orientation_alignment": "narrow text column",
+      "overlaps_layers": [
+        "grid background"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "upper-right text",
+      "description": "Narrow typewritten evidence statement",
+      "normalized_box": {
+        "x1": 78,
+        "y1": 18,
+        "x2": 97,
+        "y2": 35
+      },
+      "orientation_alignment": "narrow text column",
+      "overlaps_layers": [
+        "grid background"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "TOP SECRET headline",
+      "description": "Large black uppercase serif headline",
+      "normalized_box": {
+        "x1": 32,
+        "y1": 40,
+        "x2": 75,
+        "y2": 53
+      },
+      "orientation_alignment": "centred horizontal title",
+      "overlaps_layers": [
+        "red oval"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "red headline oval",
+      "description": "Wide imperfect hand-drawn red loop",
+      "normalized_box": {
+        "x1": 27,
+        "y1": 33,
+        "x2": 74,
+        "y2": 57
+      },
+      "orientation_alignment": "horizontal loop",
+      "overlaps_layers": [
+        "headline"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "lower-left text",
+      "description": "Multi-line typewritten statement",
+      "normalized_box": {
+        "x1": 6,
+        "y1": 53,
+        "x2": 34,
+        "y2": 78
+      },
+      "orientation_alignment": "left-side text block",
+      "overlaps_layers": [
+        "near lower-left photo"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "lower-left photo",
+      "description": "Monochrome photo of unknown dark irregular object",
+      "normalized_box": {
+        "x1": 11,
+        "y1": 67,
+        "x2": 42,
+        "y2": 96
+      },
+      "orientation_alignment": "horizontal lower-left crop",
+      "overlaps_layers": [
+        "red circle and arrow"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "right folder photo",
+      "description": "Vertical photo of hands holding folder marked TOP SECRET",
+      "normalized_box": {
+        "x1": 77,
+        "y1": 44,
+        "x2": 90,
+        "y2": 72
+      },
+      "orientation_alignment": "vertical right-middle crop",
+      "overlaps_layers": [
+        "red circle"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "lower-right text",
+      "description": "Typewritten statement about symbols and a map without borders",
+      "normalized_box": {
+        "x1": 61,
+        "y1": 71,
+        "x2": 96,
+        "y2": 96
+      },
+      "orientation_alignment": "lower-right text block",
+      "overlaps_layers": [
+        "grid background"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "red arrows",
+      "description": "Curved hand-drawn directional marks",
+      "normalized_box": {
+        "x1": 21,
+        "y1": 6,
+        "x2": 80,
+        "y2": 68
+      },
+      "orientation_alignment": "multiple curved paths",
+      "overlaps_layers": [
+        "text and photo layers"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "red evidence circles",
+      "description": "Three irregular red emphasis loops",
+      "normalized_box": {
+        "x1": 15,
+        "y1": 32,
+        "x2": 92,
+        "y2": 100
+      },
+      "orientation_alignment": "separate hand-drawn loops",
+      "overlaps_layers": [
+        "headline and two photos"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "gap between left portrait and upper collage",
+      "normalized_box": {
+        "x1": 21,
+        "y1": 0,
+        "x2": 45,
+        "y2": 17
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "left portrait",
+        "upper collage"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "central grid breathing space",
+      "normalized_box": {
+        "x1": 38,
+        "y1": 55,
+        "x2": 69,
+        "y2": 70
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "headline oval",
+        "lower-left photo",
+        "right folder photo"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "upper central grid field",
+      "normalized_box": {
+        "x1": 38,
+        "y1": 18,
+        "x2": 69,
+        "y2": 32
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "upper photo collage",
+        "headline oval"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "upper-right grid margin",
+      "normalized_box": {
+        "x1": 75,
+        "y1": 0,
+        "x2": 100,
+        "y2": 17
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "upper-right text",
+        "canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower central gap",
+      "normalized_box": {
+        "x1": 43,
+        "y1": 72,
+        "x2": 60,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "lower-left photo",
+        "lower-right text"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "56:44 estimated occupied:open",
+    "regional_density": [
+      {
+        "region": "upper-left",
+        "density": 0.08,
+        "basis": "Visual estimate; edge fraction is not semantic occupancy."
+      },
+      {
+        "region": "upper-centre",
+        "density": 0.05,
+        "basis": "Photo cluster plus open grid."
+      },
+      {
+        "region": "upper-right",
+        "density": 0.07,
+        "basis": "Text column and open grid."
+      },
+      {
+        "region": "middle",
+        "density": 0.06,
+        "basis": "Headline and annotations with open surrounding field."
+      },
+      {
+        "region": "lower-left",
+        "density": 0.12,
+        "basis": "Text and photo overlap."
+      },
+      {
+        "region": "lower-right",
+        "density": 0.07,
+        "basis": "Photo and text block with grid gaps."
+      }
+    ],
+    "margins": "Asymmetric clusters with substantial visible graph-paper gaps; preserve them.",
+    "alignment_axes": [
+      "Loose central headline axis",
+      "Asymmetric left/right evidence groups"
+    ],
+    "focal_hierarchy": [
+      "TOP SECRET headline and oval",
+      "Photographic evidence",
+      "Red arrows and circles",
+      "Typewritten statements"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#F7F7F7",
+      "role": "white graph-paper background",
+      "measurement": "sampled",
+      "share_estimate": 0.48
+    },
+    {
+      "hex": "#4B3C3E",
+      "role": "photographic darks",
+      "measurement": "sampled",
+      "share_estimate": 0.24
+    },
+    {
+      "hex": "#CECBCA",
+      "role": "monochrome midtones",
+      "measurement": "sampled",
+      "share_estimate": 0.14
+    },
+    {
+      "hex": "#292729",
+      "role": "headline and typewriter text",
+      "measurement": "estimated",
+      "share_estimate": 0.07
+    },
+    {
+      "hex": "#D51F27",
+      "role": "red annotation ink",
+      "measurement": "estimated",
+      "share_estimate": 0.02
+    },
+    {
+      "hex": "#D9D9D9",
+      "role": "faint grid",
+      "measurement": "estimated",
+      "share_estimate": 0.03
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "graph-paper ground",
+      "relationship": "base layer",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "photographic fragments",
+      "relationship": "cropped and overlapping panels over grid",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "typewritten evidence blocks",
+      "relationship": "placed in open grid areas",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "central headline",
+      "relationship": "dominant typography in central band",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "red arrows and circles",
+      "relationship": "foreground annotation ink",
+      "confidence": "high"
+    }
+  ],
+  "tool_observations": {
+    "edge_density_grid": "5x5 Canny edge-density computed locally; not semantic occupancy.",
+    "ocr": "Not run; manual transcription only.",
+    "metadata": "No EXIF metadata found."
+  },
+  "confidence_notes": [
+    "Canvas and major element boundaries are high-confidence visual estimates.",
+    "Typed statements are legible; punctuation/line wrapping may differ from source layout.",
+    "Lower-left object identity is unknown.",
+    "Red accent and grid swatches are estimated because they occupy few pixels."
+  ]
+}
