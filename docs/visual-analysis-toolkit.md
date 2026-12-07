@@ -35,6 +35,7 @@ The analysis run creates:
 
 When a candidate reconstruction is supplied, it also creates:
 - `fidelity-audit.md`
+- `correction-prompt.md` (review-required template when a candidate is supplied)
 
 These are working outputs. The prompt is a **review-required draft** until semantic maps and layer relationships are completed. After review, file the complete set alongside the relevant reference record under the project's approved reference/project output location. Do not overwrite original reference assets or update indexes before the records and sidecars are verified.
 
