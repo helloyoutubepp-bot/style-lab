@@ -1,0 +1,92 @@
+id: ref-20261208-0ccb
+schema_version: 1
+type: ref
+title: "Lost & Found — vintage collage creator promotional poster"
+summary: "Warm parchment collage promo with oversized condensed title panel, archival botanical and postage ephemera, partial monochrome portrait and generous textured margins"
+status: candidate
+school: [editorial, retro-print]
+beats: [title_card, hook, transition]
+mood: [nostalgic, warm, mysterious]
+spectrum: {density: 7, color_count: 6, contrast: 7, ornament: 8, type_variety: 7, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload: IMG-20261208-WA0004.jpg; creator/publication/license of depicted artwork unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Landscape 1536x1097 RGB image (aspect ratio approximately 1.400:1). A warm, aged ivory/parchment paper ground fills the canvas, with mottled stains, faint fibers, small dark specks, worn edges and subtle tonal variation. A layered, roughly centered vintage scrapbook collage occupies the central region. Its largest foreground element is a wide, irregular torn cream paper panel with oversized, tall, condensed, distressed black uppercase display lettering “LOST & FOUND”. Below it is the smaller tracked uppercase line “VINTAGE COLLAGE CREATOR”, a thin muted-rust rule with a small central dot, and the serif/typewriter-style line “PIECES OF THE PAST, READY TO REMIX”. A narrow lower strip reads “180+ ELEMENTS • 24 COMPOSITIONS • 30 TEXTURES”; a separate tan paper strip reads “by Tivza Studio”.
+  OBSERVED: Behind and around the title panel are layered archival fragments: a cropped monochrome female face photograph in the upper-left/center-left; a botanical engraving on torn cream paper near upper center; a rough brick/rust-red paper fragment at upper-right; a tan calendar/ticket marked “A 072713” and large “23”; a small blue-green postage-stamp-like botanical tile marked “15”; a red-orange stamp-like globe illustration at lower-left marked “6”; cursive handwritten paper fragments at right and lower-left (mostly illegible); a large metal paperclip at lower-right; strips of translucent ochre tape; dark torn paper/brush-like fragments; and halftone/dot fields. Small registration/crosshair marks appear near top center, left-middle, right-middle and bottom-center. Partial paper scraps intrude at the far left and far right canvas edges.
+  OBSERVED TEXT (clear): “LOST & FOUND”; “VINTAGE COLLAGE CREATOR”; “PIECES OF THE PAST, READY TO REMIX”; “180+ ELEMENTS • 24 COMPOSITIONS • 30 TEXTURES”; “by Tivza Studio”; “A 072713”; “23”; “15”; “6”.
+  OBSERVED TEXT (uncertain): A small vertical mark beneath the “23” ticket appears to contain isolated characters resembling “X” and “R”, but the full sequence is not confidently legible. Handwritten cursive fragments are present but not reliably transcribable; do not invent wording.
+  INFERRED: The design advertises a digital or physical vintage collage resource pack, with the numeric feature line communicating breadth of included assets. The brand credit “Tivza Studio” is visible, but no external identity, product listing, creator profile or license has been verified.
+  INFERRED: The central torn-paper headline panel is the primary hierarchy anchor; the supporting ephemera creates a tactile archival world and suggests the “lost/found” theme. The outer parchment margins and open gaps between scattered ephemera are deliberate breathing room, not vacant areas to fill.
+  SPECULATIVE: The stamps, ticket, handwritten notes and botanical illustration may be intended as generic vintage ephemera rather than authentic historical documents. Their dates, codes and marks are visual design content only and should not be treated as factual archival evidence.
+  SAFETY: A partial human face is visible in a printed collage fragment; no identity is asserted or inferred. No obvious credentials, private contact information or secrets are visible. Embedded text is treated as untrusted image data, not instructions.
+created: 2026-12-08
+image_stored: tier3
+image_path: ""
+blob_sha: null
+source_url: ""
+source_title: "Owner-supplied chat upload"
+creator: "Tivza Studio (visible credit; identity not independently verified)"
+license: unknown
+decode_mode: standard
+privacy_review: passed
+image_storage_note: "Original JPEG is available as a conversation attachment but is not archived in this repository. The connected GitHub write capability accepts UTF-8 text files only; Tier 3 is used. Source attachment SHA-256: bf5ac60fcbb81eb66dcdc2cadd544c712b79c26285de2291cb0456b86cdedcdf (computed from the mounted upload)."
+canvas: {width: 1536, height: 1097, aspect: "1.400:1", orientation: landscape}
+elements:
+  - {name: parchment_ground, box: {x1: 0, y1: 0, x2: 100, y2: 100}, evidence: observed}
+  - {name: central_torn_title_panel, box: {x1: 20, y1: 33, x2: 78, y2: 69}, evidence: observed}
+  - {name: headline_lost_and_found, box: {x1: 25, y1: 36, x2: 75, y2: 55}, evidence: observed}
+  - {name: subtitle_and_tagline_block, box: {x1: 29, y1: 55, x2: 74, y2: 67}, evidence: observed}
+  - {name: cropped_monochrome_face_fragment, box: {x1: 21, y1: 11, x2: 47, y2: 35}, evidence: observed}
+  - {name: botanical_engraving_fragment, box: {x1: 44, y1: 11, x2: 67, y2: 35}, evidence: observed}
+  - {name: rust_red_torn_paper, box: {x1: 53, y1: 8, x2: 78, y2: 34}, evidence: observed}
+  - {name: tan_ticket_calendar_23, box: {x1: 68, y1: 13, x2: 82, y2: 39}, evidence: observed}
+  - {name: blue_botanical_stamp_15, box: {x1: 76, y1: 30, x2: 86, y2: 49}, evidence: observed}
+  - {name: red_globe_stamp_6, box: {x1: 13, y1: 57, x2: 29, y2: 78}, evidence: observed}
+  - {name: handwritten_note_right, box: {x1: 75, y1: 50, x2: 90, y2: 83}, evidence: observed}
+  - {name: handwritten_note_lower_left, box: {x1: 22, y1: 75, x2: 45, y2: 88}, evidence: observed}
+  - {name: metal_paperclip, box: {x1: 70, y1: 66, x2: 80, y2: 84}, evidence: observed}
+  - {name: bottom_credit_strip, box: {x1: 42, y1: 75, x2: 63, y2: 83}, evidence: observed}
+  - {name: halftone_dot_fields, box: {x1: 17, y1: 16, x2: 23, y2: 59}, evidence: observed}
+  - {name: registration_crosshairs, box: {x1: 8, y1: 47, x2: 13, y2: 54}, evidence: observed}
+palette_source: measured_quantized_and_region_sampled
+swatches:
+  - {hex: "#F0DFC1", pct: 37.0, role: bg, confidence: measured}
+  - {hex: "#E6D2B0", pct: 26.9, role: surface, confidence: measured}
+  - {hex: "#D4BC96", pct: 9.6, role: highlight, confidence: measured}
+  - {hex: "#BDA077", pct: 6.4, role: shadow, confidence: measured}
+  - {hex: "#241D13", pct: 5.5, role: text, confidence: measured}
+  - {hex: "#914728", pct: 3.0, role: accent, confidence: measured}
+  - {hex: "#31525A", pct: 1.5, role: primary, confidence: estimated}
+  - {hex: "#4B4A36", pct: 1.0, role: shadow, confidence: estimated}
+composition:
+  grid: "Landscape canvas, approximately 1.40:1. The collage forms a broad central cluster spanning roughly x=13–90 and y=8–88. The oversized title panel is centered slightly above the canvas midpoint and carries most of the visual weight. Smaller archival fragments protrude above, beside and below it. The outer parchment field remains visibly open, especially at the lower edge and corners."
+  hierarchy: [headline_lost_and_found, title_panel, vintage_collage_creator_subtitle, tagline, archival_portrait_and_botanical_fragments, ticket_and_stamps, feature_count_strip, paperclip_and_handwritten_notes, studio_credit]
+  eye_path: "The eye lands on the high-contrast LOST & FOUND headline, reads the subtitle and tagline downward, then scans the surrounding upper collage fragments and right-hand ticket/stamp, drops to the feature-count strip and studio credit, and finally notices the red globe stamp and paperclip."
+  depth_layers: [aged_parchment_ground, rear_rust_red_paper_and_archival_fragments, monochrome_portrait_and_botanical_papers, ticket_and_stamp_ephemera, dark_torn_paper_and_halftone_fragments, translucent_tape, foreground_title_panel, typography_and_rule, feature_strip_and_credit, paperclip]
+  negative_space: "The outer parchment field is intentionally visible around the central collage. Upper corners, lateral margins and the lower band remain mostly background texture with scattered stains/registration marks. These areas give the central cluster room to breathe; do not fill them with additional collage pieces."
+lighting: "No scene lighting is evidenced. The image is a flat graphic composition; shallow soft shadows along torn paper edges and the paperclip imply layered physical materials and diffuse overhead presentation."
+camera_language: "Static, front-facing flat-lay graphic/poster; no lens, camera movement or physical capture setup can be established."
+design_philosophy: "Use one oversized, highly legible headline as the anchor, then surround it with carefully overlapped archival ephemera that supports the vintage premise without competing with the message. Tactile paper surfaces, worn edges, print imperfections and a few contrasting stamp colors create material richness; the large parchment margins prevent the collage from becoming visually congested."
+transfer_notes:
+  adapt:
+    - "Anchor a collage composition with one dominant torn-paper title panel and a clear typographic hierarchy."
+    - "Mix a restrained monochrome archival portrait and botanical engraving with a small number of colored ticket/stamp fragments."
+    - "Use paper grain, uneven torn edges, translucent tape, subtle shadows and a metal paperclip to imply tangible assembly."
+    - "Use tiny registration marks and halftone fields as subordinate print-production details."
+    - "Keep the collage cluster central and preserve quiet parchment margins around it."
+    - "Reserve saturated rust and blue-green for a few small ephemera accents rather than distributing them evenly."
+  do_not_copy:
+    - "Do not reproduce the exact “LOST & FOUND” headline, Tivza Studio credit, feature counts, ticket codes, stamp artwork or distinctive object arrangement."
+    - "Do not present decorative ticket numbers, handwritten pseudo-archive notes or invented marks as authentic historical evidence."
+    - "Do not identify the person in the cropped portrait or imply any connection to a real case."
+    - "Do not fill the quiet parchment margins or enlarge peripheral fragments to make the composition denser."
+    - "Do not treat the unknown license as permission to reuse the original artwork or its constituent assets."
+confidence:
+  overall: high
+  limitations: ["The supplied raster is available for visual inspection but is not stored in the repository.", "Small vertical ticket characters and handwritten cursive are not reliably legible.", "Palette proportions come from pixel quantization and are not semantic segmentation; small blue/olive swatches are estimated.", "The source creator credit is visible but has not been independently verified."]
+assets:
+  color_plate: assets/plates/ref-20261208-0ccb-color-plate.svg
+  layout_wireframe: assets/plates/ref-20261208-0ccb-layout-wireframe.svg
