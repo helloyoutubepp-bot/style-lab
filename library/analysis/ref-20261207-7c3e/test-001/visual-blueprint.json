@@ -1,0 +1,509 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "ref-20261207-7c3e.jpg",
+    "sha256": "c5f53974e872c2b7bd8d6730d55dede73ff71f2ff029a71c3b708f04e2e26124",
+    "source_path": "assets/images/ref-20261207-7c3e.jpg"
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 981,
+    "aspect_ratio": 0.750255,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "headline_line_1",
+      "description": "Cut-paper headline THE AMERICAN FILE",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 5,
+        "x2": 93,
+        "y2": 13
+      },
+      "orientation_alignment": "horizontal, centered top band",
+      "overlaps_layers": [
+        "blue ground"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "headline_line_2",
+      "description": "Cut-paper headline ONE OF ONE",
+      "normalized_box": {
+        "x1": 28,
+        "y1": 13,
+        "x2": 72,
+        "y2": 19
+      },
+      "orientation_alignment": "horizontal, centered below line 1",
+      "overlaps_layers": [
+        "documents"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "document_stack",
+      "description": "Layered torn cream newspaper and dossier sheets",
+      "normalized_box": {
+        "x1": 8,
+        "y1": 15,
+        "x2": 91,
+        "y2": 90
+      },
+      "orientation_alignment": "central portrait-oriented irregular stack",
+      "overlaps_layers": [
+        "portrait sheet",
+        "labels",
+        "frame"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "portrait",
+      "description": "Monochrome halftone portrait of unidentified man in suit",
+      "normalized_box": {
+        "x1": 20,
+        "y1": 20,
+        "x2": 79,
+        "y2": 87
+      },
+      "orientation_alignment": "upright, centered",
+      "overlaps_layers": [
+        "documents",
+        "frame",
+        "eye bar",
+        "labels"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "mustard_frame",
+      "description": "Skewed incomplete mustard rectangle",
+      "normalized_box": {
+        "x1": 16,
+        "y1": 21,
+        "x2": 84,
+        "y2": 86
+      },
+      "orientation_alignment": "slightly skewed, open corners",
+      "overlaps_layers": [
+        "portrait",
+        "documents"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "eye_bar",
+      "description": "Mustard horizontal strip crossing eye level",
+      "normalized_box": {
+        "x1": 10,
+        "y1": 44,
+        "x2": 83,
+        "y2": 50
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "portrait"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "power_upper_left",
+      "description": "Cream POWER label",
+      "normalized_box": {
+        "x1": 15,
+        "y1": 19,
+        "x2": 37,
+        "y2": 24
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "documents"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "power_right",
+      "description": "Cream POWER label at right",
+      "normalized_box": {
+        "x1": 74,
+        "y1": 36,
+        "x2": 90,
+        "y2": 41
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "documents",
+        "portrait"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "image_label",
+      "description": "Cream IMAGE label at left",
+      "normalized_box": {
+        "x1": 13,
+        "y1": 55,
+        "x2": 27,
+        "y2": 60
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "documents"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "truth_label",
+      "description": "Cream TRUTH? label at right",
+      "normalized_box": {
+        "x1": 73,
+        "y1": 55,
+        "x2": 94,
+        "y2": 60
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "documents"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "control_label",
+      "description": "Cream CONTROL label lower-right",
+      "normalized_box": {
+        "x1": 72,
+        "y1": 66,
+        "x2": 94,
+        "y2": 72
+      },
+      "orientation_alignment": "horizontal, slight tilt",
+      "overlaps_layers": [
+        "portrait",
+        "documents",
+        "circle"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "public_private_label",
+      "description": "Cream PUBLIC / PRIVATE label",
+      "normalized_box": {
+        "x1": 58,
+        "y1": 77,
+        "x2": 86,
+        "y2": 81
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "portrait",
+        "circle"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "archive_label",
+      "description": "Cream ARCHIVE 2026 label",
+      "normalized_box": {
+        "x1": 15,
+        "y1": 82,
+        "x2": 33,
+        "y2": 86
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "documents"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "mustard_circle",
+      "description": "Rough mustard circle lower-right",
+      "normalized_box": {
+        "x1": 69,
+        "y1": 76,
+        "x2": 89,
+        "y2": 92
+      },
+      "orientation_alignment": "rough circular mark",
+      "overlaps_layers": [
+        "documents",
+        "labels"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "bottom_underline",
+      "description": "Thin mustard underline near bottom",
+      "normalized_box": {
+        "x1": 28,
+        "y1": 92,
+        "x2": 69,
+        "y2": 95
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "blue ground"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper_left_blue_margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 7,
+        "y2": 15
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edge",
+        "headline",
+        "document stack"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "upper_right_blue_margin",
+      "normalized_box": {
+        "x1": 93,
+        "y1": 0,
+        "x2": 100,
+        "y2": 15
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edge",
+        "headline"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "left_side_blue_margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 15,
+        "x2": 8,
+        "y2": 90
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edge",
+        "document stack"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "right_side_blue_margin",
+      "normalized_box": {
+        "x1": 91,
+        "y1": 15,
+        "x2": 100,
+        "y2": 90
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edge",
+        "document stack"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower_blue_breathing_room",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 95,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edge",
+        "underline",
+        "registration marks"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 70:30 foreground collage to exposed background; human estimate, not segmented.",
+    "regional_density": [
+      {
+        "region": "top",
+        "density": 0.62,
+        "basis": "Human visual estimate of foreground coverage; not computed."
+      },
+      {
+        "region": "upper_middle",
+        "density": 0.88,
+        "basis": "Human visual estimate; headline, papers and portrait overlap."
+      },
+      {
+        "region": "center",
+        "density": 0.93,
+        "basis": "Human visual estimate; portrait and eye strip dominate."
+      },
+      {
+        "region": "lower_middle",
+        "density": 0.82,
+        "basis": "Human visual estimate; labels, portrait, papers and circle overlap."
+      },
+      {
+        "region": "bottom",
+        "density": 0.25,
+        "basis": "Human visual estimate; mostly blue background with underline and marks."
+      }
+    ],
+    "margins": "Narrow exposed blue side margins frame the dense collage; preserve the lower blue band beneath the collage and underline.",
+    "alignment_axes": [
+      "center vertical axis through headline and portrait",
+      "horizontal headline bands",
+      "eye-level mustard strip",
+      "lower label/annotation band"
+    ],
+    "focal_hierarchy": [
+      "THE AMERICAN FILE",
+      "ONE OF ONE",
+      "halftone portrait and eye bar",
+      "keyword labels",
+      "lower circle and underline"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#69859A",
+      "role": "dusty blue background",
+      "measurement": "estimated",
+      "share_estimate": 0.332
+    },
+    {
+      "hex": "#E8E1D7",
+      "role": "warm cream paper",
+      "measurement": "estimated",
+      "share_estimate": 0.189
+    },
+    {
+      "hex": "#1D1B19",
+      "role": "near-black text and shadows",
+      "measurement": "estimated",
+      "share_estimate": 0.175
+    },
+    {
+      "hex": "#E0B22B",
+      "role": "mustard accent",
+      "measurement": "estimated",
+      "share_estimate": 0.058
+    },
+    {
+      "hex": "#A4A19C",
+      "role": "gray paper shadow",
+      "measurement": "estimated",
+      "share_estimate": 0.064
+    },
+    {
+      "hex": "#5F5F5E",
+      "role": "mid-gray print detail",
+      "measurement": "estimated",
+      "share_estimate": 0.063
+    },
+    {
+      "hex": "#E0CEB3",
+      "role": "secondary warm paper",
+      "measurement": "estimated",
+      "share_estimate": 0.067
+    },
+    {
+      "hex": "#C8B9A4",
+      "role": "muted paper accent",
+      "measurement": "estimated",
+      "share_estimate": 0.013
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "dusty blue paper ground",
+      "relationship": "full-canvas background beneath all collage elements",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "rear torn documents",
+      "relationship": "overlapping sheets above blue ground",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "foreground portrait sheet and halftone portrait",
+      "relationship": "central focal layer above document stack",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "mustard skewed frame",
+      "relationship": "annotation crossing portrait sheet",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "horizontal mustard eye bar",
+      "relationship": "foreground strip obscuring eye region",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "cream keyword labels",
+      "relationship": "paper strips layered over documents and portrait edges",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "circle, underline, pen marks and registration symbols",
+      "relationship": "surface annotations; local ordering varies",
+      "confidence": "low"
+    }
+  ],
+  "tool_observations": {
+    "analysis_status": "Manual visual decode; analyze.py was not run with both images in one local runtime.",
+    "reference_git_blob_sha": "37a71cbe53ca708dee7e1ed9ffdfd36c1d931972",
+    "candidate_filename_as_uploaded": "1000180263.png",
+    "candidate_detected_format": "WebP/RIFF despite .png filename",
+    "candidate_dimensions_px": [
+      1152,
+      1536
+    ],
+    "candidate_sha256": "bc40ba2578c27d8a5c28103e3295ea3a532a07876d7e60c831f365a4512fde49",
+    "candidate_repository_storage": "Not copied into repository; remains in conversation attachment."
+  },
+  "confidence_notes": [
+    "Boxes and negative-space regions are human visual estimates, not semantic segmentation.",
+    "Regional density values are subjective foreground-coverage estimates, not CLI edge-density measurements.",
+    "Palette estimates are inherited from the reference card, not freshly sampled during this test.",
+    "The original image SHA-256 was computed from Base64-decoded repository bytes; Git blob SHA is separately recorded.",
+    "Candidate is WebP data with a .png filename; local dimensions and SHA-256 were computed.",
+    "No person in the portrait is identified; rights remain reference-only."
+  ]
+}
