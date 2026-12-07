@@ -13,6 +13,7 @@ source: {ref: "AI-generated anonymized visual study based on the owner's supplie
 rights: reference-only
 quality: {rating: null, uses: 0}
 derived_from: []
+evidence_notes: "This record is an anonymized, AI-generated visual study. The visual descriptions and palette are retained as design observations from the generated study; correspondence, names, portrait identity and institutional details are fictionalized or intentionally excluded. No source-person identity or authenticity of depicted documents is asserted."
 created: 2026-12-07
 image_path: ""
 image_stored: tier3
