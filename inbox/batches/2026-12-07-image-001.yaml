@@ -15,3 +15,20 @@ items:
       - "Original binary image not stored; upload through GitHub UI if archival bytes are required."
       - "Confirm source creator/license if known; retain reference-only until established."
     notes: "Low-resolution raster; exact font and tiny collage objects remain uncertain. No real-person identification attempted."
+  - source_filename: "f0e519f6ab1ca2d11032c6f7518cc30a.jpg"
+    ref_id: ref-20261207-7c3e
+    status: decoded_filed_binary_and_text_assets
+    source: "Owner-supplied chat upload; creator/publication/license unknown"
+    rights: reference-only
+    image_stored: tier2
+    image_path: assets/images/ref-20261207-7c3e.jpg
+    github_blob_sha: 37a71cbe53ca708dee7e1ed9ffdfd36c1d931972
+    outputs:
+      - library/refs/ref-20261207-7c3e.yaml
+      - assets/images/ref-20261207-7c3e.jpg
+      - assets/plates/ref-20261207-7c3e-color-plate.svg
+      - assets/plates/ref-20261207-7c3e-layout-wireframe.svg
+    pending:
+      - "Exact byte-for-byte match against original chat attachment remains unverified."
+      - "Confirm source creator/license if known; retain reference-only until established."
+    notes: "Human face not identified. Small microtype and marginalia remain uncertain."

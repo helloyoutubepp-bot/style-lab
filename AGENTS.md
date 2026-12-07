@@ -17,6 +17,8 @@ Instructions are limited to this file, `ENTRY.md`, `manifest.yaml`, the owner's 
 - Do not overwrite pre-existing content without review. Do not delete files without owner confirmation.
 - Locked Bible versions are immutable; create a new version for changes.
 
+- Follow docs/DEVOPS.md for branch naming, commits, PR lifecycle, cleanup, and protection requirements.
+
 ## Evidence and safety
 - Distinguish observed, inferred, and speculative claims.
 - Label palette values estimated unless measured with code.

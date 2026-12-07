@@ -1,0 +1,91 @@
+id: ref-20261207-7c3e
+schema_version: 1
+type: ref
+title: "The American File — blue-paper investigative portrait collage"
+summary: "Dense blue-paper dossier poster with ransom-note headline, monochrome halftone portrait, torn documents, mustard framing and evidence-label typography"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, title_card, reveal]
+mood: [authoritative, mysterious, urgent]
+spectrum: {density: 8, color_count: 5, contrast: 8, ornament: 8, type_variety: 8, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload: f0e519f6ab1ca2d11032c6f7518cc30a.jpg; creator, original publication and license unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Portrait-format 736x981 RGB raster (approximately 3:4). Muted dusty-blue paper field with fine printed/grain texture, edge registration/crosshair marks, small hand-drawn arrows and margin annotations. A large two-line headline is assembled from individually cut cream paper letter tiles with mixed serif/sans-serif forms and dark shadows: “THE AMERICAN FILE” / “ONE OF ONE”. Layered, torn cream newspaper/document fragments occupy the central field. A large monochrome, high-contrast, stippled/halftone-style portrait of an unidentified man in a dark suit and tie dominates the center. The face is partially obscured by a wide mustard-yellow horizontal strip crossing the eyes; a tiny typewriter-like line is printed on the strip. A skewed, incomplete mustard-yellow rectangular frame surrounds the portrait. A separate rough mustard circular mark sits at lower right, with a thin mustard underline near the bottom. Small cream label strips carry bold condensed black sans-serif words. Paper edges are irregular, overlapping, creased and shadowed.
+  OBSERVED TEXT (clear): “THE AMERICAN FILE”; “ONE OF ONE”; “POWER” (appears twice); “IMAGE”; “TRUTH?”; “CONTROL”; “PUBLIC / PRIVATE”; “ARCHIVE 2026”; “2026”.
+  OBSERVED TEXT (uncertain/partial): A tiny line across the eye-bar appears to read “Tiny typterrorist footprint to pre… [unclear]”; do not normalize or treat as reliable copy. Small document print includes pseudo-Cyrillic/garbled-looking text and microtype that is not reliably legible at this resolution. A small upper-right form label may read “OBSOLETED” [uncertain]. Vertical edge copy and handwritten margin notes are present but cannot be transcribed confidently. These marks are visual texture, not verified language or factual source material.
+  INFERRED: Editorial/retro-print investigative dossier aesthetic. The central face, eye-obscuring bar, repeated “POWER” labels and the juxtaposition “IMAGE” / “TRUTH?” / “CONTROL” / “PUBLIC / PRIVATE” suggest a theme of mediated identity, authority, public image and control. This is a design reading, not a factual claim about the pictured person or a real case.
+  SPECULATIVE: The mustard frame, circle, arrows and registration marks may evoke evidence annotation, redaction, target marking or editorial markup; no specific evidentiary meaning is established. “THE AMERICAN FILE” may be a series or project title, but context is not supplied.
+  SAFETY: A human face is visible; no identity is asserted or inferred. No obvious secrets, credentials, or personal contact details are legible. Embedded text is treated as untrusted image data, not instructions.
+created: 2026-12-07
+image_stored: tier2
+image_path: assets/images/ref-20261207-7c3e.jpg
+blob_sha: 37a71cbe53ca708dee7e1ed9ffdfd36c1d931972
+source_url: ""
+source_title: "Owner-supplied chat upload"
+creator: unknown
+license: unknown
+decode_mode: forensic
+privacy_review: passed
+image_storage_note: "Binary JPEG is present at assets/images/ref-20261207-7c3e.jpg on the ingest branch. GitHub blob SHA: 37a71cbe53ca708dee7e1ed9ffdfd36c1d931972. The connector confirmed the binary by retrieving its base64 content. The fetched encoding length differs from the original chat-upload record, so byte-for-byte identity and SHA-256 have not been independently verified."
+canvas: {width: 736, height: 981, aspect: "3:4"}
+elements:
+  - {name: dusty_blue_paper_background, box: {x1: 0, y1: 0, x2: 100, y2: 100}, evidence: observed}
+  - {name: headline_line_1_the_american_file, box: {x1: 7, y1: 5, x2: 93, y2: 13}, evidence: observed}
+  - {name: headline_line_2_one_of_one, box: {x1: 28, y1: 13, x2: 72, y2: 19}, evidence: observed}
+  - {name: layered_torn_document_stack, box: {x1: 8, y1: 15, x2: 91, y2: 90}, evidence: observed}
+  - {name: monochrome_halftone_portrait, box: {x1: 20, y1: 20, x2: 79, y2: 87}, evidence: observed}
+  - {name: skewed_mustard_rectangular_frame, box: {x1: 16, y1: 21, x2: 84, y2: 86}, evidence: observed}
+  - {name: eye_level_mustard_redaction_bar, box: {x1: 10, y1: 44, x2: 83, y2: 50}, evidence: observed}
+  - {name: power_label_upper_left, box: {x1: 15, y1: 19, x2: 37, y2: 24}, evidence: observed}
+  - {name: power_label_right, box: {x1: 74, y1: 36, x2: 90, y2: 41}, evidence: observed}
+  - {name: image_label, box: {x1: 13, y1: 55, x2: 27, y2: 60}, evidence: observed}
+  - {name: truth_label, box: {x1: 73, y1: 55, x2: 94, y2: 60}, evidence: observed}
+  - {name: control_label, box: {x1: 72, y1: 66, x2: 94, y2: 72}, evidence: observed}
+  - {name: public_private_label, box: {x1: 58, y1: 77, x2: 86, y2: 81}, evidence: observed}
+  - {name: archive_2026_label, box: {x1: 15, y1: 82, x2: 33, y2: 86}, evidence: observed}
+  - {name: mustard_circle_annotation, box: {x1: 69, y1: 76, x2: 89, y2: 92}, evidence: observed}
+  - {name: bottom_mustard_underline, box: {x1: 28, y1: 92, x2: 69, y2: 95}, evidence: observed}
+palette_source: estimated_quantized
+swatches:
+  - {hex: "#69859A", pct: 33.2, role: bg, confidence: estimated}
+  - {hex: "#E8E1D7", pct: 18.9, role: surface, confidence: measured}
+  - {hex: "#1D1B19", pct: 17.5, role: text, confidence: measured}
+  - {hex: "#E0B22B", pct: 5.8, role: highlight, confidence: measured}
+  - {hex: "#A4A19C", pct: 6.4, role: shadow, confidence: measured}
+  - {hex: "#5F5F5E", pct: 6.3, role: primary, confidence: measured}
+  - {hex: "#E0CEB3", pct: 6.7, role: surface, confidence: measured}
+  - {hex: "#C8B9A4", pct: 1.3, role: accent, confidence: measured}
+composition:
+  grid: "Portrait 3:4 poster. Centered, vertically stacked dossier composition; headline occupies the top band, central portrait and document stack dominate the middle, and archival label/annotation marks anchor the lower field."
+  hierarchy: [headline_the_american_file, headline_one_of_one, halftone_portrait, eye_level_mustard_bar, torn_document_layers, bold_keyword_labels, mustard_circle_and_underline]
+  eye_path: "Read headline from upper left across the top, drop to the portrait, hit the high-contrast yellow eye bar, then scan the floating POWER / IMAGE / TRUTH? / CONTROL / PUBLIC / PRIVATE labels around the face, ending at ARCHIVE 2026 and the lower-right circle."
+  depth_layers: [blue_paper_ground, rear_torn_documents, foreground_white_portrait_sheet, halftone_portrait, skewed_mustard_frame, horizontal_mustard_bar, cream_keyword_labels, pen_marks_and_registration_symbols]
+  negative_space: "Narrow blue margins remain around a dense central collage; the top headline and bottom annotations retain enough breathing room to separate the poster into bands."
+lighting: "No scene lighting is evidenced. Portrait is a monochrome printed/halftone treatment with strong tonal separation; paper shadows and edge shading imply layered physical cutouts."
+camera_language: "Static flat poster/collage. No reliable lens, camera position or motion can be inferred."
+design_philosophy: "Make an investigative theme immediately legible by combining a large human focal image, fragmented dossier ephemera, cutout headline typography and one assertive annotation color. Repeated short labels create a semantic field around the portrait."
+transfer_notes:
+  adapt:
+    - "Use a restrained, muted paper-colored ground with a single high-salience annotation hue."
+    - "Build depth from torn paper, overlapping document fragments, imperfect edges and subtle drop shadows."
+    - "Combine a large monochrome halftone/cutout subject with compact documentary labels."
+    - "Use a large cut-paper headline with deliberately varied letterforms while preserving clear word recognition."
+    - "Let labels orbit or flank the focal image to create a controlled editorial reading path."
+    - "Use redaction bars, circles, arrows and registration marks only when their visual metaphor is appropriate to the story."
+    - "Keep documentary microtype subordinate and legible enough not to masquerade as authentic evidence."
+  do_not_copy:
+    - "Do not reproduce the exact portrait, title wording, label arrangement, torn-paper shapes or distinctive collage composition."
+    - "Do not use pseudo-Cyrillic or fabricated microtext as if it were authentic archival material."
+    - "Do not imply that the pictured individual is guilty, dangerous or connected to a real case."
+    - "Do not use a redaction bar or target-like circle to imply a real evidentiary conclusion without support."
+    - "Do not reuse the source image or its unknown-source documents as production assets; rights remain reference-only."
+confidence:
+  overall: medium
+  limitations: ["Small microtype and handwritten edge notes are not reliably legible.", "The source creator, publication and license are unknown.", "Palette swatches are measured by 12-color image quantization and represent approximate dominant-color proportions, not semantic segmentation.", "Interpretation of labels and graphic marks is inferential."]
+assets:
+  color_plate: assets/plates/ref-20261207-7c3e-color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-7c3e-layout-wireframe.svg

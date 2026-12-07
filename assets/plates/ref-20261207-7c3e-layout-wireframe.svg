@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Portrait 3 by 4 editorial dossier collage layout wireframe">
+<rect width="600" height="800" fill="#69859A"/>
+<rect x="48" y="42" width="504" height="102" fill="#E8E1D7" stroke="#1D1B19" stroke-width="2"/>
+<text x="300" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="bold" fill="#1D1B19">THE AMERICAN FILE</text>
+<text x="300" y="123" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#1D1B19">ONE OF ONE</text>
+<rect x="70" y="160" width="460" height="560" fill="#E8E1D7" stroke="#D4C4A8" stroke-width="12"/>
+<rect x="145" y="200" width="310" height="490" fill="#5F5F5E"/>
+<ellipse cx="300" cy="420" rx="135" ry="195" fill="#A4A19C" stroke="#1D1B19" stroke-width="5"/>
+<path d="M115 235 L480 190 L500 680 L135 720 Z" fill="none" stroke="#E0B22B" stroke-width="14"/>
+<rect x="75" y="385" width="450" height="42" fill="#E0B22B"/>
+<g font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#1D1B19">
+<rect x="65" y="315" width="120" height="36" fill="#E8E1D7"/><text x="75" y="341">POWER</text>
+<rect x="65" y="545" width="110" height="36" fill="#E8E1D7"/><text x="75" y="571">IMAGE</text>
+<rect x="425" y="545" width="115" height="36" fill="#E8E1D7"/><text x="435" y="571">TRUTH?</text>
+<rect x="405" y="620" width="135" height="36" fill="#E8E1D7"/><text x="415" y="646">CONTROL</text>
+</g>
+<circle cx="485" cy="710" r="52" fill="none" stroke="#E0B22B" stroke-width="13"/>
+<text x="95" y="740" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#1D1B19">ARCHIVE 2026</text>
+</svg>
