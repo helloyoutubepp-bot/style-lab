@@ -3,15 +3,16 @@ created: 2026-12-07
 items:
   - source_filename: "download.jpg"
     ref_id: ref-20261207-a91c
-    status: decoded_and_filed_text_assets
+    status: decoded_filed_and_original_verified
     source: "Owner-supplied chat upload; visible ZEKA Design branding and website attribution; creator/publication/license not independently verified"
     rights: reference-only
-    image_stored: tier3
+    image_stored: tier2
     outputs:
       - library/refs/ref-20261207-a91c.yaml
       - assets/plates/ref-20261207-a91c-color-plate.svg
       - assets/plates/ref-20261207-a91c-layout-wireframe.svg
+    image_path: assets/images/ref-20261207-a91c.jpg
+    blob_sha: ee14fadded6dd0fda097892c059401daac00050a
     pending:
-      - "Original JPEG binary is not yet stored. Owner may upload it through GitHub UI to assets/images/ref-20261207-a91c.jpg on branch ingest/ref-20261207-a91c, then update the card and journal after verifying the blob."
       - "Confirm creator/license if known; retain reference-only until established."
     notes: "563x797 RGB JPEG; SHA-256 of supplied attachment: 87fc595ebac5418b55e76de04289e260c533d5391550793c8f08835a3165c5da. Human face not identified. Only the visible partial vertical text 'PLE' is transcribed."
