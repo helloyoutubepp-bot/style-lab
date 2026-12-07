@@ -1,0 +1,85 @@
+id: ref-20261207-c4e8
+schema_version: 1
+type: ref
+title: "Archaeology and ancient sound — archival research collage"
+summary: "Layered archaeological collage combining cave-art imagery, ancient musicians, a carved flute, figurine, architectural fragment and scientific notation on warm parchment"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, reveal, transition]
+mood: [warm, mysterious, nostalgic, authoritative]
+spectrum: {density: 8, color_count: 5, contrast: 7, ornament: 8, type_variety: 0, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload: download(1).jpg; original creator, publication and license unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Uploaded RGB image measures 735x490 pixels (3:2 landscape). Warm cream/parchment ground with subtle grain and scattered speckles. A dense asymmetrical collage occupies the central band. Prominent components include a large circular monochrome/earth-tone scene of human and animal figures resembling rock-art imagery; a seated human figure at left; a small group of musicians in an upper-right torn-paper panel; two long perforated flute-like objects crossing the foreground diagonally; a small carved anthropomorphic figurine near lower center; a right-side rectangular illustration resembling an ancient architectural or archaeological drawing; a lower-left graph/diagram strip; waveform-like line drawings on both sides; geometric circles, dots, registration marks and short black/red bars. A burnt-orange semicircle and muted blue-green polygon sit behind the collage. Paper edges are irregular and layered with shadows.
+  OBSERVED TEXT: No clearly legible words or captions are visible. Do not invent a title or transcribe decorative marks as text.
+  INFERRED: The imagery suggests an editorial explainer about ancient music, archaeology, sound, or cultural history. The flute-like forms, musicians, rock-art circle, figurine and waveform motifs collectively support that interpretation, but the exact historical culture, site, objects and period are not established by this image.
+  SPECULATIVE: The central circular artwork may reference prehistoric rock art; the foreground objects may represent ancient flutes; the right illustration may be an archaeological reconstruction. These are visual hypotheses only, not artifact identifications.
+created: 2026-12-07
+image_path: ""
+image_stored: tier3
+blob_sha: null
+source_url: ""
+source_title: "Owner-supplied archaeological editorial collage"
+creator: unknown
+license: unknown
+decode_mode: forensic
+privacy_review: passed
+visual_brief:
+  identity: "A tactile archival/editorial collage about material culture and ancient sound, built from monochrome archaeological imagery, instrument-like forms, diagram fragments and restrained geometric accents."
+  medium: "Mixed-media digital collage simulating aged printed paper, halftone/engraved monochrome imagery, torn archival fragments, pencil/ink diagrams and geometric editorial shapes."
+  purpose: "Create an intellectually curious, research-led visual introduction to an archaeological or cultural-history subject; imply investigation and synthesis rather than present a literal evidence board."
+  elements:
+    - {name: parchment_ground, box: {x1: 0, y1: 0, x2: 100, y2: 100}, evidence: observed}
+    - {name: burnt_orange_semicircle, box: {x1: 15, y1: 10, x2: 43, y2: 49}, evidence: observed}
+    - {name: left_seated_figure_panel, box: {x1: 15, y1: 25, x2: 34, y2: 55}, evidence: observed}
+    - {name: central_circular_rock_art_like_image, box: {x1: 31, y1: 20, x2: 65, y2: 62}, evidence: observed}
+    - {name: upper_right_musicians_fragment, box: {x1: 58, y1: 12, x2: 83, y2: 39}, evidence: observed}
+    - {name: blue_green_polygon, box: {x1: 10, y1: 59, x2: 80, y2: 83}, evidence: observed}
+    - {name: diagonal_perforated_flute_like_objects, box: {x1: 17, y1: 48, x2: 66, y2: 82}, evidence: observed}
+    - {name: carved_figurine, box: {x1: 49, y1: 48, x2: 61, y2: 83}, evidence: observed}
+    - {name: right_archaeological_illustration, box: {x1: 67, y1: 47, x2: 91, y2: 79}, evidence: observed}
+    - {name: lower_left_graph_strip, box: {x1: 20, y1: 73, x2: 49, y2: 91}, evidence: observed}
+    - {name: sound_waveform_motifs, box: {x1: 3, y1: 37, x2: 18, y2: 52}, evidence: observed}
+    - {name: geometric_marks_and_bottom_globe, box: {x1: 49, y1: 78, x2: 94, y2: 95}, evidence: observed}
+  exact_text: []
+  palette:
+    - {hex: "#2D2820", pct: 12.3, role: text, confidence: measured_quantized}
+    - {hex: "#F6EBD5", pct: 11.7, role: bg, confidence: measured_quantized}
+    - {hex: "#81705A", pct: 9.6, role: primary, confidence: measured_quantized}
+    - {hex: "#A6977C", pct: 9.2, role: secondary, confidence: measured_quantized}
+    - {hex: "#FAEFDA", pct: 9.1, role: surface, confidence: measured_quantized}
+    - {hex: "#CCB797", pct: 8.4, role: shadow, confidence: measured_quantized}
+    - {hex: "#965438", pct: 4.1, role: accent, confidence: measured_quantized}
+    - {hex: "#6F9294", pct: 2.5, role: highlight, confidence: estimated}
+  lighting: "The overall collage is evenly and softly illuminated, with subtle shadows beneath overlapping paper fragments. Image fragments use printed, low-sheen tonal rendering rather than glossy photography. The parchment surface has gentle warm variation and fine grain."
+  composition: "3:2 landscape, asymmetrical central cluster with a strong circular focal element just above center. The large circular rock-art-like image anchors the middle; the diagonal perforated instrument forms create a directional foreground sweep from lower-left toward center-right. The left seated figure and upper-right musician panel balance each other. The carved figurine forms a vertical foreground counterweight, while the right illustration and lower graph strip ground the collage. Orange and blue-green shapes provide large-scale color geometry behind smaller artifacts. The outer perimeter retains substantial parchment negative space."
+  camera_language: "No single camera perspective governs the piece. It combines flat graphic shapes with cropped archival-style reproductions and object/figure fragments. The source does not establish photographic lens, camera or location data."
+  design_philosophy: "Communicate a broad historical theme through a visual constellation rather than one literal scene. Pair artifact-like imagery with abstract sound and measurement marks to connect culture, material objects and research. Warm paper and muted earth tones establish age; a small number of geometric color fields create contemporary editorial energy."
+  transfer_notes:
+    - "Use one dominant circular image as the visual anchor, surrounded by smaller contextual fragments."
+    - "Build a directional foreground using long diagonal artifact or instrument silhouettes."
+    - "Balance human activity imagery on one side with a second group or object panel on the opposite side."
+    - "Combine documentary/engraved imagery with simple geometric shapes and thin scientific diagram marks."
+    - "Use a warm parchment ground, restrained burnt orange, muted blue-green and dark charcoal."
+    - "Keep the outer perimeter relatively open so the dense central collage reads as a curated cluster."
+    - "Use waveforms, graphs and circular measurement marks as visual metaphors, not as quantitative data unless sourced."
+    - "For original work, independently source or create all artifact images and do not imply that speculative object identifications are verified."
+  avoid:
+    - "Do not claim a specific archaeological culture, site, date or artifact identity from this reference alone."
+    - "Do not turn decorative graph/waveform motifs into factual measurements."
+    - "Do not reproduce any source illustration or archival image without rights clearance."
+overlays_excluded: []
+confidence:
+  overall: medium
+  limitations:
+    - "No embedded title or legible explanatory text is present."
+    - "The exact identity, age, provenance and culture of depicted objects are not established."
+    - "Color values are quantized from the uploaded raster; semantic roles are interpreted."
+    - "Creator, original publication and license are unknown."
+assets:
+  color_plate: assets/plates/ref-20261207-c4e8-color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-c4e8-layout-wireframe.svg
