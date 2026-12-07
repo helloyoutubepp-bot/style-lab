@@ -44,7 +44,7 @@ For every reconstruction-grade decode, save the complete reviewed set:
 - `decode-analysis.md` — readable forensic observations and confidence/limitations.
 - `visual-blueprint.json` — validated coordinates, positive/negative-space maps, density, palette, and layer stack.
 - `reconstruction-prompt.md` — final ready-to-use prompt derived from the blueprint and containing the mandatory negative-space preservation block.
-When a candidate reconstruction is supplied, also save `fidelity-audit.md`. If corrections are required, save `correction-prompt.md` with only targeted changes. Do not label a draft prompt final while semantic maps or placeholders remain incomplete.
+When a candidate reconstruction is supplied, also save `fidelity-audit.md` and a review-required `correction-prompt.md` template. Complete the correction prompt only with verified mismatches and preserve regions that already match. Do not label a draft prompt final while semantic maps or placeholders remain incomplete.
 
 Use the project's approved reference/project output location. Preserve original images; never overwrite or replace a reference asset with generated output.
 
