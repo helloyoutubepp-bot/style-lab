@@ -1,0 +1,350 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://style-lab.local/schema/visual-blueprint.schema.json",
+  "title": "Style Lab Visual Blueprint",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "reference",
+    "canvas",
+    "positive_space_map",
+    "negative_space_map",
+    "density_and_geometry",
+    "palette",
+    "layer_stack",
+    "confidence_notes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "reference": {
+      "type": "object",
+      "required": [
+        "filename",
+        "sha256"
+      ],
+      "properties": {
+        "filename": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "source_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "canvas": {
+      "type": "object",
+      "required": [
+        "width_px",
+        "height_px",
+        "aspect_ratio",
+        "orientation"
+      ],
+      "properties": {
+        "width_px": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height_px": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "aspect_ratio": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "orientation": {
+          "enum": [
+            "landscape",
+            "portrait",
+            "square"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "positive_space_map": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/positive"
+      }
+    },
+    "negative_space_map": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/negative"
+      }
+    },
+    "density_and_geometry": {
+      "type": "object",
+      "required": [
+        "occupied_empty_ratio_estimate",
+        "regional_density",
+        "margins",
+        "alignment_axes",
+        "focal_hierarchy"
+      ],
+      "properties": {
+        "occupied_empty_ratio_estimate": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "regional_density": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "region",
+              "density",
+              "basis"
+            ],
+            "properties": {
+              "region": {
+                "type": "string"
+              },
+              "density": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "basis": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "margins": {
+          "type": "string"
+        },
+        "alignment_axes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "focal_hierarchy": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "palette": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "hex",
+          "role",
+          "measurement"
+        ],
+        "properties": {
+          "hex": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "role": {
+            "type": "string"
+          },
+          "measurement": {
+            "enum": [
+              "sampled",
+              "estimated"
+            ]
+          },
+          "share_estimate": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "layer_stack": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "z_order",
+          "element",
+          "relationship",
+          "confidence"
+        ],
+        "properties": {
+          "z_order": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "element": {
+            "type": "string"
+          },
+          "relationship": {
+            "type": "string"
+          },
+          "confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "unknown"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "tool_observations": {
+      "type": "object"
+    },
+    "confidence_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "box": {
+      "type": "object",
+      "required": [
+        "x1",
+        "y1",
+        "x2",
+        "y2"
+      ],
+      "properties": {
+        "x1": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "y1": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "x2": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "y2": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "additionalProperties": false
+    },
+    "positive": {
+      "type": "object",
+      "required": [
+        "element",
+        "description",
+        "normalized_box",
+        "orientation_alignment",
+        "overlaps_layers",
+        "importance",
+        "confidence"
+      ],
+      "properties": {
+        "element": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "normalized_box": {
+          "$ref": "#/$defs/box"
+        },
+        "orientation_alignment": {
+          "type": "string"
+        },
+        "overlaps_layers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "importance": {
+          "enum": [
+            "dominant",
+            "secondary",
+            "subtle"
+          ]
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low",
+            "unknown"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "negative": {
+      "type": "object",
+      "required": [
+        "region",
+        "normalized_box",
+        "fill_state",
+        "boundary_elements",
+        "balance_essential",
+        "confidence"
+      ],
+      "properties": {
+        "region": {
+          "type": "string"
+        },
+        "normalized_box": {
+          "$ref": "#/$defs/box"
+        },
+        "fill_state": {
+          "enum": [
+            "empty",
+            "subtle_background_texture"
+          ]
+        },
+        "boundary_elements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "balance_essential": {
+          "type": "boolean"
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low",
+            "unknown"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

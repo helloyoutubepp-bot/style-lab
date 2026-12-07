@@ -37,3 +37,15 @@ Read the failed step and its error message, fix the source on the working branch
 ## Owner-only decisions
 
 Passing checks do not change Bible status. Only the owner may approve, lock, or activate a Bible. Repository branch rules, CODEOWNERS identity, and license selection remain separate owner tasks.
+
+
+## Visual reconstruction toolkit
+
+Install the analysis stack locally with `python -m pip install -r .github/requirements-visual-analysis.txt`. The PR validation workflow installs it and checks the Visual Blueprint JSON Schema plus required imports. To analyze a reference, run:
+
+```bash
+python tools/visual_analysis/analyze.py --reference reference.png --output-dir output/reference-id
+python tools/visual_analysis/analyze.py --reference reference.png --candidate reconstruction.png --output-dir output/reference-id
+```
+
+The CLI creates `decode-analysis.md`, `visual-blueprint.json`, and a review-required `reconstruction-prompt.md`; with a candidate it also creates `fidelity-audit.md`. A prompt is not final until semantic positive/negative-space maps and layer order are reviewed. Tesseract OCR is optional and requires a separately installed system executable. LPIPS, SAM 2, and PaddleOCR are documented optional extensions and are not installed by default.

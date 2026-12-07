@@ -1,0 +1,7 @@
+# Lightweight, pinned visual-analysis dependencies (Python 3.12).
+numpy==2.2.3
+Pillow==11.1.0
+opencv-python-headless==4.11.0.86
+scikit-image==0.25.2
+jsonschema==4.23.0
+pytesseract==0.3.13
