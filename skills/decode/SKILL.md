@@ -29,8 +29,27 @@ Convert a supplied visual reference into a structured, evidence-aware descriptio
 ## Reconstruction quality gate
 A reconstruction is not successful merely because its objects, palette, or style look similar. Evaluate spatial fidelity separately: positions, scale, orientation, margins, spacing, overlaps, occupied-to-empty-space balance, regional density, and protected negative-space regions. A major spatial mismatch is a reconstruction failure even when stylistic similarity is high. Use the checklist in `RECONSTRUCTION-FIDELITY.md`.
 
+## Tool-assisted measurement
+For reconstruction-grade standard/forensic decodes, use `tools/visual_analysis/analyze.py` when the image bytes are available:
+- Pillow normalizes EXIF orientation, records dimensions/SHA-256, and samples a palette.
+- OpenCV produces a coarse edge-density grid and low-detail candidates.
+- pytesseract uses the system Tesseract executable when installed; otherwise OCR is explicitly marked unavailable.
+- scikit-image calculates SSIM when a candidate reconstruction is supplied.
+- Validate the completed blueprint against `schema/visual-blueprint.schema.json`.
+
+Tool observations are supporting evidence only. Edge density is not semantic object detection; low-detail regions are not automatically negative space; OCR requires transcription review; SSIM is not a standalone fidelity score. The semantic maps and construction/layer relationships require decoder review. LPIPS and SAM 2 are optional future modules, not core dependencies.
+
+## Saved reconstruction outputs
+For every reconstruction-grade decode, save the complete reviewed set:
+- `decode-analysis.md` — readable forensic observations and confidence/limitations.
+- `visual-blueprint.json` — validated coordinates, positive/negative-space maps, density, palette, and layer stack.
+- `reconstruction-prompt.md` — final ready-to-use prompt derived from the blueprint and containing the mandatory negative-space preservation block.
+When a candidate reconstruction is supplied, also save `fidelity-audit.md`. If corrections are required, save `correction-prompt.md` with only targeted changes. Do not label a draft prompt final while semantic maps or placeholders remain incomplete.
+
+Use the project's approved reference/project output location. Preserve original images; never overwrite or replace a reference asset with generated output.
+
 ## Outputs
-A structured Visual Brief suitable for a ref card and derived idea/color/layout cards. This skill does not itself store files.
+A structured Visual Brief suitable for a ref card and derived idea/color/layout cards, plus the saved reconstruction artifacts above when reconstruction is intended.
 
 ## Failure handling
 - If the image is not accessible, ask for a supported upload or describe only what is actually available.
