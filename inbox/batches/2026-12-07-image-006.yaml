@@ -1,0 +1,28 @@
+batch_id: 2026-12-07-image-006
+created: 2026-12-07
+status: partial
+source:
+  kind: owner-uploaded-chat-attachment
+  filename: SPH-MOT-0-00-19-29-576x1024.webp
+  dimensions: "576x1024"
+  sha256: "c66fd7bb5c1346f49722a4802c14c40cf617f96191e4f8fec35b3c6dd09cc327"
+  source_url: ""
+rights: reference-only
+items:
+  - ref_id: ref-20261207-c91d
+    processing: decoded
+    card: library/refs/ref-20261207-c91d.yaml
+    color_plate: assets/plates/ref-20261207-c91d-color-plate.svg
+    layout_wireframe: assets/plates/ref-20261207-c91d-layout-wireframe.svg
+    image_path: assets/images/ref-20261207-c91d.webp
+    image_stored: tier2
+    pending:
+      - "Owner must upload the exact original file to assets/images/ref-20261207-c91d.webp via GitHub web UI; connector is text-only and cannot commit binary bytes."
+      - "After upload, update image_stored to tier2-complete and verify the repository blob SHA against source SHA256."
+validation:
+  schema_version: 1
+  privacy_review: passed
+  decode_mode: forensic
+  palette_status: estimated
+  index_written: pending
+notes: "No person was identified. The reference is treated as reference-only; transferable principles are recorded, not a reproduction."
