@@ -31,6 +31,12 @@ visual_brief:
   camera_language: ""
   design_philosophy: ""
   transfer_notes: []
+  reconstruction_artifacts:
+    analysis: ""
+    visual_blueprint: ""
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
 overlays_excluded: []
 privacy_review: passed
 ```
