@@ -89,3 +89,10 @@ confidence:
 assets:
   color_plate: assets/plates/ref-20261207-7c3e-color-plate.svg
   layout_wireframe: assets/plates/ref-20261207-7c3e-layout-wireframe.svg
+
+reconstruction_artifacts:
+  analysis: library/analysis/ref-20261207-7c3e/test-001/decode-analysis.md
+  visual_blueprint: library/analysis/ref-20261207-7c3e/test-001/visual-blueprint.json
+  reconstruction_prompt: library/analysis/ref-20261207-7c3e/test-001/reconstruction-prompt.md
+  fidelity_audit: library/analysis/ref-20261207-7c3e/test-001/fidelity-audit.md
+  correction_prompt: library/analysis/ref-20261207-7c3e/test-001/correction-prompt.md
