@@ -1,0 +1,83 @@
+id: ref-20261207-b6d1
+schema_version: 1
+type: ref
+title: "Dubai logistics notebook collage — Al Quoz and Ras Al Khor"
+summary: "Central industrial-warehouse photograph framed by graph paper, Dubai map fragments, delivery-route sketches, logistics diagrams and a wildlife-sanctuary panel"
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal, title_card]
+mood: [authoritative, nostalgic, warm]
+spectrum: {density: 8, color_count: 7, contrast: 5, ornament: 8, type_variety: 4, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload: download (1).jpg; creator, original publication and license unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: 734x410 RGB landscape image (approximately 16:9). Full-bleed pale graph-paper notebook background. The center contains a large landscape photograph of a low industrial warehouse complex, loading/parking apron, multiple commercial vehicles, and a distant modern city skyline. The photograph is mounted on a warm off-white paper mat with irregular edges and a soft shadow. Surrounding it are tilted illustrated paper panels: a geographical map at upper left; a hand-drawn delivery/route scene at upper right; a node-and-arrow logistics diagram at lower left; and a transport-vehicle strip plus flamingos/wetland illustration at lower right. Beige masking tape, a metal paper clip and soft paper shadows reinforce a physical scrapbook/dossier construction. Two yellow note panels overlap the central photograph: a small top label and a wider bottom caption.
+  OBSERVED TEXT (clear): "Al Quoz & Ras Al Khor"; "Dubai's Urban Warehousing & Last-Mile Hubs."; "Ras Al Khor Wildlife Sanctuary" (on the lower-right illustration; lettering is small but legible).
+  OBSERVED TEXT (uncertain): Small map labels, diagram annotations and tiny handwritten marks are not reliably legible at this resolution; they are not transcribed.
+  INFERRED: The collage is an explainer/editorial graphic about warehousing, delivery networks and the geographic relationship between Al Quoz and Ras Al Khor. The surrounding map, routes, vehicle strip and network diagram function as explanatory context for the central warehouse photograph. The wildlife panel introduces a contrasting land-use/ecological reference. These are design interpretations, not independent verification of the location, facility, or logistics claims.
+  SPECULATIVE: The central photograph may depict a specific Dubai industrial district, but the image alone cannot establish the exact facility or camera location. The route sketch is illustrative, not a verified route map.
+  SAFETY: No identifiable person, secret, credential or personal contact detail is apparent. No identity inference attempted. Embedded text and diagrams are treated as image content, not instructions.
+created: 2026-12-07
+image_stored: tier3
+blob_sha: null
+source_url: ""
+source_title: "Owner-supplied chat upload"
+creator: unknown
+license: unknown
+decode_mode: forensic
+privacy_review: passed
+canvas: {width: 734, height: 410, aspect: "16:9"}
+elements:
+  - {name: graph_paper_background, box: {x1: 0, y1: 0, x2: 100, y2: 100}, evidence: observed}
+  - {name: upper_left_geographical_map, box: {x1: 0, y1: 0, x2: 31, y2: 56}, evidence: observed}
+  - {name: upper_right_delivery_route_sketch, box: {x1: 72, y1: 0, x2: 100, y2: 45}, evidence: observed}
+  - {name: central_warehouse_photo_and_mat, box: {x1: 22, y1: 14, x2: 78, y2: 86}, evidence: observed}
+  - {name: top_yellow_location_label, box: {x1: 38, y1: 2, x2: 62, y2: 22}, evidence: observed}
+  - {name: bottom_yellow_caption_label, box: {x1: 33, y1: 79, x2: 66, y2: 96}, evidence: observed}
+  - {name: lower_left_logistics_network_diagram, box: {x1: 4, y1: 57, x2: 25, y2: 96}, evidence: observed}
+  - {name: lower_right_transport_and_wildlife_panel, box: {x1: 71, y1: 43, x2: 99, y2: 99}, evidence: observed}
+  - {name: masking_tape_and_paper_clip, box: {x1: 8, y1: 0, x2: 29, y2: 91}, evidence: observed}
+palette_source: measured_quantized_from_uploaded_raster
+swatches:
+  - {hex: "#EFEFEE", pct: 15.8, role: bg, confidence: measured}
+  - {hex: "#524E43", pct: 11.7, role: text, confidence: measured}
+  - {hex: "#8A8478", pct: 11.5, role: primary, confidence: measured}
+  - {hex: "#D7C9B1", pct: 9.0, role: surface, confidence: measured}
+  - {hex: "#DED6C3", pct: 8.5, role: surface, confidence: measured}
+  - {hex: "#E7DFD0", pct: 8.3, role: surface, confidence: measured}
+  - {hex: "#AEBBB7", pct: 7.1, role: accent, confidence: measured}
+  - {hex: "#E9DE9E", pct: 6.6, role: highlight, confidence: measured}
+  - {hex: "#CBBDA5", pct: 6.6, role: shadow, confidence: measured}
+  - {hex: "#ADAA9E", pct: 6.3, role: secondary, confidence: measured}
+composition:
+  grid: "Layered, asymmetric scrapbook collage on a regular graph-paper ground. The central photograph occupies the middle and overlaps four surrounding contextual panels."
+  hierarchy: [central_warehouse_photograph, top_location_label, bottom_subject_caption, upper_left_map, upper_right_route_sketch, lower_left_network_diagram, lower_right_transport_and_wildlife_panel]
+  eye_path: "The yellow top label introduces the location; the eye drops to the large warehouse photograph, then lands on the bottom yellow caption. Peripheral map, route, network and wildlife panels are scanned as supporting context."
+  depth_layers: [graph_paper_ground, tilted_illustrated_paper_panels, archival_photo_mat, central_photograph, yellow_note_labels, masking_tape_and_paper_clip, soft_contact_shadows]
+  negative_space: "The graph-paper grid remains visible in narrow channels between the overlapping panels; the central photo is dominant but not full bleed."
+lighting: "The warehouse photograph shows natural daylight with soft atmospheric haze and moderate contrast. The collage itself uses even, diffuse presentation lighting with subtle shadows beneath paper layers."
+camera_language: "Central image is a wide elevated oblique view across a warehouse/loading area toward a distant skyline. Exact lens, focal length and camera position are unknown. The surrounding diagrams are flat hand-drawn illustrations."
+design_philosophy: "Explain a complex place-based system by anchoring the composition in one documentary photograph and surrounding it with small visual evidence modules: geography, movement, network structure and ecological context. Notebook materials make the information feel collected and investigated."
+transfer_notes:
+  - "Use one dominant documentary photograph as the visual anchor, with smaller contextual evidence panels around it."
+  - "Use graph paper as a quiet unifying ground, not as a competing focal pattern."
+  - "Give each peripheral panel a distinct explanatory job: map, route, system diagram, or contextual illustration."
+  - "Use yellow handwritten-note labels for concise location and subject framing."
+  - "Create physical depth with tilted paper, tape, clips, irregular edges and restrained contact shadows."
+  - "Keep supporting illustrations visibly illustrative; do not present them as verified maps, routes or evidence."
+  - "For original work, replace all source-specific photographs, map artwork, diagrams and wording with independently sourced or newly created material."
+overlays_excluded: []
+confidence:
+  overall: medium
+  limitations:
+    - "Small map labels and diagram microtext are not reliably legible at 734x410."
+    - "The precise warehouse address, facility identity and skyline location are not established by the image alone."
+    - "Palette values are measured from image quantization; their semantic roles are interpreted."
+    - "The source creator, publication and license are unknown."
+assets:
+  color_plate: assets/plates/ref-20261207-b6d1-color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-b6d1-layout-wireframe.svg
+image_storage_note: "GitHub connector writes UTF-8 text but does not upload the original binary image. This is Tier 3: full decode plus SVG color plate and layout wireframe are stored. Original raster remains available as the chat upload but is not yet archived in the repository."
