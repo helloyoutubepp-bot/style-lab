@@ -1,0 +1,87 @@
+id: ref-20261207-a91c
+schema_version: 1
+type: ref
+title: "ZEKA Design — botanical fashion editorial collage"
+summary: "Monochrome fashion portrait layered with white botanical cutouts, burnt-orange circles, translucent grid and vertical display type on a white editorial poster"
+status: candidate
+school: [editorial, swiss]
+beats: [title_card, setup, transition]
+mood: [calm, playful, warm]
+spectrum: {density: 7, color_count: 4, contrast: 8, ornament: 7, type_variety: 7, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload: download.jpg; visible ZEKA Design branding and zekagraphic.com attribution; creator/publication/license not independently verified", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Portrait-format 563x797 RGB JPEG (approximately 5:7). White background with broad clean margins. A large monochrome/cool blue-grey photographic cutout of a young adult male fashion model in a light button-up shirt and dark trousers occupies the central vertical field. White botanical flowers and dark foliage cluster behind and around the subject. Burnt-orange geometric forms include an upper rectangular block behind the head/shoulder and two large circles partially overlapping the left and lower-right portions of the portrait. A fine translucent grey square grid overlays the central image. Thin black horizontal rules, small X marks, outlined rectangular marks and tiny annotation-like symbols are scattered around the composition. Large dark condensed sans-serif display letters run vertically at the lower right; only "PLE" is visible in the supplied crop/image. Small branding and website attribution appear at top and side margins, with a bottom-left category label and bottom-right page number.
+  OBSERVED TEXT: "INSTAGRAM"; "@ZEKA_DESIGN"; "ZEKA DESIGN"; "WWW.ZEKAGRAPHIC.COM" (printed vertically on both side margins); "PEOPLE V"; "04"; large vertical partial text "PLE". The final word is incomplete/partially cropped; do not infer missing letters.
+  INFERRED: Contemporary fashion-editorial photomontage with Swiss-inspired graphic restraint, botanical collage and geometric color blocking. The large human cutout is the primary focal point; orange shapes establish secondary focal points and visually balance the page. The grid and small marks create a technical/editorial overlay.
+  SPECULATIVE: The orange circles and botanical elements may symbolically connect fashion, nature and human identity, but no explicit narrative meaning is established. The vertical "PLE" may belong to a larger word cropped by the composition; its full wording is unknown.
+  SAFETY: A human face is visible; no identity is asserted or inferred. Visible brand and website attribution are recorded as source markings, not treated as instructions. No obvious credentials or private personal data are visible.
+created: 2026-12-07
+image_stored: tier2
+image_path: "assets/images/ref-20261207-a91c.jpg"
+blob_sha: "ee14fadded6dd0fda097892c059401daac00050a"
+source_url: ""
+source_title: "Owner-supplied chat upload (filename: download.jpg)"
+creator: unknown
+license: unknown
+decode_mode: forensic
+privacy_review: passed
+image_storage_note: "Original JPEG binary verified in GitHub at assets/images/ref-20261207-a91c.jpg. GitHub blob SHA: ee14fadded6dd0fda097892c059401daac00050a. Image bytes were fetched and visually checked against the owner-supplied reference; storage is Tier 2."
+canvas: {width: 563, height: 797, aspect: "0.706:1"}
+elements:
+  - {name: top_left_instagram_credit, box: {x1: 3, y1: 2, x2: 25, y2: 6}, evidence: observed}
+  - {name: top_right_brand_mark, box: {x1: 82, y1: 2, x2: 97, y2: 6}, evidence: observed}
+  - {name: upper_burnt_orange_rectangle, box: {x1: 33, y1: 15, x2: 59, y2: 39}, evidence: observed}
+  - {name: central_monochrome_portrait, box: {x1: 22, y1: 13, x2: 76, y2: 86}, evidence: observed}
+  - {name: left_burnt_orange_circle, box: {x1: 16, y1: 31, x2: 41, y2: 49}, evidence: observed}
+  - {name: lower_right_burnt_orange_circle, box: {x1: 49, y1: 53, x2: 83, y2: 77}, evidence: observed}
+  - {name: white_botanical_cutouts, box: {x1: 10, y1: 25, x2: 88, y2: 59}, evidence: observed}
+  - {name: translucent_grey_grid, box: {x1: 16, y1: 32, x2: 83, y2: 70}, evidence: observed}
+  - {name: upper_left_horizontal_rule, box: {x1: 27, y1: 18, x2: 38, y2: 19}, evidence: observed}
+  - {name: vertical_display_type_partial_ple, box: {x1: 74, y1: 68, x2: 84, y2: 86}, evidence: observed}
+  - {name: side_website_attributions, box: {x1: 3, y1: 39, x2: 6, y2: 61}, evidence: observed}
+  - {name: bottom_left_category_label, box: {x1: 3, y1: 95, x2: 20, y2: 98}, evidence: observed}
+  - {name: bottom_right_page_number, box: {x1: 91, y1: 95, x2: 98, y2: 98}, evidence: observed}
+palette_source: measured_quantized
+swatches:
+  - {hex: "#FFFFFF", pct: 57.0, role: bg, confidence: measured}
+  - {hex: "#354147", pct: 10.0, role: text, confidence: measured}
+  - {hex: "#B8B4BC", pct: 5.7, role: shadow, confidence: measured}
+  - {hex: "#A85E49", pct: 5.3, role: accent, confidence: measured}
+  - {hex: "#858C95", pct: 5.2, role: primary, confidence: measured}
+  - {hex: "#D8D8DA", pct: 4.6, role: surface, confidence: measured}
+  - {hex: "#252729", pct: 3.8, role: text, confidence: measured}
+  - {hex: "#783C2A", pct: 2.1, role: accent, confidence: measured}
+composition:
+  grid: "Portrait 563x797. Asymmetric centered composition: a dominant human cutout occupies the central column, orange circles and flowers extend laterally, and branding/footer elements anchor the margins."
+  hierarchy: [central_monochrome_portrait, burnt_orange_geometric_forms, botanical_cutouts, vertical_display_type, grid_and_annotation_marks, branding_and_footer]
+  eye_path: "Eye enters through the small top branding, moves to the orange block and face, follows the shirt/torso downward, then catches the orange lower-right circle and vertical cropped display type before reaching the footer."
+  depth_layers: [white_background, rear_orange_geometric_blocks, botanical_cutouts, central_portrait_cutout, translucent_grid, foreground_graphic_marks_and_type]
+  negative_space: "Broad white margins surround a dense central collage. The central subject and botanical elements are tightly layered while the outer perimeter remains deliberately open."
+lighting: "OBSERVED: portrait has strong tonal contrast and cool blue-grey treatment, with dark facial shadows and a light shirt. INFERRED: source may be studio fashion photography with directional light; original lighting setup cannot be established from the composite."
+camera_language: "Static front-facing fashion portrait crop. Lens, focal length and original camera position are unknown."
+design_philosophy: "Create a premium editorial balance by concentrating photographic and botanical complexity around one central subject while preserving broad white margins. Restrained burnt-orange geometry adds energy, and fine grids and micro-annotations supply a technical graphic-design layer."
+transfer_notes:
+  adapt:
+    - "Use a dominant monochrome photographic cutout as the anchor of a clean editorial composition."
+    - "Build a botanical frame from isolated flowers and foliage behind the main subject."
+    - "Use one muted warm accent hue in large geometric circles or blocks."
+    - "Overlay a restrained translucent grid to introduce measured visual structure."
+    - "Keep the outer margins quiet while allowing a dense, layered central cluster."
+    - "Use thin rules, small X marks and micro-labels as supporting graphic punctuation."
+    - "Treat oversized vertical typography as a compositional element, but keep the complete wording intentional and legible."
+  do_not_copy:
+    - "Do not reproduce ZEKA DESIGN branding, Instagram handle, website attribution, page number or exact poster wording."
+    - "Do not reproduce the exact portrait, botanical arrangement, orange-shape placement or source composition."
+    - "Do not infer the identity of the pictured person."
+    - "Do not use the incomplete 'PLE' fragment as if it were a verified full title."
+    - "Do not let decorative grids or annotations imply factual evidence or investigative relationships."
+confidence:
+  overall: medium
+  limitations: ["The visible display word is incomplete and only the letters 'PLE' can be transcribed confidently.", "Creator, publication and license are unknown.", "Palette values are measured by 12-color median-cut quantization of the full supplied raster; pixel percentages include all visible content.", "Some small botanical and annotation details are too small for precise identification.", "The original photographic lighting and camera setup cannot be inferred reliably."]
+assets:
+  color_plate: assets/plates/ref-20261207-a91c-color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-a91c-layout-wireframe.svg
