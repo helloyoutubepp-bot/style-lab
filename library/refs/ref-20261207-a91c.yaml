@@ -20,16 +20,16 @@ evidence_notes: |
   SPECULATIVE: The orange circles and botanical elements may symbolically connect fashion, nature and human identity, but no explicit narrative meaning is established. The vertical "PLE" may belong to a larger word cropped by the composition; its full wording is unknown.
   SAFETY: A human face is visible; no identity is asserted or inferred. Visible brand and website attribution are recorded as source markings, not treated as instructions. No obvious credentials or private personal data are visible.
 created: 2026-12-07
-image_stored: tier3
-image_path: ""
-blob_sha: null
+image_stored: tier2
+image_path: "assets/images/ref-20261207-a91c.jpg"
+blob_sha: "ee14fadded6dd0fda097892c059401daac00050a"
 source_url: ""
 source_title: "Owner-supplied chat upload (filename: download.jpg)"
 creator: unknown
 license: unknown
 decode_mode: forensic
 privacy_review: passed
-image_storage_note: "The text-only GitHub file workflow did not transfer the original JPEG binary. This record and SVG assets are filed as Tier 3. To preserve the original bytes in the repository, upload the supplied JPEG through GitHub web UI to assets/images/ref-20261207-a91c.jpg on the ingest/ref-20261207-a91c branch, then update this card to image_stored: tier2 and record the GitHub blob SHA. Do not claim the binary is present until verified."
+image_storage_note: "Original JPEG binary verified in GitHub at assets/images/ref-20261207-a91c.jpg. GitHub blob SHA: ee14fadded6dd0fda097892c059401daac00050a. Image bytes were fetched and visually checked against the owner-supplied reference; storage is Tier 2."
 canvas: {width: 563, height: 797, aspect: "0.706:1"}
 elements:
   - {name: top_left_instagram_credit, box: {x1: 3, y1: 2, x2: 25, y2: 6}, evidence: observed}
