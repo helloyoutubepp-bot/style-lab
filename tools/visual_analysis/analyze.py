@@ -11,6 +11,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 from PIL import Image, ImageOps
+from jsonschema import validate
 from skimage.metrics import structural_similarity
 
 
@@ -156,6 +157,8 @@ def main() -> int:
         "confidence_notes": ["Pixel-derived measurements are algorithmic observations, not semantic conclusions.", "Palette shares are estimates from quantized pixels."]
     }
 
+    schema_path = Path(__file__).resolve().parents[2] / "schema" / "visual-blueprint.schema.json"
+    validate(instance=blueprint, schema=json.loads(schema_path.read_text(encoding="utf-8")))
     blueprint_path = args.output_dir / "visual-blueprint.json"
     blueprint_path.write_text(json.dumps(blueprint, indent=2) + "\n", encoding="utf-8")
     (args.output_dir / "reconstruction-prompt.md").write_text(build_prompt(blueprint), encoding="utf-8")
@@ -216,6 +219,25 @@ def main() -> int:
             "A major negative-space or composition violation is a failure even if SSIM is high."
         ]
         (args.output_dir / "fidelity-audit.md").write_text("\n".join(audit) + "\n", encoding="utf-8")
+        correction = """# Targeted correction prompt — complete after reviewing the audit
+
+Use the original reference and current reconstruction. Correct only the verified mismatches listed below. Preserve all regions that already match. Do not redesign or add decorative elements.
+
+## Verified spatial mismatches
+- [List the exact element, reference position/scale, and candidate error.]
+
+## Verified negative-space violations
+- [Identify the protected empty region and what was incorrectly added or changed.]
+
+## Verified style/material mismatches
+- [List only observable mismatches.]
+
+## Preserve
+- All already-correct object positions, sizes, typography, colors, textures, overlaps, and negative-space regions.
+
+Do not invent corrections for unreviewed or ambiguous regions. Re-run the fidelity audit after applying these targeted changes.
+"""
+        (args.output_dir / "correction-prompt.md").write_text(correction, encoding="utf-8")
 
     print(f"Visual analysis written to {args.output_dir}")
     return 0
