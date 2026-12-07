@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "1000180281.jpg",
+    "sha256": "e1836d91fa0f430698154d7b86c4e5cfb06ff4a267b988c2a7f0570b6ad3db63",
+    "source_path": "owner-supplied conversation upload"
+  },
+  "canvas": {
+    "width_px": 1087,
+    "height_px": 1536,
+    "aspect_ratio": 0.707682,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "upper streetscape",
+      "description": "Long monochrome row of multi-storey buildings",
+      "normalized_box": {
+        "x1": 12,
+        "y1": 2,
+        "x2": 90,
+        "y2": 17
+      },
+      "orientation_alignment": "horizontal top strip",
+      "overlaps_layers": [
+        "street photograph",
+        "engineering plan"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "upper-left street photograph",
+      "description": "Brick street building with magenta-circled upper window",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 9,
+        "x2": 34,
+        "y2": 30
+      },
+      "orientation_alignment": "landscape upper-left",
+      "overlaps_layers": [
+        "engineering plan"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "generating-station engineering plan",
+      "description": "Pale yellow plan and sections sheet",
+      "normalized_box": {
+        "x1": 10,
+        "y1": 17,
+        "x2": 84,
+        "y2": 61
+      },
+      "orientation_alignment": "central landscape sheet",
+      "overlaps_layers": [
+        "street photo",
+        "power station image",
+        "lower maps"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "power-station view",
+      "description": "Industrial building with tall chimneys",
+      "normalized_box": {
+        "x1": 47,
+        "y1": 24,
+        "x2": 93,
+        "y2": 44
+      },
+      "orientation_alignment": "upper-right landscape",
+      "overlaps_layers": [
+        "engineering plan"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "historical marsh map",
+      "description": "Historic East Greenwich Marsh map with circled location",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 57,
+        "x2": 35,
+        "y2": 93
+      },
+      "orientation_alignment": "lower-left map panel",
+      "overlaps_layers": [
+        "waterfront photo nearby"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "lower-right street map",
+      "description": "Detailed street/property map with marked point",
+      "normalized_box": {
+        "x1": 64,
+        "y1": 49,
+        "x2": 98,
+        "y2": 83
+      },
+      "orientation_alignment": "lower-right map panel",
+      "overlaps_layers": [
+        "waterfront photo"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "waterfront photo",
+      "description": "Riverside industrial scene with crane-like structure",
+      "normalized_box": {
+        "x1": 34,
+        "y1": 68,
+        "x2": 66,
+        "y2": 96
+      },
+      "orientation_alignment": "bottom-centre crop",
+      "overlaps_layers": [
+        "both lower maps"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "red connection network",
+      "description": "Maroon diagonal and near-vertical paths linking marked points",
+      "normalized_box": {
+        "x1": 18,
+        "y1": 9,
+        "x2": 70,
+        "y2": 74
+      },
+      "orientation_alignment": "triangular network",
+      "overlaps_layers": [
+        "photos",
+        "plan",
+        "maps"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper-left margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 11,
+        "y2": 9
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edge",
+        "handwritten number",
+        "upper photograph"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "inter-document gap",
+      "normalized_box": {
+        "x1": 35,
+        "y1": 17,
+        "x2": 47,
+        "y2": 24
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "street photo",
+        "streetscape",
+        "plan"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower-right open margin",
+      "normalized_box": {
+        "x1": 84,
+        "y1": 83,
+        "x2": 100,
+        "y2": 97
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "street map",
+        "canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "bottom paper margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 94,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "historical map",
+        "waterfront photo",
+        "canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "68:32 estimated occupied:open",
+    "regional_density": [
+      {
+        "region": "upper-left",
+        "density": 0.09,
+        "basis": "Visual estimate; Canny edge fraction is a separate coarse diagnostic."
+      },
+      {
+        "region": "upper-centre",
+        "density": 0.14,
+        "basis": "Dense overlapping photograph and plan details."
+      },
+      {
+        "region": "centre",
+        "density": 0.16,
+        "basis": "Engineering plan and red connections."
+      },
+      {
+        "region": "lower-left",
+        "density": 0.1,
+        "basis": "Historical map linework."
+      },
+      {
+        "region": "lower-right",
+        "density": 0.08,
+        "basis": "Map detail with open outer margin."
+      }
+    ],
+    "margins": "Irregular paper margins; preserve lower-right and bottom breathing room.",
+    "alignment_axes": [
+      "Irregular overlapping documentary layout",
+      "Triangular geographic link paths"
+    ],
+    "focal_hierarchy": [
+      "Engineering plan and upper-left street photo",
+      "Power-station image and red connection lines",
+      "Lower maps and waterfront photograph"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#F7F7F3",
+      "role": "aged paper",
+      "measurement": "sampled",
+      "share_estimate": 0.3
+    },
+    {
+      "hex": "#E4E2D6",
+      "role": "paper/map surface",
+      "measurement": "sampled",
+      "share_estimate": 0.13
+    },
+    {
+      "hex": "#CECCC5",
+      "role": "faded paper midtone",
+      "measurement": "sampled",
+      "share_estimate": 0.12
+    },
+    {
+      "hex": "#47464E",
+      "role": "photographic darks",
+      "measurement": "sampled",
+      "share_estimate": 0.12
+    },
+    {
+      "hex": "#999798",
+      "role": "monochrome midtone",
+      "measurement": "sampled",
+      "share_estimate": 0.11
+    },
+    {
+      "hex": "#E5D9A8",
+      "role": "engineering sheet",
+      "measurement": "estimated",
+      "share_estimate": 0.08
+    },
+    {
+      "hex": "#7D294F",
+      "role": "magenta annotation",
+      "measurement": "estimated",
+      "share_estimate": 0.01
+    },
+    {
+      "hex": "#702D35",
+      "role": "maroon connection ink",
+      "measurement": "estimated",
+      "share_estimate": 0.01
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "paper ground",
+      "relationship": "base surface",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "engineering plan and maps",
+      "relationship": "large paper documents laid over base",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "archival photographs",
+      "relationship": "overlap the plan and map sheets",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "red connection lines and magenta circles",
+      "relationship": "ink annotations over documents",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "handwritten numerals and paperclip",
+      "relationship": "foreground marks/object",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "edge_density_grid": "5x5 Canny edge-density computed locally; not semantic occupancy.",
+    "ocr": "Not run; manual transcription only.",
+    "metadata": "No EXIF metadata found."
+  },
+  "confidence_notes": [
+    "Major component boxes are approximate visual estimates.",
+    "Fine map labels and engineering annotations are not reliably legible.",
+    "The historical meaning of marked endpoints is unknown.",
+    "Accent palette roles are visually estimated."
+  ]
+}

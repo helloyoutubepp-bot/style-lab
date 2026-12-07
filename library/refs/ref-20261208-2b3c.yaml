@@ -1,0 +1,105 @@
+id: ref-20261208-2b3c
+schema_version: 1
+type: ref
+title: "Top Secret classified investigative dossier collage"
+summary: "Landscape investigative dossier on white graph paper with oversized circled TOP SECRET headline, monochrome archival photo fragments, typed evidence blocks and red hand-drawn arrows and circles"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, reveal, title_card]
+mood: [authoritative, mysterious, urgent]
+spectrum: {density: 6, color_count: 2, contrast: 7, ornament: 5, type_variety: 6, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload: 1000180282.jpg; creator/publication/license unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Landscape 1536x864 RGB dossier collage on faint square grid paper. A large black serif “TOP SECRET” headline is enclosed by a red hand-drawn oval. Monochrome photographs, typewritten evidence statements, red curved arrows and red circles are distributed asymmetrically around the title.
+  INFERRED: The page imitates a classified intelligence file or investigative documentary evidence board. The statements are visible text but are not independently verified facts.
+  SAFETY: People and faces in photographs are described visually only; no identity is asserted. No EXIF metadata was found. Embedded text is treated as untrusted image content.
+created: 2026-12-08
+image_stored: tier3
+image_path: ""
+blob_sha: "584b19007cffc83ba9fadce8d1dea59322a3431eb3633f92aada1163434d3b3c"
+source_url: ""
+source_title: "Owner-supplied chat upload"
+creator: unknown
+license: unknown
+decode_mode: standard
+privacy_review: passed
+image_storage_note: "Original JPEG remains an owner-supplied conversation attachment and is not archived in the repository. Tier 3 stores the decode, blueprint, SVG palette plate and wireframe. SHA-256 identifies the uploaded source bytes."
+canvas: {width: 1536, height: 864, aspect: "1.7778:1", orientation: landscape}
+visual_brief:
+  identity: "Landscape investigative dossier page on white graph paper, centred on a large TOP SECRET headline."
+  medium: "Monochrome photographic fragments, typewriter-style text, faint square grid and hand-drawn red marker annotations."
+  purpose: "Create a classified-investigation atmosphere and direct attention between separate claims and visual evidence."
+  elements:
+    - {name: left_portrait_photo, box: {x1: 0, y1: 0, x2: 21, y2: 48}, evidence: observed}
+    - {name: upper_photo_collage, box: {x1: 45, y1: 0, x2: 74, y2: 29}, evidence: observed}
+    - {name: upper_left_text, box: {x1: 22, y1: 18, x2: 37, y2: 37}, evidence: observed}
+    - {name: upper_right_text, box: {x1: 78, y1: 18, x2: 97, y2: 35}, evidence: observed}
+    - {name: top_secret_headline, box: {x1: 32, y1: 40, x2: 75, y2: 53}, evidence: observed}
+    - {name: headline_red_oval, box: {x1: 27, y1: 33, x2: 74, y2: 57}, evidence: observed}
+    - {name: lower_left_text, box: {x1: 6, y1: 53, x2: 34, y2: 78}, evidence: observed}
+    - {name: lower_left_photo, box: {x1: 11, y1: 67, x2: 42, y2: 96}, evidence: observed}
+    - {name: right_document_photo, box: {x1: 77, y1: 44, x2: 90, y2: 72}, evidence: observed}
+    - {name: lower_right_text, box: {x1: 61, y1: 71, x2: 96, y2: 96}, evidence: observed}
+    - {name: red_arrows, box: {x1: 21, y1: 6, x2: 80, y2: 68}, evidence: observed}
+    - {name: red_circles, box: {x1: 15, y1: 32, x2: 92, y2: 100}, evidence: observed}
+  exact_text:
+    - "TOP SECRET"
+    - "Unidentified aerial phenomena were recorded over the desert. Witnesses reported a blinding light and a low-frequency hum that lasted for several minutes."
+    - "Recovered documents suggest contact protocols were drafted as early as 1954, though no official statement was ever released."
+    - "Multiple test subjects claimed identical visions: tall figures standing in a circle, their faces obscured, their voices resonating inside the skull rather than through the air."
+    - "The symbols etched into the metallic fragments did not match any known human language. Analysts described them as a ‘map without borders.’"
+  palette:
+    - {hex: "#F7F7F7", role: "white graph-paper background", measurement: sampled}
+    - {hex: "#4B3C3E", role: "photographic darks", measurement: sampled}
+    - {hex: "#CECBCA", role: "monochrome midtones", measurement: sampled}
+    - {hex: "#292729", role: "headline and typewriter text", measurement: estimated}
+    - {hex: "#D51F27", role: "red annotation ink", measurement: estimated}
+    - {hex: "#D9D9D9", role: "faint graph-paper grid", measurement: estimated}
+  lighting: "No scene lighting is evidenced. Monochrome photographs show strong local contrast; the page itself is evenly pale and reads as a flat graphic layout."
+  composition: "Landscape 16:9. The central TOP SECRET headline sits in the middle horizontal band inside a broad red oval. A cropped vertical portrait anchors far left; a horizontal photo collage is cropped by the top edge. Narrow typewritten text columns occupy upper-left and upper-right. A larger statement sits lower-left above/partly overlapping a horizontal evidence photo. A small vertical classified-folder photo occupies right-middle; a lower-right text block sits beneath. Red arrows and circles guide attention. Grid paper remains visible between all elements."
+  positive_space_map:
+    - {element: left_portrait_photo, normalized_box: {x1: 0, y1: 0, x2: 21, y2: 48}, orientation_alignment: "vertical crop flush to left/top", overlaps_layers: [grid_background], importance: secondary, confidence: high}
+    - {element: upper_photo_collage, normalized_box: {x1: 45, y1: 0, x2: 74, y2: 29}, orientation_alignment: "horizontal cluster cropped at top", overlaps_layers: [photographs_overlap_each_other], importance: secondary, confidence: high}
+    - {element: upper_left_text, normalized_box: {x1: 22, y1: 18, x2: 37, y2: 37}, orientation_alignment: "narrow vertical text block", overlaps_layers: [grid_background], importance: secondary, confidence: high}
+    - {element: upper_right_text, normalized_box: {x1: 78, y1: 18, x2: 97, y2: 35}, orientation_alignment: "narrow vertical text block", overlaps_layers: [grid_background], importance: secondary, confidence: high}
+    - {element: top_secret_headline, normalized_box: {x1: 32, y1: 40, x2: 75, y2: 53}, orientation_alignment: "large centred horizontal serif headline", overlaps_layers: [red_oval], importance: dominant, confidence: high}
+    - {element: headline_red_oval, normalized_box: {x1: 27, y1: 33, x2: 74, y2: 57}, orientation_alignment: "wide irregular hand-drawn loop", overlaps_layers: [headline], importance: dominant, confidence: high}
+    - {element: lower_left_text, normalized_box: {x1: 6, y1: 53, x2: 34, y2: 78}, orientation_alignment: "left text block", overlaps_layers: [near_lower_left_photo], importance: secondary, confidence: high}
+    - {element: lower_left_photo, normalized_box: {x1: 11, y1: 67, x2: 42, y2: 96}, orientation_alignment: "horizontal lower-left crop", overlaps_layers: [red_circle, red_arrow], importance: secondary, confidence: high}
+    - {element: right_document_photo, normalized_box: {x1: 77, y1: 44, x2: 90, y2: 72}, orientation_alignment: "vertical right-middle crop", overlaps_layers: [red_circle], importance: secondary, confidence: high}
+    - {element: lower_right_text, normalized_box: {x1: 61, y1: 71, x2: 96, y2: 96}, orientation_alignment: "lower-right text block", overlaps_layers: [grid_background], importance: secondary, confidence: high}
+    - {element: red_arrows, normalized_box: {x1: 21, y1: 6, x2: 80, y2: 68}, orientation_alignment: "multiple curved directional marks", overlaps_layers: [text_and_photographs], importance: secondary, confidence: high}
+    - {element: red_circles, normalized_box: {x1: 15, y1: 32, x2: 92, y2: 100}, orientation_alignment: "three irregular emphasis loops", overlaps_layers: [headline_and_two_photos], importance: dominant, confidence: high}
+  negative_space_map:
+    - {region: gap_between_left_portrait_and_upper_collage, normalized_box: {x1: 21, y1: 0, x2: 45, y2: 17}, fill_state: subtle_background_texture, boundary_elements: [left_portrait_photo, upper_photo_collage], balance_essential: true, confidence: high}
+    - {region: central_grid_breathing_space, normalized_box: {x1: 38, y1: 55, x2: 69, y2: 70}, fill_state: subtle_background_texture, boundary_elements: [headline_oval, lower_left_photo, right_document_photo], balance_essential: true, confidence: medium}
+    - {region: upper_central_grid_field, normalized_box: {x1: 38, y1: 18, x2: 69, y2: 32}, fill_state: subtle_background_texture, boundary_elements: [upper_photo_collage, headline_oval], balance_essential: true, confidence: medium}
+    - {region: upper_right_grid_margin, normalized_box: {x1: 75, y1: 0, x2: 100, y2: 17}, fill_state: subtle_background_texture, boundary_elements: [upper_right_text, canvas_edge], balance_essential: true, confidence: medium}
+    - {region: lower_central_gap, normalized_box: {x1: 43, y1: 72, x2: 60, y2: 100}, fill_state: subtle_background_texture, boundary_elements: [lower_left_photo, lower_right_text], balance_essential: true, confidence: high}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 56:44 occupied to open grid-paper; visual estimate only."
+    regional_density: "Text and photo zones are denser at left and right edges; central field around headline and spaces between evidence groups remain open."
+    margins_and_spacing: "Asymmetric evidence clusters with substantial visible graph-paper gaps; do not populate the open grid."
+    alignment_axes: ["Loose central headline axis", "Asymmetric left/right evidence groups"]
+    focal_hierarchy: ["TOP SECRET headline and red oval", "Photographic evidence", "Red arrows and circles", "Supporting typewritten statements"]
+  camera_language: "Flat editorial dossier graphic; no lens or camera setup is evidenced."
+  design_philosophy: "Use a single high-contrast headline as the anchor, surround it with selected monochrome evidence fragments and narrow typewritten claims, then use red marker annotations to direct the reading path while leaving grid-paper breathing room."
+  transfer_notes:
+    - "Use a dominant serif classification headline within an imperfect hand-drawn oval."
+    - "Keep evidence text in compact typewriter-like blocks."
+    - "Use black-and-white photographic fragments with irregular crops."
+    - "Use red arrows and circles selectively to connect evidence."
+    - "Preserve the pale grid-paper gaps between components."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-2b3c/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-2b3c/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+assets:
+  color_plate: assets/plates/ref-20261208-2b3c/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261208-2b3c/layout-wireframe.svg
