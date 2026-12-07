@@ -13,7 +13,7 @@ The library suggests; the pinned Style Bible decides.
 | Need | Read |
 |---|---|
 | Beat inspiration, reuse, or adaptation | `skills/retrieve/SKILL.md` |
-| Decode supplied image(s) | `skills/decode/SKILL.md` |
+| Decode supplied image(s) | `skills/decode/SKILL.md` + `docs/DECODE-CHECKLIST.md` (mandatory) |
 | Ingest image(s) into the library | `skills/ingest/SKILL.md` |
 | File, tag, index, or maintain cards | `skills/library-keeper/SKILL.md` |
 | Create a preset/custom Bible | `skills/bible-builder/SKILL.md` |
