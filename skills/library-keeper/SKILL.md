@@ -7,6 +7,9 @@ Maintain canonical cards, vocabulary, IDs, index rows, and quality feedback whil
 - New or existing card, source notes, intended type, and target shard.
 - Optional owner curation decision or feedback.
 
+## Mandatory reference rules
+When creating or maintaining a reference card or reference assets, first read `docs/REFERENCE-DATA-MAP.md` and `docs/IMAGE-SESSION-TRACKING.md`. Never combine independent image records. Preserve the original-image owner-upload boundary.
+
 ## Steps
 1. Read `schema/card-common.md`, the relevant type schema, `schema/vocab.yaml`, and `schema/ids.md`.
 2. Validate required common fields and card-specific fields. Reject unknown schema versions.
