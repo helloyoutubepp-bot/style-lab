@@ -343,12 +343,15 @@ def validate_session_ledgers():
             seen_refs.add(item["reference_id"])
             if item.get("decode_status") not in {"not_started", "in_progress", "decoded", "blocked"}:
                 fail(f"{label}: invalid decode_status for {item['item_id']}")
-            if item.get("owner_upload_status") not in {"pending_owner_upload", "verified"}:
+            if item.get("owner_upload_status") not in {"pending_owner_upload", "verified", "withheld_privacy"}:
                 fail(f"{label}: invalid owner_upload_status for {item['item_id']}")
             if item.get("owner_upload_status") == "verified":
                 image_path = item.get("image_path")
                 if not isinstance(image_path, str) or not image_path.startswith("assets/images/") or not (ROOT / image_path).is_file():
                     fail(f"{label}: verified owner image path missing for {item['item_id']}")
+            elif item.get("owner_upload_status") in {"pending_owner_upload", "withheld_privacy"}:
+                if item.get("image_path") not in ("", None):
+                    fail(f"{label}: pending or privacy-withheld image must not claim a repository image path for {item['item_id']}")
         counts["session_ledgers"] += 1
 
 def validate_bibles():
