@@ -40,9 +40,23 @@ items:
     source_sha256: a94e100468dd185da88288bf72f8a7f41c7e3ad2bdbd142c3dcaa6b5d4bae238
     intake_mode: sequential_upload
     decode_status: decoded
-    owner_upload_status: pending_owner_upload
-    image_path: ""
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261208-8c41.jpg"
     outputs:
       card: library/refs/ref-20261208-8c41.yaml
       directory: assets/plates/ref-20261208-8c41/
-    notes: "Independent dark intelligence-pinboard decode; no comparison with earlier references."
+    notes: "Independent dark intelligence-pinboard decode; original manually uploaded by owner and verified at exact repository path; no comparison with earlier references."
+  - item_id: image-004
+    reference_id: ref-20261208-a61c
+    received_order: 4
+    received_at: 2026-12-08
+    source_filename: "Vintage portrait collage illustration.jpg"
+    source_sha256: 7fc0873c28711ac004d012a69ce255167a90c4032bb377e89b7118f790638587
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261208-a61c.yaml
+      directory: assets/plates/ref-20261208-a61c/
+    notes: "Independent ivory classified-research collage decode; no reconstruction prompt requested; original awaits owner upload."
