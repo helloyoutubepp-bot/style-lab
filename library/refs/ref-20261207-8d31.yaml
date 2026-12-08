@@ -22,6 +22,7 @@ created: 2026-12-07
 image_storage_note: "Original image is present at assets/images/ref-20261207-8d31.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
 image_path: "assets/images/ref-20261207-8d31.jpg"
 image_stored: tier2
+image_upload_status: verified
 asset_layout: per-reference-directory-v1
 blob_sha: "6c8f73383424096133a2284c581c9c18f92ead72"
 source_url: ""
