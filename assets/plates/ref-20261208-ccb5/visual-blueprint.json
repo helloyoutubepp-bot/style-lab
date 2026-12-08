@@ -1,0 +1,518 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "Everything_We_Build_Has_Roots_motiondesign_.jpg",
+    "sha256": "15000bdacb7b8089e21a916e1b042656ed83a905943e222b23ace6d1fc0eb3ea",
+    "source_path": "owner-supplied conversation upload"
+  },
+  "canvas": {
+    "width_px": 720,
+    "height_px": 1280,
+    "aspect_ratio": 0.5625,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "black paper sheet",
+      "description": "Large torn charcoal-black paper sheet, slightly rotated, cropped by top and left edges",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 38,
+        "y2": 25
+      },
+      "orientation_alignment": "rotated ~3deg clockwise; flush to top-left corner",
+      "overlaps_layers": [
+        "cream background"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "landscape instant photo",
+      "description": "White-bordered instant-style photo of a sepia mountain range, low sun, layered ridges and dark conifer silhouettes; rotated slightly",
+      "normalized_box": {
+        "x1": 58,
+        "y1": 8,
+        "x2": 96,
+        "y2": 34
+      },
+      "orientation_alignment": "rotated ~3deg clockwise; upper-right",
+      "overlaps_layers": [
+        "masking tape strip on top-left corner",
+        "red thread anchored at bottom-right corner",
+        "overlaps top-right of map sheet"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "masking tape (photo)",
+      "description": "Translucent beige tape strip pinning the photo's top-left corner",
+      "normalized_box": {
+        "x1": 57,
+        "y1": 7,
+        "x2": 67,
+        "y2": 12
+      },
+      "orientation_alignment": "diagonal",
+      "overlaps_layers": [
+        "above landscape photo"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "engineer portrait card",
+      "description": "Cream card with oval cameo frame holding a black profile silhouette facing right; caption 'The Engineer' in italic serif",
+      "normalized_box": {
+        "x1": 19,
+        "y1": 25,
+        "x2": 48,
+        "y2": 45
+      },
+      "orientation_alignment": "rotated ~3deg counter-clockwise; upper-left of centre",
+      "overlaps_layers": [
+        "overlaps top-left of map sheet",
+        "red thread starts at its lower-right"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "map sheet",
+      "description": "Torn beige map sheet with grid lines and contour rings around a large tan landmass; title cropped at top ('A ...'); label 'FIG. 1'",
+      "normalized_box": {
+        "x1": 21,
+        "y1": 29,
+        "x2": 81,
+        "y2": 69
+      },
+      "orientation_alignment": "near-upright; central column",
+      "overlaps_layers": [
+        "under portrait card and photo",
+        "over left newspaper",
+        "under title strip at bottom"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "leaf and roots",
+      "description": "Single sage-green leaf on a thin dark stem descending into branching black root lines; label 'roots... or wiring?' in handwritten italic at left",
+      "normalized_box": {
+        "x1": 49,
+        "y1": 36,
+        "x2": 68,
+        "y2": 58
+      },
+      "orientation_alignment": "vertical; leaf tilted upper-right",
+      "overlaps_layers": [
+        "drawn/pasted on map sheet",
+        "red thread passes over leaf"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "microchip FIG. 3",
+      "description": "Small kraft-bordered square with black chip body, pin row on top, inner white circuit glyph and 'FIG. 3' label; thin red lines run from pins up to the roots",
+      "normalized_box": {
+        "x1": 41,
+        "y1": 61,
+        "x2": 59,
+        "y2": 70
+      },
+      "orientation_alignment": "upright square; lower-centre of map",
+      "overlaps_layers": [
+        "on map sheet",
+        "red wiring lines to roots above"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "red thread",
+      "description": "Thin orange-red stitched thread linking portrait card, leaf, photo corner, standing figure and chip in a loose loop",
+      "normalized_box": {
+        "x1": 37,
+        "y1": 34,
+        "x2": 88,
+        "y2": 69
+      },
+      "orientation_alignment": "curving diagonal loop",
+      "overlaps_layers": [
+        "above map, leaf and figure"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "standing figure silhouette",
+      "description": "Black paper-cut silhouette of a man in long coat and hat, facing left, with a red tie accent; red thread wraps around him",
+      "normalized_box": {
+        "x1": 78,
+        "y1": 48,
+        "x2": 93,
+        "y2": 79
+      },
+      "orientation_alignment": "upright, right edge column",
+      "overlaps_layers": [
+        "in front of map right edge",
+        "overlaps title strip's right end at feet"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "upper-left newspaper",
+      "description": "Cropped newspaper fragment with compass-rose emblem in masthead and headline 'NEW LINE / THE OLD'",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 45,
+        "x2": 25,
+        "y2": 68
+      },
+      "orientation_alignment": "upright, cropped by left edge",
+      "overlaps_layers": [
+        "under map sheet"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "lower newspaper page",
+      "description": "Large newspaper page with halftone landscape photo at left and three body-text columns, cropped by left and bottom edges",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 66,
+        "x2": 65,
+        "y2": 100
+      },
+      "orientation_alignment": "upright, bottom-left",
+      "overlaps_layers": [
+        "under title strip and film strip"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "title strip",
+      "description": "Off-white torn paper strip carrying the bold condensed sans headline 'WHERE DO IDEAS GROW?' plus small mono label 'FIG. 2 — A QUESTION'",
+      "normalized_box": {
+        "x1": 6,
+        "y1": 69,
+        "x2": 87,
+        "y2": 83
+      },
+      "orientation_alignment": "horizontal, left-aligned text block",
+      "overlaps_layers": [
+        "over map bottom and newspapers",
+        "tape strips at both ends"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "film strip",
+      "description": "Black 35mm-style film strip with four sepia landscape frames, slightly tilted",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 84,
+        "x2": 50,
+        "y2": 95
+      },
+      "orientation_alignment": "rotated ~-4deg; bottom-left, cropped by left edge",
+      "overlaps_layers": [
+        "over lower newspaper"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "kraft paper square",
+      "description": "Plain brown kraft paper rectangle cropped by bottom-right corner",
+      "normalized_box": {
+        "x1": 70,
+        "y1": 84,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "slightly rotated; bottom-right corner",
+      "overlaps_layers": [
+        "cream background"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "tape strips (title)",
+      "description": "Two beige tape strips: one at title strip's upper-left over newspaper, one at its lower-right",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 68,
+        "x2": 88,
+        "y2": 84
+      },
+      "orientation_alignment": "diagonal pieces at both ends of the title strip",
+      "overlaps_layers": [
+        "over title strip"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper-centre cream gap",
+      "normalized_box": {
+        "x1": 38,
+        "y1": 0,
+        "x2": 58,
+        "y2": 24
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "black paper sheet",
+        "landscape instant photo",
+        "engineer portrait card"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "left cream band",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 26,
+        "x2": 19,
+        "y2": 44
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "black paper sheet",
+        "engineer portrait card",
+        "upper-left newspaper"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "right cream column",
+      "normalized_box": {
+        "x1": 82,
+        "y1": 35,
+        "x2": 100,
+        "y2": 47
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "landscape instant photo",
+        "map sheet",
+        "standing figure silhouette"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower-right cream field",
+      "normalized_box": {
+        "x1": 88,
+        "y1": 64,
+        "x2": 100,
+        "y2": 83
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "standing figure silhouette",
+        "title strip",
+        "kraft paper square"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "bottom-centre gap",
+      "normalized_box": {
+        "x1": 64,
+        "y1": 84,
+        "x2": 70,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "lower newspaper page",
+        "kraft paper square"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 75:25 occupied to open cream background; visual estimate only.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.6,
+        "basis": "visual estimate: black sheet fills corner; cream gap below"
+      },
+      {
+        "region": "top-right",
+        "density": 0.65,
+        "basis": "visual estimate: photo dominates; open cream above and right"
+      },
+      {
+        "region": "centre",
+        "density": 0.9,
+        "basis": "visual estimate: map, portrait card, leaf, chip and thread overlap"
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.95,
+        "basis": "visual estimate: newspaper, title strip and film strip overlap"
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.55,
+        "basis": "visual estimate: figure feet, kraft square and open cream"
+      }
+    ],
+    "margins": "No uniform margin: elements bleed off left, top and bottom edges; cream breathing room survives at upper-centre, left band (y26-44), right column (x82-100, y35-47) and lower-right (x88-100, y64-83).",
+    "alignment_axes": [
+      "Central vertical axis through leaf, roots and chip (x~50-58)",
+      "Horizontal title band y69-83",
+      "Diagonal from black sheet (top-left) to kraft square (bottom-right)"
+    ],
+    "focal_hierarchy": [
+      "WHERE DO IDEAS GROW? title strip",
+      "Leaf with roots",
+      "Engineer portrait card and standing figure",
+      "Red thread connections",
+      "Landscape photo, chip, newspapers, film strip"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#EEE6DB",
+      "role": "bg — warm cream paper background",
+      "measurement": "sampled",
+      "share_estimate": 0.25
+    },
+    {
+      "hex": "#2B2823",
+      "role": "text/shadow — black paper, silhouettes, headline ink",
+      "measurement": "sampled",
+      "share_estimate": 0.16
+    },
+    {
+      "hex": "#9F9079",
+      "role": "surface — tan map landmass and sepia photo midtones",
+      "measurement": "sampled",
+      "share_estimate": 0.17
+    },
+    {
+      "hex": "#D6CBB7",
+      "role": "surface — aged map paper and newsprint",
+      "measurement": "sampled",
+      "share_estimate": 0.15
+    },
+    {
+      "hex": "#605548",
+      "role": "shadow — sepia photo darks and halftone",
+      "measurement": "sampled",
+      "share_estimate": 0.05
+    },
+    {
+      "hex": "#A0855E",
+      "role": "surface — kraft paper and chip border",
+      "measurement": "sampled",
+      "share_estimate": null
+    },
+    {
+      "hex": "#7B8874",
+      "role": "accent — sage-green leaf",
+      "measurement": "sampled",
+      "share_estimate": 0.005
+    },
+    {
+      "hex": "#C75D47",
+      "role": "danger/accent — orange-red thread and tie (thin strokes; measured core pixels, visually reads more saturated)",
+      "measurement": "sampled",
+      "share_estimate": 0.004
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "cream paper background",
+      "relationship": "base layer across full canvas",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "black paper sheet; kraft paper square",
+      "relationship": "directly on background at corners",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "upper-left newspaper; lower newspaper page",
+      "relationship": "on background; lower page under film strip and title strip",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "map sheet",
+      "relationship": "over upper-left newspaper",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "leaf and roots; microchip FIG. 3; map labels",
+      "relationship": "printed/pasted on map sheet",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "engineer portrait card; landscape instant photo",
+      "relationship": "over map sheet edges",
+      "confidence": "high"
+    },
+    {
+      "z_order": 6,
+      "element": "title strip; film strip",
+      "relationship": "over map bottom and newspapers",
+      "confidence": "high"
+    },
+    {
+      "z_order": 7,
+      "element": "standing figure silhouette",
+      "relationship": "in front of map right edge; feet reach title-strip level",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 8,
+      "element": "red thread",
+      "relationship": "over portrait card, leaf, photo corner and figure",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 9,
+      "element": "tape strips",
+      "relationship": "topmost, pinning photo and title strip",
+      "confidence": "high"
+    }
+  ],
+  "tool_observations": {
+    "analyze_py": "tools/visual_analysis/analyze.py ran but its blueprint failed schema validation: palette share_estimate values exceeded 1 (getcolors() tuple order appears swapped in palette_samples). Palette here was re-measured with a separate Pillow/NumPy script.",
+    "exif": "No EXIF metadata present.",
+    "ocr": "Not run; text transcribed manually from the visible image."
+  },
+  "confidence_notes": [
+    "Bounding boxes are visual estimates on a 0-100 canvas; tilted pieces use their axis-aligned extents.",
+    "Red thread and leaf colours are thin/small regions; sampled core pixels are lighter than their perceived saturation.",
+    "Body text in newspapers is partly cropped; transcription is medium confidence.",
+    "Silhouettes are generic paper cut-outs; no real person is identified.",
+    "Filename suggests a motion-design source; motion behaviour is not evidenced in this still."
+  ]
+}

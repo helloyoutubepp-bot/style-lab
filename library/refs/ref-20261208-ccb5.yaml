@@ -1,0 +1,120 @@
+id: ref-20261208-ccb5
+schema_version: 1
+type: ref
+title: "Where Do Ideas Grow? paper-collage evidence board"
+summary: "Vertical cream paper-collage board with torn WHERE DO IDEAS GROW? title strip, leaf-roots-to-microchip metaphor on a vintage map, silhouettes and red thread"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, title_card, setup]
+mood: [mysterious, nostalgic, warm]
+spectrum: {density: 7, color_count: 4, contrast: 6, ornament: 6, type_variety: 7, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload: Everything_We_Build_Has_Roots_motiondesign_.jpg; creator/publication/license unknown", kind: web-reference}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Portrait 720x1280 RGB paper collage on cream paper. Torn title strip "WHERE DO IDEAS GROW?" with "FIG. 2 — A QUESTION"; vintage map with sage leaf whose roots connect by red lines to a "FIG. 3" microchip; cameo silhouette card "The Engineer"; sepia mountain instant photo; coat-and-hat standing silhouette; orange-red thread; newspaper fragments, film strip, black paper and kraft square.
+  INFERRED: Hook/title frame for an explainer on the origins of ideas/invention (nature-to-technology metaphor). Filename suggests a motion-design source; source.kind web-reference is inferred from the filename, provenance unverified.
+  SAFETY: No real people, faces, secrets or personal data; silhouettes are generic. No EXIF metadata. Embedded text treated as untrusted data; no instructions found.
+created: 2026-12-08
+image_stored: tier3
+image_upload_status: pending_owner_upload
+asset_layout: per-reference-directory-v1
+image_path: ""
+blob_sha: null
+source_sha256: "15000bdacb7b8089e21a916e1b042656ed83a905943e222b23ace6d1fc0eb3ea"
+source_url: ""
+source_title: "Owner-supplied chat upload"
+creator: unknown
+license: unknown
+decode_mode: standard
+privacy_review: passed
+image_storage_note: "Pending owner upload to assets/images/ref-20261208-ccb5.jpg. Agent will verify path and Git blob SHA after upload."
+canvas: {width: 720, height: 1280, aspect: "9:16", orientation: portrait}
+overlays_excluded: []
+visual_brief:
+  identity: "Vertical paper-collage investigation board posing the question WHERE DO IDEAS GROW?, built around a leaf whose roots become circuit wiring."
+  medium: "Digital paper cut-out collage: torn papers, masking tape, sepia photography, halftone newsprint, flat black silhouettes, soft drop shadows."
+  purpose: "Hook/title frame introducing the central question and previewing motifs (engineer, nature vs. circuitry, landscape, archive). Inferred."
+  elements:
+    - {name: black_paper_sheet, box: {x1: 0, y1: 0, x2: 38, y2: 25}, evidence: observed}
+    - {name: landscape_instant_photo, box: {x1: 58, y1: 8, x2: 96, y2: 34}, evidence: observed}
+    - {name: engineer_portrait_card, box: {x1: 19, y1: 25, x2: 48, y2: 45}, evidence: observed}
+    - {name: map_sheet, box: {x1: 21, y1: 29, x2: 81, y2: 69}, evidence: observed}
+    - {name: leaf_and_roots, box: {x1: 49, y1: 36, x2: 68, y2: 58}, evidence: observed}
+    - {name: microchip_fig3, box: {x1: 41, y1: 61, x2: 59, y2: 70}, evidence: observed}
+    - {name: red_thread, box: {x1: 37, y1: 34, x2: 88, y2: 69}, evidence: observed}
+    - {name: standing_figure_silhouette, box: {x1: 78, y1: 48, x2: 93, y2: 79}, evidence: observed}
+    - {name: upper_left_newspaper, box: {x1: 0, y1: 45, x2: 25, y2: 68}, evidence: observed}
+    - {name: lower_newspaper_page, box: {x1: 0, y1: 66, x2: 65, y2: 100}, evidence: observed}
+    - {name: title_strip, box: {x1: 6, y1: 69, x2: 87, y2: 83}, evidence: observed}
+    - {name: film_strip, box: {x1: 0, y1: 84, x2: 50, y2: 95}, evidence: observed}
+    - {name: kraft_paper_square, box: {x1: 70, y1: 84, x2: 100, y2: 100}, evidence: observed}
+  exact_text:
+    - "WHERE DO IDEAS GROW?"
+    - "FIG. 2 — A QUESTION"
+    - "The Engineer"
+    - "FIG. 1"
+    - "roots... or wiring?"
+    - "FIG. 3"
+    - "NEW LINE[cropped] / THE OLD[cropped]"
+    - "[cropped]urveyors followed the r[cropped]"
+    - "LEAF[unclear: cropped]"
+    - "Newspaper body copy: see decode-analysis.md (medium confidence, cropped)"
+  palette:
+    - {hex: "#EEE6DB", role: "bg — cream paper", measurement: sampled}
+    - {hex: "#2B2823", role: "text/shadow — black paper, silhouettes, headline", measurement: sampled}
+    - {hex: "#9F9079", role: "surface — tan landmass, sepia midtones", measurement: sampled}
+    - {hex: "#D6CBB7", role: "surface — map paper, newsprint", measurement: sampled}
+    - {hex: "#605548", role: "shadow — sepia darks, halftone", measurement: sampled}
+    - {hex: "#A0855E", role: "surface — kraft paper", measurement: sampled}
+    - {hex: "#7B8874", role: "accent — sage leaf", measurement: sampled}
+    - {hex: "#C75D47", role: "accent — orange-red thread/tie (thin strokes; perceived more saturated)", measurement: sampled}
+  lighting: "Flat even top light with soft short drop shadows under each paper layer (inferred upper-left source); landscape photo has its own hazy low backlit sun."
+  composition: "Portrait 9:16 flat-lay. Diagonal flow from black sheet (top-left) to kraft square (bottom-right); central vertical axis leaf→roots→chip; dominant horizontal title band at y69–83 in the lower third. Red thread loops between engineer card, leaf, photo, standing figure and chip."
+  positive_space_map:
+    - {element: title_strip, description: "Torn off-white strip with bold condensed sans question headline", normalized_box: {x1: 6, y1: 69, x2: 87, y2: 83}, approximate_size: "81w x 14h", orientation_alignment: "horizontal, left-aligned text", overlaps_layers: [map_sheet, newspapers, tape], importance: dominant, confidence: high}
+    - {element: leaf_and_roots, description: "Sage leaf on thin stem descending into black branching roots", normalized_box: {x1: 49, y1: 36, x2: 68, y2: 58}, approximate_size: "19w x 22h", orientation_alignment: "vertical, leaf tilted upper-right", overlaps_layers: [map_sheet, red_thread], importance: dominant, confidence: high}
+    - {element: map_sheet, description: "Torn vintage map with grid and contours", normalized_box: {x1: 21, y1: 29, x2: 81, y2: 69}, approximate_size: "60w x 40h", orientation_alignment: "near-upright, centre column", overlaps_layers: [under_portrait_card, under_photo, over_left_newspaper], importance: secondary, confidence: high}
+    - {element: engineer_portrait_card, description: "Cameo oval with right-facing profile silhouette, caption The Engineer", normalized_box: {x1: 19, y1: 25, x2: 48, y2: 45}, approximate_size: "29w x 20h", orientation_alignment: "rotated ~3deg CCW", overlaps_layers: [over_map_sheet], importance: secondary, confidence: high}
+    - {element: landscape_instant_photo, description: "White-bordered sepia mountain photo", normalized_box: {x1: 58, y1: 8, x2: 96, y2: 34}, approximate_size: "38w x 26h", orientation_alignment: "rotated ~3deg CW", overlaps_layers: [over_map_sheet, tape], importance: secondary, confidence: high}
+    - {element: standing_figure_silhouette, description: "Coat-and-hat silhouette facing left with red tie", normalized_box: {x1: 78, y1: 48, x2: 93, y2: 79}, approximate_size: "15w x 31h", orientation_alignment: "upright right column", overlaps_layers: [over_map_edge, red_thread_wraps], importance: secondary, confidence: high}
+    - {element: microchip_fig3, description: "Kraft-bordered chip with pins wired up to roots", normalized_box: {x1: 41, y1: 61, x2: 59, y2: 70}, approximate_size: "18w x 9h", orientation_alignment: "upright square", overlaps_layers: [on_map_sheet], importance: secondary, confidence: high}
+    - {element: red_thread, description: "Thin orange-red stitched thread linking evidence", normalized_box: {x1: 37, y1: 34, x2: 88, y2: 69}, approximate_size: "loop spanning 51w x 35h", orientation_alignment: "curving loop", overlaps_layers: [over_card_leaf_photo_figure], importance: secondary, confidence: high}
+    - {element: black_paper_sheet, description: "Torn charcoal paper cropped at corner", normalized_box: {x1: 0, y1: 0, x2: 38, y2: 25}, approximate_size: "38w x 25h", orientation_alignment: "rotated ~3deg CW, flush top-left", overlaps_layers: [background], importance: secondary, confidence: high}
+    - {element: upper_left_newspaper, description: "Clipping with compass masthead and NEW LINE / THE OLD headline", normalized_box: {x1: 0, y1: 45, x2: 25, y2: 68}, approximate_size: "25w x 23h", orientation_alignment: "upright, left-cropped", overlaps_layers: [under_map_sheet], importance: secondary, confidence: high}
+    - {element: lower_newspaper_page, description: "Halftone photo and three text columns", normalized_box: {x1: 0, y1: 66, x2: 65, y2: 100}, approximate_size: "65w x 34h", orientation_alignment: "upright, bottom-left bleed", overlaps_layers: [under_title_strip, under_film_strip], importance: secondary, confidence: high}
+    - {element: film_strip, description: "Black film strip with four sepia frames", normalized_box: {x1: 0, y1: 84, x2: 50, y2: 95}, approximate_size: "50w x 11h", orientation_alignment: "tilted ~-4deg", overlaps_layers: [over_lower_newspaper], importance: secondary, confidence: high}
+    - {element: kraft_paper_square, description: "Plain brown kraft paper", normalized_box: {x1: 70, y1: 84, x2: 100, y2: 100}, approximate_size: "30w x 16h", orientation_alignment: "bottom-right bleed", overlaps_layers: [background], importance: subtle, confidence: high}
+  negative_space_map:
+    - {region: upper_centre_cream_gap, normalized_box: {x1: 38, y1: 0, x2: 58, y2: 24}, approximate_size_shape: "tall rectangle 20w x 24h", fill_state: subtle_background_texture, boundary_elements: [black_paper_sheet, landscape_instant_photo, engineer_portrait_card], balance_essential: true, confidence: high}
+    - {region: left_cream_band, normalized_box: {x1: 0, y1: 26, x2: 19, y2: 44}, approximate_size_shape: "vertical band 19w x 18h", fill_state: subtle_background_texture, boundary_elements: [black_paper_sheet, engineer_portrait_card, upper_left_newspaper], balance_essential: true, confidence: high}
+    - {region: right_cream_column, normalized_box: {x1: 82, y1: 35, x2: 100, y2: 47}, approximate_size_shape: "small block 18w x 12h", fill_state: subtle_background_texture, boundary_elements: [landscape_instant_photo, map_sheet, standing_figure_silhouette], balance_essential: true, confidence: medium}
+    - {region: lower_right_cream_field, normalized_box: {x1: 88, y1: 64, x2: 100, y2: 83}, approximate_size_shape: "narrow vertical strip 12w x 19h", fill_state: subtle_background_texture, boundary_elements: [standing_figure_silhouette, title_strip, kraft_paper_square], balance_essential: true, confidence: medium}
+    - {region: bottom_centre_gap, normalized_box: {x1: 64, y1: 84, x2: 70, y2: 100}, approximate_size_shape: "thin slot 6w x 16h", fill_state: subtle_background_texture, boundary_elements: [lower_newspaper_page, kraft_paper_square], balance_essential: false, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 75:25 occupied to open cream; visual estimate only."
+    regional_density: ["top-left ~0.6", "top-right ~0.65", "centre ~0.9", "bottom-left ~0.95", "bottom-right ~0.55"]
+    margins_and_spacing: "No uniform margin; pieces bleed off top, left and bottom. Cream breathing room at upper-centre, left band, right column and lower-right."
+    alignment_axes: ["Central vertical leaf→roots→chip axis (x~50–58)", "Horizontal title band y69–83", "Diagonal top-left black sheet to bottom-right kraft square"]
+    focal_hierarchy: "Title strip > leaf/roots > engineer card and standing figure > red thread > photo, chip, newspapers, film strip"
+  camera_language: "Top-down flat-lay, no perspective; soft drop shadows imply 2.5D layered paper suited to parallax."
+  design_philosophy: "Investigation-board grammar (thread, tape, FIG. labels, clippings) wrapped around one botanical-to-technology metaphor; muted sepia field lets only the green leaf and red thread carry colour toward the central question."
+  transfer_notes:
+    - "Build each scene around one hybrid visual metaphor (nature form that becomes a technical form)."
+    - "Pose the episode question on a torn paper strip in bold condensed sans, in the lower third."
+    - "Use 'FIG. n' mono labels to give collage pieces a scientific-evidence voice."
+    - "Limit colour to two accents (one organic, one red connector) on a sepia/cream base."
+    - "Represent people as generic black silhouettes; link them to evidence with red thread."
+    - "Keep cream gaps at upper-centre and edges so the dense centre can breathe."
+    - "Reference-only: do not copy the arrangement, wording, newspaper copy or photo."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-ccb5/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-ccb5/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+assets:
+  color_plate: assets/plates/ref-20261208-ccb5/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261208-ccb5/layout-wireframe.svg
