@@ -250,8 +250,10 @@ def validate_reference_storage():
             elif upload_status == "verified":
                 if tier != "tier2" or not isinstance(image_path, str) or not image_path.startswith("assets/images/"):
                     fail(f"{label}: verified owner upload requires tier2 and an assets/images path")
-        if asset_layout is not None and asset_layout != "per-reference-directory-v1":
-            fail(f"{label}: unsupported asset_layout {asset_layout!r}")
+        if asset_layout not in {"per-reference-directory-v1", "legacy-flat-v0"}:
+            fail(f"{label}: asset_layout must explicitly identify canonical or legacy storage")
+        elif asset_layout == "legacy-flat-v0":
+            warn(f"{label}: legacy flat asset layout; migrate only through a separately reviewed plan")
         source_sha256 = card.get("source_sha256")
         if source_sha256 is not None and (
             not isinstance(source_sha256, str) or not re.fullmatch(r"[0-9a-f]{64}", source_sha256)
