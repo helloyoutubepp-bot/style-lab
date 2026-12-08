@@ -1,0 +1,24 @@
+batch_date: 2026-12-08
+batch_size: 1
+processing_mode: standard
+relationship: "Independent decode; no comparison with previous images."
+items:
+  - reference_id: ref-20261208-8c41
+    source_filename: "Le milieu.jpg"
+    source: owner-supplied conversation upload
+    dimensions: "735x413 RGB"
+    sha256: a94e100468dd185da88288bf72f8a7f41c7e3ad2bdbd142c3dcaa6b5d4bae238
+    rights: reference-only
+    image_storage: tier3
+    image_upload_status: pending_owner_upload
+    status: decoded-and-documented
+    files:
+      - library/refs/ref-20261208-8c41.yaml
+      - assets/plates/ref-20261208-8c41/decode-analysis.md
+      - assets/plates/ref-20261208-8c41/visual-blueprint.json
+      - assets/plates/ref-20261208-8c41/color-plate.svg
+      - assets/plates/ref-20261208-8c41/layout-wireframe.svg
+    notes: "Original binary to be manually uploaded by owner to assets/images/ref-20261208-8c41.jpg; no reconstruction prompt requested."
+pending:
+  - "Owner manual upload and Git blob verification of original image."
+  - "Creator, publication context and license remain unknown."
