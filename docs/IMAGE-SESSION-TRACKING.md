@@ -31,7 +31,7 @@ items:
     source_sha256: null
     intake_mode: multi_upload | sequential_upload
     decode_status: not_started | in_progress | decoded | blocked
-    owner_upload_status: pending_owner_upload | verified
+    owner_upload_status: pending_owner_upload | verified | withheld_privacy
     image_path: ""
     outputs:
       card: library/refs/<ref-id>.yaml
@@ -43,7 +43,7 @@ Do not invent timestamps or hashes. Use null/unknown where not available. Update
 
 ## Completion and resume
 
-A session item is complete only when its individual card, required sidecars, exact index row, provenance, and validation are verified, and the owner-uploaded original is verified in the repository. If the owner has not uploaded the original yet, keep the item open with pending_owner_upload; the decode may be documented, but ingestion is not complete.
+A session item is complete only when its individual card, required sidecars, exact index row, provenance, and validation are verified, and either the owner-uploaded original is verified in the repository or the source is explicitly withheld for privacy with a documented reason. If an ordinary owner upload has not happened yet, keep the item open with pending_owner_upload; the decode may be documented, but ingestion is not complete. A privacy-withheld source is not a pending owner action.
 
 When resuming a session, read the ledger first. Match by reference ID and source SHA-256 where available. Do not decode an already completed item again unless asked; do not drop later sequential uploads merely because an earlier item was completed. Reconcile missing or newly arrived images as separate items.
 
