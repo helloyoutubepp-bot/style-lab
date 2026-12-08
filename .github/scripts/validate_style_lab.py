@@ -276,15 +276,17 @@ def validate_reference_storage():
                         fail(f"{label}: assets.{key} must be {expected_prefix}{expected_name}")
         if asset_layout == "per-reference-directory-v1":
             ref_dir = ROOT / "assets/plates" / str(card.get("id"))
-            for required_name in ("decode-analysis.md", "visual-blueprint.json", "color-plate.svg", "layout-wireframe.svg"):
+            # Historical references may predate reconstruction-grade analysis files.
+            # New standard/forensic ingests require decode-analysis and visual-blueprint in the ingest skill.
+            for required_name in ("color-plate.svg", "layout-wireframe.svg"):
                 if not (ref_dir / required_name).is_file():
                     fail(f"{label}: canonical per-reference directory missing {required_name}")
         counts["reference_storage_cards"] += 1
 
     # Root-level per-reference plates are legacy only; prevent new records from using the mixed layout.
     plates_root = ROOT / "assets/plates"
-    for path in plates_root.glob("ref-*-*.svg"):
-        warn(f"{rel(path)}: legacy flat per-reference plate; new records must use assets/plates/<ref-id>/")
+    for path in plates_root.glob("*.svg"):
+        fail(f"{rel(path)}: SVG files are not allowed directly in assets/plates/; place shared plates in seed/ and reference plates in <ref-id>/")
     known_ids = {p.stem for p in refs_dir.glob("ref-*.yaml")}
     for directory in plates_root.iterdir():
         if directory.is_dir() and directory.name.startswith("ref-") and directory.name not in known_ids:
