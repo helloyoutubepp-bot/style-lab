@@ -47,7 +47,27 @@ def main() -> None:
     if validator.is_valid(invalid):
         raise AssertionError("Schema accepted an out-of-bounds normalized coordinate.")
     assert Image is not None and cv2.__version__ and numpy.__version__ and skimage.__version__
+    check_palette_shares(validator)
     print("Visual Blueprint schema and core image dependencies: OK")
+
+
+def check_palette_shares(validator: Draft202012Validator) -> None:
+    """Regression: palette_samples shares must be pixel fractions (sum ~1), not counts / sum of indices."""
+    from analyze import palette_samples
+
+    fixture = Image.new("RGB", (100, 100), (200, 30, 30))
+    fixture.paste((30, 30, 200), (0, 0, 100, 25))  # 25% blue, 75% red
+    samples = palette_samples(fixture)
+    shares = [sample["share_estimate"] for sample in samples]
+    if not all(0 <= share <= 1 for share in shares):
+        raise AssertionError(f"palette share outside 0..1: {shares}")
+    if abs(sum(shares) - 1.0) > 0.01:
+        raise AssertionError(f"palette shares do not sum to ~1: {shares}")
+    if abs(shares[0] - 0.75) > 0.01 or abs(shares[1] - 0.25) > 0.01:
+        raise AssertionError(f"palette shares do not match fixture 0.75/0.25: {shares}")
+    palette_schema = validator.schema["properties"]["palette"]
+    Draft202012Validator(palette_schema).validate(samples)
+    print("palette_samples share regression: OK")
 
 
 if __name__ == "__main__":

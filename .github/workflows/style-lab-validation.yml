@@ -8,6 +8,9 @@ on:
       - "**/*.yml"
       - "**/*.md"
       - "**/*.svg"
+      - "**/*.json"
+      - "tools/**"
+      - "schema/**"
       - ".github/**"
   push:
     branches: [main]
