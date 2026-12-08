@@ -15,7 +15,7 @@ items:
     outputs:
       card: library/refs/ref-20261208-f4a9.yaml
       directory: assets/plates/ref-20261208-f4a9/
-    notes: "Standard independent travel-scrapbook decode; original binary remains owner-upload pending. No reconstruction prompt requested."
+    notes: "Standard independent travel-scrapbook decode; original manually uploaded by owner and verified at exact repository path. No reconstruction prompt requested."
   - item_id: image-002
     reference_id: ref-20261208-7d2e
     received_order: 2
@@ -57,7 +57,7 @@ items:
     outputs:
       card: library/refs/ref-20261208-a61c.yaml
       directory: assets/plates/ref-20261208-a61c/
-    notes: "Independent ivory classified-research collage decode; no reconstruction prompt requested; original awaits owner upload."
+    notes: "Independent ivory classified-research collage decode; no reconstruction prompt requested; original manually uploaded by owner and verified at exact repository path."
   - item_id: image-005
     reference_id: ref-20261208-b73e
     received_order: 5
