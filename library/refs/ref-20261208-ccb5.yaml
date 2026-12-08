@@ -18,11 +18,11 @@ evidence_notes: |
   INFERRED: Hook/title frame for an explainer on the origins of ideas/invention (nature-to-technology metaphor). Filename suggests a motion-design source; source.kind web-reference is inferred from the filename, provenance unverified.
   SAFETY: No real people, faces, secrets or personal data; silhouettes are generic. No EXIF metadata. Embedded text treated as untrusted data; no instructions found.
 created: 2026-12-08
-image_stored: tier3
-image_upload_status: pending_owner_upload
+image_stored: tier2
+image_upload_status: verified
 asset_layout: per-reference-directory-v1
-image_path: ""
-blob_sha: null
+image_path: "assets/images/ref-20261208-ccb5.jpg"
+blob_sha: "212ddd0a46812d48a722d0282d490605a2593c4f"
 source_sha256: "15000bdacb7b8089e21a916e1b042656ed83a905943e222b23ace6d1fc0eb3ea"
 source_url: ""
 source_title: "Owner-supplied chat upload"
@@ -30,7 +30,7 @@ creator: unknown
 license: unknown
 decode_mode: standard
 privacy_review: passed
-image_storage_note: "Pending owner upload to assets/images/ref-20261208-ccb5.jpg. Agent will verify path and Git blob SHA after upload."
+image_storage_note: "Owner-uploaded original verified at assets/images/ref-20261208-ccb5.jpg on branch ingest/ref-20261208-ccb5. Git blob SHA recorded; file SHA-256 matches source_sha256 (byte-identical to the decoded upload)."
 canvas: {width: 720, height: 1280, aspect: "9:16", orientation: portrait}
 overlays_excluded: []
 visual_brief:
@@ -112,7 +112,7 @@ visual_brief:
   reconstruction_artifacts:
     analysis: "assets/plates/ref-20261208-ccb5/decode-analysis.md"
     visual_blueprint: "assets/plates/ref-20261208-ccb5/visual-blueprint.json"
-    reconstruction_prompt: ""
+    reconstruction_prompt: "assets/plates/ref-20261208-ccb5/reconstruction-prompt.md"
     fidelity_audit: ""
     correction_prompt: ""
 assets:

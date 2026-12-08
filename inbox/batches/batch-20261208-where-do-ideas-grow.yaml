@@ -11,9 +11,10 @@ items:
     dimensions: "720x1280 RGB"
     sha256: 15000bdacb7b8089e21a916e1b042656ed83a905943e222b23ace6d1fc0eb3ea
     rights: reference-only
-    image_storage: tier3
-    image_upload_status: pending_owner_upload
-    expected_image_path: assets/images/ref-20261208-ccb5.jpg
+    image_storage: tier2
+    image_upload_status: verified
+    git_blob_sha: 212ddd0a46812d48a722d0282d490605a2593c4f
+    image_path: assets/images/ref-20261208-ccb5.jpg
     status: decoded-and-documented
     files:
       - library/refs/ref-20261208-ccb5.yaml
@@ -21,8 +22,8 @@ items:
       - assets/plates/ref-20261208-ccb5/visual-blueprint.json
       - assets/plates/ref-20261208-ccb5/color-plate.svg
       - assets/plates/ref-20261208-ccb5/layout-wireframe.svg
+      - assets/plates/ref-20261208-ccb5/reconstruction-prompt.md
 pending:
-  - "Owner to upload original to assets/images/ref-20261208-ccb5.jpg; agent then verifies path and Git blob SHA."
   - "Creator/publication/license unknown; keep reference-only."
 blocked: []
 notes:
