@@ -18,7 +18,7 @@ created: 2026-12-07
 image_storage_note: "Original image is present at assets/images/ref-20261207-c91d.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
 image_path: "assets/images/ref-20261207-c91d.jpg"
 image_stored: tier2
-asset_layout: legacy-flat-v0
+asset_layout: per-reference-directory-v1
 blob_sha: "9a27aa08e5c95801566613f22e485a5e8e12b73d"
 source_url: ""
 source_title: "User-uploaded image in ChatGPT conversation"
@@ -68,5 +68,5 @@ overlays_excluded: ["No obvious watermark or UI overlay observed."]
 privacy_review: "passed; no secrets or personal data apparent. Human figures are described only by visible role/appearance and are not identified."
 
 assets:
-  color_plate: assets/plates/ref-20261207-c91d-color-plate.svg
-  layout_wireframe: assets/plates/ref-20261207-c91d-layout-wireframe.svg
+  color_plate: assets/plates/ref-20261207-c91d/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-c91d/layout-wireframe.svg
