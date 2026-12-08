@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <rect width="1200" height="520" fill="#f7f4ec"/>
+  <text x="48" y="58" font-family="Georgia,serif" font-size="32" fill="#524e43">REF-20261207-B6D1 · MEASURED COLOR PLATE</text>
+  <text x="48" y="91" font-family="Arial,sans-serif" font-size="17" fill="#6d675d">734 × 410 source raster · quantized dominant colors · semantic roles interpreted</text>
+  <g font-family="Arial,sans-serif" fill="#403c35">
+    <rect x="48" y="130" width="200" height="190" rx="8" fill="#EFEFEE"/><text x="62" y="350" font-size="19">#EFEFEE · 15.8%</text><text x="62" y="378" font-size="16">Background</text>
+    <rect x="268" y="130" width="200" height="190" rx="8" fill="#524E43"/><text x="282" y="350" font-size="19">#524E43 · 11.7%</text><text x="282" y="378" font-size="16">Ink / text</text>
+    <rect x="488" y="130" width="200" height="190" rx="8" fill="#8A8478"/><text x="502" y="350" font-size="19">#8A8478 · 11.5%</text><text x="502" y="378" font-size="16">Primary neutral</text>
+    <rect x="708" y="130" width="200" height="190" rx="8" fill="#D7C9B1"/><text x="722" y="350" font-size="19">#D7C9B1 · 9.0%</text><text x="722" y="378" font-size="16">Warm paper</text>
+    <rect x="928" y="130" width="200" height="190" rx="8" fill="#E9DE9E"/><text x="942" y="350" font-size="19">#E9DE9E · 6.6%</text><text x="942" y="378" font-size="16">Yellow highlight</text>
+    <rect x="48" y="414" width="200" height="52" rx="5" fill="#AEBBB7"/><text x="62" y="447" font-size="17">#AEBBB7 · muted teal</text>
+    <rect x="268" y="414" width="200" height="52" rx="5" fill="#DED6C3"/><text x="282" y="447" font-size="17">#DED6C3 · cream</text>
+    <rect x="488" y="414" width="200" height="52" rx="5" fill="#E7DFD0"/><text x="502" y="447" font-size="17">#E7DFD0 · pale paper</text>
+    <rect x="708" y="414" width="200" height="52" rx="5" fill="#CBBDA5"/><text x="722" y="447" font-size="17">#CBBDA5 · warm shadow</text>
+    <rect x="928" y="414" width="200" height="52" rx="5" fill="#ADAA9E"/><text x="942" y="447" font-size="17">#ADAA9E · gray neutral</text>
+  </g>
+</svg>
