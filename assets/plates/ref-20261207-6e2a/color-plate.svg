@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <title>Estimated color plate — documentary title reference 001</title>
+  <desc>Seven estimated palette swatches with semantic roles. Values are visual estimates from a compressed reference image.</desc>
+  <rect width="1200" height="360" fill="#F7F4EC"/>
+  <g font-family="Arial, sans-serif" fill="#322C25">
+    <text x="40" y="48" font-size="26" font-weight="bold">DOCUMENTARY TITLE — ESTIMATED PALETTE</text>
+    <text x="40" y="78" font-size="14">Reference-only analysis • approximate colors, not source-certified values</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="17">
+    <rect x="40" y="112" width="145" height="150" rx="5" fill="#CD CABE"/><text x="40" y="290" fill="#322C25">#CD CABE</text><text x="40" y="316" fill="#322C25" font-size="14">surface</text>
+    <rect x="202" y="112" width="145" height="150" rx="5" fill="#DDD9CD"/><text x="202" y="290" fill="#322C25">#DDD9CD</text><text x="202" y="316" fill="#322C25" font-size="14">background</text>
+    <rect x="364" y="112" width="145" height="150" rx="5" fill="#322C25"/><text x="364" y="290" fill="#322C25">#322C25</text><text x="364" y="316" fill="#322C25" font-size="14">text</text>
+    <rect x="526" y="112" width="145" height="150" rx="5" fill="#8C8874"/><text x="526" y="290" fill="#322C25">#8C8874</text><text x="526" y="316" fill="#322C25" font-size="14">primary</text>
+    <rect x="688" y="112" width="145" height="150" rx="5" fill="#D8B52C"/><text x="688" y="290" fill="#322C25">#D8B52C</text><text x="688" y="316" fill="#322C25" font-size="14">highlight</text>
+    <rect x="850" y="112" width="145" height="150" rx="5" fill="#D85B24"/><text x="850" y="290" fill="#322C25">#D85B24</text><text x="850" y="316" fill="#322C25" font-size="14">accent</text>
+    <rect x="1012" y="112" width="145" height="150" rx="5" fill="#78966B"/><text x="1012" y="290" fill="#322C25">#78966B</text><text x="1012" y="316" fill="#322C25" font-size="14">accent</text>
+  </g>
+</svg>
