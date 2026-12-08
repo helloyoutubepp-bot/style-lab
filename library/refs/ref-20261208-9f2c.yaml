@@ -69,3 +69,7 @@ visual_brief:
   reconstruction_artifacts: {analysis: "assets/plates/ref-20261208-9f2c/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261208-9f2c/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
 overlays_excluded: []
 privacy_review: passed
+
+assets:
+  color_plate: "assets/plates/ref-20261208-9f2c/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261208-9f2c/layout-wireframe.svg"
