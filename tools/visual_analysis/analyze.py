@@ -33,9 +33,11 @@ def palette_samples(image: Image.Image, count: int = 8) -> list[dict]:
     quantized.thumbnail((512, 512))
     quantized = quantized.quantize(colors=count, method=Image.Quantize.MEDIANCUT)
     palette = quantized.getpalette() or []
-    total = sum(item[1] for item in quantized.getcolors() or [])
+    # getcolors() returns (pixel_count, palette_index) pairs; shares divide by total pixels.
+    colors = quantized.getcolors() or []
+    total = sum(population for population, _index in colors)
     samples = []
-    for population, index in sorted(quantized.getcolors() or [], reverse=True):
+    for population, index in sorted(colors, reverse=True):
         offset = index * 3
         rgb = palette[offset:offset + 3]
         if len(rgb) == 3:
