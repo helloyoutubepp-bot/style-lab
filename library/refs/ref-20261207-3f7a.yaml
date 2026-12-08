@@ -75,3 +75,7 @@ confidence:
     - "The text '1925' is legible; no other clear text is visible."
     - "Palette swatches and percentages are quantized from the supplied raster; semantic roles are interpreted."
     - "Original creator, publication, and license are unknown; rights remain reference-only."
+
+assets:
+  color_plate: assets/plates/ref-20261207-3f7a-color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-3f7a-layout-wireframe.svg
