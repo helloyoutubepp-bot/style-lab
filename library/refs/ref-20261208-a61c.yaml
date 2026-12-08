@@ -9,7 +9,7 @@ beats: [hook, setup, reveal, title_card]
 mood: [mysterious, authoritative, urgent, nostalgic]
 spectrum: {density: 6, color_count: 4, contrast: 7, ornament: 6, type_variety: 5, motion_energy: 1}
 color_by_role: true
-source: {ref: "Owner-supplied chat upload; filename: Vintage portrait collage illustration.jpg; creator/publication/license unknown", kind: owner-original}
+source: {ref: "Owner-supplied chat upload; filename: Vintage portrait collage illustration.jpg; creator/publication/license unknown", kind: client}
 rights: reference-only
 quality: {rating: null, uses: 0}
 derived_from: []
