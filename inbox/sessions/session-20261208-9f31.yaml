@@ -1,6 +1,6 @@
 session_id: session-20261208-9f31
 opened: 2026-12-08
-status: active
+status: complete
 items:
   - item_id: image-001
     reference_id: ref-20261208-f4a9
@@ -71,4 +71,4 @@ items:
     outputs:
       card: library/refs/ref-20261208-b73e.yaml
       directory: assets/plates/ref-20261208-b73e/
-    notes: "Independent landscape industrial editorial collage decode; no reconstruction prompt requested; original awaits owner upload."
+    notes: "Independent landscape industrial editorial collage decode; no reconstruction prompt requested; original manually uploaded by owner and verified at assets/images/ref-20261208-b73e.jpg."
