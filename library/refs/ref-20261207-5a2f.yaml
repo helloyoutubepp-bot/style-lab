@@ -79,3 +79,7 @@ confidence:
     - "Palette values are estimated visually, not measured from the generated raster."
     - "Exact institution, location, photographer and original publication are unknown and intentionally not retained."
     - "The generated raster is present in this conversation but has not been uploaded as a binary asset to GitHub; storage is Tier 3."
+
+assets:
+  color_plate: assets/plates/ref-20261207-5a2f-color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-5a2f-layout-wireframe.svg
