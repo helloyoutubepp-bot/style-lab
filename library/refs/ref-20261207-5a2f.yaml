@@ -17,6 +17,7 @@ evidence_notes: "This record is an anonymized, AI-generated visual study. The vi
 created: 2026-12-07
 image_path: ""
 image_stored: tier3
+image_upload_status: pending_owner_upload
 asset_layout: per-reference-directory-v1
 blob_sha: null
 source_url: ""
