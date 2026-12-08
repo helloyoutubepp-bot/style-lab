@@ -1,0 +1,89 @@
+id: ref-20261208-a61c
+schema_version: 1
+type: ref
+title: "Ivory classified-research collage with overlapping portraits and map"
+summary: "Portrait ivory dossier collage with overlapping grayscale faces, red SECRET lettering, mathematical notation, archival map strips, torn red and teal paper, typed note and restricted-area sign"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, reveal, title_card]
+mood: [mysterious, authoritative, urgent, nostalgic]
+spectrum: {density: 6, color_count: 4, contrast: 7, ornament: 6, type_variety: 5, motion_energy: 1}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload; filename: Vintage portrait collage illustration.jpg; creator/publication/license unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Warm ivory portrait-format collage with two overlapping grayscale male portraits, torn red/teal paper, maps, mathematical notation, archival note fragments and warning labels.
+  INFERRED: Evokes a historical/scientific investigation dossier connected visually to geography and secrecy.
+  UNKNOWN: The people, documents, institutional marks and historical context are not authenticated. No face identification is made.
+created: 2026-12-08
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "Owner-supplied image: Vintage portrait collage illustration.jpg"
+creator: unknown
+license: unknown
+decode_mode: standard
+privacy_review: passed
+overlays_excluded: []
+visual_brief:
+  identity: "Portrait editorial collage on warm ivory paper, combining overlapping grayscale portraits, maps, equations, torn red/teal paper and classified/restricted labels."
+  medium: "Digital collage simulating scanned archival paper assembly, monochrome photographic cutouts and printed/handwritten ephemera."
+  purpose: "Evokes secrecy, historical research, restricted access and scientific/geographic context; context remains unverified."
+  elements:
+    - {name: "main portrait", normalized_box: {x1: 31, y1: 26, x2: 72, y2: 63}, importance: dominant}
+    - {name: "secondary portrait", normalized_box: {x1: 48, y1: 32, x2: 72, y2: 66}, importance: dominant}
+    - {name: "SECRET title", normalized_box: {x1: 62, y1: 21, x2: 88, y2: 28}, importance: dominant}
+    - {name: "right map strip", normalized_box: {x1: 70, y1: 18, x2: 83, y2: 83}, importance: secondary}
+    - {name: "left red torn paper", normalized_box: {x1: 16, y1: 40, x2: 39, y2: 83}, importance: secondary}
+    - {name: "restricted sign", normalized_box: {x1: 22, y1: 77, x2: 49, y2: 85}, importance: secondary}
+  exact_text: ["SECRET", "VERIFIED UNCLASSIFIED", "I hope to see you in New Mexico.", "RESTRICTED AREA", "NO VISITORS", "BEYOND THIS POINT", "HISTORICAL", "[unclear: small printed header]", "[unclear: signature]"]
+  palette:
+    - {hex: "#DCD5CB", role: "warm ivory paper", share: "13.63%", measurement: sampled}
+    - {hex: "#DBD4CB", role: "pale warm ivory", share: "12.84%", measurement: sampled}
+    - {hex: "#D9D1C7", role: "light parchment", share: "9.01%", measurement: sampled}
+    - {hex: "#DBD3C9", role: "pale paper shadow", share: "8.41%", measurement: sampled}
+    - {hex: "#37474B", role: "deep muted teal-blue paper", share: "7.55%", measurement: sampled}
+    - {hex: "#B2A597", role: "warm taupe grey paper", share: "7.47%", measurement: sampled}
+    - {hex: "#766158", role: "muted brown-grey", share: "5.89%", measurement: sampled}
+    - {hex: "#662A28", role: "dark muted red accent", share: "4.44%", measurement: sampled}
+  lighting: "Soft diffuse low-glare presentation; grayscale portraits retain tonal modeling; paper edges cast subtle physical shadows."
+  composition: "736x981 portrait. Narrow central collage spans approximately x16–88, y14–88, surrounded by broad ivory margins. Overlapping faces dominate centre; map runs down right; torn red paper anchors left."
+  positive_space_map:
+    - {element: "main portrait", normalized_box: {x1: 31, y1: 26, x2: 72, y2: 63}, orientation_alignment: "upright close-up", overlaps_layers: ["equation paper", "secondary portrait"], importance: dominant, confidence: high}
+    - {element: "secondary portrait", normalized_box: {x1: 48, y1: 32, x2: 72, y2: 66}, orientation_alignment: "head angled down/right", overlaps_layers: ["main portrait", "map strip"], importance: dominant, confidence: high}
+    - {element: "SECRET title", normalized_box: {x1: 62, y1: 21, x2: 88, y2: 28}, orientation_alignment: "horizontal", overlaps_layers: ["upper map"], importance: dominant, confidence: high}
+    - {element: "right map strip", normalized_box: {x1: 70, y1: 18, x2: 83, y2: 83}, orientation_alignment: "vertical", overlaps_layers: ["portraits", "teal grid paper"], importance: secondary, confidence: high}
+    - {element: "left red paper", normalized_box: {x1: 16, y1: 40, x2: 39, y2: 83}, orientation_alignment: "vertical torn edge", overlaps_layers: ["teal strip", "note"], importance: secondary, confidence: high}
+    - {element: "restricted sign", normalized_box: {x1: 22, y1: 77, x2: 49, y2: 85}, orientation_alignment: "horizontal", overlaps_layers: ["red paper", "photo fragment"], importance: secondary, confidence: high}
+  negative_space_map:
+    - {region: "upper-left outer margin", normalized_box: {x1: 0, y1: 0, x2: 18, y2: 20}, fill_state: subtle_background_texture, boundary_elements: ["canvas edge", "note", "star"], balance_essential: true, confidence: high}
+    - {region: "upper-right outer margin", normalized_box: {x1: 82, y1: 0, x2: 100, y2: 20}, fill_state: subtle_background_texture, boundary_elements: ["canvas edge", "map", "title"], balance_essential: true, confidence: high}
+    - {region: "left mid-margin", normalized_box: {x1: 0, y1: 38, x2: 15, y2: 75}, fill_state: subtle_background_texture, boundary_elements: ["canvas edge", "red paper"], balance_essential: true, confidence: medium}
+    - {region: "right mid-margin", normalized_box: {x1: 84, y1: 35, x2: 100, y2: 76}, fill_state: subtle_background_texture, boundary_elements: ["map strip", "canvas edge"], balance_essential: true, confidence: medium}
+    - {region: "bottom margin", normalized_box: {x1: 0, y1: 89, x2: 100, y2: 100}, fill_state: subtle_background_texture, boundary_elements: ["sign", "stamp", "canvas edge"], balance_essential: true, confidence: high}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 48:52 occupied to open background; visual estimate."
+    regional_density: ["Upper band: 0.48", "Central band: 0.82", "Lower band: 0.55", "Outer margins: 0.08"]
+    margins_and_spacing: "Broad warm ivory margins; collage centred slightly right; especially open lower margin."
+    alignment_axes: ["Central vertical collage axis", "Tall right-side map strip", "Horizontal document strips", "Irregular torn-paper edges"]
+    focal_hierarchy: "Overlapping faces > SECRET title > map/equation panel > typed note > restricted sign and historical stamp"
+  camera_language: "Flat-lay/scan-like presentation with mild edge shadows and no dramatic perspective distortion."
+  design_philosophy: "Large archival faces create emotional focus; maps and notation imply geography/scientific context; red paper and warning typography signal secrecy; ivory margins preserve readability."
+  transfer_notes:
+    - "Adapt the narrow central collage surrounded by broad warm-paper margins."
+    - "Use overlapping grayscale portrait cutouts, maps, scientific notation and small document excerpts."
+    - "Use muted red as a warning accent and deep teal as a secondary structural color."
+    - "Preserve torn paper edges and subtle physical shadows."
+    - "Keep outer margins open; do not fill them with extra labels or decoration."
+    - "Do not reproduce exact faces, wording, institutional marks, map labels or precise arrangement."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-a61c/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-a61c/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""

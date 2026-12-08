@@ -1,0 +1,88 @@
+id: ref-20261208-b73e
+schema_version: 1
+type: ref
+title: "Industrial freight and drilling collage with bold green geometry"
+summary: "Warm cream editorial collage combining monochrome freight train, drilling tower, utility vehicle, palms and worker cutouts with saturated green blocks and black graphic bars"
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal, transition, title_card]
+mood: [authoritative, urgent, cold]
+spectrum: {density: 6, color_count: 4, contrast: 8, ornament: 5, type_variety: 0, motion_energy: 1}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload; filename: Forget China_ These 3 Emerging Markets Are Better….jpg; creator/publication/license unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Warm cream landscape collage with monochrome industrial/landscape cutouts, freight train, worker figures, saturated green rectangles/circle, black graphic bars and a small grid patch.
+  INFERRED: Evokes extractive industry, infrastructure, transport and labor. The specific economic/geographic argument is not established by the image alone.
+  UNKNOWN: Country, location, company, identity of people, exact equipment/material, creator, publication and license.
+created: 2026-12-08
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "Owner-supplied image: Forget China_ These 3 Emerging Markets Are Better….jpg"
+creator: unknown
+license: unknown
+decode_mode: standard
+privacy_review: passed
+overlays_excluded: []
+visual_brief:
+  identity: "Landscape editorial collage on warm cream paper, pairing monochrome industrial and landscape cutouts with saturated green geometry."
+  medium: "Digital cut-and-paste collage simulating printed editorial paper and grayscale photographic clippings."
+  purpose: "Visually evokes industry, resource extraction, logistics and labor; no particular country or economic thesis is verified."
+  elements:
+    - {name: "freight train", normalized_box: {x1: 30, y1: 55, x2: 83, y2: 86}, importance: dominant}
+    - {name: "foreground worker", normalized_box: {x1: 74, y1: 58, x2: 90, y2: 88}, importance: secondary}
+    - {name: "drilling tower", normalized_box: {x1: 40, y1: 14, x2: 67, y2: 52}, importance: dominant}
+    - {name: "main green rectangle", normalized_box: {x1: 25, y1: 51, x2: 93, y2: 73}, importance: dominant}
+    - {name: "utility vehicle", normalized_box: {x1: 18, y1: 21, x2: 42, y2: 33}, importance: secondary}
+    - {name: "palm and building cluster", normalized_box: {x1: 64, y1: 19, x2: 88, y2: 52}, importance: secondary}
+  exact_text: []
+  palette:
+    - {hex: "#EDE5D4", role: "warm cream paper", share: "20.85%", measurement: sampled}
+    - {hex: "#F0E7D6", role: "pale cream paper", share: "16.03%", measurement: sampled}
+    - {hex: "#EFE6D5", role: "light warm paper", share: "15.76%", measurement: sampled}
+    - {hex: "#2A9A4C", role: "saturated green graphic accent", share: "11.32%", measurement: sampled}
+    - {hex: "#1C1C17", role: "near-black photographic and graphic elements", share: "11.25%", measurement: sampled}
+    - {hex: "#60745D", role: "muted olive grey-green photographic tone", share: "10.09%", measurement: sampled}
+    - {hex: "#D4CEC0", role: "warm grey beige paper and stone", share: "9.32%", measurement: sampled}
+    - {hex: "#F1E9D9", role: "pale cream highlight", share: "5.38%", measurement: sampled}
+  lighting: "Flat evenly lit print/scan-like appearance; no strong directional cast shadows; grayscale cutouts retain tonal contrast."
+  composition: "736x491 landscape (1.499:1). Central collage spans approximately x8–96, y14–88 with broad cream margins, especially top and bottom. Main train forms a strong horizontal foreground anchor; drilling tower and palms punctuate the middle ground."
+  positive_space_map:
+    - {element: "freight train", description: "Several open freight wagons carrying rough material", normalized_box: {x1: 30, y1: 55, x2: 83, y2: 86}, orientation_alignment: "horizontal", overlaps_layers: ["green rectangle", "grid patch", "worker"], importance: dominant, confidence: high}
+    - {element: "foreground worker", description: "Single visible human figure beside freight wagon; not identified", normalized_box: {x1: 74, y1: 58, x2: 90, y2: 88}, orientation_alignment: "upright/bent", overlaps_layers: ["freight train"], importance: secondary, confidence: medium}
+    - {element: "drilling tower", description: "Tall industrial tower and platform cutout", normalized_box: {x1: 40, y1: 14, x2: 67, y2: 52}, orientation_alignment: "vertical tower over horizontal platform", overlaps_layers: ["landscape", "palm cluster"], importance: dominant, confidence: high}
+    - {element: "main green rectangle", description: "Large saturated green horizontal graphic block", normalized_box: {x1: 25, y1: 51, x2: 93, y2: 73}, orientation_alignment: "horizontal", overlaps_layers: ["freight train"], importance: dominant, confidence: high}
+    - {element: "utility vehicle", description: "Small dark side-view vehicle cutout", normalized_box: {x1: 18, y1: 21, x2: 42, y2: 33}, orientation_alignment: "horizontal", overlaps_layers: ["green rectangle", "landscape"], importance: secondary, confidence: medium}
+    - {element: "palm cluster", description: "Several palm trees and small building/vehicle silhouettes", normalized_box: {x1: 64, y1: 19, x2: 88, y2: 52}, orientation_alignment: "vertical silhouettes", overlaps_layers: ["drilling structure", "green panel"], importance: secondary, confidence: medium}
+  negative_space_map:
+    - {region: "upper outer margin", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 13}, fill_state: subtle_background_texture, boundary_elements: ["canvas top", "upper collage elements"], balance_essential: true, confidence: high}
+    - {region: "upper-left side margin", normalized_box: {x1: 0, y1: 14, x2: 8, y2: 60}, fill_state: subtle_background_texture, boundary_elements: ["canvas left", "green rectangle", "black bar"], balance_essential: true, confidence: medium}
+    - {region: "upper-right corner margin", normalized_box: {x1: 94, y1: 0, x2: 100, y2: 62}, fill_state: subtle_background_texture, boundary_elements: ["canvas top and right", "green circle/loop"], balance_essential: true, confidence: medium}
+    - {region: "lower outer margin", normalized_box: {x1: 0, y1: 89, x2: 100, y2: 100}, fill_state: subtle_background_texture, boundary_elements: ["lower collage edge", "canvas bottom"], balance_essential: true, confidence: high}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 45:55 occupied to open background; visual estimate."
+    regional_density: ["Upper band sparse", "Middle band dense", "Lower band moderate", "Outer margins mostly open"]
+    margins_and_spacing: "Broad cream top and bottom margins; central horizontal collage uses most of canvas width."
+    alignment_axes: ["Dominant horizontal train axis", "Broad horizontal green rectangle", "Vertical drilling tower", "Vertical black framing bar"]
+    focal_hierarchy: "Freight train and worker > drilling tower and industrial background > green panels > vehicle, landscape and palms"
+  camera_language: "Composite of separate photographic cutouts with no single coherent camera viewpoint; flat editorial collage."
+  design_philosophy: "Warm paper and monochrome industrial clippings are energized by saturated green blocks; the train creates horizontal movement while tower and palms provide vertical rhythm; open margins prevent overfilling."
+  transfer_notes:
+    - "Adapt the contrast between warm paper, monochrome documentary cutouts and one saturated graphic color."
+    - "Use a broad horizontal geometric panel as a compositional anchor behind a foreground cutout."
+    - "Let one horizontal subject establish direction while smaller vertical structures add rhythm and scale."
+    - "Keep outer cream margins open."
+    - "Do not copy exact industrial subjects, people, source photographs or arrangement."
+    - "Do not infer named countries, companies or investment claims from the filename."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-b73e/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-b73e/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""

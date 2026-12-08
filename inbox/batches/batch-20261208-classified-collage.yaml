@@ -1,0 +1,26 @@
+batch_date: 2026-12-08
+batch_size: 1
+processing_mode: standard
+session_id: session-20261208-9f31
+relationship: "Independent fourth image decode; no cross-image comparison."
+items:
+  - item_id: image-004
+    reference_id: ref-20261208-a61c
+    source_filename: "Vintage portrait collage illustration.jpg"
+    source: owner-supplied conversation upload
+    dimensions: "736x981 RGB"
+    sha256: 7fc0873c28711ac004d012a69ce255167a90c4032bb377e89b7118f790638587
+    rights: reference-only
+    image_storage: tier3
+    image_upload_status: pending_owner_upload
+    status: decoded-and-documented
+    files:
+      - library/refs/ref-20261208-a61c.yaml
+      - assets/plates/ref-20261208-a61c/decode-analysis.md
+      - assets/plates/ref-20261208-a61c/visual-blueprint.json
+      - assets/plates/ref-20261208-a61c/color-plate.svg
+      - assets/plates/ref-20261208-a61c/layout-wireframe.svg
+    notes: "Standard independent decode. No reconstruction prompt requested. Owner must upload original to assets/images/ref-20261208-a61c.jpg."
+pending:
+  - "Owner manual upload and Git blob verification of original image."
+  - "Creator, publication context and license unknown; retain reference-only."

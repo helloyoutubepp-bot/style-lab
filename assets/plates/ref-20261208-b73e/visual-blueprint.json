@@ -1,0 +1,593 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "Forget China_ These 3 Emerging Markets Are Better….jpg",
+    "sha256": "c4b509e278a893aefc3ef0701dc32a15b1da86b9043a9e54036f748feb137986",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 491,
+    "aspect_ratio": 1.498982,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "Upper-left green rectangle",
+      "description": "Saturated green rectangular graphic block behind upper-left collage",
+      "normalized_box": {
+        "x1": 8,
+        "y1": 16,
+        "x2": 32,
+        "y2": 51
+      },
+      "orientation_alignment": "horizontal flat block",
+      "overlaps_layers": [
+        "vehicle",
+        "landscape"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Black vertical bar",
+      "description": "Heavy black upright graphic bar at left",
+      "normalized_box": {
+        "x1": 13,
+        "y1": 31,
+        "x2": 17,
+        "y2": 62
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "landscape",
+        "slab"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Utility vehicle",
+      "description": "Small dark utility vehicle side-view cutout",
+      "normalized_box": {
+        "x1": 18,
+        "y1": 21,
+        "x2": 42,
+        "y2": 33
+      },
+      "orientation_alignment": "horizontal side view",
+      "overlaps_layers": [
+        "green rectangle",
+        "landscape"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Rocky landscape",
+      "description": "Monochrome rocky coastal/mountain landscape cutout",
+      "normalized_box": {
+        "x1": 17,
+        "y1": 30,
+        "x2": 43,
+        "y2": 62
+      },
+      "orientation_alignment": "horizontal landscape crop",
+      "overlaps_layers": [
+        "black bar",
+        "drilling structure"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Drilling tower/platform",
+      "description": "Tall industrial drilling tower and platform cutout",
+      "normalized_box": {
+        "x1": 40,
+        "y1": 14,
+        "x2": 67,
+        "y2": 52
+      },
+      "orientation_alignment": "vertical tower over horizontal platform",
+      "overlaps_layers": [
+        "landscape",
+        "palm cluster",
+        "green panel"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Palm and building cluster",
+      "description": "Palm trees and small industrial building/vehicle silhouettes",
+      "normalized_box": {
+        "x1": 64,
+        "y1": 19,
+        "x2": 88,
+        "y2": 52
+      },
+      "orientation_alignment": "vertical palms with low horizontal building",
+      "overlaps_layers": [
+        "drilling structure",
+        "green panel"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Green circle and loop",
+      "description": "Green circle with loose black hand-drawn looping line",
+      "normalized_box": {
+        "x1": 80,
+        "y1": 15,
+        "x2": 94,
+        "y2": 37
+      },
+      "orientation_alignment": "circular accent and curved line",
+      "overlaps_layers": [
+        "cream background"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "Main green rectangle",
+      "description": "Large saturated green horizontal block behind train",
+      "normalized_box": {
+        "x1": 25,
+        "y1": 51,
+        "x2": 93,
+        "y2": 73
+      },
+      "orientation_alignment": "wide horizontal rectangle",
+      "overlaps_layers": [
+        "freight train",
+        "grid patch"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Freight train",
+      "description": "Several open freight wagons carrying rough material",
+      "normalized_box": {
+        "x1": 30,
+        "y1": 55,
+        "x2": 83,
+        "y2": 86
+      },
+      "orientation_alignment": "strong horizontal train cutout",
+      "overlaps_layers": [
+        "main green rectangle",
+        "grid patch",
+        "worker"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Foreground worker",
+      "description": "Single human figure beside the right end of the freight wagon",
+      "normalized_box": {
+        "x1": 74,
+        "y1": 58,
+        "x2": 90,
+        "y2": 88
+      },
+      "orientation_alignment": "upright/bent figure",
+      "overlaps_layers": [
+        "freight train"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Distant figures",
+      "description": "Two small human silhouettes near far right",
+      "normalized_box": {
+        "x1": 90,
+        "y1": 67,
+        "x2": 96,
+        "y2": 79
+      },
+      "orientation_alignment": "small upright silhouettes",
+      "overlaps_layers": [
+        "cream background"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "Concrete slab",
+      "description": "Rough irregular stone/concrete block in left foreground",
+      "normalized_box": {
+        "x1": 8,
+        "y1": 62,
+        "x2": 34,
+        "y2": 81
+      },
+      "orientation_alignment": "irregular horizontal block",
+      "overlaps_layers": [
+        "black bar",
+        "grid patch"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Grid patch",
+      "description": "Small rectangular gridded panel near lower-left of train",
+      "normalized_box": {
+        "x1": 29,
+        "y1": 69,
+        "x2": 48,
+        "y2": 83
+      },
+      "orientation_alignment": "horizontal grid rectangle",
+      "overlaps_layers": [
+        "freight train",
+        "slab"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "Black L-shaped bar",
+      "description": "Heavy black geometric bar with vertical and lower horizontal arms",
+      "normalized_box": {
+        "x1": 13,
+        "y1": 31,
+        "x2": 34,
+        "y2": 88
+      },
+      "orientation_alignment": "L-shaped graphic frame",
+      "overlaps_layers": [
+        "slab",
+        "green rectangle"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper outer margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 13
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas top",
+        "upper collage elements"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "Upper-left side margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 14,
+        "x2": 8,
+        "y2": 60
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas left",
+        "green rectangle",
+        "black bar"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Upper-right corner margin",
+      "normalized_box": {
+        "x1": 94,
+        "y1": 0,
+        "x2": 100,
+        "y2": 62
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas top and right",
+        "green circle/loop",
+        "palm cluster"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower outer margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 89,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "lower collage edge",
+        "canvas bottom"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "Left-mid paper openings",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 48,
+        "x2": 13,
+        "y2": 62
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "rocky landscape",
+        "black bar",
+        "concrete slab"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 45:55 occupied to open background; visual estimate.",
+    "regional_density": [
+      {
+        "region": "upper band",
+        "density": 0.07,
+        "basis": "Visual estimate: mostly open cream with isolated collage elements."
+      },
+      {
+        "region": "middle band",
+        "density": 0.72,
+        "basis": "Visual estimate: overlapping industrial cutouts and green geometric panels."
+      },
+      {
+        "region": "lower band",
+        "density": 0.48,
+        "basis": "Visual estimate: train, worker, slab and grid patch taper into open bottom margin."
+      },
+      {
+        "region": "outer margins",
+        "density": 0.05,
+        "basis": "Visual estimate: broad mostly open cream paper."
+      }
+    ],
+    "margins": "Broad cream top and bottom margins; collage spans most of the width but is concentrated in the central vertical band.",
+    "alignment_axes": [
+      "Dominant horizontal train axis",
+      "Broad horizontal green rectangle",
+      "Vertical drilling tower",
+      "Vertical black framing bar"
+    ],
+    "focal_hierarchy": [
+      "Freight train and worker",
+      "Drilling tower and industrial background",
+      "Green geometric panels",
+      "Vehicle, landscape, palms and small distant figures"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#EDE5D4",
+      "role": "warm cream paper",
+      "measurement": "sampled",
+      "share_estimate": 0.2085
+    },
+    {
+      "hex": "#F0E7D6",
+      "role": "pale cream paper",
+      "measurement": "sampled",
+      "share_estimate": 0.1603
+    },
+    {
+      "hex": "#EFE6D5",
+      "role": "light warm paper",
+      "measurement": "sampled",
+      "share_estimate": 0.1576
+    },
+    {
+      "hex": "#2A9A4C",
+      "role": "saturated green graphic accent",
+      "measurement": "sampled",
+      "share_estimate": 0.1132
+    },
+    {
+      "hex": "#1C1C17",
+      "role": "near-black photographic and graphic elements",
+      "measurement": "sampled",
+      "share_estimate": 0.1125
+    },
+    {
+      "hex": "#60745D",
+      "role": "muted olive grey-green photographic tone",
+      "measurement": "sampled",
+      "share_estimate": 0.1009
+    },
+    {
+      "hex": "#D4CEC0",
+      "role": "warm grey beige paper and stone",
+      "measurement": "sampled",
+      "share_estimate": 0.0932
+    },
+    {
+      "hex": "#F1E9D9",
+      "role": "pale cream highlight",
+      "measurement": "sampled",
+      "share_estimate": 0.0538
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "warm cream textured background",
+      "relationship": "full-canvas base with broad open margins",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "green geometric blocks and black L-shaped bar",
+      "relationship": "flat graphic anchors behind photographic cutouts",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "landscape, vehicle, drilling structure, palms and building",
+      "relationship": "monochrome industrial/landscape middle-ground cutouts",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "freight train and concrete slab",
+      "relationship": "large foreground horizontal cutouts overlapping green panel and grid",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "foreground worker and distant figures",
+      "relationship": "human-scale cutouts placed beside train",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "green circle and looping black line",
+      "relationship": "isolated upper-right graphic accent",
+      "confidence": "high"
+    },
+    {
+      "z_order": 6,
+      "element": "small grid patch and subtle print grain",
+      "relationship": "surface texture and secondary graphic detail",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": "736x491 RGB JPEG; EXIF orientation normalized before measurement; source SHA-256 measured from supplied file.",
+    "palette_method": "Pillow median-cut quantization to 8 colours after thumbnailing to maximum 512x512; whole-image shares.",
+    "edge_density_grid": [
+      {
+        "region": "r1c1",
+        "edge_density": 0.00715
+      },
+      {
+        "region": "r1c2",
+        "edge_density": 0.00729
+      },
+      {
+        "region": "r1c3",
+        "edge_density": 0.00917
+      },
+      {
+        "region": "r1c4",
+        "edge_density": 0
+      },
+      {
+        "region": "r1c5",
+        "edge_density": 0.00708
+      },
+      {
+        "region": "r2c1",
+        "edge_density": 0.02416
+      },
+      {
+        "region": "r2c2",
+        "edge_density": 0.15167
+      },
+      {
+        "region": "r2c3",
+        "edge_density": 0.15809
+      },
+      {
+        "region": "r2c4",
+        "edge_density": 0.13557
+      },
+      {
+        "region": "r2c5",
+        "edge_density": 0.06733
+      },
+      {
+        "region": "r3c1",
+        "edge_density": 0.06253
+      },
+      {
+        "region": "r3c2",
+        "edge_density": 0.19735
+      },
+      {
+        "region": "r3c3",
+        "edge_density": 0.20932
+      },
+      {
+        "region": "r3c4",
+        "edge_density": 0.21033
+      },
+      {
+        "region": "r3c5",
+        "edge_density": 0.03181
+      },
+      {
+        "region": "r4c1",
+        "edge_density": 0.18374
+      },
+      {
+        "region": "r4c2",
+        "edge_density": 0.23469
+      },
+      {
+        "region": "r4c3",
+        "edge_density": 0.24648
+      },
+      {
+        "region": "r4c4",
+        "edge_density": 0.21796
+      },
+      {
+        "region": "r4c5",
+        "edge_density": 0.06067
+      },
+      {
+        "region": "r5c1",
+        "edge_density": 0.01194
+      },
+      {
+        "region": "r5c2",
+        "edge_density": 0.01472
+      },
+      {
+        "region": "r5c3",
+        "edge_density": 0.00007
+      },
+      {
+        "region": "r5c4",
+        "edge_density": 0.06428
+      },
+      {
+        "region": "r5c5",
+        "edge_density": 0.02943
+      }
+    ],
+    "ocr": {
+      "available": true,
+      "text": "",
+      "note": "Tesseract available; returned no usable text. Manual visual review also found no legible artwork text."
+    },
+    "limitations": [
+      "Edge density is an algorithmic measure, not semantic object detection or proof of negative space.",
+      "Palette shares are quantized whole-image estimates, not object masks."
+    ]
+  },
+  "confidence_notes": [
+    "Dimensions and SHA-256 were measured from the supplied image bytes.",
+    "Palette values and shares are sampled with Pillow quantization; roles are assigned by visual review.",
+    "Element boxes, overlap order, occupied/open ratio and regional semantic density are visual estimates.",
+    "Tesseract was available but returned no usable text; no legible artwork text was observed.",
+    "The exact vehicle, drilling installation, freight contents, geographic location and people are not identified.",
+    "Creator, publication source and license are unknown; rights remain reference-only."
+  ]
+}

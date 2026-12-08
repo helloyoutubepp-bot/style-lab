@@ -1,0 +1,75 @@
+session_id: session-20261208-9f31
+opened: 2026-12-08
+status: active
+items:
+  - item_id: image-001
+    reference_id: ref-20261208-f4a9
+    received_order: 1
+    received_at: 2026-12-08
+    source_filename: "Mood_ __Travel ootd _ linen outfit _ wardrobe inspo _ slow fashion _ crafted to last _ made in India__#travelmood #romecity #wheninrome🇮🇹 #linenlove #linencollection.jpg"
+    source_sha256: ea229b9efa18ffb77e1d68f94f7dd7e1dc49f0909e8601f6c2a84ae4d67e81ef
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261208-f4a9.yaml
+      directory: assets/plates/ref-20261208-f4a9/
+    notes: "Standard independent travel-scrapbook decode; original binary remains owner-upload pending. No reconstruction prompt requested."
+  - item_id: image-002
+    reference_id: ref-20261208-7d2e
+    received_order: 2
+    received_at: 2026-12-08
+    source_filename: "The Hollywood Reporter’s 2022 Year in Illustration.jpg"
+    source_sha256: a7215cdd034d7771ce834c5d7b8ad1e4f5636f68b989d49fb370daff2d88d94b
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261208-7d2e.jpg"
+    outputs:
+      card: library/refs/ref-20261208-7d2e.yaml
+      directory: assets/plates/ref-20261208-7d2e/
+    notes: "Independent archival dossier decode; original manually uploaded by owner and verified at exact repository path; no comparison with prior references."
+    image_path: "assets/images/ref-20261208-7d2e.jpg"
+  - item_id: image-003
+    reference_id: ref-20261208-8c41
+    received_order: 3
+    received_at: 2026-12-08
+    source_filename: "Le milieu.jpg"
+    source_sha256: a94e100468dd185da88288bf72f8a7f41c7e3ad2bdbd142c3dcaa6b5d4bae238
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261208-8c41.jpg"
+    outputs:
+      card: library/refs/ref-20261208-8c41.yaml
+      directory: assets/plates/ref-20261208-8c41/
+    notes: "Independent dark intelligence-pinboard decode; original manually uploaded by owner and verified at exact repository path; no comparison with earlier references."
+  - item_id: image-004
+    reference_id: ref-20261208-a61c
+    received_order: 4
+    received_at: 2026-12-08
+    source_filename: "Vintage portrait collage illustration.jpg"
+    source_sha256: 7fc0873c28711ac004d012a69ce255167a90c4032bb377e89b7118f790638587
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261208-a61c.yaml
+      directory: assets/plates/ref-20261208-a61c/
+    notes: "Independent ivory classified-research collage decode; no reconstruction prompt requested; original awaits owner upload."
+  - item_id: image-005
+    reference_id: ref-20261208-b73e
+    received_order: 5
+    received_at: 2026-12-08
+    source_filename: "Forget China_ These 3 Emerging Markets Are Better….jpg"
+    source_sha256: c4b509e278a893aefc3ef0701dc32a15b1da86b9043a9e54036f748feb137986
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261208-b73e.yaml
+      directory: assets/plates/ref-20261208-b73e/
+    notes: "Independent landscape industrial editorial collage decode; no reconstruction prompt requested; original awaits owner upload."

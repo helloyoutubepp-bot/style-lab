@@ -1,0 +1,99 @@
+id: ref-20261208-7d2e
+schema_version: 1
+type: ref
+title: "Archival espionage dossier collage with officer portrait and aircraft"
+summary: "Distressed ivory intelligence-file collage combining a large monochrome officer portrait, diagonal aircraft, FBI-style paperwork, ruled notebook sheet, flag fragments and CONFIDENTIAL label"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, reveal, title_card]
+mood: [authoritative, mysterious, urgent, nostalgic]
+spectrum: {density: 7, color_count: 3, contrast: 7, ornament: 6, type_variety: 5, motion_energy: 2}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload; filename references The Hollywood Reporter’s 2022 Year in Illustration; creator/publication/license not verified", kind: web-reference}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Portrait archival collage on distressed ivory paper. A large monochrome officer portrait is layered over FBI-form-style paperwork and typed report fragments; an aircraft cutout enters diagonally from upper-left. Lower layers include ruled notebook paper, red circular graphic, US and British flag fragments, pen marks and a CONFIDENTIAL label.
+  INFERRED: Evokes a historical espionage/intelligence case file. The visual appearance does not authenticate the depicted form or establish the person's identity, aircraft model or historical event.
+  SAFETY: No identity inference made. Visible institutional text is treated as artwork content, not verified evidence.
+created: 2026-12-08
+image_stored: tier3
+image_upload_status: pending_owner_upload
+image_path: ""
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_sha256: "a7215cdd034d7771ce834c5d7b8ad1e4f5636f68b989d49fb370daff2d88d94b"
+source_url: ""
+source_title: "Owner-supplied chat upload; filename: The Hollywood Reporter’s 2022 Year in Illustration.jpg"
+creator: unknown
+license: unknown
+decode_mode: standard
+privacy_review: passed
+overlays_excluded: []
+visual_brief:
+  identity: "Archival intelligence dossier collage with central monochrome officer portrait, diagonal aircraft and institutional paperwork."
+  medium: "Digital editorial collage simulating distressed archival paper, photocopied imagery, typed forms, handwritten annotations and layered ephemera."
+  purpose: "Inferred espionage / intelligence-file visual narrative; authenticity of documents is unverified."
+  elements:
+    - {name: "officer portrait", box: {x1: 23, y1: 27, x2: 76, y2: 77}, evidence: observed}
+    - {name: "aircraft", box: {x1: 4, y1: 8, x2: 42, y2: 31}, evidence: observed}
+    - {name: "FBI form", box: {x1: 31, y1: 13, x2: 91, y2: 52}, evidence: observed}
+    - {name: "ruled notebook paper", box: {x1: 14, y1: 63, x2: 88, y2: 93}, evidence: observed}
+    - {name: "red circle and white block", box: {x1: 63, y1: 61, x2: 88, y2: 77}, evidence: observed}
+    - {name: "US flag fragment", box: {x1: 62, y1: 49, x2: 72, y2: 59}, evidence: observed}
+    - {name: "British flag strip", box: {x1: 58, y1: 83, x2: 79, y2: 89}, evidence: observed}
+    - {name: "CONFIDENTIAL label", box: {x1: 25, y1: 94, x2: 43, y2: 98}, evidence: observed}
+  exact_text:
+    - "FEDERAL BUREAU OF INVESTIGATION"
+    - "CONFIDENTIAL"
+    - "ESPIONAGE"
+    - "E. L. COCHRAN (medium-confidence transcription)"
+    - "Other form fields and handwriting: too small or obscured for reliable transcription"
+  palette:
+    - {hex: "#F9F2E0", role: "pale warm ivory paper", share: "30.6%", measurement: sampled}
+    - {hex: "#2E231F", role: "deep brown-black portrait and text", share: "13.2%", measurement: sampled}
+    - {hex: "#F4ECD7", role: "light cream paper", share: "13.2%", measurement: sampled}
+    - {hex: "#A69C82", role: "muted olive-taupe aged paper", share: "10.2%", measurement: sampled}
+    - {hex: "#E0D8C3", role: "warm parchment shadow", share: "10.2%", measurement: sampled}
+    - {hex: "#F9F2E2", role: "pale ivory variant", share: "7.3%", measurement: sampled}
+    - {hex: "#FAF6E7", role: "very light cream", share: "6.7%", measurement: sampled}
+  lighting: "Flat archival-paper presentation with subtle overlap shadows; monochrome/sepia imagery and scattered aging marks."
+  composition: "Portrait 735x1000. Upright portrait dominates centre-left; aircraft cuts diagonally across upper-left; institutional form occupies upper-middle/right; ruled notebook sheet spans lower field; red circle and flag fragments punctuate lower-right and bottom."
+  positive_space_map:
+    - {element: "officer portrait", description: "Large monochrome frontal portrait cutout", normalized_box: {x1: 23, y1: 27, x2: 76, y2: 77}, orientation_alignment: "upright", overlaps_layers: ["FBI form", "archival panel", "notebook paper"], importance: dominant, confidence: high}
+    - {element: "aircraft", description: "Monochrome aircraft cutout", normalized_box: {x1: 4, y1: 8, x2: 42, y2: 31}, orientation_alignment: "diagonal rising", overlaps_layers: ["FBI form", "archival panel"], importance: dominant, confidence: high}
+    - {element: "FBI form", description: "Institutional form and report fragments", normalized_box: {x1: 31, y1: 13, x2: 91, y2: 52}, orientation_alignment: "near-horizontal", overlaps_layers: ["aircraft", "portrait"], importance: secondary, confidence: high}
+    - {element: "ruled notebook paper", description: "Large lower ruled paper layer", normalized_box: {x1: 14, y1: 63, x2: 88, y2: 93}, orientation_alignment: "horizontal", overlaps_layers: ["portrait", "red circle"], importance: secondary, confidence: high}
+    - {element: "red circle and white block", description: "Lower-right geometric graphic accent", normalized_box: {x1: 63, y1: 61, x2: 88, y2: 77}, orientation_alignment: "circle and rectangle", overlaps_layers: ["portrait", "notebook paper"], importance: secondary, confidence: high}
+  negative_space_map:
+    - {region: "upper right margin", normalized_box: {x1: 74, y1: 0, x2: 100, y2: 13}, fill_state: subtle_background_texture, boundary_elements: ["FBI form"], balance_essential: true, confidence: high}
+    - {region: "left outer margin", normalized_box: {x1: 0, y1: 31, x2: 13, y2: 59}, fill_state: subtle_background_texture, boundary_elements: ["aircraft", "portrait"], balance_essential: true, confidence: medium}
+    - {region: "right lower margin", normalized_box: {x1: 89, y1: 58, x2: 100, y2: 83}, fill_state: subtle_background_texture, boundary_elements: ["red circle", "notebook paper"], balance_essential: true, confidence: high}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 67:33 occupied to open field; visual estimate."
+    regional_density:
+      - {region: "top", density: 0.48, basis: "Aircraft and FBI form with open ivory margins."}
+      - {region: "middle", density: 0.91, basis: "Portrait, report and archival panel overlap densely."}
+      - {region: "lower", density: 0.68, basis: "Ruled paper, red graphic, flags and confidentiality label."}
+    margins_and_spacing: "Irregular distressed ivory margins around a vertically stacked asymmetric collage."
+    alignment_axes: ["Upright portrait axis slightly left of centre", "Aircraft diagonal rising left-to-right", "Horizontal ruled-paper band", "Small horizontal Union Jack near bottom"]
+    focal_hierarchy: "Officer portrait > aircraft > FBI form > lower notebook and red circle > flag fragments > CONFIDENTIAL label"
+  camera_language: "Frontal mid-length archival portrait cutout; aircraft shown in angled side/three-quarter view; documents flattened as front-facing collage layers."
+  design_philosophy: "Archival intelligence dossier aesthetic with a strong monochrome human focal point, diagonal contextual object, institutional paperwork, restrained geopolitical accents and distressed ivory paper."
+  transfer_notes:
+    - "Anchor with one large monochrome portrait cutout."
+    - "Place a contextual archival object diagonally in the upper-left."
+    - "Layer institutional paperwork behind the portrait without inventing factual text."
+    - "Use ruled notebook paper as a broad lower support layer."
+    - "Restrict saturated accents to small red, mustard and flag details."
+    - "Reference-only: do not reproduce the exact person, photographs, document text or arrangement."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-7d2e/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-7d2e/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+assets:
+  color_plate: "assets/plates/ref-20261208-7d2e/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261208-7d2e/layout-wireframe.svg"

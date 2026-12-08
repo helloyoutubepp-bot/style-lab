@@ -1,0 +1,24 @@
+batch_date: 2026-12-08
+batch_size: 1
+processing_mode: standard
+relationship: "One independent reference decode; no cross-analysis or comparison with other references."
+items:
+  - reference_id: ref-20261208-7d2e
+    source_filename: "The Hollywood Reporter’s 2022 Year in Illustration.jpg"
+    source: owner-supplied conversation upload
+    dimensions: "735x1000 RGB"
+    sha256: a7215cdd034d7771ce834c5d7b8ad1e4f5636f68b989d49fb370daff2d88d94b
+    rights: reference-only
+    image_storage: tier3
+    image_upload_status: pending_owner_upload
+    status: decoded-and-documented
+    files:
+      - library/refs/ref-20261208-7d2e.yaml
+      - assets/plates/ref-20261208-7d2e/decode-analysis.md
+      - assets/plates/ref-20261208-7d2e/visual-blueprint.json
+      - assets/plates/ref-20261208-7d2e/color-plate.svg
+      - assets/plates/ref-20261208-7d2e/layout-wireframe.svg
+    notes: "Original binary must be manually uploaded by owner to assets/images/ref-20261208-7d2e.jpg; no reconstruction prompt requested."
+pending:
+  - "Owner manual upload of original image and subsequent Git blob verification."
+  - "Creator, publication context and license remain unverified."

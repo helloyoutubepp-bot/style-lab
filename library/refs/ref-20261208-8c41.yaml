@@ -1,0 +1,83 @@
+id: ref-20261208-8c41
+schema_version: 1
+type: ref
+title: "Dark intelligence pinboard with archival portrait cards"
+summary: "Landscape charcoal pinboard collage with seven monochrome portrait cards, beige typewritten name strips, C.I.A. and D.S.T. paper labels, pushpins and a cropped map fragment"
+status: candidate
+school: [editorial, archival-collage, dossier]
+beats: [setup, investigation, reveal, evidence_board]
+mood: [mysterious, investigative, restrained, archival]
+spectrum: {density: 6, color_count: 2, contrast: 7, ornament: 4, type_variety: 3, motion_energy: 2}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload; filename: Le milieu.jpg; creator/publication/license unknown", kind: user-upload}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Landscape collage on a dark textured board. Separate monochrome portrait cards are pinned in two loose tiers. Beige typewritten name strips label portraits; larger paper labels read “C.I.A.” and “D.S.T.”; a faded map fragment enters from the right.
+  INFERRED: Evokes an intelligence dossier or investigative relationship board. Authenticity and historical context are not established.
+  SAFETY: Names and labels are transcribed from the artwork only; pictured people are not identified.
+created: 2026-12-08
+image_stored: tier2
+image_upload_status: verified
+image_path: "assets/images/ref-20261208-8c41.jpg"
+blob_sha: "620a7f68868ba9697ce5a735cc52dbb0dbe3f952"
+asset_layout: per-reference-directory-v1
+source_sha256: "a94e100468dd185da88288bf72f8a7f41c7e3ad2bdbd142c3dcaa6b5d4bae238"
+source_title: "Owner-supplied image: Le milieu.jpg"
+creator: unknown
+license: unknown
+decode_mode: standard
+privacy_review: passed
+overlays_excluded: []
+visual_brief:
+  identity: "Dark archival intelligence pinboard with separate monochrome portrait cards and typewritten labels."
+  medium: "Digital collage simulating a physical evidence board with aged paper, pins, portrait prints and a cropped map."
+  purpose: "Evokes a historical intelligence dossier; factual context is unverified."
+  exact_text: ["Brown", "Luciano", "Guerini", "C.I.A.", "D.S.T.", "Léandri", "Renucci", "Francisci", "Blémant"]
+  palette:
+    - {hex: "#192022", role: "deep charcoal-green background", share: "15.2%", measurement: sampled}
+    - {hex: "#2B2D2E", role: "charcoal grey", share: "14.1%", measurement: sampled}
+    - {hex: "#1F2628", role: "dark green-black", share: "11.9%", measurement: sampled}
+    - {hex: "#3D3B39", role: "warm charcoal", share: "10.4%", measurement: sampled}
+    - {hex: "#BDAB9F", role: "muted dusty beige", share: "9.9%", measurement: sampled}
+    - {hex: "#10191A", role: "near-black green", share: "9.5%", measurement: sampled}
+    - {hex: "#A19083", role: "aged taupe", share: "8.9%", measurement: sampled}
+    - {hex: "#836F5E", role: "muted brown", share: "8.4%", measurement: sampled}
+    - {hex: "#665D55", role: "dark warm grey-brown", share: "6.5%", measurement: sampled}
+    - {hex: "#D4C8C1", role: "pale dusty cream", share: "5.2%", measurement: sampled}
+  composition: "Landscape 735x413. Two loose tiers of monochrome portrait cards; beige typewritten strips overlap selected photo edges; C.I.A. and D.S.T. labels sit between groups; faded map fragment is cropped at far right."
+  positive_space_map:
+    - {element: "upper-left portrait cards", normalized_box: {x1: 8, y1: 4, x2: 41, y2: 43}, importance: dominant}
+    - {element: "upper-right portrait cards", normalized_box: {x1: 54, y1: 8, x2: 85, y2: 45}, importance: dominant}
+    - {element: "C.I.A. paper label", normalized_box: {x1: 11, y1: 43, x2: 33, y2: 61}, importance: secondary}
+    - {element: "D.S.T. paper label", normalized_box: {x1: 52, y1: 43, x2: 69, y2: 59}, importance: secondary}
+    - {element: "lower portrait cards", normalized_box: {x1: 10, y1: 55, x2: 85, y2: 98}, importance: dominant}
+    - {element: "map fragment", normalized_box: {x1: 84, y1: 47, x2: 100, y2: 100}, importance: subtle}
+  negative_space_map:
+    - {region: "upper central gap", normalized_box: {x1: 42, y1: 0, x2: 54, y2: 39}, fill_state: "dark textured board", balance_essential: true}
+    - {region: "central gap", normalized_box: {x1: 34, y1: 43, x2: 51, y2: 60}, fill_state: "dark textured board", balance_essential: true}
+    - {region: "lower central gap", normalized_box: {x1: 26, y1: 62, x2: 39, y2: 100}, fill_state: "dark textured board", balance_essential: true}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 58:42 occupied to open field; visual estimate."
+    regional_density: ["Upper: 0.55", "Middle: 0.50", "Lower: 0.70"]
+    alignment_axes: ["Loose two-tier arrangement", "Portrait-card verticals", "Horizontal name strips"]
+    focal_hierarchy: "Portrait cards > C.I.A./D.S.T. labels > name strips > map fragment > pins"
+  lighting: "Subdued flat archival presentation; pale prints and labels stand out against the dark board."
+  design_philosophy: "Dark evidence-board field, repeated monochrome portrait units, warm typewritten strips, category labels and a cropped map fragment."
+  transfer_notes:
+    - "Use a dark subtly mottled board as the full-bleed base."
+    - "Arrange separate monochrome portrait cards in two loose tiers."
+    - "Use warm beige typewritten labels and small pushpins."
+    - "Place a few larger category labels between portrait groups."
+    - "Retain generous dark negative-space gaps."
+    - "Reference-only: do not reproduce exact portraits, names, labels or arrangement."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-8c41/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-8c41/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+assets:
+  color_plate: "assets/plates/ref-20261208-8c41/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261208-8c41/layout-wireframe.svg"

@@ -1,0 +1,421 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "The Hollywood Reporter’s 2022 Year in Illustration.jpg",
+    "sha256": "a7215cdd034d7771ce834c5d7b8ad1e4f5636f68b989d49fb370daff2d88d94b",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 735,
+    "height_px": 1000,
+    "aspect_ratio": 0.735,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "officer_portrait",
+      "description": "Large frontal black-and-white naval/aviation officer portrait cutout",
+      "normalized_box": {
+        "x1": 23,
+        "y1": 27,
+        "x2": 76,
+        "y2": 77
+      },
+      "orientation_alignment": "upright, centred slightly left",
+      "overlaps_layers": [
+        "FBI form",
+        "archival panel",
+        "notebook paper",
+        "red graphic block"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "aircraft",
+      "description": "Monochrome military aircraft cutout angled diagonally upward to the right",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 8,
+        "x2": 42,
+        "y2": 31
+      },
+      "orientation_alignment": "diagonal rising left-to-right",
+      "overlaps_layers": [
+        "FBI form",
+        "archival panel"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "FBI_form",
+      "description": "Institutional form headed FEDERAL BUREAU OF INVESTIGATION with report fields and typed fragments",
+      "normalized_box": {
+        "x1": 31,
+        "y1": 13,
+        "x2": 91,
+        "y2": 52
+      },
+      "orientation_alignment": "near-horizontal document",
+      "overlaps_layers": [
+        "aircraft",
+        "officer portrait",
+        "yellow strip"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "archival_panel",
+      "description": "Pale tan archival photo/document panel behind portrait",
+      "normalized_box": {
+        "x1": 15,
+        "y1": 23,
+        "x2": 64,
+        "y2": 81
+      },
+      "orientation_alignment": "large irregular rectangular sheet",
+      "overlaps_layers": [
+        "aircraft",
+        "officer portrait",
+        "notebook paper"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "yellow_marker",
+      "description": "Narrow vertical mustard-yellow marker strip",
+      "normalized_box": {
+        "x1": 73,
+        "y1": 38,
+        "x2": 78,
+        "y2": 55
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "FBI form",
+        "right-side paper"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "US_flag_fragment",
+      "description": "Small US flag fragment behind portrait at centre-right",
+      "normalized_box": {
+        "x1": 62,
+        "y1": 49,
+        "x2": 72,
+        "y2": 59
+      },
+      "orientation_alignment": "vertical flag fragment",
+      "overlaps_layers": [
+        "officer portrait",
+        "FBI form"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "notebook_paper",
+      "description": "Large ruled notebook sheet spanning lower portion",
+      "normalized_box": {
+        "x1": 14,
+        "y1": 63,
+        "x2": 88,
+        "y2": 93
+      },
+      "orientation_alignment": "horizontal ruled paper",
+      "overlaps_layers": [
+        "officer portrait",
+        "red graphic block",
+        "British flag strip"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "red_circle_and_white_block",
+      "description": "Red circular graphic overlapping a white rectangular paper block at lower-right",
+      "normalized_box": {
+        "x1": 63,
+        "y1": 61,
+        "x2": 88,
+        "y2": 77
+      },
+      "orientation_alignment": "circle and rectangle",
+      "overlaps_layers": [
+        "officer portrait",
+        "notebook paper"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "British_flag_strip",
+      "description": "Small Union Jack graphic strip near bottom centre",
+      "normalized_box": {
+        "x1": 58,
+        "y1": 83,
+        "x2": 79,
+        "y2": 89
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "notebook paper"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "confidential_label",
+      "description": "Bold condensed CONFIDENTIAL label near lower-left/centre",
+      "normalized_box": {
+        "x1": 25,
+        "y1": 94,
+        "x2": 43,
+        "y2": 98
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "background"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "handwritten_marks",
+      "description": "Black gestural strokes at lower-left and handwritten notes at upper-right",
+      "normalized_box": {
+        "x1": 13,
+        "y1": 24,
+        "x2": 89,
+        "y2": 74
+      },
+      "orientation_alignment": "freehand diagonal and cursive marks",
+      "overlaps_layers": [
+        "document",
+        "archival panel"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper_right_margin",
+      "normalized_box": {
+        "x1": 74,
+        "y1": 0,
+        "x2": 100,
+        "y2": 13
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "FBI form",
+        "paper edge"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "left_outer_margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 31,
+        "x2": 13,
+        "y2": 59
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "aircraft",
+        "portrait",
+        "pen marks"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "right_lower_margin",
+      "normalized_box": {
+        "x1": 89,
+        "y1": 58,
+        "x2": 100,
+        "y2": 83
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "red circle",
+        "notebook paper"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "bottom_left_margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 91,
+        "x2": 24,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "confidentiality label",
+        "notebook paper"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 67:33 occupied to open field; visual estimate.",
+    "regional_density": [
+      {
+        "region": "top",
+        "density": 0.48,
+        "basis": "Aircraft and FBI form occupy the upper half but leave open ivory margins."
+      },
+      {
+        "region": "middle",
+        "density": 0.91,
+        "basis": "Portrait, report, archival panel and accents create dense overlaps."
+      },
+      {
+        "region": "lower",
+        "density": 0.68,
+        "basis": "Ruled paper, red graphic, flags and confidentiality label fill the lower field."
+      }
+    ],
+    "margins": "Irregular distressed ivory margins remain visible around the central collage, especially upper-right and outer edges.",
+    "alignment_axes": [
+      "Vertical portrait axis slightly left of centre",
+      "Aircraft diagonal rising left-to-right",
+      "Broad horizontal ruled-paper band across lower third",
+      "Small horizontal Union Jack near bottom"
+    ],
+    "focal_hierarchy": [
+      "Officer portrait",
+      "Aircraft",
+      "FBI form and report fragments",
+      "Notebook paper and red circle",
+      "Flag fragments",
+      "CONFIDENTIAL label"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#F9F2E0",
+      "role": "pale warm ivory paper, dominant sampled tone",
+      "measurement": "sampled",
+      "share_estimate": 0.306
+    },
+    {
+      "hex": "#2E231F",
+      "role": "deep brown-black portrait, text and distress",
+      "measurement": "sampled",
+      "share_estimate": 0.132
+    },
+    {
+      "hex": "#F4ECD7",
+      "role": "light cream paper",
+      "measurement": "sampled",
+      "share_estimate": 0.132
+    },
+    {
+      "hex": "#A69C82",
+      "role": "muted olive-taupe aged-paper midtone",
+      "measurement": "sampled",
+      "share_estimate": 0.102
+    },
+    {
+      "hex": "#E0D8C3",
+      "role": "warm parchment shadow",
+      "measurement": "sampled",
+      "share_estimate": 0.102
+    },
+    {
+      "hex": "#F9F2E2",
+      "role": "pale ivory variant",
+      "measurement": "sampled",
+      "share_estimate": 0.073
+    },
+    {
+      "hex": "#FAF6E7",
+      "role": "very light cream highlight",
+      "measurement": "sampled",
+      "share_estimate": 0.067
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "distressed warm ivory paper background",
+      "relationship": "full-canvas base with scattered speckles and aging marks",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "FBI form and typed report fragments",
+      "relationship": "rear institutional document layer behind imagery",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "pale tan archival panel",
+      "relationship": "large rear-left document/photo sheet",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "aircraft cutout",
+      "relationship": "upper-left diagonal object overlapping paperwork",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "officer portrait",
+      "relationship": "central foreground cutout covering much of the documents",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "yellow marker and US flag fragment",
+      "relationship": "small accents behind/right of portrait",
+      "confidence": "high"
+    },
+    {
+      "z_order": 6,
+      "element": "ruled notebook paper and white paper block",
+      "relationship": "lower foreground document layers",
+      "confidence": "high"
+    },
+    {
+      "z_order": 7,
+      "element": "red circle and British flag strip",
+      "relationship": "graphic accents overlapping lower paper and portrait edge",
+      "confidence": "high"
+    },
+    {
+      "z_order": 8,
+      "element": "pen marks and CONFIDENTIAL label",
+      "relationship": "foreground annotations and lower document marking",
+      "confidence": "high"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": "735x1000 RGB JPEG",
+    "sha256": "a7215cdd034d7771ce834c5d7b8ad1e4f5636f68b989d49fb370daff2d88d94b",
+    "palette_method": "Pillow median-cut quantization to 10 colours; seven most common near-ivory/dark/aged-paper swatches listed; global shares include the large paper field."
+  },
+  "confidence_notes": [
+    "Image dimensions and SHA-256 measured from uploaded file.",
+    "Element boxes, layer ordering and density estimates are visual approximations.",
+    "Global palette quantization is dominated by similar ivory shades; small red, mustard and flag accents are visually salient but low in whole-canvas pixel share.",
+    "The filename references The Hollywood Reporter’s 2022 Year in Illustration but does not establish creator, publication context or rights.",
+    "Visible form styling and text are not proof of an authentic FBI document; no historical claims are inferred.",
+    "The pictured person's identity and the aircraft's specific model are not identified."
+  ]
+}

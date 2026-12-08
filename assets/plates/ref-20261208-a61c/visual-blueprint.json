@@ -1,0 +1,532 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "Vintage portrait collage illustration.jpg",
+    "sha256": "7fc0873c28711ac004d012a69ce255167a90c4032bb377e89b7118f790638587",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 981,
+    "aspect_ratio": 0.750255,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Upper-left archival note",
+      "description": "Small cream document fragment with tiny printed header and handwritten writing",
+      "normalized_box": {
+        "x1": 18,
+        "y1": 21,
+        "x2": 46,
+        "y2": 31
+      },
+      "orientation_alignment": "horizontal, slightly irregular",
+      "overlaps_layers": [
+        "red star",
+        "dark equation paper"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Red star",
+      "description": "Solid red five-point star cutout",
+      "normalized_box": {
+        "x1": 26,
+        "y1": 17,
+        "x2": 37,
+        "y2": 28
+      },
+      "orientation_alignment": "tilted, upper-left of central stack",
+      "overlaps_layers": [
+        "archival note",
+        "dark equation paper"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "Dark equation paper",
+      "description": "Irregular charcoal paper with white handwritten mathematical symbols",
+      "normalized_box": {
+        "x1": 37,
+        "y1": 15,
+        "x2": 71,
+        "y2": 35
+      },
+      "orientation_alignment": "vertical irregular panel",
+      "overlaps_layers": [
+        "upper map fragment",
+        "main portrait"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Upper map fragment",
+      "description": "Aged map scrap with red and blue markings",
+      "normalized_box": {
+        "x1": 55,
+        "y1": 16,
+        "x2": 80,
+        "y2": 35
+      },
+      "orientation_alignment": "slightly diagonal",
+      "overlaps_layers": [
+        "dark equation paper",
+        "SECRET title"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "SECRET title",
+      "description": "Large uppercase red serif lettering",
+      "normalized_box": {
+        "x1": 62,
+        "y1": 21,
+        "x2": 88,
+        "y2": 28
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "upper map fragment"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Main portrait",
+      "description": "Large grayscale close-up male face looking slightly left",
+      "normalized_box": {
+        "x1": 31,
+        "y1": 26,
+        "x2": 72,
+        "y2": 63
+      },
+      "orientation_alignment": "upright portrait crop",
+      "overlaps_layers": [
+        "dark equation paper",
+        "left teal strip",
+        "secondary portrait"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Secondary portrait",
+      "description": "Grayscale male head angled downward/right, overlapping main face",
+      "normalized_box": {
+        "x1": 48,
+        "y1": 32,
+        "x2": 72,
+        "y2": 66
+      },
+      "orientation_alignment": "diagonal head angle",
+      "overlaps_layers": [
+        "main portrait",
+        "right map strip"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Left teal paper strip",
+      "description": "Deep teal irregular vertical torn-paper piece",
+      "normalized_box": {
+        "x1": 22,
+        "y1": 29,
+        "x2": 36,
+        "y2": 49
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "left red torn paper",
+        "main portrait"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Left red torn paper",
+      "description": "Large textured muted-red vertical paper field",
+      "normalized_box": {
+        "x1": 16,
+        "y1": 40,
+        "x2": 39,
+        "y2": 83
+      },
+      "orientation_alignment": "vertical torn edge",
+      "overlaps_layers": [
+        "left teal paper strip",
+        "mid-lower note",
+        "lower photo"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Right map strip",
+      "description": "Tall narrow aged map fragment with small printed labels",
+      "normalized_box": {
+        "x1": 70,
+        "y1": 18,
+        "x2": 83,
+        "y2": 83
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "upper map fragment",
+        "secondary portrait",
+        "lower-right teal grid"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Mid-lower document strip",
+      "description": "Cream typed note with verification label and handwritten signature",
+      "normalized_box": {
+        "x1": 20,
+        "y1": 60,
+        "x2": 57,
+        "y2": 72
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "left red torn paper",
+        "main portrait",
+        "lower photo"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Lower dark photo fragment",
+      "description": "Small dark landscape photograph or image fragment",
+      "normalized_box": {
+        "x1": 30,
+        "y1": 70,
+        "x2": 54,
+        "y2": 80
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "mid-lower document strip",
+        "restricted sign"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "Lower-right teal grid paper",
+      "description": "Curved vertical dark teal paper with fine grid lines",
+      "normalized_box": {
+        "x1": 70,
+        "y1": 49,
+        "x2": 82,
+        "y2": 83
+      },
+      "orientation_alignment": "vertical curved strip",
+      "overlaps_layers": [
+        "right map strip"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Restricted area sign",
+      "description": "Dark supported sign with cream face and uppercase warning text",
+      "normalized_box": {
+        "x1": 22,
+        "y1": 77,
+        "x2": 49,
+        "y2": 85
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "left red torn paper",
+        "lower dark photo fragment"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Historical stamp",
+      "description": "Small red outlined rounded rectangular stamp",
+      "normalized_box": {
+        "x1": 49,
+        "y1": 82,
+        "x2": 67,
+        "y2": 87
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "warm ivory background"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "Margin pencil marks",
+      "description": "Fine grey pencil-like stray lines at left and lower-right outer edges",
+      "normalized_box": {
+        "x1": 13,
+        "y1": 26,
+        "x2": 91,
+        "y2": 90
+      },
+      "orientation_alignment": "diagonal sparse marks",
+      "overlaps_layers": [
+        "warm ivory background"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper-left outer margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 18,
+        "y2": 20
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edges",
+        "upper-left note",
+        "red star"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "upper-right outer margin",
+      "normalized_box": {
+        "x1": 82,
+        "y1": 0,
+        "x2": 100,
+        "y2": 20
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edges",
+        "upper map fragment",
+        "SECRET title"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "left mid-margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 38,
+        "x2": 15,
+        "y2": 75
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edge",
+        "left red torn paper",
+        "fine pencil mark"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "right mid-margin",
+      "normalized_box": {
+        "x1": 84,
+        "y1": 35,
+        "x2": 100,
+        "y2": 76
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "right map strip",
+        "canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "bottom margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 89,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "restricted sign",
+        "historical stamp",
+        "canvas bottom"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 48:52 occupied to open background; visual estimate.",
+    "regional_density": [
+      {
+        "region": "upper band",
+        "density": 0.48,
+        "basis": "Map, equation panel, star, note and SECRET title within generous outer margins."
+      },
+      {
+        "region": "central band",
+        "density": 0.82,
+        "basis": "Overlapping portrait faces and vertical paper/map layers dominate the centre."
+      },
+      {
+        "region": "lower band",
+        "density": 0.55,
+        "basis": "Typed note, red paper, photo fragment, sign and stamp taper toward open bottom margin."
+      },
+      {
+        "region": "outer margins",
+        "density": 0.08,
+        "basis": "Mostly warm ivory textured paper with sparse pencil marks."
+      }
+    ],
+    "margins": "Broad warm-ivory outer margins; collage centred slightly right, with open bottom margin and clear side breathing room.",
+    "alignment_axes": [
+      "Central vertical collage axis",
+      "Tall right-side map strip",
+      "Horizontal document strips",
+      "Irregular torn-paper vertical edges"
+    ],
+    "focal_hierarchy": [
+      "Overlapping grayscale faces",
+      "Red SECRET title",
+      "Map and equation panel",
+      "Mid-lower typed note",
+      "Restricted-area sign and historical stamp"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#DCD5CB",
+      "role": "warm ivory paper",
+      "measurement": "sampled",
+      "share_estimate": 0.1363
+    },
+    {
+      "hex": "#DBD4CB",
+      "role": "pale warm ivory",
+      "measurement": "sampled",
+      "share_estimate": 0.1284
+    },
+    {
+      "hex": "#D9D1C7",
+      "role": "light parchment",
+      "measurement": "sampled",
+      "share_estimate": 0.0901
+    },
+    {
+      "hex": "#DBD3C9",
+      "role": "pale paper shadow",
+      "measurement": "sampled",
+      "share_estimate": 0.0841
+    },
+    {
+      "hex": "#37474B",
+      "role": "deep muted teal-blue paper",
+      "measurement": "sampled",
+      "share_estimate": 0.0755
+    },
+    {
+      "hex": "#B2A597",
+      "role": "warm taupe grey paper",
+      "measurement": "sampled",
+      "share_estimate": 0.0747
+    },
+    {
+      "hex": "#766158",
+      "role": "muted brown-grey photo and paper tone",
+      "measurement": "sampled",
+      "share_estimate": 0.0589
+    },
+    {
+      "hex": "#662A28",
+      "role": "dark muted red paper accent",
+      "measurement": "sampled",
+      "share_estimate": 0.0444
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "warm ivory textured background",
+      "relationship": "full-canvas base with broad open margins",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "left red torn-paper field and teal paper scraps",
+      "relationship": "vertical side layers behind central portrait group",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "dark equation paper and upper/right map fragments",
+      "relationship": "upper dossier layers and tall right-side geographic strip",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "main grayscale portrait",
+      "relationship": "dominant central photo cutout",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "secondary grayscale portrait",
+      "relationship": "overlaps main portrait at centre-right and lower face area",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "archival notes and typed document strip",
+      "relationship": "overlap upper-left and mid-lower collage",
+      "confidence": "high"
+    },
+    {
+      "z_order": 6,
+      "element": "SECRET lettering, restricted sign and historical stamp",
+      "relationship": "foreground typography and warning labels",
+      "confidence": "high"
+    },
+    {
+      "z_order": 7,
+      "element": "fine pencil marks and subtle paper grain",
+      "relationship": "small surface details on background and collage",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": "736x981 RGB JPEG; source SHA-256 measured from supplied file.",
+    "palette_method": "Pillow median-cut quantization to 16 colours; whole-canvas pixel shares.",
+    "edge_density": "OpenCV Canny 80/160 on a 5x5 grid; low-edge regions are not semantic negative-space labels.",
+    "ocr": {
+      "available": true,
+      "text": null,
+      "note": "Tesseract executed but returned no usable text; visible wording was transcribed manually."
+    },
+    "metadata": "EXIF/GPS fields were not separately audited."
+  },
+  "confidence_notes": [
+    "Canvas dimensions and source SHA-256 were measured from the supplied file.",
+    "Palette shares are pixel-derived quantized clusters; close ivory tones remain separate bins.",
+    "Tesseract returned no usable OCR text; transcription was reviewed visually and small print remains uncertain.",
+    "Element coordinates, density, margins and layer order are visual estimates.",
+    "No pictured person is identified; authenticity and historical context of document/map material are unknown.",
+    "Original repository binary remains owner-managed and pending verification."
+  ]
+}
