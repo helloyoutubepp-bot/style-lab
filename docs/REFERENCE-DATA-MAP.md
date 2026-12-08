@@ -4,7 +4,7 @@ This document is mandatory for every agent before decoding, ingesting, filing, r
 
 ## Non-negotiable ownership rule
 
-The owner manually uploads every original reference image to GitHub. Agents do not upload, rename, move, recompress, overwrite, or replace original image binaries. Agents may inspect the repository tree, verify an owner-uploaded file, and record its exact path and Git blob SHA. A missing original is either a pending owner action or an explicitly documented privacy/safety withholding; never fabricate or silently substitute an asset.
+The owner manually uploads each original reference image to GitHub unless the safety/privacy gate requires it to be withheld. Agents do not upload, rename, move, recompress, overwrite, or replace original image binaries. Agents may inspect the repository tree, verify an owner-uploaded file, and record its exact path and Git blob SHA. A missing original is either a pending owner action or an explicitly documented privacy/safety withholding; never fabricate or silently substitute an asset.
 
 ## One source image, one record
 
