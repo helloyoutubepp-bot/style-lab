@@ -281,12 +281,28 @@ def validate_reference_storage():
             for required_name in ("color-plate.svg", "layout-wireframe.svg"):
                 if not (ref_dir / required_name).is_file():
                     fail(f"{label}: canonical per-reference directory missing {required_name}")
+        artifacts = card.get("reconstruction_artifacts", {})
+        if artifacts:
+            if not isinstance(artifacts, dict):
+                fail(f"{label}: reconstruction_artifacts must be a mapping")
+            else:
+                expected_prefix = f"assets/plates/{card.get('id')}/"
+                for artifact_name, artifact_path in artifacts.items():
+                    if artifact_path in ("", None):
+                        continue
+                    if not isinstance(artifact_path, str) or not artifact_path.startswith(expected_prefix):
+                        fail(f"{label}: reconstruction_artifacts.{artifact_name} must be stored under {expected_prefix}")
+                    elif not (ROOT / artifact_path).is_file():
+                        fail(f"{label}: reconstruction_artifacts.{artifact_name} does not resolve: {artifact_path}")
         counts["reference_storage_cards"] += 1
 
     # Root-level per-reference plates are legacy only; prevent new records from using the mixed layout.
     plates_root = ROOT / "assets/plates"
     for path in plates_root.glob("*.svg"):
         fail(f"{rel(path)}: SVG files are not allowed directly in assets/plates/; place shared plates in seed/ and reference plates in <ref-id>/")
+    legacy_analysis_root = ROOT / "library/analysis"
+    if legacy_analysis_root.exists() and any(p.is_file() for p in legacy_analysis_root.rglob("*")):
+        fail("library/analysis contains per-reference analysis artifacts; store them under assets/plates/<ref-id>/")
     known_ids = {p.stem for p in refs_dir.glob("ref-*.yaml")}
     for directory in plates_root.iterdir():
         if directory.is_dir() and directory.name.startswith("ref-") and directory.name not in known_ids:
