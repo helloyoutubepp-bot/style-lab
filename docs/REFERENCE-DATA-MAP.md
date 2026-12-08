@@ -17,7 +17,7 @@ Every independent source image receives exactly one immutable ref-<yyyymmdd>-<4h
 - color plate: assets/plates/<ref-id>/color-plate.svg
 - layout wireframe: assets/plates/<ref-id>/layout-wireframe.svg
 - reconstruction prompt, only when requested: assets/plates/<ref-id>/reconstruction-prompt.md
-- optional fidelity audit/correction prompt, only when a candidate reconstruction is supplied: same per-reference directory
+- optional fidelity audit/correction prompt, only when a candidate reconstruction is supplied: `assets/plates/<ref-id>/tests/<test-id>/`
 - exactly one row in the appropriate index shard
 
 A batch or session journal is a tracking artifact only. It never substitutes for the individual card, decode, blueprint, prompt, or sidecars. Do not compare images or create a combined analysis unless the owner explicitly requests comparison.
@@ -55,10 +55,17 @@ assets/
       layout-wireframe.svg
       reconstruction-prompt.md    # only when applicable
       fidelity-audit.md            # only when candidate supplied
-      correction-prompt.md         # only when candidate supplied
+      correction-prompt.md         # only when candidate supplied (test folder)
+      tests/
+        <test-id>/
+          decode-analysis.md        # test-specific analysis, if applicable
+          visual-blueprint.json    # test-specific blueprint, if applicable
+          reconstruction-prompt.md
+          fidelity-audit.md
+          correction-prompt.md
 ~~~
 
-Do not create SVG or per-reference files directly in assets/plates/. Shared seed assets belong in assets/plates/seed/. Each reference directory must contain only that reference's artifacts. Never place two images' decodes in one file or one reference directory.
+Do not create SVG or per-reference files directly in assets/plates/. Shared seed assets belong in assets/plates/seed/. Each reference directory must contain only that reference's artifacts. Test-specific reconstruction runs belong in `tests/<test-id>/` beneath the same reference directory; do not put reference analysis in a global `library/analysis/` tree. Never place two images' decodes in one file or one reference directory.
 
 ## Owner upload lifecycle
 
