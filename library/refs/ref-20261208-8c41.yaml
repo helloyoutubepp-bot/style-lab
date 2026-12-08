@@ -18,10 +18,10 @@ evidence_notes: |
   INFERRED: Evokes an intelligence dossier or investigative relationship board. Authenticity and historical context are not established.
   SAFETY: Names and labels are transcribed from the artwork only; pictured people are not identified.
 created: 2026-12-08
-image_stored: tier3
-image_upload_status: pending_owner_upload
-image_path: ""
-blob_sha: null
+image_stored: tier2
+image_upload_status: verified
+image_path: "assets/images/ref-20261208-8c41.jpg"
+blob_sha: "620a7f68868ba9697ce5a735cc52dbb0dbe3f952"
 asset_layout: per-reference-directory-v1
 source_sha256: "a94e100468dd185da88288bf72f8a7f41c7e3ad2bdbd142c3dcaa6b5d4bae238"
 source_title: "Owner-supplied image: Le milieu.jpg"
