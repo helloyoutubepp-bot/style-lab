@@ -29,4 +29,20 @@ items:
     outputs:
       card: library/refs/ref-20261208-7d2e.yaml
       directory: assets/plates/ref-20261208-7d2e/
-    notes: "Independent archival dossier decode; original binary awaits owner upload; no comparison with prior references."
+    notes: "Independent archival dossier decode; original binary uploaded by owner and verified by its repository path; no comparison with prior references."
+    owner_upload_status: verified_on_pr_branch
+    image_path: "assets/images/ref-20261208-7d2e.jpg"
+  - item_id: image-003
+    reference_id: ref-20261208-8c41
+    received_order: 3
+    received_at: 2026-12-08
+    source_filename: "Le milieu.jpg"
+    source_sha256: a94e100468dd185da88288bf72f8a7f41c7e3ad2bdbd142c3dcaa6b5d4bae238
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261208-8c41.yaml
+      directory: assets/plates/ref-20261208-8c41/
+    notes: "Independent dark intelligence-pinboard decode; no comparison with earlier references."
