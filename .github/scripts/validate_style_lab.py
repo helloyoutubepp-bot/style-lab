@@ -417,10 +417,15 @@ def validate_data_safety():
 def render_previews(output_dir: Path):
     output_dir.mkdir(parents=True, exist_ok=True)
     sources = sorted((ROOT / "bibles/presets").glob("*/1.0.0/preview.svg"))
-    sources += sorted((ROOT / "assets/plates").glob("*.svg"))
+    sources += sorted((ROOT / "assets/plates").rglob("*.svg"))
     rendered = []
     for source in sources:
-        png_path = output_dir / (source.parent.parent.name + "-preview.png" if source.name == "preview.svg" else source.stem + ".png")
+        if source.name == "preview.svg":
+            png_name = source.parent.parent.name + "-preview.png"
+        else:
+            # Include the relative directory to prevent same-named sidecars in different refs overwriting each other.
+            png_name = rel(source).replace("/", "__").rsplit(".", 1)[0] + ".png"
+        png_path = output_dir / png_name
         try:
             svg2png(url=str(source), write_to=str(png_path), output_width=960)
             with Image.open(png_path) as im:
