@@ -58,7 +58,7 @@ assets/
       correction-prompt.md         # only when candidate supplied
 ~~~
 
-Do not create per-reference files directly in assets/plates/. The only permitted root-level content there is shared seed material or repository-level documentation explicitly named in this map. Each reference directory must contain only that reference's artifacts. Never place two images' decodes in one file or one reference directory.
+Do not create per-reference files directly in assets/plates/. Existing root-level seed files (seed-editorial-color-plate.svg and seed-layout-wireframe.svg) are legacy shared assets and remain in place until a separately reviewed migration. New shared seed assets belong in assets/plates/seed/. No new per-reference files may be added at the root. Each reference directory must contain only that reference's artifacts. Never place two images' decodes in one file or one reference directory.
 
 ## Owner upload lifecycle
 
