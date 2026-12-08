@@ -1,0 +1,406 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "Mood_ __Travel ootd _ linen outfit _ wardrobe inspo _ slow fashion _ crafted to last _ made in India__#travelmood #romecity #wheninrome🇮🇹 #linenlove #linencollection.jpg",
+    "sha256": "ea229b9efa18ffb77e1d68f94f7dd7e1dc49f0909e8601f6c2a84ae4d67e81ef",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 920,
+    "aspect_ratio": 0.8,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "photo_postcard_cluster",
+      "description": "Central overlapping travel scrapbook cluster",
+      "normalized_box": {
+        "x1": 13,
+        "y1": 8,
+        "x2": 89,
+        "y2": 79
+      },
+      "orientation_alignment": "irregular tilted prints; cluster centred",
+      "overlaps_layers": [
+        "background",
+        "postcard",
+        "Colosseum cutout",
+        "lower portrait",
+        "right-side prints"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Colosseum_cutout",
+      "description": "Wide warm-toned landmark photograph with irregular paper-like edges",
+      "normalized_box": {
+        "x1": 39,
+        "y1": 37,
+        "x2": 89,
+        "y2": 56
+      },
+      "orientation_alignment": "horizontal, slight irregular tilt",
+      "overlaps_layers": [
+        "postcard",
+        "lower portrait",
+        "right prints"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "postcard",
+      "description": "Cream vintage postcard with postmark, serif heading and cursive address",
+      "normalized_box": {
+        "x1": 13,
+        "y1": 30,
+        "x2": 58,
+        "y2": 54
+      },
+      "orientation_alignment": "slightly tilted, horizontal",
+      "overlaps_layers": [
+        "upper architecture print",
+        "Colosseum cutout",
+        "lower portrait"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "lower_lifestyle_photo",
+      "description": "White-bordered portrait of a seated person wearing a green outfit in a wooden deck chair",
+      "normalized_box": {
+        "x1": 20,
+        "y1": 49,
+        "x2": 62,
+        "y2": 79
+      },
+      "orientation_alignment": "portrait print, near upright",
+      "overlaps_layers": [
+        "postcard",
+        "Colosseum cutout"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "palm_photo",
+      "description": "Small travel photograph of palm trees against a pale sky",
+      "normalized_box": {
+        "x1": 66,
+        "y1": 8,
+        "x2": 84,
+        "y2": 28
+      },
+      "orientation_alignment": "portrait, slight tilt",
+      "overlaps_layers": [
+        "background",
+        "tape"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "sunset_photo",
+      "description": "Narrow sunset landscape photograph",
+      "normalized_box": {
+        "x1": 66,
+        "y1": 27,
+        "x2": 82,
+        "y2": 41
+      },
+      "orientation_alignment": "portrait, near upright",
+      "overlaps_layers": [
+        "background",
+        "Colosseum cutout"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "jewelry_detail_photo",
+      "description": "White-bordered close-up of pearls/jewelry and patterned textile",
+      "normalized_box": {
+        "x1": 62,
+        "y1": 57,
+        "x2": 78,
+        "y2": 76
+      },
+      "orientation_alignment": "portrait, slight tilt",
+      "overlaps_layers": [
+        "background",
+        "Colosseum cutout"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "tagline",
+      "description": "Handwritten travel sentence followed by smiley",
+      "normalized_box": {
+        "x1": 16,
+        "y1": 80,
+        "x2": 80,
+        "y2": 87
+      },
+      "orientation_alignment": "slightly rising handwritten baseline",
+      "overlaps_layers": [
+        "background"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "signature",
+      "description": "Bottom centred script and serif signature reading The MAHÉ Life (uncertain stylization)",
+      "normalized_box": {
+        "x1": 36,
+        "y1": 91,
+        "x2": 67,
+        "y2": 99
+      },
+      "orientation_alignment": "centred, mixed script/serif",
+      "overlaps_layers": [
+        "background"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "sparkle_marks",
+      "description": "Two small black hand-drawn sparkle marks",
+      "normalized_box": {
+        "x1": 15,
+        "y1": 22,
+        "x2": 21,
+        "y2": 26
+      },
+      "orientation_alignment": "vertical pair",
+      "overlaps_layers": [
+        "background"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper_open_field",
+      "normalized_box": {
+        "x1": 45,
+        "y1": 0,
+        "x2": 90,
+        "y2": 8
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "upper architecture print",
+        "palm photo"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "left_margin_field",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 20,
+        "x2": 13,
+        "y2": 52
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "sparkle marks",
+        "postcard"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "right_outer_margin",
+      "normalized_box": {
+        "x1": 85,
+        "y1": 8,
+        "x2": 100,
+        "y2": 37
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "palm photo",
+        "sunset photo"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "tagline_separation_band",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 79,
+        "x2": 100,
+        "y2": 80
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "lower photo cluster",
+        "tagline"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "bottom_signature_margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 88,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "tagline",
+        "bottom signature"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 62:38 occupied to open field, visual estimate.",
+    "regional_density": [
+      {
+        "region": "top",
+        "density": 0.32,
+        "basis": "Two small photo prints and upper portion of tilted architecture print; substantial background remains."
+      },
+      {
+        "region": "middle",
+        "density": 0.88,
+        "basis": "Overlapping postcard, landmark cutout and photo prints create the densest zone."
+      },
+      {
+        "region": "lower",
+        "density": 0.42,
+        "basis": "Large portrait print followed by separated handwritten tagline and signature."
+      }
+    ],
+    "margins": "Irregular open margins; collage cluster occupies central area, leaving a broad lower text band and warm background around the top and sides.",
+    "alignment_axes": [
+      "Loose central vertical axis through postcard/landmark/photo collage",
+      "Horizontal Colosseum cutout across middle",
+      "Tagline baseline rising slightly from left to right",
+      "Bottom signature centred"
+    ],
+    "focal_hierarchy": [
+      "Colosseum cutout",
+      "postcard and overlapping travel photo cluster",
+      "lower lifestyle portrait",
+      "handwritten tagline",
+      "bottom signature",
+      "small sparkle marks"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#DED5CE",
+      "role": "dominant warm greige background",
+      "measurement": "sampled",
+      "share_estimate": 0.515
+    },
+    {
+      "hex": "#413629",
+      "role": "deep brown text, shadows and dark photo details",
+      "measurement": "sampled",
+      "share_estimate": 0.095
+    },
+    {
+      "hex": "#856B56",
+      "role": "warm brown photographic midtones",
+      "measurement": "sampled",
+      "share_estimate": 0.087
+    },
+    {
+      "hex": "#DDCABC",
+      "role": "pale peach/cream paper and photo highlights",
+      "measurement": "sampled",
+      "share_estimate": 0.07
+    },
+    {
+      "hex": "#BEAA97",
+      "role": "muted taupe/stone midtones",
+      "measurement": "sampled",
+      "share_estimate": 0.067
+    },
+    {
+      "hex": "#E6DBD2",
+      "role": "light paper and photo borders",
+      "measurement": "sampled",
+      "share_estimate": 0.06
+    },
+    {
+      "hex": "#E6D4C6",
+      "role": "peach-beige postcard and photo tones",
+      "measurement": "sampled",
+      "share_estimate": 0.05
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "warm greige background",
+      "relationship": "full-canvas base",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "upper architectural and right travel photo prints",
+      "relationship": "paper-bordered photographs placed over background",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "vintage postcard",
+      "relationship": "large tilted paper layer overlapping architecture print",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "lower lifestyle photo and right jewelry detail",
+      "relationship": "lower photo cluster partially behind central landmark strip",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "Colosseum horizontal cutout",
+      "relationship": "foreground focal strip crossing postcard and lower photo cluster",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "handwritten tagline and sparkle doodles",
+      "relationship": "graphic annotation over background",
+      "confidence": "high"
+    },
+    {
+      "z_order": 6,
+      "element": "bottom signature",
+      "relationship": "final lower-centre sign-off",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": "736x920 RGB JPEG",
+    "sha256": "ea229b9efa18ffb77e1d68f94f7dd7e1dc49f0909e8601f6c2a84ae4d67e81ef",
+    "palette_method": "Pillow median-cut quantization to 10 colours; listed shares are whole-canvas pixel shares and include the large background."
+  },
+  "confidence_notes": [
+    "Image dimensions and source SHA-256 measured from uploaded bytes.",
+    "Palette swatches sampled from whole-image quantization; shares are approximate and are not object-masked.",
+    "Normalized element boxes and density estimates are visual approximations.",
+    "Fine postcard address and postmark lettering are too small to transcribe reliably.",
+    "Creator, publication and license are unknown; retain reference-only rights.",
+    "A visible person is described by clothing and pose only; no identity inferred."
+  ]
+}
