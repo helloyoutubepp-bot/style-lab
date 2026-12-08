@@ -6,6 +6,7 @@ The library suggests; the pinned Style Bible decides.
 
 ## Before starting
 1. Identify your role and available connector capabilities. State read/write limits before acting.
+2. For any image decode or ingest, read `docs/REFERENCE-DATA-MAP.md` and `docs/IMAGE-SESSION-TRACKING.md` before processing. These define the canonical file destinations, owner-upload handoff, and per-image isolation rules.
 2. If write access is unavailable, operate read-only; skip ingest, adaptation writes, and Bible creation.
 3. Read `manifest.yaml` to understand supported operations and current schema versions.
 
@@ -13,7 +14,7 @@ The library suggests; the pinned Style Bible decides.
 | Need | Read |
 |---|---|
 | Beat inspiration, reuse, or adaptation | `skills/retrieve/SKILL.md` |
-| Decode supplied image(s) | `skills/decode/SKILL.md` + `docs/DECODE-CHECKLIST.md` (mandatory) |
+| Decode supplied image(s) | `docs/REFERENCE-DATA-MAP.md`, `docs/IMAGE-SESSION-TRACKING.md`, `skills/decode/SKILL.md` + `docs/DECODE-CHECKLIST.md` (mandatory) |
 | Ingest image(s) into the library | `skills/ingest/SKILL.md` |
 | File, tag, index, or maintain cards | `skills/library-keeper/SKILL.md` |
 | Create a preset/custom Bible | `skills/bible-builder/SKILL.md` |
