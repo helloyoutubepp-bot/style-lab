@@ -1,0 +1,71 @@
+id: ref-20261208-9f2c
+schema_version: 1
+type: ref
+title: "BLiNDNeSS — archival identity collage"
+summary: "Square archival collage with a cropped grayscale face, diagonal black strip, faded stamp grid, and layered document fragments"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, reveal, transition]
+mood: [mysterious, clinical, nostalgic]
+spectrum: {density: 8, color_count: 2, contrast: 7, ornament: 7, type_variety: 5, motion_energy: 0}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed layered archival collage. User confirms the document-like elements are metaphorical artwork, not real records. No identity inferred from the face."
+created: 2026-12-08
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "BLiNDNeSS [collage - 23 x 23 cm] 2014"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Square archival-paper collage centered on a cropped grayscale lower-face portrait, layered with film-like strip, stamp impressions, and aged document fragments."
+  medium: "Observed mixed-media paper-collage appearance, distressed monochrome reproductions, torn edges, faded print, and paper grain. Physical versus digitally simulated assembly is uncertain."
+  purpose: "Inferred metaphor of partial knowledge, obscured identity, memory, or the limits of seeing a person through records."
+  elements:
+    - {element: "central face crop", normalized_box: {x1: 26, y1: 34, x2: 75, y2: 88}, importance: dominant, confidence: high}
+    - {element: "black diagonal strip", normalized_box: {x1: 18, y1: 7, x2: 92, y2: 53}, importance: secondary, confidence: high}
+    - {element: "faded stamp grid", normalized_box: {x1: 2, y1: 1, x2: 66, y2: 65}, importance: secondary, confidence: medium}
+    - {element: "lower document fragments", normalized_box: {x1: 3, y1: 61, x2: 99, y2: 99}, importance: secondary, confidence: high}
+  exact_text: ["1.40 (on black strip; surrounding text unclear)", "[unclear: small German typewritten fragments]", "[unclear: handwritten notes and numerals]"]
+  palette:
+    - {hex: "#D8D6C9", role: "aged paper ground", share_estimate: "large", measurement: estimated}
+    - {hex: "#B8B7AA", role: "faded paper and stamp impressions", share_estimate: "large", measurement: estimated}
+    - {hex: "#282823", role: "black strip and darkest ink", share_estimate: "medium", measurement: estimated}
+    - {hex: "#77766C", role: "portrait midtones", share_estimate: "medium", measurement: estimated}
+    - {hex: "#E9DDAA", role: "yellowed mount", share_estimate: "small", measurement: estimated}
+    - {hex: "#A65D43", role: "faint red marks", share_estimate: "trace", measurement: estimated}
+  lighting: "Flat reproduction-like illumination; depth comes from print texture and overlapping paper edges."
+  composition: "Near-square, densely occupied composition. The face sits slightly right of center and low in frame. A black strip rises diagonally from left-middle to upper-right, partly behind the portrait mount. A faded stamp grid anchors the upper-left; typed fragments accumulate along the lower edge and ruled handwriting sits at right."
+  positive_space_map:
+    - {element: "face photograph", normalized_box: {x1: 26, y1: 34, x2: 75, y2: 88}, approximate_size: "49% × 54%", orientation_alignment: "upright, slightly right of center", overlaps_layers: ["yellowed mount", "lower documents"], importance: dominant, confidence: high}
+    - {element: "black strip", normalized_box: {x1: 18, y1: 7, x2: 92, y2: 53}, approximate_size: "74% × 46%", orientation_alignment: "diagonal rising right", overlaps_layers: ["stamp sheet", "right paper"], importance: secondary, confidence: high}
+    - {element: "stamp sheet", normalized_box: {x1: 2, y1: 1, x2: 66, y2: 65}, approximate_size: "64% × 64%", orientation_alignment: "near-horizontal grid", overlaps_layers: ["black strip"], importance: secondary, confidence: medium}
+    - {element: "lower documents", normalized_box: {x1: 3, y1: 61, x2: 99, y2: 99}, approximate_size: "96% × 38%", orientation_alignment: "mostly horizontal with angled slips", overlaps_layers: ["portrait mount"], importance: secondary, confidence: high}
+  negative_space_map:
+    - {region: "upper-right pale wedge", normalized_box: {x1: 67, y1: 1, x2: 99, y2: 22}, fill_state: subtle_background_texture, boundary_elements: ["black strip", "top and right edges"], balance_essential: true, confidence: medium}
+    - {region: "thin irregular perimeter gaps", normalized_box: {x1: 1, y1: 1, x2: 99, y2: 99}, fill_state: subtle_background_texture, boundary_elements: ["collage perimeter"], balance_essential: true, confidence: low}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 88:12"
+    regional_density:
+      - {region: "upper-left", density: 0.78, basis: "stamp grid and diagonal strip"}
+      - {region: "upper-right", density: 0.58, basis: "dark strip and ruled paper with exposed pale wedge"}
+      - {region: "center", density: 0.95, basis: "portrait and mount"}
+      - {region: "lower-left", density: 0.82, basis: "typed fragments"}
+      - {region: "lower-right", density: 0.91, basis: "overlapping slips and handwriting"}
+    margins_and_spacing: "Narrow irregular margins; collage pieces approach all four edges."
+    alignment_axes: ["rising diagonal from left to right", "secondary horizontal document baselines"]
+    focal_hierarchy: "Face crop; black diagonal strip; stamp grid; lower and right document fragments."
+  camera_language: "Flat, straight-on reproduction; no evident perspective."
+  design_philosophy: "A human fragment is surrounded and partially obscured by impersonal records, making concealment and incomplete knowledge the visual message."
+  transfer_notes: ["Use one dominant human fragment against layered archival material.", "Use a strong diagonal dark element to interrupt a pale field.", "Keep secondary documents faded and subordinate.", "Do not copy the specific face or document fragments."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261208-9f2c/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261208-9f2c/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed
