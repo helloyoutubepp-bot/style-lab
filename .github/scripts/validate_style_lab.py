@@ -242,14 +242,17 @@ def validate_reference_storage():
         upload_status = card.get("image_upload_status")
         asset_layout = card.get("asset_layout")
         if upload_status is not None:
-            if upload_status not in {"pending_owner_upload", "verified"}:
-                fail(f"{label}: image_upload_status must be pending_owner_upload or verified")
+            if upload_status not in {"pending_owner_upload", "verified", "withheld_privacy"}:
+                fail(f"{label}: image_upload_status must be pending_owner_upload, verified, or withheld_privacy")
             elif upload_status == "pending_owner_upload":
                 if tier != "tier3" or image_path not in ("", None) or blob_sha is not None:
                     fail(f"{label}: pending owner upload requires tier3, empty image_path, and null blob_sha")
             elif upload_status == "verified":
                 if tier != "tier2" or not isinstance(image_path, str) or not image_path.startswith("assets/images/"):
                     fail(f"{label}: verified owner upload requires tier2 and an assets/images path")
+            elif upload_status == "withheld_privacy":
+                if tier != "tier3" or image_path not in ("", None) or blob_sha is not None:
+                    fail(f"{label}: privacy-withheld originals must remain tier3 with empty image_path and null blob_sha")
         if asset_layout not in {"per-reference-directory-v1", "legacy-flat-v0"}:
             fail(f"{label}: asset_layout must explicitly identify canonical or legacy storage")
         elif asset_layout == "legacy-flat-v0":
@@ -276,15 +279,33 @@ def validate_reference_storage():
                         fail(f"{label}: assets.{key} must be {expected_prefix}{expected_name}")
         if asset_layout == "per-reference-directory-v1":
             ref_dir = ROOT / "assets/plates" / str(card.get("id"))
-            for required_name in ("decode-analysis.md", "visual-blueprint.json", "color-plate.svg", "layout-wireframe.svg"):
+            # Historical references may predate reconstruction-grade analysis files.
+            # New standard/forensic ingests require decode-analysis and visual-blueprint in the ingest skill.
+            for required_name in ("color-plate.svg", "layout-wireframe.svg"):
                 if not (ref_dir / required_name).is_file():
                     fail(f"{label}: canonical per-reference directory missing {required_name}")
+        artifacts = card.get("reconstruction_artifacts", {})
+        if artifacts:
+            if not isinstance(artifacts, dict):
+                fail(f"{label}: reconstruction_artifacts must be a mapping")
+            else:
+                expected_prefix = f"assets/plates/{card.get('id')}/"
+                for artifact_name, artifact_path in artifacts.items():
+                    if artifact_path in ("", None):
+                        continue
+                    if not isinstance(artifact_path, str) or not artifact_path.startswith(expected_prefix):
+                        fail(f"{label}: reconstruction_artifacts.{artifact_name} must be stored under {expected_prefix}")
+                    elif not (ROOT / artifact_path).is_file():
+                        fail(f"{label}: reconstruction_artifacts.{artifact_name} does not resolve: {artifact_path}")
         counts["reference_storage_cards"] += 1
 
     # Root-level per-reference plates are legacy only; prevent new records from using the mixed layout.
     plates_root = ROOT / "assets/plates"
-    for path in plates_root.glob("ref-*-*.svg"):
-        warn(f"{rel(path)}: legacy flat per-reference plate; new records must use assets/plates/<ref-id>/")
+    for path in plates_root.glob("*.svg"):
+        fail(f"{rel(path)}: SVG files are not allowed directly in assets/plates/; place shared plates in seed/ and reference plates in <ref-id>/")
+    legacy_analysis_root = ROOT / "library/analysis"
+    if legacy_analysis_root.exists() and any(p.is_file() for p in legacy_analysis_root.rglob("*")):
+        fail("library/analysis contains per-reference analysis artifacts; store them under assets/plates/<ref-id>/")
     known_ids = {p.stem for p in refs_dir.glob("ref-*.yaml")}
     for directory in plates_root.iterdir():
         if directory.is_dir() and directory.name.startswith("ref-") and directory.name not in known_ids:
@@ -293,6 +314,12 @@ def validate_reference_storage():
 
 def validate_session_ledgers():
     """Validate sequential and multi-image session ledgers when present."""
+    inbox_root = ROOT / "inbox"
+    for child in inbox_root.iterdir() if inbox_root.exists() else []:
+        if child.is_file() and child.name != ".gitkeep":
+            fail(f"{rel(child)}: intake journals must be stored under inbox/batches/")
+        elif child.is_dir() and child.name not in {"batches", "sessions"}:
+            fail(f"{rel(child)}: inbox root may contain only batches/ and sessions/")
     sessions = ROOT / "inbox/sessions"
     if not sessions.exists():
         return
@@ -316,12 +343,15 @@ def validate_session_ledgers():
             seen_refs.add(item["reference_id"])
             if item.get("decode_status") not in {"not_started", "in_progress", "decoded", "blocked"}:
                 fail(f"{label}: invalid decode_status for {item['item_id']}")
-            if item.get("owner_upload_status") not in {"pending_owner_upload", "verified"}:
+            if item.get("owner_upload_status") not in {"pending_owner_upload", "verified", "withheld_privacy"}:
                 fail(f"{label}: invalid owner_upload_status for {item['item_id']}")
             if item.get("owner_upload_status") == "verified":
                 image_path = item.get("image_path")
                 if not isinstance(image_path, str) or not image_path.startswith("assets/images/") or not (ROOT / image_path).is_file():
                     fail(f"{label}: verified owner image path missing for {item['item_id']}")
+            elif item.get("owner_upload_status") in {"pending_owner_upload", "withheld_privacy"}:
+                if item.get("image_path") not in ("", None):
+                    fail(f"{label}: pending or privacy-withheld image must not claim a repository image path for {item['item_id']}")
         counts["session_ledgers"] += 1
 
 def validate_bibles():

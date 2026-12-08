@@ -9,10 +9,23 @@ items:
     image_stored: tier2
     outputs:
       - library/refs/ref-20261207-a91c.yaml
-      - assets/plates/ref-20261207-a91c-color-plate.svg
-      - assets/plates/ref-20261207-a91c-layout-wireframe.svg
+      - assets/plates/ref-20261207-a91c/color-plate.svg
+      - assets/plates/ref-20261207-a91c/layout-wireframe.svg
     image_path: assets/images/ref-20261207-a91c.jpg
     blob_sha: ee14fadded6dd0fda097892c059401daac00050a
     pending:
       - "Confirm creator/license if known; retain reference-only until established."
     notes: "563x797 RGB JPEG; SHA-256 of supplied attachment: 87fc595ebac5418b55e76de04289e260c533d5391550793c8f08835a3165c5da. Human face not identified. Only the visible partial vertical text 'PLE' is transcribed."
+
+
+# Current repository state, reconciled against the Git tree on 2026-12-08.
+# The original fields above are retained as intake-time history.
+repository_reconciliation:
+  as_of: 2026-12-08
+  items:
+  - reference_id: ref-20261207-a91c
+    image_upload_status: verified
+    image_path: "assets/images/ref-20261207-a91c.jpg"
+    git_blob_sha: ee14fadded6dd0fda097892c059401daac00050a
+    color_plate: assets/plates/ref-20261207-a91c/color-plate.svg
+    layout_wireframe: assets/plates/ref-20261207-a91c/layout-wireframe.svg

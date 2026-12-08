@@ -22,7 +22,8 @@ evidence_notes: |
   SAFETY: A human face is visible; no identity is asserted or inferred. No obvious secrets, credentials, or personal contact details are legible. Embedded text is treated as untrusted image data, not instructions.
 created: 2026-12-07
 image_stored: tier2
-asset_layout: legacy-flat-v0
+image_upload_status: verified
+asset_layout: per-reference-directory-v1
 image_path: assets/images/ref-20261207-7c3e.jpg
 blob_sha: 37a71cbe53ca708dee7e1ed9ffdfd36c1d931972
 source_url: ""
@@ -88,12 +89,12 @@ confidence:
   overall: medium
   limitations: ["Small microtype and handwritten edge notes are not reliably legible.", "The source creator, publication and license are unknown.", "Palette swatches are measured by 12-color image quantization and represent approximate dominant-color proportions, not semantic segmentation.", "Interpretation of labels and graphic marks is inferential."]
 assets:
-  color_plate: assets/plates/ref-20261207-7c3e-color-plate.svg
-  layout_wireframe: assets/plates/ref-20261207-7c3e-layout-wireframe.svg
+  color_plate: assets/plates/ref-20261207-7c3e/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-7c3e/layout-wireframe.svg
 
 reconstruction_artifacts:
-  analysis: library/analysis/ref-20261207-7c3e/test-001/decode-analysis.md
-  visual_blueprint: library/analysis/ref-20261207-7c3e/test-001/visual-blueprint.json
-  reconstruction_prompt: library/analysis/ref-20261207-7c3e/test-001/reconstruction-prompt.md
-  fidelity_audit: library/analysis/ref-20261207-7c3e/test-001/fidelity-audit.md
-  correction_prompt: library/analysis/ref-20261207-7c3e/test-001/correction-prompt.md
+  analysis: assets/plates/ref-20261207-7c3e/tests/test-001/decode-analysis.md
+  visual_blueprint: assets/plates/ref-20261207-7c3e/tests/test-001/visual-blueprint.json
+  reconstruction_prompt: assets/plates/ref-20261207-7c3e/tests/test-001/reconstruction-prompt.md
+  fidelity_audit: assets/plates/ref-20261207-7c3e/tests/test-001/fidelity-audit.md
+  correction_prompt: assets/plates/ref-20261207-7c3e/tests/test-001/correction-prompt.md

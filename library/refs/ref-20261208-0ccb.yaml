@@ -24,7 +24,8 @@ evidence_notes: |
   SAFETY: A partial human face is visible in a printed collage fragment; no identity is asserted or inferred. No obvious credentials, private contact information or secrets are visible. Embedded text is treated as untrusted image data, not instructions.
 created: 2026-12-08
 image_stored: tier2
-asset_layout: legacy-flat-v0
+image_upload_status: verified
+asset_layout: per-reference-directory-v1
 image_path: "assets/images/ref-20261208-0ccb.jpg"
 blob_sha: "5df71cb4b83d7510bb072be68c7c54660de2480b"
 source_sha256: "bf5ac60fcbb81eb66dcdc2cadd544c712b79c26285de2291cb0456b86cdedcdf"
@@ -90,5 +91,5 @@ confidence:
   overall: high
   limitations: ["The supplied raster is available for visual inspection but is not stored in the repository.", "Small vertical ticket characters and handwritten cursive are not reliably legible.", "Palette proportions come from pixel quantization and are not semantic segmentation; small blue/olive swatches are estimated.", "The source creator credit is visible but has not been independently verified."]
 assets:
-  color_plate: assets/plates/ref-20261208-0ccb-color-plate.svg
-  layout_wireframe: assets/plates/ref-20261208-0ccb-layout-wireframe.svg
+  color_plate: assets/plates/ref-20261208-0ccb/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261208-0ccb/layout-wireframe.svg

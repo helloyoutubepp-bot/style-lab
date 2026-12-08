@@ -49,7 +49,7 @@ For every reconstruction-grade decode, save the complete reviewed set:
 - `reconstruction-prompt.md` — final ready-to-use prompt derived from the blueprint and containing the mandatory negative-space preservation block.
 When a candidate reconstruction is supplied, also save `fidelity-audit.md` and a review-required `correction-prompt.md` template. Complete the correction prompt only with verified mismatches and preserve regions that already match. Do not label a draft prompt final while semantic maps or placeholders remain incomplete.
 
-Use `assets/plates/<ref-id>/` for per-reference decode assets as defined in `docs/REFERENCE-DATA-MAP.md`. Preserve original images; the owner manually uploads each original to `assets/images/<ref-id>.<ext>`. Agents verify and record the exact path; they never upload, move, rename, recompress, or replace original binaries.
+Use `assets/plates/<ref-id>/` for the canonical reference decode assets as defined in `docs/REFERENCE-DATA-MAP.md`. For a separately numbered reconstruction/fidelity test, keep that run's decode analysis, blueprint, reconstruction prompt, fidelity audit, and correction prompt together under `assets/plates/<ref-id>/tests/<test-id>/`; update the reference card's `reconstruction_artifacts` pointers. Do not store per-reference analysis in a global `library/analysis/` directory. Preserve original images; the owner manually uploads each original to `assets/images/<ref-id>.<ext>`. Agents verify and record the exact path; they never upload, move, rename, recompress, or replace original binaries.
 
 ## Outputs
 A structured Visual Brief suitable for a ref card and derived idea/color/layout cards, plus the saved reconstruction artifacts above when reconstruction is intended.

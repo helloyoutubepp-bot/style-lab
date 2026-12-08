@@ -9,9 +9,22 @@ items:
     image_stored: tier3
     outputs:
       - library/refs/ref-20261207-b6d1.yaml
-      - assets/plates/ref-20261207-b6d1-color-plate.svg
-      - assets/plates/ref-20261207-b6d1-layout-wireframe.svg
+      - assets/plates/ref-20261207-b6d1/color-plate.svg
+      - assets/plates/ref-20261207-b6d1/layout-wireframe.svg
     pending:
       - "Original binary image is not archived in GitHub; current connector supports UTF-8 text writes only."
       - "Confirm creator/license if known; retain reference-only until established."
     notes: "734x410 RGB landscape image. Forensic decode includes normalized region boxes, exact legible text, measured dominant-color quantization, evidence labels, confidence limitations and transfer notes. No identifiable person or sensitive information observed."
+
+
+# Current repository state, reconciled against the Git tree on 2026-12-08.
+# The original fields above are retained as intake-time history.
+repository_reconciliation:
+  as_of: 2026-12-08
+  items:
+  - reference_id: ref-20261207-b6d1
+    image_upload_status: verified
+    image_path: "assets/images/ref-20261207-b6d1.jpg"
+    git_blob_sha: 8a82b50bb5f59a7aa9d30646ab31cedb8897ae94
+    color_plate: assets/plates/ref-20261207-b6d1/color-plate.svg
+    layout_wireframe: assets/plates/ref-20261207-b6d1/layout-wireframe.svg

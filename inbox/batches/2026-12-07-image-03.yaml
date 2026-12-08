@@ -11,9 +11,22 @@ items:
     image_stored: tier3
     outputs:
       - library/refs/ref-20261207-c4e8.yaml
-      - assets/plates/ref-20261207-c4e8-color-plate.svg
-      - assets/plates/ref-20261207-c4e8-layout-wireframe.svg
+      - assets/plates/ref-20261207-c4e8/color-plate.svg
+      - assets/plates/ref-20261207-c4e8/layout-wireframe.svg
     pending:
       - "Original binary image is not archived in GitHub; text-only connector supports Tier 3."
       - "Creator, publication and license remain unknown."
     notes: "Forensic decode; no clearly legible text; no personal data or identifiable face is being identified. Historical/artifact interpretations remain explicitly tentative."
+
+
+# Current repository state, reconciled against the Git tree on 2026-12-08.
+# The original fields above are retained as intake-time history.
+repository_reconciliation:
+  as_of: 2026-12-08
+  items:
+  - reference_id: ref-20261207-c4e8
+    image_upload_status: verified
+    image_path: "assets/images/ref-20261207-c4e8.jpg"
+    git_blob_sha: 07108c3ab0bec28457949cbde16e925f9046b7ca
+    color_plate: assets/plates/ref-20261207-c4e8/color-plate.svg
+    layout_wireframe: assets/plates/ref-20261207-c4e8/layout-wireframe.svg

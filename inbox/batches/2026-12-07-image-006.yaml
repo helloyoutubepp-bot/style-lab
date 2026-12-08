@@ -12,8 +12,8 @@ items:
   - ref_id: ref-20261207-c91d
     processing: decoded
     card: library/refs/ref-20261207-c91d.yaml
-    color_plate: assets/plates/ref-20261207-c91d-color-plate.svg
-    layout_wireframe: assets/plates/ref-20261207-c91d-layout-wireframe.svg
+    color_plate: assets/plates/ref-20261207-c91d/color-plate.svg
+    layout_wireframe: assets/plates/ref-20261207-c91d/layout-wireframe.svg
     image_path: assets/images/ref-20261207-c91d.jpg
     image_stored: verified
 validation:
@@ -23,3 +23,16 @@ validation:
   palette_status: estimated
   index_written: complete
 notes: "Original image verified at assets/images/ref-20261207-c91d.jpg (GitHub blob SHA 9a27aa08e5c95801566613f22e485a5e8e12b73d; 107458 bytes). Source attachment SHA-256 is retained as provenance; Git blob SHA uses a different hash scheme. No person was identified. The reference is treated as reference-only; transferable principles are recorded, not a reproduction."
+
+
+# Current repository state, reconciled against the Git tree on 2026-12-08.
+# The original fields above are retained as intake-time history.
+repository_reconciliation:
+  as_of: 2026-12-08
+  items:
+  - reference_id: ref-20261207-c91d
+    image_upload_status: verified
+    image_path: "assets/images/ref-20261207-c91d.jpg"
+    git_blob_sha: 9a27aa08e5c95801566613f22e485a5e8e12b73d
+    color_plate: assets/plates/ref-20261207-c91d/color-plate.svg
+    layout_wireframe: assets/plates/ref-20261207-c91d/layout-wireframe.svg
