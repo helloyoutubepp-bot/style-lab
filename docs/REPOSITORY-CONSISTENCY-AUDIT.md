@@ -14,8 +14,9 @@ Scope: full repository tree (178 tracked files) and cross-file search for refere
 Disposition:
 - Canonical layout is now assets/plates/<ref-id>/ for each new reference.
 - Shared seed material belongs in assets/plates/seed/.
-- Existing flat files and root-level seed files are classified as legacy and preserved; no mass rename or deletion was performed.
-- CI warns on legacy flat per-reference SVGs and validates marked canonical per-reference directories.
+- All 20 per-reference SVG plates were moved into their matching `assets/plates/<ref-id>/` directories, with reference-card paths updated.
+- Both shared seed SVGs were moved into `assets/plates/seed/`.
+- The validator now fails if any SVG remains directly under `assets/plates/` and validates canonical reference directories.
 
 ### 2. Original-image ownership and storage instructions conflicted — confirmed
 - Earlier instructions described connector binary upload, agent-assisted Tier 2 upload, and Tier 3 fallback as alternate routes.
@@ -81,3 +82,13 @@ Disposition:
 ## Remaining validation
 
 GitHub Actions must pass on the latest PR head. Owner review remains required. This audit does not claim that legacy flat assets have been migrated or that human visual review has occurred.
+
+
+## Follow-up structural migration — 2026-12-08
+
+- Moved all 20 legacy per-reference color-plate and layout-wireframe SVGs into their matching `assets/plates/<ref-id>/` directories.
+- Moved both shared seed SVGs into `assets/plates/seed/`.
+- Updated all 10 affected reference cards to canonical paths.
+- Verified destination content matched source content before removing the old root-level copies.
+- The validator now fails on any SVG directly inside `assets/plates/`.
+- Historical analysis files were not fabricated; new standard/forensic ingests must include decode analysis and visual blueprint.
