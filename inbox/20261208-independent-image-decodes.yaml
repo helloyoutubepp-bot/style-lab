@@ -36,3 +36,22 @@ items:
 pending:
   - "Source creator/publication/license unknown for both references; keep reference-only."
   - "No reconstruction prompts generated; user requested independent decode records only."
+
+
+# Current repository state, reconciled against the Git tree on 2026-12-08.
+# image_storage above records the intake-time state; these originals have since been owner-uploaded and verified.
+repository_reconciliation:
+  as_of: 2026-12-08
+  items:
+    - reference_id: ref-20261208-1a2b
+      image_upload_status: verified
+      image_path: assets/images/ref-20261208-1a2b.jpg
+      git_blob_sha: 2d88f0c5df80094c83c3a1b98309bdc536ba9c6d
+      color_plate: assets/plates/ref-20261208-1a2b/color-plate.svg
+      layout_wireframe: assets/plates/ref-20261208-1a2b/layout-wireframe.svg
+    - reference_id: ref-20261208-2b3c
+      image_upload_status: verified
+      image_path: assets/images/ref-20261208-2b3c.jpg
+      git_blob_sha: 681bd9d831ec02e12c4f6f714320e54e17cc93fb
+      color_plate: assets/plates/ref-20261208-2b3c/color-plate.svg
+      layout_wireframe: assets/plates/ref-20261208-2b3c/layout-wireframe.svg
