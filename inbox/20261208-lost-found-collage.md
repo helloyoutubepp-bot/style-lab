@@ -15,3 +15,10 @@
 - Source attachment SHA-256: `bf5ac60fcbb81eb66dcdc2cadd544c712b79c26285de2291cb0456b86cdedcdf`
 - Status: text record and SVG sidecars prepared on ingest branch; index updated after asset creation.
 - Pending: creator/publication/license verification remains unknown; retain reference-only. No reconstruction prompt generated because reconstruction was not requested.
+
+
+## Current repository reconciliation — 2026-12-08
+
+- The original has since been owner-uploaded and verified at `assets/images/ref-20261208-0ccb.jpg` (Git blob SHA `5df71cb4b83d7510bb072be68c7c54660de2480b`). The Tier 3 note above is retained as intake-time history.
+- Canonical color plate: `assets/plates/ref-20261208-0ccb/color-plate.svg`.
+- Canonical layout wireframe: `assets/plates/ref-20261208-0ccb/layout-wireframe.svg`.
