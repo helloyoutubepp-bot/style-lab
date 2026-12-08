@@ -18,6 +18,7 @@ created: 2026-12-07
 image_storage_note: "Original image is present at assets/images/ref-20261207-c91d.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
 image_path: "assets/images/ref-20261207-c91d.jpg"
 image_stored: tier2
+asset_layout: legacy-flat-v0
 blob_sha: "9a27aa08e5c95801566613f22e485a5e8e12b73d"
 source_url: ""
 source_title: "User-uploaded image in ChatGPT conversation"
