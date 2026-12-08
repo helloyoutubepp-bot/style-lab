@@ -22,7 +22,7 @@ created: 2026-12-07
 image_storage_note: "Original image is present at assets/images/ref-20261207-c4e8.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
 image_path: "assets/images/ref-20261207-c4e8.jpg"
 image_stored: tier2
-asset_layout: legacy-flat-v0
+asset_layout: per-reference-directory-v1
 blob_sha: "07108c3ab0bec28457949cbde16e925f9046b7ca"
 source_url: ""
 source_title: "Owner-supplied archaeological editorial collage"
@@ -83,5 +83,5 @@ confidence:
     - "Color values are quantized from the uploaded raster; semantic roles are interpreted."
     - "Creator, original publication and license are unknown."
 assets:
-  color_plate: assets/plates/ref-20261207-c4e8-color-plate.svg
-  layout_wireframe: assets/plates/ref-20261207-c4e8-layout-wireframe.svg
+  color_plate: assets/plates/ref-20261207-c4e8/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-c4e8/layout-wireframe.svg
