@@ -19,6 +19,7 @@ image_path: ""
 image_stored: tier3
 image_upload_status: pending_owner_upload
 blob_sha: null
+source_sha256: "8a24d6ce71c328f016963a26a149cb708c4e1bac22386771446a3904234788b7"
 asset_layout: per-reference-directory-v1
 source_url: ""
 source_title: "What did Egypt offer to the world - Karim Harby"
@@ -72,3 +73,7 @@ visual_brief:
     correction_prompt: ""
 overlays_excluded: []
 privacy_review: passed
+
+assets:
+  color_plate: "assets/plates/ref-20261208-d3e7/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261208-d3e7/layout-wireframe.svg"
