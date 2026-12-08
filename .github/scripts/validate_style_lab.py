@@ -314,6 +314,12 @@ def validate_reference_storage():
 
 def validate_session_ledgers():
     """Validate sequential and multi-image session ledgers when present."""
+    inbox_root = ROOT / "inbox"
+    for child in inbox_root.iterdir() if inbox_root.exists() else []:
+        if child.is_file() and child.name != ".gitkeep":
+            fail(f"{rel(child)}: intake journals must be stored under inbox/batches/")
+        elif child.is_dir() and child.name not in {"batches", "sessions"}:
+            fail(f"{rel(child)}: inbox root may contain only batches/ and sessions/")
     sessions = ROOT / "inbox/sessions"
     if not sessions.exists():
         return
