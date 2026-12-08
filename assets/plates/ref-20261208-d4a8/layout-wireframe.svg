@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="1037" viewBox="0 0 736 1037">
+<rect width="736" height="1037" fill="#dedbcd"/>
+<path d="M0 0 H354 L335 160 L356 290 L330 430 L347 570 L325 735 L346 890 L330 1037 H0 Z" fill="#1c2625"/>
+<g fill="none" stroke="#8d8a7b" stroke-width="3">
+<rect x="103" y="135" width="345" height="373" transform="rotate(4 103 135)"/>
+<path d="M510 0 H736 V355 H510 Z" stroke-dasharray="8 7"/>
+<path d="M558 80 L542 665" stroke="#9b9278" stroke-width="18"/>
+<rect x="206" y="497" width="383" height="280" rx="10" fill="#4c5146"/>
+<rect x="280" y="552" width="200" height="150" rx="8" fill="#d6d5c4"/>
+<circle cx="405" cy="448" r="58" fill="#252b29"/>
+<rect x="225" y="720" width="355" height="112" fill="#ccc9af"/>
+</g>
+<g font-family="Arial" font-size="20" fill="#292d29">
+<text x="20" y="60">DARK OPEN FIELD</text><text x="535" y="52">PROTECTED EMPTY IVORY</text>
+<text x="100" y="300">FIGURE CUTOUT</text><text x="300" y="635">TV + EYE</text><text x="380" y="430">DIAL</text><text x="310" y="790">ORDER FORM</text>
+</g>
+</svg>

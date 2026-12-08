@@ -74,3 +74,16 @@ items:
     image_path: ""
     outputs: {card: library/refs/ref-20261208-d3e7.yaml, directory: assets/plates/ref-20261208-d3e7/}
     notes: "Standard independent decode; original must be manually uploaded by owner to assets/images/ref-20261208-d3e7.jpg; creator/license unknown; reference-only."
+
+  - item_id: image-007
+    reference_id: ref-20261208-d4a8
+    received_order: 7
+    received_at: 2026-12-08
+    source_filename: "Collage 246.jpg"
+    source_sha256: 6d0518fb479229eb7932cce12981e3c612360efdc5c3147a9806253a16c312e5
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs: {card: library/refs/ref-20261208-d4a8.yaml, directory: assets/plates/ref-20261208-d4a8/}
+    notes: "Independent standard decode; original must be manually uploaded by owner to assets/images/ref-20261208-d4a8.jpg; creator/license unknown; reference-only."

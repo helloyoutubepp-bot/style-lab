@@ -1,0 +1,439 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "Collage 246.jpg",
+    "sha256": "6d0518fb479229eb7932cce12981e3c612360efdc5c3147a9806253a16c312e5",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 1037,
+    "aspect_ratio": 0.7097396335583414,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Dark green-black torn paper field",
+      "description": "Large textured dark field on left, ending in an irregular vertical torn edge.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 49,
+        "y2": 100
+      },
+      "orientation_alignment": "Full-height left field; irregular vertical edge",
+      "overlaps_layers": [
+        "ivory paper ground",
+        "backing paper"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Warm ivory paper field",
+      "description": "Light cream textured paper covering right half and forming broad open space.",
+      "normalized_box": {
+        "x1": 47,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Full-height right field",
+      "overlaps_layers": [
+        "dark field at torn boundary"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Faded backing photograph/paper",
+      "description": "Large faded translucent-looking paper rectangle behind the people and printed fragments.",
+      "normalized_box": {
+        "x1": 14,
+        "y1": 13,
+        "x2": 61,
+        "y2": 49
+      },
+      "orientation_alignment": "Slightly angled horizontal rectangle",
+      "overlaps_layers": [
+        "dark ground",
+        "figures",
+        "paper fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Two-person vintage photographic cutout",
+      "description": "Monochrome/sepia cutout of two standing young people, positioned left of the TV.",
+      "normalized_box": {
+        "x1": 14,
+        "y1": 25,
+        "x2": 43,
+        "y2": 74
+      },
+      "orientation_alignment": "Vertical figures; irregular cutout contour",
+      "overlaps_layers": [
+        "backing photo",
+        "printed papers",
+        "TV edge"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Vintage television body",
+      "description": "Large aged television set with ribbed side details and a front screen, spanning lower center.",
+      "normalized_box": {
+        "x1": 28,
+        "y1": 48,
+        "x2": 80,
+        "y2": 75
+      },
+      "orientation_alignment": "Mostly horizontal; front-facing",
+      "overlaps_layers": [
+        "figures",
+        "advertisement sheets",
+        "order-form strip"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Eye inside television screen",
+      "description": "Large monochrome close-up eye displayed inside the TV screen.",
+      "normalized_box": {
+        "x1": 38,
+        "y1": 53,
+        "x2": 65,
+        "y2": 69
+      },
+      "orientation_alignment": "Centered within TV screen",
+      "overlaps_layers": [
+        "TV screen frame"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Circular dial/gauge",
+      "description": "Round analog dial with pointer and dark rim, overlapping printed papers above TV.",
+      "normalized_box": {
+        "x1": 47,
+        "y1": 38,
+        "x2": 62,
+        "y2": 49
+      },
+      "orientation_alignment": "Circular, near center",
+      "overlaps_layers": [
+        "price sheets",
+        "TV top edge"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Printed price and advertisement sheets",
+      "description": "Overlapping small printed paper clippings with price headings and dense text.",
+      "normalized_box": {
+        "x1": 43,
+        "y1": 34,
+        "x2": 83,
+        "y2": 58
+      },
+      "orientation_alignment": "Angled/overlapping paper rectangles",
+      "overlaps_layers": [
+        "backing photo",
+        "dial",
+        "TV",
+        "vertical strip"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Narrow vertical torn paper strip",
+      "description": "Tall, narrow torn strip with a pointed top and dark/colored fragments near its middle.",
+      "normalized_box": {
+        "x1": 66,
+        "y1": 8,
+        "x2": 75,
+        "y2": 64
+      },
+      "orientation_alignment": "Vertical irregular strip",
+      "overlaps_layers": [
+        "ivory ground",
+        "price sheets"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "TV order-form strip",
+      "description": "Narrow printed form with table rules and labels directly below the TV screen/body.",
+      "normalized_box": {
+        "x1": 31,
+        "y1": 69,
+        "x2": 79,
+        "y2": 80
+      },
+      "orientation_alignment": "Horizontal strip",
+      "overlaps_layers": [
+        "TV lower edge",
+        "paper background"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Lower-left text fragment",
+      "description": "Narrow torn clipping with partial small printed prose.",
+      "normalized_box": {
+        "x1": 16,
+        "y1": 76,
+        "x2": 31,
+        "y2": 95
+      },
+      "orientation_alignment": "Vertical-ish narrow clipping",
+      "overlaps_layers": [
+        "dark ground",
+        "ivory torn boundary"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "Lower-right dark torn shard",
+      "description": "Narrow dark plum/charcoal torn-paper fragment near right lower edge.",
+      "normalized_box": {
+        "x1": 78,
+        "y1": 72,
+        "x2": 85,
+        "y2": 90
+      },
+      "orientation_alignment": "Vertical irregular shard",
+      "overlaps_layers": [
+        "ivory ground"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper-right ivory open field",
+      "normalized_box": {
+        "x1": 76,
+        "y1": 0,
+        "x2": 100,
+        "y2": 34
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "top and right canvas edges",
+        "narrow vertical torn strip",
+        "central paper collage"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "Upper-middle ivory opening",
+      "normalized_box": {
+        "x1": 54,
+        "y1": 0,
+        "x2": 76,
+        "y2": 31
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "irregular dark/ivory split",
+        "narrow vertical torn strip",
+        "top canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Upper-left dark textured opening",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 45,
+        "y2": 13
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "top and left canvas edges",
+        "backing paper upper edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Mid-right ivory margin",
+      "normalized_box": {
+        "x1": 85,
+        "y1": 34,
+        "x2": 100,
+        "y2": 72
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "right canvas edge",
+        "advertisement/TV cluster",
+        "lower-right torn shard"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 56:44 occupied-to-open space; visual estimate.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.34,
+        "basis": "Dark paper texture and small amount of backing paper; no major focal object."
+      },
+      {
+        "region": "top-right",
+        "density": 0.12,
+        "basis": "Broad open ivory paper; narrow vertical strip is the main interruption."
+      },
+      {
+        "region": "center",
+        "density": 0.78,
+        "basis": "Figures, printed sheets, dial, TV top and torn strip overlap."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.61,
+        "basis": "Figure legs, TV, order form and narrow text clipping."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.32,
+        "basis": "TV edge and small torn shard against open ivory field."
+      }
+    ],
+    "margins": "Generous open margin in upper-right and moderate open space in upper-left; collage cluster is centered slightly below midpoint.",
+    "alignment_axes": [
+      "Irregular vertical dark/ivory split around x=47%",
+      "TV horizontal axis across lower center",
+      "Vertical axis of narrow torn strip near x=70%"
+    ],
+    "focal_hierarchy": [
+      "Eye in TV screen",
+      "Vintage TV body",
+      "Two-person cutout",
+      "Dial and printed price sheets",
+      "Small lower paper fragments"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#D6D5C4",
+      "role": "warm pale ivory paper",
+      "measurement": "sampled",
+      "share_estimate": 0.123
+    },
+    {
+      "hex": "#DAD9CA",
+      "role": "light cream paper and highlights",
+      "measurement": "sampled",
+      "share_estimate": 0.108
+    },
+    {
+      "hex": "#1C2625",
+      "role": "deep green-black ground",
+      "measurement": "sampled",
+      "share_estimate": 0.102
+    },
+    {
+      "hex": "#3A3E38",
+      "role": "charcoal olive shadow",
+      "measurement": "sampled",
+      "share_estimate": 0.101
+    },
+    {
+      "hex": "#CCC9AF",
+      "role": "aged beige paper",
+      "measurement": "sampled",
+      "share_estimate": 0.092
+    },
+    {
+      "hex": "#858576",
+      "role": "muted gray-olive midtone",
+      "measurement": "sampled",
+      "share_estimate": 0.087
+    },
+    {
+      "hex": "#DDDDCF",
+      "role": "pale paper highlight",
+      "measurement": "sampled",
+      "share_estimate": 0.084
+    },
+    {
+      "hex": "#2A3635",
+      "role": "dark teal-charcoal paper",
+      "measurement": "sampled",
+      "share_estimate": 0.082
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "dark green-black and ivory paper grounds",
+      "relationship": "split base paper with irregular torn vertical boundary",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "faded backing photograph/paper rectangle",
+      "relationship": "sits over the left ground and under the collage",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "two-person photographic cutout",
+      "relationship": "overlaps backing paper and sits left of the TV",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "printed price/advertisement clippings and tall torn strip",
+      "relationship": "overlap backing image and partially tuck behind the dial/TV",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "circular dial/gauge",
+      "relationship": "foreground element over printed paper near TV top",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "vintage television with eye image",
+      "relationship": "dominant foreground anchor over people/paper edges",
+      "confidence": "high"
+    },
+    {
+      "z_order": 6,
+      "element": "order form and small lower torn clippings",
+      "relationship": "foreground paper fragments at lower edge of TV cluster",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": "736x1037 RGB",
+    "sha256": "6d0518fb479229eb7932cce12981e3c612360efdc5c3147a9806253a16c312e5",
+    "palette_method": "Pillow median-cut quantization to 12 colors; top 8 bins reported; shares approximate."
+  },
+  "confidence_notes": [
+    "Canvas dimensions and major color fields measured from the uploaded raster.",
+    "Bounding boxes are visual estimates; irregular torn edges make exact semantic bounds approximate.",
+    "Small printed text is partly occluded and low-resolution; uncertain words are not completed.",
+    "The intended theme (television, surveillance, visual media, memory) is inferred, not confirmed."
+  ]
+}

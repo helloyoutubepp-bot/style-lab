@@ -1,0 +1,87 @@
+id: ref-20261208-d4a8
+schema_version: 1
+type: ref
+title: Vintage television eye collage
+summary: "Portrait archival cut-paper collage with a vintage television displaying a large eye, two-person photo cutout, printed ephemera and a split charcoal/ivory paper ground"
+status: candidate
+school: [editorial, retro-print, archival-collage]
+beats: [hook, setup, reveal, transition]
+mood: [mysterious, nostalgic, curious, restrained]
+spectrum: {density: 6, color_count: 2, contrast: 8, ornament: 7, type_variety: 3, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: owner-upload}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Owner-supplied conversation image. Creator, publication, date and license unknown. Theme of television/surveillance/media is inference only. Exact identities of pictured people are not assigned."
+created: 2026-12-08
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_sha256: "6d0518fb479229eb7932cce12981e3c612360efdc5c3147a9806253a16c312e5"
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "Collage 246.jpg"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Portrait cut-paper collage built around a vintage television displaying a large monochrome eye."
+  medium: "Digital mixed-media collage simulating aged paper, torn cutouts, archival photography, printed ephemera and a distressed analog television."
+  purpose: "Observed combination of people, television, eye and printed ephemera; inferred theme may involve looking, television, surveillance or media memory."
+  elements:
+    - {name: "Dark green-black field", box: [0, 0, 49, 100], importance: dominant}
+    - {name: "Warm ivory field", box: [47, 0, 100, 100], importance: dominant}
+    - {name: "Two-person cutout", box: [14, 25, 43, 74], importance: dominant}
+    - {name: "Vintage television", box: [28, 48, 80, 75], importance: dominant}
+    - {name: "Eye in television screen", box: [38, 53, 65, 69], importance: dominant}
+    - {name: "Circular dial", box: [47, 38, 62, 49], importance: secondary}
+    - {name: "Printed price sheets", box: [43, 34, 83, 58], importance: secondary}
+    - {name: "Narrow torn vertical strip", box: [66, 8, 75, 64], importance: secondary}
+    - {name: "Order form", box: [31, 69, 79, 80], importance: secondary}
+  exact_text: ["PRICE £7.44 [partly obscured]", "PRICE £7.99", "0p monthly [partial]", "HOW MANY", "ORDER NO.", "SIZE", "COLOUR", "Collar: 18, 18½, 19ins. [partial]"]
+  palette:
+    - {hex: "#D6D5C4", share: 12.3, role: "warm pale ivory paper", measurement: sampled}
+    - {hex: "#DAD9CA", share: 10.8, role: "light cream paper", measurement: sampled}
+    - {hex: "#1C2625", share: 10.2, role: "deep green-black ground", measurement: sampled}
+    - {hex: "#3A3E38", share: 10.1, role: "charcoal olive shadow", measurement: sampled}
+    - {hex: "#CCC9AF", share: 9.2, role: "aged beige paper", measurement: sampled}
+    - {hex: "#858576", share: 8.7, role: "muted gray-olive midtone", measurement: sampled}
+    - {hex: "#DDDDCF", share: 8.4, role: "pale paper highlight", measurement: sampled}
+    - {hex: "#2A3635", share: 8.2, role: "dark teal-charcoal paper", measurement: sampled}
+  lighting: "Flat diffuse collage treatment; depth comes from overlapping torn paper and tonal separation."
+  composition: "Portrait canvas with irregular vertical split near x=47%; dense analog-media collage sits in the middle/lower area, leaving a large open ivory upper-right field and a textured dark upper-left opening."
+  positive_space_map:
+    - {element: "Two-person cutout", box: [14, 25, 43, 74], importance: dominant}
+    - {element: "TV body", box: [28, 48, 80, 75], importance: dominant}
+    - {element: "Eye in TV", box: [38, 53, 65, 69], importance: dominant}
+    - {element: "Dial", box: [47, 38, 62, 49], importance: secondary}
+  negative_space_map:
+    - {region: "Upper-right ivory field", box: [76, 0, 100, 34], fill_state: subtle_background_texture, balance_essential: true}
+    - {region: "Upper-middle ivory opening", box: [54, 0, 76, 31], fill_state: subtle_background_texture, balance_essential: true}
+    - {region: "Upper-left dark opening", box: [0, 0, 45, 13], fill_state: subtle_background_texture, balance_essential: true}
+    - {region: "Mid-right ivory margin", box: [85, 34, 100, 72], fill_state: subtle_background_texture, balance_essential: true}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 56:44 occupied-to-open space."
+    regional_density: ["top-left: medium-low", "top-right: low", "center: high", "bottom-left: medium-high", "bottom-right: medium-low"]
+    margins_and_spacing: "Large upper-right negative space; collage cluster centered slightly below midpoint."
+    alignment_axes: ["irregular vertical split at x=47%", "horizontal TV axis", "vertical torn strip"]
+    focal_hierarchy: "Eye in TV; TV body; two-person cutout; dial and printed sheets; small paper fragments."
+  camera_language: "Flat front-facing graphic collage; no depicted room or perspective environment."
+  design_philosophy: "A vintage television frames an eye as a central metaphor, while human photography and printed commercial ephemera suggest archival media memory."
+  transfer_notes:
+    - "Transferable: split torn-paper ground, central analog-media metaphor, archival ephemera, restrained two-family palette, asymmetric lower-center cluster."
+    - "Reference-specific: exact people, eye image, TV design and printed scraps."
+    - "Do not reproduce source-specific photographs or printed fragments without rights clearance."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-d4a8/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-d4a8/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: "assets/plates/ref-20261208-d4a8/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261208-d4a8/layout-wireframe.svg"
