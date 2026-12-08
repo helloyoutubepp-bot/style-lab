@@ -54,8 +54,6 @@ assets/
       color-plate.svg
       layout-wireframe.svg
       reconstruction-prompt.md    # only when applicable
-      fidelity-audit.md            # only when candidate supplied
-      correction-prompt.md         # only when candidate supplied (test folder)
       tests/
         <test-id>/
           decode-analysis.md        # test-specific analysis, if applicable
@@ -69,11 +67,11 @@ Do not create SVG or per-reference files directly in assets/plates/. Shared seed
 
 ## Owner upload lifecycle
 
-1. Assign the reference ID and tell the owner the exact destination filename.
-2. Continue the decode and create independent text artifacts if the source image is accessible in the current session.
-3. If the safety gate requires the original to be withheld, use `image_stored: tier3`, `image_upload_status: withheld_privacy`, empty `image_path`, and null `blob_sha`; do not request the sensitive original. Otherwise, until the owner uploads the original and the exact repository file is verified, card fields are: image_stored: tier3, image_upload_status: pending_owner_upload, image_path: "", blob_sha: null.
-4. After verification, update to image_stored: tier2, image_upload_status: verified, exact image_path, and the Git blob SHA. Do not use the source SHA-256 as the Git blob SHA; they are different identifiers.
-5. Only then may the original-image storage step be marked complete. Do not change or re-encode the owner's binary.
+1. Assign the reference ID and apply the safety/privacy gate before requesting or storing the original.
+2. Continue the decode and create independent text artifacts only if the source image is accessible and safe to process.
+3. If the safety gate requires the original to be withheld, use `image_stored: tier3`, `image_upload_status: withheld_privacy`, empty `image_path`, and null `blob_sha`; do not request or archive the sensitive original.
+4. Otherwise, tell the owner the exact destination filename and wait for their manual upload. Until the exact repository file is verified, card fields are: `image_stored: tier3`, `image_upload_status: pending_owner_upload`, `image_path: ""`, `blob_sha: null`.
+5. After verification, update to `image_stored: tier2`, `image_upload_status: verified`, exact `image_path`, and the Git blob SHA. Do not use the source SHA-256 as the Git blob SHA; they are different identifiers. Do not change or re-encode the owner's binary.
 
 ## Legacy records
 
