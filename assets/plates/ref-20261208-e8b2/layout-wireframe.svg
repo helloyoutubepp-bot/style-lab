@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="1156" viewBox="0 0 736 1156">
+<rect width="736" height="1156" fill="#fffdf3"/>
+<path d="M0 0 H360 L335 160 L310 330 L345 520 L315 710 L360 900 L335 1156 H0 Z" fill="#212220"/>
+<g fill="#e8dfbd" stroke="#b5a987" stroke-width="3">
+<rect x="140" y="165" width="340" height="460" opacity=".65"/>
+<rect x="170" y="390" width="470" height="430" opacity=".8"/>
+<rect x="75" y="620" width="590" height="500" opacity=".75"/>
+</g>
+<g fill="#d5d1c5" stroke="#555" stroke-width="4">
+<rect x="286" y="150" width="205" height="220" rx="12"/>
+<rect x="210" y="505" width="380" height="270" rx="18"/>
+<rect x="235" y="830" width="325" height="245"/>
+</g>
+<g fill="none" stroke="#333" stroke-width="3"><ellipse cx="425" cy="455" rx="54" ry="52"/><path d="M425 455 L465 430"/></g>
+<g fill="#333" font-family="Arial" font-size="22"><text x="300" y="260">GAS-MASK</text><text x="300" y="640">TV + EYE</text><text x="270" y="955">ARCHIVAL PHOTO</text></g>
+<rect x="500" y="0" width="236" height="470" fill="none" stroke="#c8bfa9" stroke-dasharray="12 9" stroke-width="3"/>
+<text x="515" y="220" font-family="Arial" font-size="20" fill="#777">PROTECTED</text><text x="515" y="250" font-family="Arial" font-size="20" fill="#777">OPEN FIELD</text>
+</svg>
