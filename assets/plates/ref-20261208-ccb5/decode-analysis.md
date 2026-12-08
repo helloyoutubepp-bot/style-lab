@@ -107,4 +107,4 @@ School: editorial (primary), retro-print.
 High confidence: canvas, major boxes, headline text. Medium confidence: newspaper body transcription, layer order of the thread relative to the figure, rotation angles. Unknown: creator, original publication and license.
 
 ## Tool notes
-`analyze.py` palette sampling produced `share_estimate` values above 1. `getcolors()` returns `(count, index)` tuples, and the code appears to read them in swapped order. As a result, its blueprint could not be saved. This needs a separate fix PR. It was not changed here.
+`analyze.py` palette sampling produced `share_estimate` values above 1, so its blueprint could not be saved. Cause (corrected after inspection): `getcolors()` returns `(pixel_count, palette_index)` pairs, and the share denominator summed the palette index (`item[1]`) instead of the pixel count (`item[0]`); the pair order itself was read correctly. Fixed in PR #25 (`fix/analyze-palette-share`). Re-running the fixed tool on this image confirmed the recorded palette values; no measurements were changed.

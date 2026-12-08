@@ -504,7 +504,7 @@
     }
   ],
   "tool_observations": {
-    "analyze_py": "tools/visual_analysis/analyze.py ran but its blueprint failed schema validation: palette share_estimate values exceeded 1 (getcolors() tuple order appears swapped in palette_samples). Palette here was re-measured with a separate Pillow/NumPy script.",
+    "analyze_py": "tools/visual_analysis/analyze.py ran but its blueprint failed schema validation: palette share_estimate values exceeded 1 because the share denominator summed getcolors() palette indices instead of pixel counts (fixed in PR #25). Palette here was measured with a separate Pillow/NumPy script; the fixed tool's output agrees with it.",
     "exif": "No EXIF metadata present.",
     "ocr": "Not run; text transcribed manually from the visible image."
   },
