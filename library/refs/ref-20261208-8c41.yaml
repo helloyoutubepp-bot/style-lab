@@ -24,6 +24,7 @@ image_path: "assets/images/ref-20261208-8c41.jpg"
 blob_sha: "620a7f68868ba9697ce5a735cc52dbb0dbe3f952"
 asset_layout: per-reference-directory-v1
 source_sha256: "a94e100468dd185da88288bf72f8a7f41c7e3ad2bdbd142c3dcaa6b5d4bae238"
+source_url: ""
 source_title: "Owner-supplied image: Le milieu.jpg"
 creator: unknown
 license: unknown
