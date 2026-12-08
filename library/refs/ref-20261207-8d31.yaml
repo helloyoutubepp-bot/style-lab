@@ -75,3 +75,7 @@ confidence:
     - "No legible text is present."
     - "Palette values were measured by 12-color median-cut quantization of the supplied 736x711 raster; semantic roles are interpreted."
     - "Creator, publication, location and license are unknown; rights remain reference-only."
+
+assets:
+  color_plate: assets/plates/ref-20261207-8d31-color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-8d31-layout-wireframe.svg
