@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "BLiNDNeSS,[collage - 23 x 23 cm] 2014.jpg",
+    "sha256": "6789a513c875b542e26245becc59f373498eb4f7fdfd8c2a95d1fba26864c40f",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 733,
+    "aspect_ratio": 1.0041,
+    "orientation": "square"
+  },
+  "positive_space_map": [
+    {
+      "element": "face photograph",
+      "description": "Cropped grayscale lower-face portrait in yellowed mount.",
+      "normalized_box": {
+        "x1": 26,
+        "y1": 34,
+        "x2": 75,
+        "y2": 88
+      },
+      "orientation_alignment": "upright, slightly right of center",
+      "overlaps_layers": [
+        "mount",
+        "lower documents"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "black diagonal strip",
+      "description": "Dark strip with pale markings.",
+      "normalized_box": {
+        "x1": 18,
+        "y1": 7,
+        "x2": 92,
+        "y2": 53
+      },
+      "orientation_alignment": "diagonal rising right",
+      "overlaps_layers": [
+        "stamp sheet",
+        "right paper"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "stamp grid",
+      "description": "Faded repeated stamp impressions.",
+      "normalized_box": {
+        "x1": 2,
+        "y1": 1,
+        "x2": 66,
+        "y2": 65
+      },
+      "orientation_alignment": "near-horizontal grid",
+      "overlaps_layers": [
+        "black strip"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "lower documents",
+      "description": "Aged typed fragments and rotated slips.",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 61,
+        "x2": 99,
+        "y2": 99
+      },
+      "orientation_alignment": "mostly horizontal with angled inserts",
+      "overlaps_layers": [
+        "portrait mount"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper-right pale wedge",
+      "normalized_box": {
+        "x1": 67,
+        "y1": 1,
+        "x2": 99,
+        "y2": 22
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "black strip",
+        "top and right edges"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "irregular perimeter gaps",
+      "normalized_box": {
+        "x1": 1,
+        "y1": 1,
+        "x2": 99,
+        "y2": 99
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "collage perimeter"
+      ],
+      "balance_essential": true,
+      "confidence": "low"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "approximately 88:12",
+    "regional_density": [
+      {
+        "region": "upper-left",
+        "density": 0.78,
+        "basis": "stamp grid and diagonal strip"
+      },
+      {
+        "region": "upper-right",
+        "density": 0.58,
+        "basis": "strip, ruled sheet, and pale wedge"
+      },
+      {
+        "region": "center",
+        "density": 0.95,
+        "basis": "portrait and mount"
+      },
+      {
+        "region": "lower-left",
+        "density": 0.82,
+        "basis": "typed fragments"
+      },
+      {
+        "region": "lower-right",
+        "density": 0.91,
+        "basis": "overlapping slips and handwriting"
+      }
+    ],
+    "margins": "Narrow irregular perimeter; collage approaches all edges.",
+    "alignment_axes": [
+      "rising diagonal left-to-right",
+      "horizontal document baselines"
+    ],
+    "focal_hierarchy": [
+      "face crop",
+      "black diagonal strip",
+      "stamp grid",
+      "lower/right documents"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#D8D6C9",
+      "role": "aged paper ground",
+      "measurement": "estimated",
+      "share_estimate": 0.32
+    },
+    {
+      "hex": "#B8B7AA",
+      "role": "faded paper and stamp impressions",
+      "measurement": "estimated",
+      "share_estimate": 0.25
+    },
+    {
+      "hex": "#282823",
+      "role": "dark strip and deepest ink",
+      "measurement": "estimated",
+      "share_estimate": 0.18
+    },
+    {
+      "hex": "#77766C",
+      "role": "portrait midtones",
+      "measurement": "estimated",
+      "share_estimate": 0.15
+    },
+    {
+      "hex": "#E9DDAA",
+      "role": "yellowed mount",
+      "measurement": "estimated",
+      "share_estimate": 0.08
+    },
+    {
+      "hex": "#A65D43",
+      "role": "faint red marks",
+      "measurement": "estimated",
+      "share_estimate": 0.02
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "pale base paper",
+      "relationship": "full-canvas substrate",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "faded stamp sheet and document fragments",
+      "relationship": "background paper layers",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "black diagonal strip",
+      "relationship": "crosses stamp field; behind portrait mount",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "yellowed mount",
+      "relationship": "frames central portrait",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "grayscale face photograph",
+      "relationship": "dominant foreground element",
+      "confidence": "high"
+    }
+  ],
+  "confidence_notes": [
+    "Coordinates are visual estimates from 736×733 pixels.",
+    "Palette values are estimated, not sampled.",
+    "Small document text is not reliably legible.",
+    "User confirms the work is metaphorical, not real records or a real person."
+  ]
+}
