@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460">
+<rect width="1000" height="460" fill="#f7f4ec"/>
+<text x="40" y="52" font-family="Georgia,serif" font-size="28" fill="#4E4946">REF-20261207-3F7A · MEASURED PALETTE</text>
+<text x="40" y="82" font-family="Arial,sans-serif" font-size="16" fill="#625d55">735 × 413 source raster · 12-color median-cut quantization · roles interpreted</text>
+<g font-family="Arial,sans-serif" fill="#292725">
+<rect x="40" y="120" width="145" height="180" rx="6" fill="#F8F7F8"/><text x="48" y="330" font-size="17">#F8F7F8</text><text x="48" y="355" font-size="15">13.7% · ground</text>
+<rect x="205" y="120" width="145" height="180" rx="6" fill="#4E4946"/><text x="213" y="330" font-size="17">#4E4946</text><text x="213" y="355" font-size="15">10.9% · dark ink</text>
+<rect x="370" y="120" width="145" height="180" rx="6" fill="#F4C675"/><text x="378" y="330" font-size="17">#F4C675</text><text x="378" y="355" font-size="15">8.7% · date</text>
+<rect x="535" y="120" width="145" height="180" rx="6" fill="#858380"/><text x="543" y="330" font-size="17">#858380</text><text x="543" y="355" font-size="15">7.8% · midtone</text>
+<rect x="700" y="120" width="145" height="180" rx="6" fill="#DEDBD5"/><text x="708" y="330" font-size="17">#DEDBD5</text><text x="708" y="355" font-size="15">6.3% · paper</text>
+<rect x="865" y="120" width="95" height="180" rx="6" fill="#D3B077"/><text x="870" y="330" font-size="16">#D3B077</text><text x="870" y="355" font-size="14">2.6% · ochre</text>
+</g></svg>
