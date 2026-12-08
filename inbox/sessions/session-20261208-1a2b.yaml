@@ -1,0 +1,32 @@
+session_id: session-20261208-1a2b
+opened: 2026-12-08
+status: complete
+items:
+  - item_id: image-001
+    reference_id: ref-20261208-1a2b
+    received_order: 1
+    received_at: 2026-12-08
+    source_filename: 1000180281.jpg
+    source_sha256: e1836d91fa0f430698154d7b86c4e5cfb06ff4a267b988c2a7f0570b6ad3db63
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: verified
+    image_path: assets/images/ref-20261208-1a2b.jpg
+    outputs:
+      card: library/refs/ref-20261208-1a2b.yaml
+      directory: assets/plates/ref-20261208-1a2b/
+    notes: "Independent portrait reference decode; no cross-analysis."
+  - item_id: image-002
+    reference_id: ref-20261208-2b3c
+    received_order: 2
+    received_at: 2026-12-08
+    source_filename: 1000180282.jpg
+    source_sha256: 584b19007cffc83ba9fadce8d1dea59322a3431eb3633f92aada1163434d3b3c
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: verified
+    image_path: assets/images/ref-20261208-2b3c.jpg
+    outputs:
+      card: library/refs/ref-20261208-2b3c.yaml
+      directory: assets/plates/ref-20261208-2b3c/
+    notes: "Independent landscape reference decode; no cross-analysis."
