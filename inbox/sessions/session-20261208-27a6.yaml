@@ -1,0 +1,18 @@
+session_id: session-20261208-27a6
+opened: 2026-12-08
+status: complete
+items:
+  - item_id: image-001
+    reference_id: ref-20261208-ccb5
+    received_order: 1
+    received_at: 2026-12-08
+    source_filename: Everything_We_Build_Has_Roots_motiondesign_.jpg
+    source_sha256: 15000bdacb7b8089e21a916e1b042656ed83a905943e222b23ace6d1fc0eb3ea
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: verified
+    image_path: assets/images/ref-20261208-ccb5.jpg
+    outputs:
+      card: library/refs/ref-20261208-ccb5.yaml
+      directory: assets/plates/ref-20261208-ccb5/
+    notes: "Standard decode; owner upload verified (blob 212ddd0a, SHA-256 match). Reconstruction prompt added on owner request."

@@ -1,0 +1,30 @@
+batch_date: 2026-12-08
+batch_size: 1
+session_id: session-20261208-27a6
+processing_mode: standard
+relationship: "Single independent reference decode; no cross-analysis."
+items:
+  - reference_id: ref-20261208-ccb5
+    session_item: image-001
+    source_filename: Everything_We_Build_Has_Roots_motiondesign_.jpg
+    source: owner-supplied conversation upload
+    dimensions: "720x1280 RGB"
+    sha256: 15000bdacb7b8089e21a916e1b042656ed83a905943e222b23ace6d1fc0eb3ea
+    rights: reference-only
+    image_storage: tier2
+    image_upload_status: verified
+    git_blob_sha: 212ddd0a46812d48a722d0282d490605a2593c4f
+    image_path: assets/images/ref-20261208-ccb5.jpg
+    status: decoded-and-documented
+    files:
+      - library/refs/ref-20261208-ccb5.yaml
+      - assets/plates/ref-20261208-ccb5/decode-analysis.md
+      - assets/plates/ref-20261208-ccb5/visual-blueprint.json
+      - assets/plates/ref-20261208-ccb5/color-plate.svg
+      - assets/plates/ref-20261208-ccb5/layout-wireframe.svg
+      - assets/plates/ref-20261208-ccb5/reconstruction-prompt.md
+pending:
+  - "Creator/publication/license unknown; keep reference-only."
+blocked: []
+notes:
+  - "tools/visual_analysis/analyze.py palette share_estimate > 1 (schema failure); palette measured separately. Needs its own fix PR."
