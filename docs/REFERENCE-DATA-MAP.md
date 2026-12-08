@@ -58,7 +58,7 @@ assets/
       correction-prompt.md         # only when candidate supplied
 ~~~
 
-Do not create per-reference files directly in assets/plates/. Existing root-level seed files (seed-editorial-color-plate.svg and seed-layout-wireframe.svg) are legacy shared assets and remain in place until a separately reviewed migration. New shared seed assets belong in assets/plates/seed/. No new per-reference files may be added at the root. Each reference directory must contain only that reference's artifacts. Never place two images' decodes in one file or one reference directory.
+Do not create SVG or per-reference files directly in assets/plates/. Shared seed assets belong in assets/plates/seed/. Each reference directory must contain only that reference's artifacts. Never place two images' decodes in one file or one reference directory.
 
 ## Owner upload lifecycle
 
@@ -70,7 +70,7 @@ Do not create per-reference files directly in assets/plates/. Existing root-leve
 
 ## Legacy records
 
-Existing flat files such as assets/plates/ref-<id>-color-plate.svg are legacy layout, not precedent. Do not silently rewrite or delete them. New records must use the per-reference directory convention. A legacy migration requires its own reviewed plan, path-reference update, verification, and owner approval where destructive changes are involved.
+All existing per-reference plate SVGs are migrated into assets/plates/<ref-id>/. New and migrated records use the same directory convention. Historical decode-analysis and visual-blueprint files are retained where they already existed; do not fabricate missing historical analyses. New standard/forensic ingests must include both files.
 
 ## Conflict resolution
 
