@@ -1,7 +1,7 @@
 # Repository consistency audit — reference ingest and asset storage
 
 Date: 2026-12-08
-Scope: full repository tree (178 tracked files) and cross-file search for reference storage, sidecar destinations, batch journals, session intake, and validation rules.
+Scope: recursive repository tree and cross-file search for reference storage, sidecar destinations, batch journals, session intake, and validation rules.
 
 ## Findings
 
