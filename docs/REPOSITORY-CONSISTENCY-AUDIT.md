@@ -101,3 +101,5 @@ GitHub Actions must pass on the latest PR head. Owner review remains required. T
 - Moved the five Test 001 derived artifacts for `ref-20261207-7c3e` from the global `library/analysis/` tree into `assets/plates/ref-20261207-7c3e/tests/test-001/`; updated the reference card pointers. File contents were copied exactly before the old paths were removed.
 - Older batch journals still contain intake-time storage notes and legacy plate paths. Current repository state is being recorded separately as a reconciliation layer so historical observations are not silently rewritten.
 - The active session ledger for `ref-20261208-1a2b` and `ref-20261208-2b3c` was verified against both original binaries and their card blob SHAs; no correction was required.
+
+- Moved four standalone intake journals from the `inbox/` root into `inbox/batches/` and added a canonical naming/placement rule for future batch journals. Historical filenames already inside `inbox/batches/` were preserved; the validator now rejects new journal files or unrelated directories at the inbox root.
