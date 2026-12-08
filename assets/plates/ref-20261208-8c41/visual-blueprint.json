@@ -1,0 +1,343 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "Le milieu.jpg",
+    "sha256": "a94e100468dd185da88288bf72f8a7f41c7e3ad2bdbd142c3dcaa6b5d4bae238",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 735,
+    "height_px": 413,
+    "aspect_ratio": 1.7797,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "Brown portrait card",
+      "description": "Monochrome male portrait with beige name strip",
+      "normalized_box": {
+        "x1": 8,
+        "y1": 4,
+        "x2": 23,
+        "y2": 42
+      },
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Luciano portrait card",
+      "description": "Monochrome frontal male portrait with beige name strip",
+      "normalized_box": {
+        "x1": 26,
+        "y1": 7,
+        "x2": 41,
+        "y2": 43
+      },
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Guerini portrait card",
+      "description": "Monochrome male portrait with beige name strip",
+      "normalized_box": {
+        "x1": 54,
+        "y1": 8,
+        "x2": 71,
+        "y2": 43
+      },
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Upper-right portrait card",
+      "description": "Side-profile monochrome portrait in muted photo print",
+      "normalized_box": {
+        "x1": 70,
+        "y1": 10,
+        "x2": 85,
+        "y2": 45
+      },
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "CIA label",
+      "description": "Large aged paper label reading C.I.A.",
+      "normalized_box": {
+        "x1": 11,
+        "y1": 43,
+        "x2": 33,
+        "y2": 61
+      },
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "DST label",
+      "description": "Large aged paper label reading D.S.T.",
+      "normalized_box": {
+        "x1": 52,
+        "y1": 43,
+        "x2": 69,
+        "y2": 59
+      },
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Leandri portrait card",
+      "description": "Lower-left monochrome male portrait and label",
+      "normalized_box": {
+        "x1": 10,
+        "y1": 61,
+        "x2": 25,
+        "y2": 98
+      },
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Renucci portrait card",
+      "description": "Lower-centre monochrome frontal portrait and label",
+      "normalized_box": {
+        "x1": 39,
+        "y1": 55,
+        "x2": 54,
+        "y2": 91
+      },
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Francisci portrait card",
+      "description": "Lower-centre-right monochrome portrait and label",
+      "normalized_box": {
+        "x1": 53,
+        "y1": 59,
+        "x2": 69,
+        "y2": 98
+      },
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Blemant portrait card",
+      "description": "Lower-right standing figure portrait and label",
+      "normalized_box": {
+        "x1": 68,
+        "y1": 52,
+        "x2": 85,
+        "y2": 92
+      },
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Map fragment",
+      "description": "Faded map/document fragment cropped along right edge",
+      "normalized_box": {
+        "x1": 84,
+        "y1": 47,
+        "x2": 100,
+        "y2": 100
+      },
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "Pins and paper labels",
+      "description": "Small round pushpins and warm beige typewritten name strips",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 30,
+        "x2": 86,
+        "y2": 70
+      },
+      "importance": "subtle",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper_central_gap",
+      "normalized_box": {
+        "x1": 42,
+        "y1": 0,
+        "x2": 54,
+        "y2": 39
+      },
+      "fill_state": "dark textured board",
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "central_gap",
+      "normalized_box": {
+        "x1": 34,
+        "y1": 43,
+        "x2": 51,
+        "y2": 60
+      },
+      "fill_state": "dark textured board",
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower_left_central_gap",
+      "normalized_box": {
+        "x1": 26,
+        "y1": 62,
+        "x2": 39,
+        "y2": 100
+      },
+      "fill_state": "dark textured board",
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 58:42 occupied to open field; visual estimate.",
+    "regional_density": [
+      {
+        "region": "upper",
+        "density": 0.55,
+        "basis": "Four portrait cards and name strips separated by dark gaps."
+      },
+      {
+        "region": "middle",
+        "density": 0.5,
+        "basis": "Two large category labels with visible dark board around them."
+      },
+      {
+        "region": "lower",
+        "density": 0.7,
+        "basis": "Four portrait cards and cropped map occupy most of the lower band."
+      }
+    ],
+    "margins": "Dark board remains visible around and between the paper/photo units; the map is cropped by the right canvas edge.",
+    "alignment_axes": [
+      "Loose two-tier arrangement",
+      "Portrait-card verticals",
+      "Horizontal name strips",
+      "Two separated upper portrait clusters"
+    ],
+    "focal_hierarchy": [
+      "Repeated portrait cards",
+      "C.I.A. and D.S.T. category labels",
+      "Individual name strips",
+      "Right-edge map fragment",
+      "Pins and board texture"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#192022",
+      "role": "deep charcoal-green background",
+      "measurement": "sampled",
+      "share_estimate": 0.152
+    },
+    {
+      "hex": "#2B2D2E",
+      "role": "charcoal grey",
+      "measurement": "sampled",
+      "share_estimate": 0.141
+    },
+    {
+      "hex": "#1F2628",
+      "role": "dark green-black",
+      "measurement": "sampled",
+      "share_estimate": 0.119
+    },
+    {
+      "hex": "#3D3B39",
+      "role": "warm charcoal",
+      "measurement": "sampled",
+      "share_estimate": 0.104
+    },
+    {
+      "hex": "#BDAB9F",
+      "role": "muted dusty beige",
+      "measurement": "sampled",
+      "share_estimate": 0.099
+    },
+    {
+      "hex": "#10191A",
+      "role": "near-black green",
+      "measurement": "sampled",
+      "share_estimate": 0.095
+    },
+    {
+      "hex": "#A19083",
+      "role": "aged taupe",
+      "measurement": "sampled",
+      "share_estimate": 0.089
+    },
+    {
+      "hex": "#836F5E",
+      "role": "muted brown",
+      "measurement": "sampled",
+      "share_estimate": 0.084
+    },
+    {
+      "hex": "#665D55",
+      "role": "dark warm grey-brown",
+      "measurement": "sampled",
+      "share_estimate": 0.065
+    },
+    {
+      "hex": "#D4C8C1",
+      "role": "pale dusty cream",
+      "measurement": "sampled",
+      "share_estimate": 0.052
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "dark charcoal-green textured board",
+      "relationship": "full-canvas background",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "faded map fragment",
+      "relationship": "right-edge background document layer",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "monochrome portrait prints",
+      "relationship": "separate photo cards arranged in two loose tiers",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "beige typewritten name strips",
+      "relationship": "overlap lower edges of portrait cards",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "C.I.A. and D.S.T. paper labels",
+      "relationship": "larger category labels in the middle band",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "round pushpins",
+      "relationship": "small physical attachment details on selected cards and labels",
+      "confidence": "high"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": "735x413 RGB JPEG",
+    "sha256": "a94e100468dd185da88288bf72f8a7f41c7e3ad2bdbd142c3dcaa6b5d4bae238",
+    "palette_method": "Pillow median-cut quantization to 10 colours; whole-canvas pixel shares."
+  },
+  "confidence_notes": [
+    "Dimensions and SHA-256 measured from supplied file.",
+    "Element positions and density estimates are visual approximations.",
+    "Visible names and abbreviations are artwork labels only and are not independently verified.",
+    "No pictured person is identified; no real-world agency or case authenticity is inferred."
+  ]
+}
