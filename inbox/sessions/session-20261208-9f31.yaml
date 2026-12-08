@@ -24,13 +24,12 @@ items:
     source_sha256: a7215cdd034d7771ce834c5d7b8ad1e4f5636f68b989d49fb370daff2d88d94b
     intake_mode: sequential_upload
     decode_status: decoded
-    owner_upload_status: pending_owner_upload
-    image_path: ""
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261208-7d2e.jpg"
     outputs:
       card: library/refs/ref-20261208-7d2e.yaml
       directory: assets/plates/ref-20261208-7d2e/
-    notes: "Independent archival dossier decode; original binary uploaded by owner and verified by its repository path; no comparison with prior references."
-    owner_upload_status: verified_on_pr_branch
+    notes: "Independent archival dossier decode; original manually uploaded by owner and verified at exact repository path; no comparison with prior references."
     image_path: "assets/images/ref-20261208-7d2e.jpg"
   - item_id: image-003
     reference_id: ref-20261208-8c41
