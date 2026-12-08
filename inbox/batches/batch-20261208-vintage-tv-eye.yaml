@@ -1,0 +1,25 @@
+batch_date: 2026-12-08
+batch_id: batch-20261208-vintage-tv-eye
+batch_size: 1
+processing_mode: standard
+relationship: "Single independent image decode; no comparison with other references."
+items:
+  - reference_id: ref-20261208-d4a8
+    source_filename: "Collage 246.jpg"
+    source: owner-supplied conversation upload
+    dimensions: "736x1037 RGB"
+    aspect_ratio: 0.7097
+    sha256: 6d0518fb479229eb7932cce12981e3c612360efdc5c3147a9806253a16c312e5
+    rights: reference-only
+    image_storage: tier3
+    image_upload_status: pending_owner_upload
+    status: decoded-and-documented
+    files:
+      - library/refs/ref-20261208-d4a8.yaml
+      - assets/plates/ref-20261208-d4a8/decode-analysis.md
+      - assets/plates/ref-20261208-d4a8/visual-blueprint.json
+      - assets/plates/ref-20261208-d4a8/color-plate.svg
+      - assets/plates/ref-20261208-d4a8/layout-wireframe.svg
+    notes: "Creator, publication, date and license unknown. Original upload pending owner action."
+pending:
+  - "Owner upload and Git blob verification pending at assets/images/ref-20261208-d4a8.jpg."

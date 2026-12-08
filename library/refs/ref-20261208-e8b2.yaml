@@ -1,0 +1,79 @@
+id: ref-20261208-e8b2
+schema_version: 1
+type: ref
+title: Truth Is Obsolete — archival television collage
+summary: "Portrait paper collage with a vintage television eye, gas-mask portrait, archival photo cutouts, distressed forms and broad open ivory space"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, reveal, transition]
+mood: [mysterious, nostalgic, urgent, cold]
+spectrum: {density: 7, color_count: 2, contrast: 8, ornament: 7, type_variety: 3, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Owner-supplied conversation upload. Filename is 'truth is obsolete.jpg'; no complete headline is confidently visible. Creator, publication and license unknown. Intended meaning is interpretive only."
+created: 2026-12-08
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_sha256: "da328e8214b2c9766646804388b7c3bc86eb8d3ee88e497dc1d21554ffff25cf"
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "truth is obsolete.jpg"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Portrait archival paper collage with a vintage television displaying an eye, gas-mask portrait and distressed document fragments."
+  medium: "Digital mixed-media collage simulating hand-torn paper, photocopied photographs, aged forms and pasted ephemera."
+  purpose: "Inferred conceptual/editorial montage about media, surveillance or truth; exact original argument unknown."
+  elements:
+    - {name: "Dark torn left backing", box: [0, 0, 49, 100], importance: dominant}
+    - {name: "Upper gas-mask portrait", box: [39, 12, 67, 36], importance: dominant}
+    - {name: "Archival two-person cutout", box: [15, 22, 47, 66], importance: secondary}
+    - {name: "Side-profile face cutout", box: [27, 24, 48, 44], importance: secondary}
+    - {name: "Small standing figure", box: [44, 29, 60, 61], importance: secondary}
+    - {name: "Vintage television with eye", box: [28, 43, 78, 68], importance: dominant}
+    - {name: "Lower archival photograph", box: [31, 67, 74, 88], importance: dominant}
+    - {name: "Printed forms and annotations", box: [4, 32, 96, 99], importance: secondary}
+  exact_text: ["No complete, confidently readable headline; small English and Greek printed fragments are occluded or low-resolution."]
+  palette:
+    - {hex: "#FFFFFF", share: 33.0, role: "white background", measurement: sampled}
+    - {hex: "#FDF7CB", share: 10.5, role: "warm pale yellow paper", measurement: sampled}
+    - {hex: "#FFFDD4", share: 8.8, role: "aged cream paper", measurement: sampled}
+    - {hex: "#E3DAB8", share: 8.3, role: "yellowed document stock", measurement: sampled}
+    - {hex: "#0B0C0B", share: 7.3, role: "near-black backing", measurement: sampled}
+    - {hex: "#FDFEF3", share: 7.2, role: "cool white highlight", measurement: sampled}
+    - {hex: "#B6A684", share: 7.0, role: "muted beige/olive", measurement: sampled}
+    - {hex: "#212220", share: 5.3, role: "charcoal green-black", measurement: sampled}
+  lighting: "Flat diffuse presentation; depth comes from paper overlaps, folds, cut edges and photographic grain."
+  composition: "Portrait collage with dark torn left field, pale right ground, central vertical focal chain from gas-mask portrait to eye-in-TV to lower archival photo; broad upper-right open field."
+  positive_space_map: []
+  negative_space_map: []
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 62:38 occupied-to-open background; visual estimate."
+    regional_density: ["top-left: medium", "top-right: low", "center: very high", "bottom-left: high", "bottom-right: medium"]
+    margins_and_spacing: "Broad upper-right pale margin and right-side breathing room; dense collage concentrated in center/lower area."
+    alignment_axes: ["vertical focal chain", "irregular dark-left/light-right split", "horizontal TV and lower-photo axes"]
+    focal_hierarchy: "Eye in television; gas-mask portrait; lower archival photograph; overlapping cutouts; document fragments."
+  camera_language: "Flat front-facing designed collage; embedded photos are straight-on archival cutouts."
+  design_philosophy: "Juxtapose archival human imagery, a media object and bureaucratic fragments to create an ambiguous conceptual narrative while leaving substantial pale space open."
+  transfer_notes:
+    - "Transferable: dark-left/light-right split, vertical focal chain, vintage media object, distressed paper layering and restrained orange accent."
+    - "Reference-specific: source photos, eye image, document fragments, Greek/English text and handwritten marks."
+    - "Do not reproduce source photographs, identifiable people or source-specific documents without rights clearance."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-e8b2/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-e8b2/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+
+assets:
+  color_plate: "assets/plates/ref-20261208-e8b2/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261208-e8b2/layout-wireframe.svg"

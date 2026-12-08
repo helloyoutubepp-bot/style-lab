@@ -1,0 +1,424 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "truth is obsolete.jpg",
+    "sha256": "da328e8214b2c9766646804388b7c3bc86eb8d3ee88e497dc1d21554ffff25cf",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 1156,
+    "aspect_ratio": 0.6366782006920415,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Dark torn left backing",
+      "description": "Large textured dark green-black torn paper field occupying almost the full left half.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 49,
+        "y2": 100
+      },
+      "orientation_alignment": "Irregular vertical torn edge running from top toward lower center.",
+      "overlaps_layers": [
+        "white paper ground",
+        "central collage stack"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Upper gas-mask portrait",
+      "description": "Grayscale archival portrait cutout wearing a large respirator/gas mask.",
+      "normalized_box": {
+        "x1": 39,
+        "y1": 12,
+        "x2": 67,
+        "y2": 36
+      },
+      "orientation_alignment": "Upright, near upper center.",
+      "overlaps_layers": [
+        "circular technical drawing",
+        "paper fragments",
+        "other cutouts"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Archival two-person cutout",
+      "description": "Two people in a vintage grayscale photograph, standing close together on left.",
+      "normalized_box": {
+        "x1": 15,
+        "y1": 22,
+        "x2": 47,
+        "y2": 66
+      },
+      "orientation_alignment": "Upright cutout with irregular paper edge.",
+      "overlaps_layers": [
+        "aged paper",
+        "profile cutout",
+        "television/document stack"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Side-profile face cutout",
+      "description": "Large monochrome profile portrait facing left, overlapping the central collage.",
+      "normalized_box": {
+        "x1": 27,
+        "y1": 24,
+        "x2": 48,
+        "y2": 44
+      },
+      "orientation_alignment": "Profile facing left; horizontal facial axis.",
+      "overlaps_layers": [
+        "two-person photo",
+        "gas-mask portrait",
+        "central standing figure"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Small standing figure",
+      "description": "Dark monochrome full-body figure placed in front of the central collage.",
+      "normalized_box": {
+        "x1": 44,
+        "y1": 29,
+        "x2": 60,
+        "y2": 61
+      },
+      "orientation_alignment": "Vertical, front-facing silhouette-like figure.",
+      "overlaps_layers": [
+        "document forms",
+        "television upper edge"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Orange accent rectangle",
+      "description": "Small saturated orange rectangular paper patch near upper-right of central stack.",
+      "normalized_box": {
+        "x1": 63,
+        "y1": 28,
+        "x2": 78,
+        "y2": 33
+      },
+      "orientation_alignment": "Horizontal rectangle.",
+      "overlaps_layers": [
+        "white ground",
+        "printed document stack"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "Vintage television with eye",
+      "description": "Large retro television set; screen contains a close-up monochrome human eye.",
+      "normalized_box": {
+        "x1": 28,
+        "y1": 43,
+        "x2": 78,
+        "y2": 68
+      },
+      "orientation_alignment": "Mostly horizontal, front-facing set.",
+      "overlaps_layers": [
+        "printed forms",
+        "human cutouts",
+        "lower paper stack"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Circular dial",
+      "description": "Round analog dial or meter with pointer, positioned above the television.",
+      "normalized_box": {
+        "x1": 47,
+        "y1": 35,
+        "x2": 62,
+        "y2": 44
+      },
+      "orientation_alignment": "Circular face, near frontal.",
+      "overlaps_layers": [
+        "price form",
+        "television top edge"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Printed forms and price ephemera",
+      "description": "Layered paper forms with small type, price/monthly-payment text and order fields.",
+      "normalized_box": {
+        "x1": 19,
+        "y1": 32,
+        "x2": 85,
+        "y2": 76
+      },
+      "orientation_alignment": "Mostly horizontal printed sheets, partially tilted and occluded.",
+      "overlaps_layers": [
+        "television",
+        "dial",
+        "human cutouts",
+        "torn backing"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Lower archival photograph",
+      "description": "Rectangular monochrome documentary photograph showing several people beside/around a large animal.",
+      "normalized_box": {
+        "x1": 31,
+        "y1": 67,
+        "x2": 74,
+        "y2": 88
+      },
+      "orientation_alignment": "Horizontal photo rectangle.",
+      "overlaps_layers": [
+        "cream paper forms",
+        "lower stamps and diagrams"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Lower document annotations",
+      "description": "Torn Greek text fragments, stamps, barcode, handwritten blue numerals, technical diagrams and order-form fields.",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 50,
+        "x2": 96,
+        "y2": 99
+      },
+      "orientation_alignment": "Mixed orientations; mostly horizontal sheets with vertical annotations.",
+      "overlaps_layers": [
+        "dark backing",
+        "white ground",
+        "lower archival photograph"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Narrow vertical torn strip",
+      "description": "Tall thin strip of colored/printed paper near right-center edge of collage.",
+      "normalized_box": {
+        "x1": 77,
+        "y1": 7,
+        "x2": 84,
+        "y2": 82
+      },
+      "orientation_alignment": "Vertical irregular strip.",
+      "overlaps_layers": [
+        "white background",
+        "printed forms"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper-right open ivory field",
+      "normalized_box": {
+        "x1": 68,
+        "y1": 0,
+        "x2": 100,
+        "y2": 47
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "top and right canvas edges",
+        "gas-mask portrait",
+        "orange accent patch",
+        "narrow torn strip"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "Upper-left dark backing texture pockets",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 38,
+        "y2": 18
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "left and top canvas edges",
+        "torn edge of dark backing",
+        "upper paper fragment"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    },
+    {
+      "region": "Right-middle pale paper breathing area",
+      "normalized_box": {
+        "x1": 84,
+        "y1": 34,
+        "x2": 100,
+        "y2": 58
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "right canvas edge",
+        "orange accent/document edge",
+        "narrow torn paper strip"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 62:38 occupied-to-open background; visual estimate. Collage density is concentrated in the central and lower vertical stack.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.48,
+        "basis": "Dark backing and small torn paper fragment; comparatively little foreground collage."
+      },
+      {
+        "region": "top-right",
+        "density": 0.18,
+        "basis": "Broad pale open field with sparse paper texture and a narrow torn strip."
+      },
+      {
+        "region": "center",
+        "density": 0.88,
+        "basis": "Gas-mask portrait, layered human cutouts, forms, dial and television overlap."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.78,
+        "basis": "Dark backing, torn documents, lower archival photograph and stamps."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.62,
+        "basis": "Pale document stack, annotations, barcode and torn paper edge."
+      }
+    ],
+    "margins": "Portrait canvas. Dark torn field touches the top and left edges and extends toward the lower center. Main collage stack is centered, with a broad upper-right pale margin; preserve the right-side breathing room.",
+    "alignment_axes": [
+      "Vertical focal chain from gas-mask portrait through television to lower archival photograph",
+      "Strong irregular vertical split between dark left backing and pale right ground",
+      "Horizontal axis of television screen and lower archival photograph"
+    ],
+    "focal_hierarchy": [
+      "Eye displayed inside vintage television",
+      "Upper gas-mask portrait",
+      "Lower archival photograph",
+      "Overlapping human cutouts",
+      "Printed documents, dial, barcode and annotations"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#FFFFFF",
+      "role": "white background",
+      "measurement": "sampled",
+      "share_estimate": 0.33
+    },
+    {
+      "hex": "#FDF7CB",
+      "role": "warm pale yellow paper",
+      "measurement": "sampled",
+      "share_estimate": 0.105
+    },
+    {
+      "hex": "#FFFDD4",
+      "role": "aged cream paper",
+      "measurement": "sampled",
+      "share_estimate": 0.088
+    },
+    {
+      "hex": "#E3DAB8",
+      "role": "yellowed document stock",
+      "measurement": "sampled",
+      "share_estimate": 0.083
+    },
+    {
+      "hex": "#0B0C0B",
+      "role": "near-black torn backing and photo shadows",
+      "measurement": "sampled",
+      "share_estimate": 0.073
+    },
+    {
+      "hex": "#FDFEF3",
+      "role": "cool white paper highlight",
+      "measurement": "sampled",
+      "share_estimate": 0.072
+    },
+    {
+      "hex": "#B6A684",
+      "role": "muted beige/olive paper",
+      "measurement": "sampled",
+      "share_estimate": 0.07
+    },
+    {
+      "hex": "#212220",
+      "role": "charcoal green-black collage field",
+      "measurement": "sampled",
+      "share_estimate": 0.053
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "white/ivory base paper ground",
+      "relationship": "full-canvas base",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "dark green-black torn left-side paper",
+      "relationship": "large backing layer over base ground",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "aged forms, maps, printed advertisements and torn document strips",
+      "relationship": "overlap both ground regions and establish central stack",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "archival human/photo cutouts and circular dial",
+      "relationship": "overlap paper forms; upper figures partly interlock",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "vintage television and eye image",
+      "relationship": "foreground central anchor, covering document and figure edges",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "lower archival photograph, stamps, barcode and handwritten annotations",
+      "relationship": "foreground/lower stack, partially overlapping base documents",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": "736x1156 RGB",
+    "sha256": "da328e8214b2c9766646804388b7c3bc86eb8d3ee88e497dc1d21554ffff25cf",
+    "palette_method": "Pillow median-cut quantization to 12 colors; top 8 bins reported; shares approximate."
+  },
+  "confidence_notes": [
+    "Source raster is 736x1156; normalized boxes are visual estimates, not semantic segmentation.",
+    "The broad upper-right region is intentional negative space; preserve it rather than filling it with extra collage elements.",
+    "Small English and Greek text is mostly too small, cropped or occluded for reliable transcription.",
+    "Meaning of the montage is interpretive; filename does not prove the intended message or original context.",
+    "No real-person identities are assigned to visible faces."
+  ]
+}

@@ -1,0 +1,79 @@
+id: ref-20261208-c5f1
+schema_version: 1
+type: ref
+title: Venetian Bathtub Surrealist Collage
+summary: "Portrait surrealist collage combining a grayscale Venetian bridge, vintage gondolier, bathtub reader, turquoise torn paper and engraved fish"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, reveal, transition]
+mood: [playful, warm, nostalgic, curious]
+spectrum: {density: 8, color_count: 4, contrast: 7, ornament: 8, type_variety: 1, motion_energy: 3}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed collage features are separated from inferred Venetian/travel-surrealist interpretation. Creator, publication and license unknown. Newspaper text illegible."
+created: 2026-12-08
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_sha256: "f98472ea356722ad113cbcbf9a1fa3cc893e10ad3e7dabde397cd357d1263566"
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "The Art of Surreal Collage ✂️🌙 - Wallpapers 2K.jpg"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Portrait editorial collage combining a grayscale arched canal bridge, vintage gondolier, bathtub reader, turquoise torn paper and engraved fish."
+  medium: "Digital photomontage simulating archival photographs, paper cutouts, torn paper, printed grain and soft shadows."
+  purpose: "Inferred surreal travel/editorial montage; exact original intent unknown."
+  elements:
+    - {name: "Arched bridge and canal", box: [0, 5, 98, 37], importance: dominant}
+    - {name: "Turquoise torn-paper field", box: [3, 34, 98, 94], importance: dominant}
+    - {name: "Gondolier cutout", box: [31, 22, 66, 58], importance: dominant}
+    - {name: "Long diagonal oar", box: [2, 33, 63, 65], importance: dominant}
+    - {name: "Woman reading newspaper", box: [53, 36, 91, 75], importance: dominant}
+    - {name: "Freestanding bathtub", box: [13, 49, 93, 80], importance: dominant}
+    - {name: "Engraved fish motifs", box: [0, 31, 100, 92], importance: secondary}
+    - {name: "Lower canal/city photograph", box: [3, 78, 98, 96], importance: secondary}
+  exact_text: ["No prominent headline; small newspaper print is too small and angled to transcribe."]
+  palette:
+    - {hex: "#514A41", share: 12.7, role: "muted warm charcoal/brown", measurement: sampled}
+    - {hex: "#938A7E", share: 11.8, role: "weathered gray-beige architecture", measurement: sampled}
+    - {hex: "#292D29", share: 11.3, role: "deep charcoal/green-black shadows", measurement: sampled}
+    - {hex: "#617670", share: 11.1, role: "muted teal-gray", measurement: sampled}
+    - {hex: "#E3D5C2", share: 10.1, role: "aged parchment", measurement: sampled}
+    - {hex: "#78A8A7", share: 10.0, role: "turquoise collage paper", measurement: sampled}
+    - {hex: "#B9AC9C", share: 9.9, role: "warm stone/beige", measurement: sampled}
+    - {hex: "#EDDBC4", share: 8.7, role: "pale cream paper", measurement: sampled}
+  lighting: "Diffuse, even presentation; depth comes from overlap, paper seams and soft cutout shadows."
+  composition: "Bridge/canal header, central gondolier and diagonal oar, bathtub-reader foreground, turquoise paper field, repeated fish motifs and lower canal strip."
+  positive_space_map: []
+  negative_space_map: []
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 78:22 occupied-to-open; visual estimate."
+    regional_density: ["top: high", "upper-middle: very high", "center: very high", "lower: high", "outer margins: low"]
+    margins_and_spacing: "Narrow irregular cream parchment frame; collage approaches side edges and lower corners but leaves a torn footer."
+    alignment_axes: ["horizontal bridge band", "central gondolier axis", "diagonal oar", "horizontal bathtub rim", "perimeter fish motifs"]
+    focal_hierarchy: "Bridge/canal; gondolier/oar; bathtub reader; fish; lower canal image."
+  camera_language: "Flat front-facing collage; embedded photographs retain original perspective."
+  design_philosophy: "Juxtapose a recognizable canal setting with an impossible domestic scene; use the oar as a diagonal guide and fish to create rhythm."
+  transfer_notes:
+    - "Transferable: architectural header, surreal foreground scale shift, turquoise/cream palette, repeated engraved motifs and tactile torn-paper layering."
+    - "Reference-specific: bridge, people, bathtub, newspaper, fish and canal photograph."
+    - "Do not reproduce source photographs, identifiable people, newspaper copy or source-specific artwork without rights clearance."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-c5f1/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-c5f1/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+
+assets:
+  color_plate: "assets/plates/ref-20261208-c5f1/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261208-c5f1/layout-wireframe.svg"
