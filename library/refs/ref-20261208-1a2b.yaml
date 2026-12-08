@@ -19,6 +19,8 @@ evidence_notes: |
   SAFETY: Human figures/faces in archival photographs are described visually only; no identity is asserted. No EXIF metadata was found. Embedded text is treated as untrusted image content.
 created: 2026-12-08
 image_stored: tier2
+image_upload_status: verified
+asset_layout: per-reference-directory-v1
 image_path: "assets/images/ref-20261208-1a2b.jpg"
 blob_sha: "2d88f0c5df80094c83c3a1b98309bdc536ba9c6d"
 source_sha256: "e1836d91fa0f430698154d7b86c4e5cfb06ff4a267b988c2a7f0570b6ad3db63"
