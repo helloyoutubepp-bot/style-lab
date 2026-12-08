@@ -96,8 +96,8 @@ GitHub Actions must pass on the latest PR head. Owner review remains required. T
 
 ## Follow-up repository-wide data reconciliation — 2026-12-08
 
-- Audited all 12 reference cards against the recursive repository tree. Ten originals are present under `assets/images/`; two originals remain intentionally unarchived (Tier 3): `ref-20261207-5a2f` and `ref-20261207-6e2a`.
-- Added explicit `image_upload_status` to all 12 reference cards: ten verified uploads and two pending owner uploads. Verified paths and Git blob SHAs were retained; no original binary was changed.
+- Audited all 12 reference cards against the recursive repository tree. Ten originals are present under `assets/images/`; `ref-20261207-6e2a` remains pending owner upload, while `ref-20261207-5a2f` is withheld for privacy because its source contained personal correspondence.
+- Added explicit `image_upload_status` to all 12 reference cards: ten verified uploads, one pending owner upload, and one privacy-withheld original. Verified paths and Git blob SHAs were retained; no original binary was changed.
 - Moved the five Test 001 derived artifacts for `ref-20261207-7c3e` from the global `library/analysis/` tree into `assets/plates/ref-20261207-7c3e/tests/test-001/`; updated the reference card pointers. File contents were copied exactly before the old paths were removed.
 - Older batch journals still contain intake-time storage notes and legacy plate paths. Current repository state is being recorded separately as a reconciliation layer so historical observations are not silently rewritten.
 - The active session ledger for `ref-20261208-1a2b` and `ref-20261208-2b3c` was verified against both original binaries and their card blob SHAs; no correction was required.
