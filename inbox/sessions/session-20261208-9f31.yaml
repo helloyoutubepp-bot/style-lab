@@ -1,6 +1,6 @@
 session_id: session-20261208-9f31
 opened: 2026-12-08
-status: complete
+status: active
 items:
   - item_id: image-001
     reference_id: ref-20261208-f4a9
@@ -12,10 +12,8 @@ items:
     decode_status: decoded
     owner_upload_status: verified
     image_path: "assets/images/ref-20261208-f4a9.jpg"
-    outputs:
-      card: library/refs/ref-20261208-f4a9.yaml
-      directory: assets/plates/ref-20261208-f4a9/
-    notes: "Standard independent travel-scrapbook decode; original manually uploaded by owner and verified at exact repository path. No reconstruction prompt requested."
+    outputs: {card: library/refs/ref-20261208-f4a9.yaml, directory: assets/plates/ref-20261208-f4a9/}
+    notes: "Standard independent travel-scrapbook decode."
   - item_id: image-002
     reference_id: ref-20261208-7d2e
     received_order: 2
@@ -26,10 +24,8 @@ items:
     decode_status: decoded
     owner_upload_status: verified
     image_path: "assets/images/ref-20261208-7d2e.jpg"
-    outputs:
-      card: library/refs/ref-20261208-7d2e.yaml
-      directory: assets/plates/ref-20261208-7d2e/
-    notes: "Independent archival dossier decode; original manually uploaded by owner and verified at exact repository path; no comparison with prior references."
+    outputs: {card: library/refs/ref-20261208-7d2e.yaml, directory: assets/plates/ref-20261208-7d2e/}
+    notes: "Independent archival dossier decode."
   - item_id: image-003
     reference_id: ref-20261208-8c41
     received_order: 3
@@ -40,10 +36,8 @@ items:
     decode_status: decoded
     owner_upload_status: verified
     image_path: "assets/images/ref-20261208-8c41.jpg"
-    outputs:
-      card: library/refs/ref-20261208-8c41.yaml
-      directory: assets/plates/ref-20261208-8c41/
-    notes: "Independent dark intelligence-pinboard decode; original manually uploaded by owner and verified at exact repository path; no comparison with earlier references."
+    outputs: {card: library/refs/ref-20261208-8c41.yaml, directory: assets/plates/ref-20261208-8c41/}
+    notes: "Independent dark intelligence-pinboard decode."
   - item_id: image-004
     reference_id: ref-20261208-a61c
     received_order: 4
@@ -54,10 +48,8 @@ items:
     decode_status: decoded
     owner_upload_status: verified
     image_path: "assets/images/ref-20261208-a61c.jpg"
-    outputs:
-      card: library/refs/ref-20261208-a61c.yaml
-      directory: assets/plates/ref-20261208-a61c/
-    notes: "Independent ivory classified-research collage decode; no reconstruction prompt requested; original manually uploaded by owner and verified at exact repository path."
+    outputs: {card: library/refs/ref-20261208-a61c.yaml, directory: assets/plates/ref-20261208-a61c/}
+    notes: "Independent ivory classified-research collage."
   - item_id: image-005
     reference_id: ref-20261208-b73e
     received_order: 5
@@ -68,7 +60,17 @@ items:
     decode_status: decoded
     owner_upload_status: verified
     image_path: "assets/images/ref-20261208-b73e.jpg"
-    outputs:
-      card: library/refs/ref-20261208-b73e.yaml
-      directory: assets/plates/ref-20261208-b73e/
-    notes: "Independent landscape industrial editorial collage decode; no reconstruction prompt requested; original manually uploaded by owner and verified at assets/images/ref-20261208-b73e.jpg."
+    outputs: {card: library/refs/ref-20261208-b73e.yaml, directory: assets/plates/ref-20261208-b73e/}
+    notes: "Independent industrial editorial collage."
+  - item_id: image-006
+    reference_id: ref-20261208-d3e7
+    received_order: 6
+    received_at: 2026-12-08
+    source_filename: "What did Egypt offer to the world - Karim Harby.jpg"
+    source_sha256: 8a24d6ce71c328f016963a26a149cb708c4e1bac22386771446a3904234788b7
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs: {card: library/refs/ref-20261208-d3e7.yaml, directory: assets/plates/ref-20261208-d3e7/}
+    notes: "Standard independent decode; original must be manually uploaded by owner to assets/images/ref-20261208-d3e7.jpg; creator/license unknown; reference-only."

@@ -1,0 +1,305 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "What did Egypt offer to the world - Karim Harby.jpg",
+    "sha256": "8a24d6ce71c328f016963a26a149cb708c4e1bac22386771446a3904234788b7",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 735,
+    "height_px": 575,
+    "aspect_ratio": 1.2783,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "Title",
+      "description": "English EGYPTIANS strip above large Arabic heading",
+      "normalized_box": {
+        "x1": 27,
+        "y1": 2,
+        "x2": 68,
+        "y2": 22
+      },
+      "orientation_alignment": "Top-center; horizontal strip and Arabic lettering",
+      "overlaps_layers": [
+        "dark textured background"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Upper-left portrait card",
+      "description": "Grayscale portrait in pale rectangular frame with vertical Arabic label",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 13,
+        "x2": 31,
+        "y2": 48
+      },
+      "orientation_alignment": "Slightly tilted; label vertical",
+      "overlaps_layers": [
+        "map sheets",
+        "red connector line"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Upper-right portrait card",
+      "description": "Grayscale portrait in pale frame with horizontal Arabic label",
+      "normalized_box": {
+        "x1": 70,
+        "y1": 8,
+        "x2": 92,
+        "y2": 39
+      },
+      "orientation_alignment": "Near vertical card; horizontal label",
+      "overlaps_layers": [
+        "red thread"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Central portrait card",
+      "description": "Largest central grayscale portrait with sunglasses and Arabic name strip",
+      "normalized_box": {
+        "x1": 39,
+        "y1": 29,
+        "x2": 63,
+        "y2": 63
+      },
+      "orientation_alignment": "Near vertical; label horizontal",
+      "overlaps_layers": [
+        "map sheet edge",
+        "red connectors"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Lower-left portrait card",
+      "description": "Grayscale portrait with pale frame and Arabic name strip",
+      "normalized_box": {
+        "x1": 11,
+        "y1": 55,
+        "x2": 38,
+        "y2": 95
+      },
+      "orientation_alignment": "Slight tilt; label horizontal",
+      "overlaps_layers": [
+        "map sheets",
+        "red thread"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Lower-right portrait card",
+      "description": "Large tilted grayscale portrait with diagonal Arabic label",
+      "normalized_box": {
+        "x1": 63,
+        "y1": 42,
+        "x2": 98,
+        "y2": 97
+      },
+      "orientation_alignment": "Clockwise tilt; label diagonal",
+      "overlaps_layers": [
+        "dark ground",
+        "red connector",
+        "map edge"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Archival maps",
+      "description": "Overlapping grayscale map sheets concentrated on left and lower-left",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 52,
+        "y2": 100
+      },
+      "orientation_alignment": "Diagonal sheet edges",
+      "overlaps_layers": [
+        "portrait cards",
+        "red pins"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Red connectors and pins",
+      "description": "Thin red thread/line connections, pushpins and hand-drawn circles",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 3,
+        "x2": 90,
+        "y2": 97
+      },
+      "orientation_alignment": "Diagonal routes crossing board",
+      "overlaps_layers": [
+        "background",
+        "cards",
+        "maps"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Small circular inset",
+      "description": "Small grayscale circular/medallion-like image in a pale rectangular frame",
+      "normalized_box": {
+        "x1": 43,
+        "y1": 69,
+        "x2": 60,
+        "y2": 83
+      },
+      "orientation_alignment": "Slight tilt",
+      "overlaps_layers": [
+        "red hand-drawn circle",
+        "connector line"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 78:22 occupied-to-open ground; visual estimate only.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.78,
+        "basis": "Map layers, upper-left portrait, connector line"
+      },
+      {
+        "region": "top-right",
+        "density": 0.55,
+        "basis": "Portrait card and red thread against dark field"
+      },
+      {
+        "region": "center",
+        "density": 0.88,
+        "basis": "Title, central portrait and crossing connectors"
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.86,
+        "basis": "Map sheets and lower-left portrait"
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.78,
+        "basis": "Large tilted portrait card and annotations"
+      }
+    ],
+    "margins": "Tight crop; some cards and map sheets approach or cross canvas edges.",
+    "alignment_axes": [
+      "Top-centered title axis",
+      "Loose orbit around central portrait",
+      "Diagonal red connector paths"
+    ],
+    "focal_hierarchy": [
+      "Top title",
+      "Central portrait",
+      "Four surrounding portrait cards",
+      "Red connector network and map layers",
+      "Small circular inset"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#282828",
+      "role": "charcoal ground and shadow",
+      "measurement": "sampled",
+      "share_estimate": 0.118
+    },
+    {
+      "hex": "#B8B7B7",
+      "role": "gray paper/photo midtone",
+      "measurement": "sampled",
+      "share_estimate": 0.104
+    },
+    {
+      "hex": "#3D3334",
+      "role": "warm charcoal undertone",
+      "measurement": "sampled",
+      "share_estimate": 0.094
+    },
+    {
+      "hex": "#868685",
+      "role": "mid-gray photo tone",
+      "measurement": "sampled",
+      "share_estimate": 0.091
+    },
+    {
+      "hex": "#3C3C3C",
+      "role": "dark photo/ground",
+      "measurement": "sampled",
+      "share_estimate": 0.086
+    },
+    {
+      "hex": "#AAA9A9",
+      "role": "pale gray paper",
+      "measurement": "sampled",
+      "share_estimate": 0.083
+    },
+    {
+      "hex": "#C6C5C4",
+      "role": "light paper highlight",
+      "measurement": "sampled",
+      "share_estimate": 0.082
+    },
+    {
+      "hex": "#6F6565",
+      "role": "muted red-brown accent",
+      "measurement": "sampled",
+      "share_estimate": 0.076
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "dark charcoal textured backing",
+      "relationship": "base board",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "archival map sheets",
+      "relationship": "background paper layers concentrated left/bottom",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "portrait photo cards and frames",
+      "relationship": "overlap map sheets and backing",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "name labels and title typography",
+      "relationship": "overlay photo frames and top backing",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "red thread, pins and hand-drawn circles",
+      "relationship": "foreground annotations crossing multiple layers",
+      "confidence": "high"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": "735x575 RGB",
+    "sha256": "8a24d6ce71c328f016963a26a149cb708c4e1bac22386771446a3904234788b7",
+    "palette_method": "Pillow median-cut quantization to 12 colors; reported top 8 bins; shares approximate."
+  },
+  "confidence_notes": [
+    "Source is a small raster; all coordinates are visual estimates, not pixel-perfect semantic segmentation.",
+    "The red connectors' narrative meaning is not stated in the image.",
+    "Arabic title is visibly incomplete/ambiguous as a standalone phrase; transcribed literally."
+  ]
+}

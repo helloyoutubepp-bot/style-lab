@@ -1,0 +1,74 @@
+id: ref-20261208-d3e7
+schema_version: 1
+type: ref
+title: Egyptian portrait connection board
+summary: "Dark archival collage with Egyptian Arabic name labels, grayscale portrait cards, map fragments and red investigative connectors"
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal, title_card]
+mood: [authoritative, mysterious, nostalgic]
+spectrum: {density: 8, color_count: 2, contrast: 7, ornament: 7, type_variety: 5, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: web-reference}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Owner-supplied image in conversation; source creator, publication and license unknown. Claims are separated as observed/inferred/speculative in decode-analysis.md."
+created: 2026-12-08
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "What did Egypt offer to the world - Karim Harby"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Dark archival portrait collage with map layers and red investigative-board connections."
+  medium: "Digital mixed-media collage simulating photocopied photographs, paper cards, pins, thread and archival maps."
+  purpose: "Inferred tribute or explainer introducing Egyptian figures under a shared national heading."
+  elements:
+    - {name: "Top title", box: [27, 2, 68, 22], importance: dominant}
+    - {name: "Upper-left portrait card", box: [0, 13, 31, 48], importance: secondary}
+    - {name: "Upper-right portrait card", box: [70, 8, 92, 39], importance: secondary}
+    - {name: "Central portrait card", box: [39, 29, 63, 63], importance: dominant}
+    - {name: "Lower-left portrait card", box: [11, 55, 38, 95], importance: secondary}
+    - {name: "Lower-right portrait card", box: [63, 42, 98, 97], importance: secondary}
+    - {name: "Archival map sheets", box: [0, 0, 52, 100], importance: secondary}
+    - {name: "Red connector network", box: [4, 3, 90, 97], importance: secondary}
+  exact_text: ["EGYPTIANS", "مصر بين", "محمد صلاح", "أم كلثوم", "نجيب محفوظ", "مجدي يعقوب", "أحمد زويل"]
+  palette:
+    - {hex: "#282828", share: 11.8, role: "charcoal ground", measurement: sampled}
+    - {hex: "#B8B7B7", share: 10.4, role: "gray midtone", measurement: sampled}
+    - {hex: "#3D3334", share: 9.4, role: "warm charcoal", measurement: sampled}
+    - {hex: "#868685", share: 9.1, role: "mid-gray", measurement: sampled}
+    - {hex: "#3C3C3C", share: 8.6, role: "dark photo tone", measurement: sampled}
+    - {hex: "#AAA9A9", share: 8.3, role: "pale gray paper", measurement: sampled}
+    - {hex: "#C6C5C4", share: 8.2, role: "light paper", measurement: sampled}
+    - {hex: "#6F6565", share: 7.6, role: "muted red-brown", measurement: sampled}
+  lighting: "Flat low-key treatment; photocopy grain and grayscale contrast create depth rather than directional lighting."
+  composition: "Asymmetric dense landscape board; top-centered title, central anchor portrait, four surrounding framed portraits, map layers concentrated left/bottom and red connector paths."
+  positive_space_map: []
+  negative_space_map: []
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 78:22 occupied-to-open ground; visual estimate."
+    regional_density: ["top-left: high", "top-right: medium", "center: very high", "bottom-left: high", "bottom-right: high"]
+    margins_and_spacing: "Tight margins; several frames approach or cross canvas boundaries."
+    alignment_axes: ["top-centered title", "loose orbit around central portrait", "diagonal red connector paths"]
+    focal_hierarchy: "Title; central portrait; surrounding portraits; red connectors/maps; small circular inset."
+  camera_language: "Flat front-facing view of a designed board; embedded portrait photos are straight-on crops in slightly tilted frames."
+  design_philosophy: "Use an investigative evidence-board metaphor to connect a collection of portraits into a shared national story."
+  transfer_notes:
+    - "Transferable: orbiting portrait hierarchy, red connector network, map/photo layering, restrained grayscale with one red accent."
+    - "Reference-specific: exact portraits, Arabic labels, heading and map content."
+    - "Do not reproduce source photographs or exact source-specific labels without rights clearance."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-d3e7/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-d3e7/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed

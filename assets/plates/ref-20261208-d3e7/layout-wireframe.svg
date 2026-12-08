@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="735" height="575" viewBox="0 0 735 575">
+<rect width="735" height="575" fill="#303030"/>
+<g fill="#d6d3ce" stroke="#b7b0a6" stroke-width="2">
+<rect x="198" y="12" width="300" height="100"/><rect x="-4" y="75" width="228" height="202"/>
+<rect x="514" y="46" width="162" height="178"/><rect x="287" y="167" width="176" height="195"/>
+<rect x="76" y="320" width="202" height="230"/><rect x="467" y="252" width="252" height="310"/>
+<rect x="315" y="397" width="125" height="78"/>
+</g>
+<g fill="none" stroke="#9c4545" stroke-width="3"><path d="M80 98 L354 155 L540 75 M105 245 L360 335 L610 270 M178 300 L370 430 L620 480"/></g>
+<g fill="#e8e3d9" font-family="Arial" font-size="15"><text x="218" y="35">TITLE</text><text x="8" y="92">PORTRAIT A</text><text x="520" y="64">PORTRAIT B</text><text x="302" y="188">CENTRAL PORTRAIT</text><text x="88" y="340">PORTRAIT D</text><text x="480" y="273">PORTRAIT E</text><text x="321" y="420">SMALL INSET</text></g>
+</svg>
