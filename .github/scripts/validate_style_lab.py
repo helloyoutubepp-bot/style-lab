@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -189,6 +190,71 @@ def validate_library():
             if len(rows) != 1:
                 fail(f"{indexed_path}: expected exactly one index row, found {len(rows)}")
     counts["unique_index_ids"] = len(seen_ids)
+
+def validate_reference_storage():
+    """Validate every reference card against its actual repository assets."""
+    refs_dir = ROOT / "library/refs"
+    for card_path in sorted(refs_dir.glob("ref-*.yaml")):
+        card = load_yaml(card_path)
+        label = rel(card_path)
+        if not isinstance(card, dict) or card.get("type") != "ref":
+            continue
+        required_storage = {
+            "image_path", "image_stored", "blob_sha", "source_url", "source_title",
+            "creator", "license", "decode_mode", "privacy_review", "assets",
+        }
+        missing = sorted(required_storage - set(card))
+        if missing:
+            fail(f"{label}: missing reference storage/provenance fields: {', '.join(missing)}")
+        tier = card.get("image_stored")
+        image_path = card.get("image_path")
+        blob_sha = card.get("blob_sha")
+        if tier not in {"tier1", "tier2", "tier3"}:
+            fail(f"{label}: image_stored must be tier1, tier2, or tier3")
+        elif tier in {"tier1", "tier2"}:
+            if not isinstance(image_path, str) or not image_path.strip():
+                fail(f"{label}: {tier} requires a non-empty image_path")
+            else:
+                target = (ROOT / image_path).resolve()
+                try:
+                    target.relative_to(ROOT.resolve())
+                except ValueError:
+                    fail(f"{label}: image_path escapes repository root")
+                    target = None
+                if target is not None and not target.is_file():
+                    fail(f"{label}: image_path does not resolve to a repository file: {image_path}")
+                elif target is not None:
+                    if target.stat().st_size > 1_000_000:
+                        warn(f"{label}: image exceeds the 1 MB target ({target.stat().st_size} bytes)")
+                    data = target.read_bytes()
+                    actual_sha = hashlib.sha1(
+                        b"blob " + str(len(data)).encode("ascii") + b"\\0" + data
+                    ).hexdigest()
+                    if not isinstance(blob_sha, str) or blob_sha != actual_sha:
+                        fail(f"{label}: blob_sha does not match Git blob content for {image_path}")
+            if tier == "tier2" and isinstance(image_path, str) and not image_path.startswith("assets/images/"):
+                fail(f"{label}: tier2 image_path must be under assets/images/")
+        elif tier == "tier3":
+            if image_path not in ("", None):
+                fail(f"{label}: tier3 must not claim a repository image_path")
+            if blob_sha is not None:
+                fail(f"{label}: tier3 must not use blob_sha for an unarchived original; use source_sha256 for source-byte provenance")
+        source_sha256 = card.get("source_sha256")
+        if source_sha256 is not None and (
+            not isinstance(source_sha256, str) or not re.fullmatch(r"[0-9a-f]{64}", source_sha256)
+        ):
+            fail(f"{label}: source_sha256 must be a 64-character lowercase SHA-256")
+        sidecars = card.get("assets", {})
+        if not isinstance(sidecars, dict):
+            fail(f"{label}: assets must be a mapping with color_plate and layout_wireframe")
+        else:
+            for key in ("color_plate", "layout_wireframe"):
+                sidecar = sidecars.get(key)
+                if not isinstance(sidecar, str) or not sidecar:
+                    fail(f"{label}: missing assets.{key} path")
+                elif not (ROOT / sidecar).is_file():
+                    fail(f"{label}: assets.{key} does not resolve: {sidecar}")
+        counts["reference_storage_cards"] += 1
 
 def validate_bibles():
     index_path = ROOT / "library/_index/bibles.yaml"
@@ -450,6 +516,7 @@ def main():
     validate_all_yaml()
     validate_manifest()
     validate_library()
+    validate_reference_storage()
     validate_bibles()
     validate_svgs()
     validate_data_safety()
