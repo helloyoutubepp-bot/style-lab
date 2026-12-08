@@ -29,7 +29,7 @@ source_url: ""
 blob_sha: null
 image_path: ""
 image_stored: tier3
-asset_layout: legacy-flat-v0
+asset_layout: per-reference-directory-v1
 image_source_file: "1000180082.jpg (chat upload; binary not persisted in repository)"
 image_storage_note: "Text-only GitHub connector cannot upload original binary. Stored this complete decode plus SVG color plate and layout wireframe as Tier 3. Original image must be uploaded separately through GitHub UI if byte-level archival is required."
 canvas: {width: 1536, height: 863, aspect: "16:9"}
@@ -76,5 +76,5 @@ confidence:
   overall: medium
   limitations: ["Low-resolution/soft raster limits exact font identification and text transcription.", "Source creator, publication, and license are unknown.", "Small collage objects cannot all be identified confidently.", "Palette hex values are approximate estimates."]
 assets:
-  color_plate: assets/plates/ref-20261207-6e2a-color-plate.svg
-  layout_wireframe: assets/plates/ref-20261207-6e2a-layout-wireframe.svg
+  color_plate: assets/plates/ref-20261207-6e2a/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-6e2a/layout-wireframe.svg
