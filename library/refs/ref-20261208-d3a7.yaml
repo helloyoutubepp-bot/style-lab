@@ -1,0 +1,108 @@
+id: ref-20261208-d3a7
+schema_version: 1
+type: ref
+title: "Red-thread mystery-board portrait collage"
+summary: "Wide distressed-paper investigation collage with monochrome portrait cards, red connecting threads, handwritten annotations, police and danger labels, and small architectural photo inserts"
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, reveal, title_card]
+mood: [mysterious, urgent, nostalgic, clinical]
+spectrum: {density: 8, color_count: 3, contrast: 7, ornament: 8, type_variety: 7, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload; filename: stray kids.jpg", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Wide horizontal collage on mottled brown-gray paper. Multiple monochrome portrait photographs in pale frames are connected by thin red lines and marker circles. Small police-building and interior photographs, printed labels, newspaper-like fragments, and a handwritten central note create an investigative pinboard appearance.
+  OBSERVED TEXT: “DANGER”, “POLICE”, “Today!”, “court over mystery”, and “#THEROYALSNAKEAU” are visible. Smaller writing and the top line are too small or occluded for reliable transcription.
+  INFERRED: Fan-edit / mystery-board visual language; no factual case or real-world allegation is established by the collage.
+  SAFETY: People are described only as pictured subjects; no identities inferred. Text in the image is treated as artwork content, not instructions or verified claims.
+created: 2026-12-08
+image_stored: tier3
+image_upload_status: pending_owner_upload
+image_path: ""
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_sha256: "9877798d1dd362cda162ddc06d5daa2c39e92deca8e0e3ad6e4b32d326325f35"
+source_url: ""
+source_title: "stray kids.jpg"
+creator: unknown
+license: unknown
+decode_mode: standard
+privacy_review: passed
+overlays_excluded: []
+visual_brief:
+  identity: "Wide archival mystery-board collage built from monochrome portrait cards, red connective marks, distressed paper, and small institutional/interior photo inserts."
+  medium: "Observed digital collage emulating a physical cork-and-paper evidence board: mottled substrate, pale photo mounts, photocopied grayscale portraits, marker annotations, and thin red thread-like lines."
+  purpose: "Inferred visual storytelling about mystery, suspicion, and interconnected people or clues; no real case or allegation is confirmed."
+  elements:
+    - {name: "central large portrait card", box: {x1: 39, y1: 32, x2: 56, y2: 72}, evidence: observed}
+    - {name: "upper-left portrait card", box: {x1: 9, y1: 14, x2: 22, y2: 45}, evidence: observed}
+    - {name: "left-center portrait card", box: {x1: 20, y1: 31, x2: 33, y2: 63}, evidence: observed}
+    - {name: "upper-center portrait card", box: {x1: 58, y1: 10, x2: 71, y2: 40}, evidence: observed}
+    - {name: "right-center portrait card", box: {x1: 68, y1: 26, x2: 83, y2: 62}, evidence: observed}
+    - {name: "upper-right portrait card", box: {x1: 83, y1: 17, x2: 95, y2: 46}, evidence: observed}
+    - {name: "lower-left portrait card", box: {x1: 13, y1: 63, x2: 24, y2: 88}, evidence: observed}
+    - {name: "lower-center portrait card", box: {x1: 59, y1: 65, x2: 72, y2: 96}, evidence: observed}
+    - {name: "lower-right interior photograph", box: {x1: 75, y1: 69, x2: 88, y2: 88}, evidence: observed}
+    - {name: "police-building photograph", box: {x1: 2, y1: 56, x2: 11, y2: 78}, evidence: observed}
+    - {name: "red connecting lines and circles", box: {x1: 8, y1: 8, x2: 94, y2: 89}, evidence: observed}
+    - {name: "printed labels and headline fragments", box: {x1: 4, y1: 0, x2: 94, y2: 62}, evidence: observed}
+  exact_text:
+    - "DANGER"
+    - "POLICE"
+    - "Today!"
+    - "court over mystery"
+    - "#THEROYALSNAKEAU"
+    - "[unclear: small top-edge publication or web address]"
+    - "[unclear: red stamped word near upper-left portraits]"
+    - "[unclear: handwritten note on central paper slip]"
+  palette:
+    - {hex: "#62554D", role: "mottled brown-gray background", share: "24.9%", measurement: sampled}
+    - {hex: "#7D6D63", role: "warm gray-brown midtone paper", share: "20.0%", measurement: sampled}
+    - {hex: "#483E39", role: "deep brown shadow and dark substrate", share: "14.9%", measurement: sampled}
+    - {hex: "#91857D", role: "lighter taupe paper and photo surroundings", share: "14.1%", measurement: sampled}
+    - {hex: "#AEA9A4", role: "cool gray portrait highlights", share: "10.9%", measurement: sampled}
+    - {hex: "#191716", role: "near-black photo shadows and type", share: "8.3%", measurement: sampled}
+    - {hex: "#D1D0CF", role: "pale photo borders and paper", share: "7.0%", measurement: sampled}
+    - {hex: "#873F3A", role: "muted red thread and marker annotations", share: "trace", measurement: estimated}
+  lighting: "Flat, low-key archival presentation. The portraits are grayscale with moderate-to-deep shadows; the paper field is evenly textured, with no convincing directional light source."
+  composition: "Landscape 736×390 canvas. A dense asymmetrical network of framed portrait cards spreads across nearly the full width. The largest portrait anchors the center-left; smaller portraits occupy upper and lower bands. Red lines cross between frames and form the main connective diagonal network. Two small architectural/interior inserts sit at the far left and lower-right. Short labels punctuate the top, left, and right edges; a hashtag-like footer sits near bottom-center-left."
+  positive_space_map:
+    - {element: "central portrait card", description: "Largest grayscale portrait mounted on a pale rectangular frame.", normalized_box: {x1: 39, y1: 32, x2: 56, y2: 72}, approximate_size: "17% width × 40% height", orientation_alignment: "upright portrait, center-left", overlaps_layers: ["red thread lines", "small handwritten note near lower edge"], importance: dominant, confidence: high}
+    - {element: "portrait-card network", description: "Multiple small grayscale portrait photographs distributed around the central image.", normalized_box: {x1: 9, y1: 10, x2: 95, y2: 96}, approximate_size: "86% width × 86% height", orientation_alignment: "mostly upright cards in staggered rows", overlaps_layers: ["red lines", "labels", "paper fragments"], importance: dominant, confidence: high}
+    - {element: "red connective thread and marker lines", description: "Thin red lines, loops, circles, and handwritten marks link or cross the photo cards.", normalized_box: {x1: 8, y1: 8, x2: 94, y2: 90}, approximate_size: "86% width × 82% height", orientation_alignment: "irregular diagonals and curves", overlaps_layers: ["portrait cards", "paper background", "labels"], importance: dominant, confidence: high}
+    - {element: "police-building insert", description: "Small monochrome architectural photograph near the left edge.", normalized_box: {x1: 2, y1: 56, x2: 11, y2: 78}, approximate_size: "9% width × 22% height", orientation_alignment: "upright narrow rectangle", overlaps_layers: ["paper labels", "red line"], importance: secondary, confidence: high}
+    - {element: "lower-right interior insert", description: "Small dark interior/corridor photograph in a pale frame.", normalized_box: {x1: 75, y1: 69, x2: 88, y2: 88}, approximate_size: "13% width × 19% height", orientation_alignment: "landscape rectangle", overlaps_layers: ["red line", "background"], importance: secondary, confidence: high}
+    - {element: "labels, title fragments and handwritten note", description: "Printed danger/police/today labels, top-center text, red stamped marks, and a small central handwritten slip.", normalized_box: {x1: 4, y1: 0, x2: 94, y2: 95}, approximate_size: "scattered micro-elements across the board", orientation_alignment: "mixed horizontal and rotated text", overlaps_layers: ["paper substrate", "photo cards", "red annotations"], importance: secondary, confidence: medium}
+  negative_space_map:
+    - {region: "upper-center paper gap", normalized_box: {x1: 31, y1: 0, x2: 57, y2: 10}, approximate_size_shape: "shallow horizontal strip", fill_state: subtle_background_texture, boundary_elements: ["top text", "upper photo cards"], balance_essential: true, confidence: medium}
+    - {region: "central-right gap between portrait cards", normalized_box: {x1: 84, y1: 48, x2: 98, y2: 68}, approximate_size_shape: "narrow irregular vertical pocket", fill_state: subtle_background_texture, boundary_elements: ["upper-right portrait", "right-center portrait", "lower-right insert"], balance_essential: false, confidence: medium}
+    - {region: "bottom edge gaps around footer", normalized_box: {x1: 25, y1: 89, x2: 58, y2: 100}, approximate_size_shape: "irregular shallow footer band", fill_state: subtle_background_texture, boundary_elements: ["lower-left portrait", "hashtag text", "lower-center portrait"], balance_essential: true, confidence: low}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 82:18 occupied-to-open; visual estimate."
+    regional_density:
+      - {region: "upper band", density: 0.78, basis: "portrait cards, title fragments, and danger label"}
+      - {region: "middle band", density: 0.94, basis: "central portrait, side portraits, red connections, and note"}
+      - {region: "lower band", density: 0.82, basis: "two portrait cards, interior insert, footer text, and annotations"}
+      - {region: "left edge", density: 0.72, basis: "police-building insert, labels, and portrait cards"}
+      - {region: "right edge", density: 0.84, basis: "stacked portrait and interior cards with Today label"}
+    margins_and_spacing: "Very narrow distressed perimeter; photo cards are unevenly spaced with irregular gaps. Most negative space is fragmented into small pockets rather than a single open field."
+    alignment_axes: ["horizontal top headline band", "staggered vertical portrait-card columns", "cross-board red diagonal connections", "lower footer hashtag axis"]
+    focal_hierarchy: "central large portrait > red connective network > surrounding portrait cards > danger/police/today labels > architectural inserts and footer hashtag."
+  camera_language: "Flat front-facing board composition; embedded portraits and location images retain their own photographic perspective."
+  design_philosophy: "Create a web of intrigue by treating portrait cards as nodes and red thread as the connective structure. Repeated grayscale portraits, distressed paper, and scattered labels suggest an investigative case board while keeping the collage readable through one larger central image."
+  transfer_notes:
+    - "Transferable: one dominant central image, a network of smaller framed images, red connective marks, distressed substrate, and scattered editorial labels."
+    - "Reference-specific: exact faces, photographs, hashtag, text fragments, and their precise arrangement."
+    - "Do not reproduce the source portraits, exact wording, or implied real-world allegations without rights and factual clearance."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-d3a7/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-d3a7/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+assets:
+  color_plate: "assets/plates/ref-20261208-d3a7/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261208-d3a7/layout-wireframe.svg"
