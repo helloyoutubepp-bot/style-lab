@@ -15,9 +15,10 @@ quality: {rating: null, uses: 0}
 derived_from: []
 evidence_notes: "Observed: all listed objects, overlaps, portrait format, visible words and paper texture. Inferred: educational/time-travel metaphor, archival intent, collage assembly method and likely use as an opening/title graphic. Spectrum scores are reasoned estimates; motion energy is inferred from a static still. Colors are estimated, not sampled."
 created: 2026-12-07
+image_storage_note: "Original image is present at assets/images/ref-20261207-c91d.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
 image_path: "assets/images/ref-20261207-c91d.jpg"
-image_stored: verified
-blob_sha: "c66fd7bb5c1346f49722a4802c14c40cf617f96191e4f8fec35b3c6dd09cc327"
+image_stored: tier2
+blob_sha: "9a27aa08e5c95801566613f22e485a5e8e12b73d"
 source_url: ""
 source_title: "User-uploaded image in ChatGPT conversation"
 creator: unknown
