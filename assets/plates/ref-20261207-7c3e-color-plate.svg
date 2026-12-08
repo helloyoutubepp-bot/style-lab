@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" role="img" aria-label="Measured dominant color palette for The American File reference">
-<rect width="1000" height="250" fill="#E8E1D7"/>
-<g font-family="Arial,sans-serif" fill="#1D1B19" font-size="20">
-<rect x="20" y="20" width="210" height="145" fill="#69859A"/><text x="20" y="195">BG · #69859A · 33.2%</text>
-<rect x="265" y="20" width="210" height="145" fill="#E8E1D7" stroke="#1D1B19"/><text x="265" y="195">SURFACE · #E8E1D7 · 18.9%</text>
-<rect x="510" y="20" width="210" height="145" fill="#1D1B19"/><text x="510" y="195">TEXT · #1D1B19 · 17.5%</text>
-<rect x="755" y="20" width="210" height="145" fill="#E0B22B"/><text x="755" y="195">HIGHLIGHT · #E0B22B · 5.8%</text>
-<text x="20" y="230" font-size="14">12-color quantization of uploaded raster; proportions approximate, not semantic segmentation.</text>
-</g></svg>
