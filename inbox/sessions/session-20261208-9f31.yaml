@@ -59,3 +59,17 @@ items:
       card: library/refs/ref-20261208-a61c.yaml
       directory: assets/plates/ref-20261208-a61c/
     notes: "Independent ivory classified-research collage decode; no reconstruction prompt requested; original awaits owner upload."
+  - item_id: image-005
+    reference_id: ref-20261208-b73e
+    received_order: 5
+    received_at: 2026-12-08
+    source_filename: "Forget China_ These 3 Emerging Markets Are Better….jpg"
+    source_sha256: c4b509e278a893aefc3ef0701dc32a15b1da86b9043a9e54036f748feb137986
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261208-b73e.yaml
+      directory: assets/plates/ref-20261208-b73e/
+    notes: "Independent landscape industrial editorial collage decode; no reconstruction prompt requested; original awaits owner upload."
