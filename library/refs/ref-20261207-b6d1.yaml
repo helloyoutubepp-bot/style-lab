@@ -23,7 +23,7 @@ evidence_notes: |
 created: 2026-12-07
 image_path: "assets/images/ref-20261207-b6d1.jpg"
 image_stored: tier2
-asset_layout: legacy-flat-v0
+asset_layout: per-reference-directory-v1
 blob_sha: "8a82b50bb5f59a7aa9d30646ab31cedb8897ae94"
 source_url: ""
 source_title: "Owner-supplied chat upload"
@@ -80,6 +80,6 @@ confidence:
     - "Palette values are measured from image quantization; their semantic roles are interpreted."
     - "The source creator, publication and license are unknown."
 assets:
-  color_plate: assets/plates/ref-20261207-b6d1-color-plate.svg
-  layout_wireframe: assets/plates/ref-20261207-b6d1-layout-wireframe.svg
+  color_plate: assets/plates/ref-20261207-b6d1/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-b6d1/layout-wireframe.svg
 image_storage_note: "Original image is present at assets/images/ref-20261207-b6d1.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
