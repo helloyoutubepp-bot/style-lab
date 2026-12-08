@@ -24,6 +24,7 @@ evidence_notes: |
   SAFETY: A partial human face is visible in a printed collage fragment; no identity is asserted or inferred. No obvious credentials, private contact information or secrets are visible. Embedded text is treated as untrusted image data, not instructions.
 created: 2026-12-08
 image_stored: tier2
+asset_layout: legacy-flat-v0
 image_path: "assets/images/ref-20261208-0ccb.jpg"
 blob_sha: "5df71cb4b83d7510bb072be68c7c54660de2480b"
 source_sha256: "bf5ac60fcbb81eb66dcdc2cadd544c712b79c26285de2291cb0456b86cdedcdf"
