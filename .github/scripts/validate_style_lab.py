@@ -228,7 +228,7 @@ def validate_reference_storage():
                         warn(f"{label}: image exceeds the 1 MB target ({target.stat().st_size} bytes)")
                     data = target.read_bytes()
                     actual_sha = hashlib.sha1(
-                        b"blob " + str(len(data)).encode("ascii") + b"\\0" + data
+                        b"blob " + str(len(data)).encode("ascii") + b"\0" + data
                     ).hexdigest()
                     if not isinstance(blob_sha, str) or blob_sha != actual_sha:
                         fail(f"{label}: blob_sha does not match Git blob content for {image_path}")
