@@ -17,6 +17,7 @@ evidence_notes: "This record is an anonymized, AI-generated visual study. The vi
 created: 2026-12-07
 image_path: ""
 image_stored: tier3
+asset_layout: legacy-flat-v0
 blob_sha: null
 source_url: ""
 source_title: "Anonymized archival correspondence portrait collage"
