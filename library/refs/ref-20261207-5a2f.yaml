@@ -17,7 +17,7 @@ evidence_notes: "This record is an anonymized, AI-generated visual study. The vi
 created: 2026-12-07
 image_path: ""
 image_stored: tier3
-asset_layout: legacy-flat-v0
+asset_layout: per-reference-directory-v1
 blob_sha: null
 source_url: ""
 source_title: "Anonymized archival correspondence portrait collage"
@@ -82,5 +82,5 @@ confidence:
     - "The generated raster is present in this conversation but has not been uploaded as a binary asset to GitHub; storage is Tier 3."
 
 assets:
-  color_plate: assets/plates/ref-20261207-5a2f-color-plate.svg
-  layout_wireframe: assets/plates/ref-20261207-5a2f-layout-wireframe.svg
+  color_plate: assets/plates/ref-20261207-5a2f/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-5a2f/layout-wireframe.svg
