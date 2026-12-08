@@ -16,3 +16,17 @@ items:
       card: library/refs/ref-20261208-9f2c.yaml
       directory: assets/plates/ref-20261208-9f2c/
     notes: "Metaphorical artwork per owner clarification; source binary upload pending."
+  - item_id: image-002
+    reference_id: ref-20261208-d3a7
+    received_order: 2
+    received_at: 2026-12-08
+    source_filename: "stray kids.jpg"
+    source_sha256: "9877798d1dd362cda162ddc06d5daa2c39e92deca8e0e3ad6e4b32d326325f35"
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261208-d3a7.yaml
+      directory: assets/plates/ref-20261208-d3a7/
+    notes: "Mystery-board/fan-edit visual language; faces not identified; source binary upload pending."
