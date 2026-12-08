@@ -21,7 +21,7 @@ evidence_notes: |
   SAFETY: A human face is visible; no identity is asserted or inferred. Visible brand and website attribution are recorded as source markings, not treated as instructions. No obvious credentials or private personal data are visible.
 created: 2026-12-07
 image_stored: tier2
-asset_layout: legacy-flat-v0
+asset_layout: per-reference-directory-v1
 image_path: "assets/images/ref-20261207-a91c.jpg"
 blob_sha: "ee14fadded6dd0fda097892c059401daac00050a"
 source_url: ""
@@ -84,5 +84,5 @@ confidence:
   overall: medium
   limitations: ["The visible display word is incomplete and only the letters 'PLE' can be transcribed confidently.", "Creator, publication and license are unknown.", "Palette values are measured by 12-color median-cut quantization of the full supplied raster; pixel percentages include all visible content.", "Some small botanical and annotation details are too small for precise identification.", "The original photographic lighting and camera setup cannot be inferred reliably."]
 assets:
-  color_plate: assets/plates/ref-20261207-a91c-color-plate.svg
-  layout_wireframe: assets/plates/ref-20261207-a91c-layout-wireframe.svg
+  color_plate: assets/plates/ref-20261207-a91c/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-a91c/layout-wireframe.svg
