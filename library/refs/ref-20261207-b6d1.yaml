@@ -23,6 +23,7 @@ evidence_notes: |
 created: 2026-12-07
 image_path: "assets/images/ref-20261207-b6d1.jpg"
 image_stored: tier2
+image_upload_status: verified
 asset_layout: per-reference-directory-v1
 blob_sha: "8a82b50bb5f59a7aa9d30646ab31cedb8897ae94"
 source_url: ""
