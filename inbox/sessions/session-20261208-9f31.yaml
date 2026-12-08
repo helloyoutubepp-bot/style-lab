@@ -98,3 +98,16 @@ items:
     image_path: ""
     outputs: {card: library/refs/ref-20261208-e8b2.yaml, directory: assets/plates/ref-20261208-e8b2/}
     notes: "Independent standard decode; original upload pending at assets/images/ref-20261208-e8b2.jpg; source provenance/license unknown; reference-only."
+
+  - item_id: image-009
+    reference_id: ref-20261208-c5f1
+    received_order: 9
+    received_at: 2026-12-08
+    source_filename: "The Art of Surreal Collage ✂️🌙 - Wallpapers 2K.jpg"
+    source_sha256: f98472ea356722ad113cbcbf9a1fa3cc893e10ad3e7dabde397cd357d1263566
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs: {card: library/refs/ref-20261208-c5f1.yaml, directory: assets/plates/ref-20261208-c5f1/}
+    notes: "Independent standard decode; owner upload pending at assets/images/ref-20261208-c5f1.jpg; creator/license unknown; reference-only."

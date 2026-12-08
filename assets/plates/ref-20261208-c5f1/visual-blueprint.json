@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "The Art of Surreal Collage ✂️🌙 - Wallpapers 2K.jpg",
+    "sha256": "f98472ea356722ad113cbcbf9a1fa3cc893e10ad3e7dabde397cd357d1263566",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 1318,
+    "aspect_ratio": 0.5584218512898331,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Arched bridge and canal",
+      "description": "Wide grayscale bridge photo with arch framing receding canal water and buildings.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 5,
+        "x2": 98,
+        "y2": 37
+      },
+      "orientation_alignment": "Wide horizontal band; curved arch.",
+      "overlaps_layers": [
+        "parchment ground",
+        "turquoise paper lower edge"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Turquoise torn-paper field",
+      "description": "Irregular teal/turquoise paper sheets behind central foreground collage.",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 34,
+        "x2": 98,
+        "y2": 94
+      },
+      "orientation_alignment": "Broad patchwork with jagged torn boundaries.",
+      "overlaps_layers": [
+        "parchment",
+        "bridge photo",
+        "bathtub",
+        "fish",
+        "lower canal image"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Gondolier cutout",
+      "description": "Vintage monochrome figure in brimmed hat and striped shirt holding an oar.",
+      "normalized_box": {
+        "x1": 31,
+        "y1": 22,
+        "x2": 66,
+        "y2": 58
+      },
+      "orientation_alignment": "Upright central figure.",
+      "overlaps_layers": [
+        "bridge photo",
+        "turquoise paper",
+        "bathtub rim",
+        "oar"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Long diagonal oar",
+      "description": "Oversized wooden oar crossing from lower-left toward gondolier's hands.",
+      "normalized_box": {
+        "x1": 2,
+        "y1": 33,
+        "x2": 63,
+        "y2": 65
+      },
+      "orientation_alignment": "Lower-left to upper-right diagonal.",
+      "overlaps_layers": [
+        "turquoise paper",
+        "gondolier",
+        "bathtub edge"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Woman reading newspaper",
+      "description": "Grayscale seated woman wearing a broad light hat and reading a folded newspaper.",
+      "normalized_box": {
+        "x1": 53,
+        "y1": 36,
+        "x2": 91,
+        "y2": 75
+      },
+      "orientation_alignment": "Seated diagonal pose, head inclined toward paper.",
+      "overlaps_layers": [
+        "turquoise paper",
+        "bathtub",
+        "pink accent"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Freestanding bathtub",
+      "description": "Large white vintage tub with curved rim and visible taps.",
+      "normalized_box": {
+        "x1": 13,
+        "y1": 49,
+        "x2": 93,
+        "y2": 80
+      },
+      "orientation_alignment": "Broad horizontal oval rim; body tapers downward.",
+      "overlaps_layers": [
+        "turquoise paper",
+        "woman",
+        "gondolier/oar",
+        "lower canal strip"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Engraved fish motifs",
+      "description": "Several black-and-white engraved fish cutouts distributed around outer edges.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 31,
+        "x2": 100,
+        "y2": 92
+      },
+      "orientation_alignment": "Mostly horizontal, facing inward; varied sizes.",
+      "overlaps_layers": [
+        "turquoise paper",
+        "parchment margins",
+        "lower canal photo"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Lower canal/city photograph",
+      "description": "Color archival canal-side architecture and water along bottom.",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 78,
+        "x2": 98,
+        "y2": 96
+      },
+      "orientation_alignment": "Wide horizontal strip.",
+      "overlaps_layers": [
+        "turquoise paper",
+        "fish cutouts",
+        "parchment"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Parchment ground and torn margins",
+      "description": "Warm cream paper with stains, creases and irregular outer edges.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Full-canvas base.",
+      "overlaps_layers": [
+        "all collage elements"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "Pink paper accent",
+      "description": "Small pink torn fragment behind the seated figure.",
+      "normalized_box": {
+        "x1": 50,
+        "y1": 47,
+        "x2": 90,
+        "y2": 69
+      },
+      "orientation_alignment": "Irregular angled patch.",
+      "overlaps_layers": [
+        "turquoise paper",
+        "woman",
+        "bathtub"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Top parchment margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 5
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "top canvas edge",
+        "bridge photograph"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "Left outer parchment slivers",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 37,
+        "x2": 4,
+        "y2": 77
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "left edge",
+        "bridge",
+        "turquoise paper",
+        "fish cutouts"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    },
+    {
+      "region": "Right outer parchment slivers",
+      "normalized_box": {
+        "x1": 97,
+        "y1": 45,
+        "x2": 100,
+        "y2": 62
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "right edge",
+        "turquoise paper",
+        "fish cutouts"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower parchment footer",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 96,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "bottom edge",
+        "lower canal photo and torn paper"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 78:22 occupied-to-open; visual estimate.",
+    "regional_density": [
+      {
+        "region": "top",
+        "density": 0.72,
+        "basis": "Bridge photo spans almost full width."
+      },
+      {
+        "region": "upper-middle",
+        "density": 0.9,
+        "basis": "Gondolier and diagonal oar overlap bridge and paper."
+      },
+      {
+        "region": "center",
+        "density": 0.96,
+        "basis": "Bathtub, reader, turquoise paper and fish form dense foreground."
+      },
+      {
+        "region": "lower",
+        "density": 0.86,
+        "basis": "Canal strip, torn paper and fish overlap."
+      },
+      {
+        "region": "outer margins",
+        "density": 0.2,
+        "basis": "Irregular cream parchment remains visible."
+      }
+    ],
+    "margins": "Narrow irregular cream parchment frame; collage approaches side edges and lower corners but leaves a torn footer.",
+    "alignment_axes": [
+      "Horizontal bridge band",
+      "Central gondolier axis",
+      "Diagonal oar from lower-left to upper-center",
+      "Horizontal bathtub rim",
+      "Fish motifs distributed around perimeter"
+    ],
+    "focal_hierarchy": [
+      "Bridge/canal",
+      "Gondolier and oar",
+      "Bathtub with seated reader",
+      "Engraved fish",
+      "Lower canal/city photograph"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#514A41",
+      "role": "muted warm charcoal/brown",
+      "measurement": "sampled",
+      "share_estimate": 0.127
+    },
+    {
+      "hex": "#938A7E",
+      "role": "weathered gray-beige architecture",
+      "measurement": "sampled",
+      "share_estimate": 0.118
+    },
+    {
+      "hex": "#292D29",
+      "role": "deep charcoal/green-black shadows",
+      "measurement": "sampled",
+      "share_estimate": 0.113
+    },
+    {
+      "hex": "#617670",
+      "role": "muted teal-gray",
+      "measurement": "sampled",
+      "share_estimate": 0.111
+    },
+    {
+      "hex": "#E3D5C2",
+      "role": "aged parchment",
+      "measurement": "sampled",
+      "share_estimate": 0.101
+    },
+    {
+      "hex": "#78A8A7",
+      "role": "turquoise collage paper",
+      "measurement": "sampled",
+      "share_estimate": 0.1
+    },
+    {
+      "hex": "#B9AC9C",
+      "role": "warm stone/beige",
+      "measurement": "sampled",
+      "share_estimate": 0.099
+    },
+    {
+      "hex": "#EDDBC4",
+      "role": "pale cream paper",
+      "measurement": "sampled",
+      "share_estimate": 0.087
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "aged cream parchment",
+      "relationship": "full-canvas ground",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "upper bridge/canal photo",
+      "relationship": "wide location-setting upper image",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "turquoise torn paper",
+      "relationship": "middle/lower backing under foreground cutouts",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "lower canal/city photo",
+      "relationship": "bottom image strip partly covered by paper",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "bathtub and seated reader",
+      "relationship": "large central foreground assembly",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "gondolier and diagonal oar",
+      "relationship": "foreground cutouts crossing bridge/paper boundary and bathtub rim",
+      "confidence": "high"
+    },
+    {
+      "z_order": 6,
+      "element": "engraved fish and pink accent",
+      "relationship": "small foreground decorative cutouts around edges",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": "736x1318 RGB",
+    "sha256": "f98472ea356722ad113cbcbf9a1fa3cc893e10ad3e7dabde397cd357d1263566",
+    "palette_method": "Pillow median-cut quantization to 10 colors; top 8 bins reported."
+  },
+  "confidence_notes": [
+    "Normalized boxes are visual estimates, not semantic segmentation.",
+    "The collage's spatial contradictions are intentional.",
+    "Newspaper text is too small and angled for reliable transcription.",
+    "Venetian setting is inferred from canal/bridge and gondolier imagery.",
+    "Creator/license unknown; reference-only."
+  ]
+}
