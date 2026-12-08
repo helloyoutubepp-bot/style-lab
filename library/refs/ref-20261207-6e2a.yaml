@@ -29,6 +29,7 @@ source_url: ""
 blob_sha: null
 image_path: ""
 image_stored: tier3
+image_upload_status: pending_owner_upload
 asset_layout: per-reference-directory-v1
 image_source_file: "1000180082.jpg (chat upload; binary not persisted in repository)"
 image_storage_note: "Text-only GitHub connector cannot upload original binary. Stored this complete decode plus SVG color plate and layout wireframe as Tier 3. Original image must be uploaded separately through GitHub UI if byte-level archival is required."
