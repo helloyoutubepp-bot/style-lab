@@ -13,9 +13,22 @@ items:
     image_stored: tier3
     outputs:
       - library/refs/ref-20261207-8d31.yaml
-      - assets/plates/ref-20261207-8d31-color-plate.svg
-      - assets/plates/ref-20261207-8d31-layout-wireframe.svg
+      - assets/plates/ref-20261207-8d31/color-plate.svg
+      - assets/plates/ref-20261207-8d31/layout-wireframe.svg
     notes: "Forensic visual brief, normalized region boxes, empty exact_text field (no legible text), observed/inferred/speculative evidence notes, measured palette quantization, transfer notes and confidence limits recorded. Source filename retained as provenance metadata, not treated as proof of building type."
     pending:
       - "Original binary image is not archived in GitHub; connector supports UTF-8 text writes only."
       - "Creator, publication, location and license unknown; keep reference-only."
+
+
+# Current repository state, reconciled against the Git tree on 2026-12-08.
+# The original fields above are retained as intake-time history.
+repository_reconciliation:
+  as_of: 2026-12-08
+  items:
+  - reference_id: ref-20261207-8d31
+    image_upload_status: verified
+    image_path: "assets/images/ref-20261207-8d31.jpg"
+    git_blob_sha: 6c8f73383424096133a2284c581c9c18f92ead72
+    color_plate: assets/plates/ref-20261207-8d31/color-plate.svg
+    layout_wireframe: assets/plates/ref-20261207-8d31/layout-wireframe.svg
