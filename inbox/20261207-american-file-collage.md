@@ -15,3 +15,12 @@
 - Verification: GitHub returned the binary file as base64; binary presence confirmed. Byte-for-byte identity against the original chat upload is not yet verified because the retrieved encoded length differs from the earlier upload record.
 - Status: original binary and companion text/SVG assets verified on the PR branch; awaiting PR review/merge.
 - Uncertainty: microtype, pseudo-Cyrillic-like newspaper print and handwritten marginalia are not reliably legible; transcribed only where clear.
+
+
+## Current repository reconciliation — 2026-12-08
+
+- Original: `assets/images/ref-20261207-7c3e.jpg` (present; Git blob SHA `37a71cbe53ca708dee7e1ed9ffdfd36c1d931972`). Byte-for-byte identity against the original chat attachment remains unverified, as recorded above.
+- Canonical color plate: `assets/plates/ref-20261207-7c3e/color-plate.svg`.
+- Canonical layout wireframe: `assets/plates/ref-20261207-7c3e/layout-wireframe.svg`.
+- Test 001 artifacts: `assets/plates/ref-20261207-7c3e/tests/test-001/`.
+- Current owner-upload status: verified repository presence; source identity limitation remains unchanged.
