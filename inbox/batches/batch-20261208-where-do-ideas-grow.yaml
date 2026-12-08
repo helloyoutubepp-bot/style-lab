@@ -27,4 +27,4 @@ pending:
   - "Creator/publication/license unknown; keep reference-only."
 blocked: []
 notes:
-  - "tools/visual_analysis/analyze.py palette share_estimate > 1 (schema failure); palette measured separately. Needs its own fix PR."
+  - "tools/visual_analysis/analyze.py palette share_estimate > 1 (schema failure) because the share denominator summed palette indices instead of pixel counts; palette measured separately. Fixed in PR #25; fixed-tool output agrees with the recorded palette."
