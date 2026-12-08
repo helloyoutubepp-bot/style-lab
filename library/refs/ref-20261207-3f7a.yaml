@@ -22,7 +22,7 @@ created: 2026-12-07
 image_storage_note: "Original image is present at assets/images/ref-20261207-3f7a.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
 image_path: "assets/images/ref-20261207-3f7a.jpg"
 image_stored: tier2
-asset_layout: legacy-flat-v0
+asset_layout: per-reference-directory-v1
 blob_sha: "4e7b96cfd278b079714d384cca806b45f2daf440"
 source_url: ""
 source_title: "Owner-supplied Image 4"
@@ -78,5 +78,5 @@ confidence:
     - "Original creator, publication, and license are unknown; rights remain reference-only."
 
 assets:
-  color_plate: assets/plates/ref-20261207-3f7a-color-plate.svg
-  layout_wireframe: assets/plates/ref-20261207-3f7a-layout-wireframe.svg
+  color_plate: assets/plates/ref-20261207-3f7a/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-3f7a/layout-wireframe.svg
