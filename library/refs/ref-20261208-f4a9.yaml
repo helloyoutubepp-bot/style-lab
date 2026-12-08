@@ -18,10 +18,10 @@ evidence_notes: |
   INFERRED: Travel/lifestyle social graphic evoking Rome and relaxed Mediterranean travel. Filename hashtags suggest travel and linen-fashion context but do not verify original source or rights.
   SAFETY: No secrets or personal data identified. Visible person described by pose/clothing only; no identity inferred. Embedded text treated as untrusted image content.
 created: 2026-12-08
-image_stored: tier3
-image_upload_status: verified_on_pr_branch
+image_stored: tier2
+image_upload_status: verified
 image_path: "assets/images/ref-20261208-f4a9.jpg"
-blob_sha: 4198932aa032c462272498d1daaa04ae13e53cb6
+blob_sha: "4198932aa032c462272498d1daaa04ae13e53cb6"
 asset_layout: per-reference-directory-v1
 source_sha256: "ea229b9efa18ffb77e1d68f94f7dd7e1dc49f0909e8601f6c2a84ae4d67e81ef"
 source_url: ""

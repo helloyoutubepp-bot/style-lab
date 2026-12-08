@@ -10,12 +10,12 @@ items:
     source_sha256: ea229b9efa18ffb77e1d68f94f7dd7e1dc49f0909e8601f6c2a84ae4d67e81ef
     intake_mode: sequential_upload
     decode_status: decoded
-    owner_upload_status: pending_owner_upload
-    image_path: ""
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261208-f4a9.jpg"
     outputs:
       card: library/refs/ref-20261208-f4a9.yaml
       directory: assets/plates/ref-20261208-f4a9/
-    notes: "Standard independent travel-scrapbook decode; original binary remains owner-upload pending. No reconstruction prompt requested."
+    notes: "Standard independent travel-scrapbook decode; original manually uploaded by owner and verified at exact repository path. No reconstruction prompt requested."
   - item_id: image-002
     reference_id: ref-20261208-7d2e
     received_order: 2
@@ -30,7 +30,6 @@ items:
       card: library/refs/ref-20261208-7d2e.yaml
       directory: assets/plates/ref-20261208-7d2e/
     notes: "Independent archival dossier decode; original manually uploaded by owner and verified at exact repository path; no comparison with prior references."
-    image_path: "assets/images/ref-20261208-7d2e.jpg"
   - item_id: image-003
     reference_id: ref-20261208-8c41
     received_order: 3
@@ -53,12 +52,12 @@ items:
     source_sha256: 7fc0873c28711ac004d012a69ce255167a90c4032bb377e89b7118f790638587
     intake_mode: sequential_upload
     decode_status: decoded
-    owner_upload_status: pending_owner_upload
-    image_path: ""
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261208-a61c.jpg"
     outputs:
       card: library/refs/ref-20261208-a61c.yaml
       directory: assets/plates/ref-20261208-a61c/
-    notes: "Independent ivory classified-research collage decode; no reconstruction prompt requested; original awaits owner upload."
+    notes: "Independent ivory classified-research collage decode; no reconstruction prompt requested; original manually uploaded by owner and verified at exact repository path."
   - item_id: image-005
     reference_id: ref-20261208-b73e
     received_order: 5
@@ -67,8 +66,8 @@ items:
     source_sha256: c4b509e278a893aefc3ef0701dc32a15b1da86b9043a9e54036f748feb137986
     intake_mode: sequential_upload
     decode_status: decoded
-    owner_upload_status: pending_owner_upload
-    image_path: ""
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261208-b73e.jpg"
     outputs:
       card: library/refs/ref-20261208-b73e.yaml
       directory: assets/plates/ref-20261208-b73e/
