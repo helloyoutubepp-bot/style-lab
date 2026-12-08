@@ -18,10 +18,10 @@ evidence_notes: |
   INFERRED: Evokes a historical espionage/intelligence case file. The visual appearance does not authenticate the depicted form or establish the person's identity, aircraft model or historical event.
   SAFETY: No identity inference made. Visible institutional text is treated as artwork content, not verified evidence.
 created: 2026-12-08
-image_stored: tier3
-image_upload_status: pending_owner_upload
-image_path: ""
-blob_sha: null
+image_stored: tier2
+image_upload_status: verified
+image_path: "assets/images/ref-20261208-7d2e.jpg"
+blob_sha: "7c21725f730cafaab1fa83eedb38999d6b560712"
 asset_layout: per-reference-directory-v1
 source_sha256: "a7215cdd034d7771ce834c5d7b8ad1e4f5636f68b989d49fb370daff2d88d94b"
 source_url: ""
