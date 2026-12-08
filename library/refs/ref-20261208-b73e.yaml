@@ -18,10 +18,10 @@ evidence_notes: |
   INFERRED: Evokes extractive industry, infrastructure, transport and labor. The specific economic/geographic argument is not established by the image alone.
   UNKNOWN: Country, location, company, identity of people, exact equipment/material, creator, publication and license.
 created: 2026-12-08
-image_path: ""
-image_stored: tier3
-image_upload_status: pending_owner_upload
-blob_sha: null
+image_path: "assets/images/ref-20261208-b73e.jpg"
+image_stored: tier2
+image_upload_status: verified
+blob_sha: "1560969903be6d6459e5e36dfe142c40f3b2e2f5"
 asset_layout: per-reference-directory-v1
 source_url: ""
 source_title: "Owner-supplied image: Forget China_ These 3 Emerging Markets Are Better….jpg"
@@ -86,3 +86,6 @@ visual_brief:
     reconstruction_prompt: ""
     fidelity_audit: ""
     correction_prompt: ""
+assets:
+  color_plate: "assets/plates/ref-20261208-b73e/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261208-b73e/layout-wireframe.svg"
