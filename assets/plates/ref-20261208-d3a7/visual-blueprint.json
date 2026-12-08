@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "stray kids.jpg",
+    "sha256": "9877798d1dd362cda162ddc06d5daa2c39e92deca8e0e3ad6e4b32d326325f35",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 390,
+    "aspect_ratio": 1.8872,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "central large portrait card",
+      "description": "Largest grayscale portrait in a pale rectangular mount.",
+      "normalized_box": {
+        "x1": 39,
+        "y1": 32,
+        "x2": 56,
+        "y2": 72
+      },
+      "orientation_alignment": "upright portrait, center-left",
+      "overlaps_layers": [
+        "red connective marks",
+        "central handwritten note"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "surrounding portrait-card network",
+      "description": "Multiple grayscale portraits in pale frames distributed in staggered upper, side, and lower rows.",
+      "normalized_box": {
+        "x1": 9,
+        "y1": 10,
+        "x2": 95,
+        "y2": 96
+      },
+      "orientation_alignment": "mostly upright cards in irregular staggered rows",
+      "overlaps_layers": [
+        "red lines",
+        "printed labels",
+        "paper fragments"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "red connective lines and circles",
+      "description": "Thin red lines, loops, circles, and marker-like handwritten strokes crossing between photo cards.",
+      "normalized_box": {
+        "x1": 8,
+        "y1": 8,
+        "x2": 94,
+        "y2": 90
+      },
+      "orientation_alignment": "irregular diagonals and curves",
+      "overlaps_layers": [
+        "portrait cards",
+        "paper substrate",
+        "labels"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "police-building insert",
+      "description": "Small monochrome architectural photograph at far left.",
+      "normalized_box": {
+        "x1": 2,
+        "y1": 56,
+        "x2": 11,
+        "y2": 78
+      },
+      "orientation_alignment": "upright narrow rectangle",
+      "overlaps_layers": [
+        "labels",
+        "red line"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "lower-right interior insert",
+      "description": "Small dark interior photograph in a pale landscape frame.",
+      "normalized_box": {
+        "x1": 75,
+        "y1": 69,
+        "x2": 88,
+        "y2": 88
+      },
+      "orientation_alignment": "landscape rectangle",
+      "overlaps_layers": [
+        "red line",
+        "paper background"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "labels and handwritten fragments",
+      "description": "DANGER, POLICE, Today!, headline fragments, red stamp marks, and central handwritten slip.",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 0,
+        "x2": 94,
+        "y2": 95
+      },
+      "orientation_alignment": "mixed horizontal and rotated text",
+      "overlaps_layers": [
+        "photo cards",
+        "red annotations",
+        "paper substrate"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper-center paper gap",
+      "normalized_box": {
+        "x1": 31,
+        "y1": 0,
+        "x2": 57,
+        "y2": 10
+      },
+      "approximate_size_shape": "shallow horizontal strip",
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "top headline",
+        "upper photo cards"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "central-right pocket",
+      "normalized_box": {
+        "x1": 84,
+        "y1": 48,
+        "x2": 98,
+        "y2": 68
+      },
+      "approximate_size_shape": "narrow irregular vertical pocket",
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "upper-right portrait",
+        "right-center portrait",
+        "lower-right insert"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower footer gap",
+      "normalized_box": {
+        "x1": 25,
+        "y1": 89,
+        "x2": 58,
+        "y2": 100
+      },
+      "approximate_size_shape": "shallow irregular footer band",
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "lower-left portrait",
+        "footer hashtag",
+        "lower-center portrait"
+      ],
+      "balance_essential": true,
+      "confidence": "low"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "approximately 82:18",
+    "regional_density": [
+      {
+        "region": "upper band",
+        "density": 0.78,
+        "basis": "portrait cards, headline fragments, danger label"
+      },
+      {
+        "region": "middle band",
+        "density": 0.94,
+        "basis": "central portrait, side portraits, red connections, note"
+      },
+      {
+        "region": "lower band",
+        "density": 0.82,
+        "basis": "lower portraits, interior insert, footer text, annotations"
+      },
+      {
+        "region": "left edge",
+        "density": 0.72,
+        "basis": "building insert, labels, portrait cards"
+      },
+      {
+        "region": "right edge",
+        "density": 0.84,
+        "basis": "stacked portrait and interior cards"
+      }
+    ],
+    "margins": "Narrow distressed perimeter; irregular gaps between photo cards.",
+    "alignment_axes": [
+      "horizontal top headline band",
+      "staggered portrait-card columns",
+      "cross-board red diagonals",
+      "lower footer hashtag axis"
+    ],
+    "focal_hierarchy": [
+      "central large portrait",
+      "red connective network",
+      "surrounding portrait cards",
+      "danger/police/today labels",
+      "small architectural/interior inserts"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#62554D",
+      "role": "mottled brown-gray background",
+      "measurement": "sampled",
+      "share_estimate": 0.249
+    },
+    {
+      "hex": "#7D6D63",
+      "role": "warm gray-brown paper midtone",
+      "measurement": "sampled",
+      "share_estimate": 0.2
+    },
+    {
+      "hex": "#483E39",
+      "role": "deep brown shadow and substrate",
+      "measurement": "sampled",
+      "share_estimate": 0.149
+    },
+    {
+      "hex": "#91857D",
+      "role": "lighter taupe paper",
+      "measurement": "sampled",
+      "share_estimate": 0.141
+    },
+    {
+      "hex": "#AEA9A4",
+      "role": "cool gray portrait highlights",
+      "measurement": "sampled",
+      "share_estimate": 0.109
+    },
+    {
+      "hex": "#191716",
+      "role": "near-black photo shadows and type",
+      "measurement": "sampled",
+      "share_estimate": 0.083
+    },
+    {
+      "hex": "#D1D0CF",
+      "role": "pale photo borders and paper",
+      "measurement": "sampled",
+      "share_estimate": 0.07
+    },
+    {
+      "hex": "#873F3A",
+      "role": "muted red connective marks",
+      "measurement": "estimated",
+      "share_estimate": null
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "mottled brown-gray paper substrate",
+      "relationship": "full-canvas background",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "newspaper and label fragments",
+      "relationship": "scattered paper elements placed over substrate and behind photo mounts",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "framed monochrome portrait and location photographs",
+      "relationship": "main collage layer arranged in staggered network",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "red connective lines, circles, and handwritten marks",
+      "relationship": "cross over substrate and several photo mounts",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "small central handwritten note and foreground stamps",
+      "relationship": "foreground annotation elements",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Coordinates are estimated from the supplied 736×390 raster; small card edges and thread paths are approximate.",
+    "Palette clusters were sampled from a downscaled image; the muted red accent is separately estimated.",
+    "Small top-edge text and central handwriting are not reliably legible.",
+    "No identity or real-world case is inferred from the pictured people or labels."
+  ]
+}
