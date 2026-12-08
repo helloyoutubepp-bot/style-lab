@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -190,6 +191,139 @@ def validate_library():
                 fail(f"{indexed_path}: expected exactly one index row, found {len(rows)}")
     counts["unique_index_ids"] = len(seen_ids)
 
+def validate_reference_storage():
+    """Validate every reference card against its actual repository assets."""
+    refs_dir = ROOT / "library/refs"
+    for card_path in sorted(refs_dir.glob("ref-*.yaml")):
+        card = load_yaml(card_path)
+        label = rel(card_path)
+        if not isinstance(card, dict) or card.get("type") != "ref":
+            continue
+        required_storage = {
+            "image_path", "image_stored", "blob_sha", "source_url", "source_title",
+            "creator", "license", "decode_mode", "privacy_review", "assets",
+        }
+        missing = sorted(required_storage - set(card))
+        if missing:
+            fail(f"{label}: missing reference storage/provenance fields: {', '.join(missing)}")
+        tier = card.get("image_stored")
+        image_path = card.get("image_path")
+        blob_sha = card.get("blob_sha")
+        if tier not in {"tier1", "tier2", "tier3"}:
+            fail(f"{label}: image_stored must be tier1, tier2, or tier3")
+        elif tier in {"tier1", "tier2"}:
+            if not isinstance(image_path, str) or not image_path.strip():
+                fail(f"{label}: {tier} requires a non-empty image_path")
+            else:
+                target = (ROOT / image_path).resolve()
+                try:
+                    target.relative_to(ROOT.resolve())
+                except ValueError:
+                    fail(f"{label}: image_path escapes repository root")
+                    target = None
+                if target is not None and not target.is_file():
+                    fail(f"{label}: image_path does not resolve to a repository file: {image_path}")
+                elif target is not None:
+                    if target.stat().st_size > 1_000_000:
+                        warn(f"{label}: image exceeds the 1 MB target ({target.stat().st_size} bytes)")
+                    data = target.read_bytes()
+                    actual_sha = hashlib.sha1(
+                        b"blob " + str(len(data)).encode("ascii") + b"\0" + data
+                    ).hexdigest()
+                    if not isinstance(blob_sha, str) or blob_sha != actual_sha:
+                        fail(f"{label}: blob_sha does not match Git blob content for {image_path}")
+            if tier == "tier2" and isinstance(image_path, str) and not image_path.startswith("assets/images/"):
+                fail(f"{label}: tier2 image_path must be under assets/images/")
+        elif tier == "tier3":
+            if image_path not in ("", None):
+                fail(f"{label}: tier3 must not claim a repository image_path")
+            if blob_sha is not None:
+                fail(f"{label}: tier3 must not use blob_sha for an unarchived original; use source_sha256 for source-byte provenance")
+        upload_status = card.get("image_upload_status")
+        asset_layout = card.get("asset_layout")
+        if upload_status is not None:
+            if upload_status not in {"pending_owner_upload", "verified"}:
+                fail(f"{label}: image_upload_status must be pending_owner_upload or verified")
+            elif upload_status == "pending_owner_upload":
+                if tier != "tier3" or image_path not in ("", None) or blob_sha is not None:
+                    fail(f"{label}: pending owner upload requires tier3, empty image_path, and null blob_sha")
+            elif upload_status == "verified":
+                if tier != "tier2" or not isinstance(image_path, str) or not image_path.startswith("assets/images/"):
+                    fail(f"{label}: verified owner upload requires tier2 and an assets/images path")
+        if asset_layout not in {"per-reference-directory-v1", "legacy-flat-v0"}:
+            fail(f"{label}: asset_layout must explicitly identify canonical or legacy storage")
+        elif asset_layout == "legacy-flat-v0":
+            warn(f"{label}: legacy flat asset layout; migrate only through a separately reviewed plan")
+        source_sha256 = card.get("source_sha256")
+        if source_sha256 is not None and (
+            not isinstance(source_sha256, str) or not re.fullmatch(r"[0-9a-f]{64}", source_sha256)
+        ):
+            fail(f"{label}: source_sha256 must be a 64-character lowercase SHA-256")
+        sidecars = card.get("assets", {})
+        if not isinstance(sidecars, dict):
+            fail(f"{label}: assets must be a mapping with color_plate and layout_wireframe")
+        else:
+            for key in ("color_plate", "layout_wireframe"):
+                sidecar = sidecars.get(key)
+                if not isinstance(sidecar, str) or not sidecar:
+                    fail(f"{label}: missing assets.{key} path")
+                elif not (ROOT / sidecar).is_file():
+                    fail(f"{label}: assets.{key} does not resolve: {sidecar}")
+                elif asset_layout == "per-reference-directory-v1":
+                    expected_prefix = f"assets/plates/{card.get('id')}/"
+                    expected_name = "color-plate.svg" if key == "color_plate" else "layout-wireframe.svg"
+                    if not sidecar.startswith(expected_prefix) or Path(sidecar).name != expected_name:
+                        fail(f"{label}: assets.{key} must be {expected_prefix}{expected_name}")
+        if asset_layout == "per-reference-directory-v1":
+            ref_dir = ROOT / "assets/plates" / str(card.get("id"))
+            for required_name in ("decode-analysis.md", "visual-blueprint.json", "color-plate.svg", "layout-wireframe.svg"):
+                if not (ref_dir / required_name).is_file():
+                    fail(f"{label}: canonical per-reference directory missing {required_name}")
+        counts["reference_storage_cards"] += 1
+
+    # Root-level per-reference plates are legacy only; prevent new records from using the mixed layout.
+    plates_root = ROOT / "assets/plates"
+    for path in plates_root.glob("ref-*-*.svg"):
+        warn(f"{rel(path)}: legacy flat per-reference plate; new records must use assets/plates/<ref-id>/")
+    known_ids = {p.stem for p in refs_dir.glob("ref-*.yaml")}
+    for directory in plates_root.iterdir():
+        if directory.is_dir() and directory.name.startswith("ref-") and directory.name not in known_ids:
+            fail(f"{rel(directory)}: per-reference asset directory has no matching canonical ref card")
+
+
+def validate_session_ledgers():
+    """Validate sequential and multi-image session ledgers when present."""
+    sessions = ROOT / "inbox/sessions"
+    if not sessions.exists():
+        return
+    for ledger_path in sorted(sessions.glob("*.yaml")):
+        ledger = load_yaml(ledger_path)
+        label = rel(ledger_path)
+        if not required(ledger, {"session_id", "opened", "status", "items"}, label):
+            continue
+        if ledger.get("status") not in {"active", "complete", "blocked"}:
+            fail(f"{label}: invalid session status")
+        if not isinstance(ledger.get("items"), list):
+            fail(f"{label}: items must be a list")
+            continue
+        seen_items, seen_refs = set(), set()
+        for item in ledger["items"]:
+            if not required(item, {"item_id", "reference_id", "received_order", "source_filename", "decode_status", "owner_upload_status", "image_path"}, label + " item"):
+                continue
+            if item["item_id"] in seen_items or item["reference_id"] in seen_refs:
+                fail(f"{label}: duplicate session item or reference ID; each image needs an independent item")
+            seen_items.add(item["item_id"])
+            seen_refs.add(item["reference_id"])
+            if item.get("decode_status") not in {"not_started", "in_progress", "decoded", "blocked"}:
+                fail(f"{label}: invalid decode_status for {item['item_id']}")
+            if item.get("owner_upload_status") not in {"pending_owner_upload", "verified"}:
+                fail(f"{label}: invalid owner_upload_status for {item['item_id']}")
+            if item.get("owner_upload_status") == "verified":
+                image_path = item.get("image_path")
+                if not isinstance(image_path, str) or not image_path.startswith("assets/images/") or not (ROOT / image_path).is_file():
+                    fail(f"{label}: verified owner image path missing for {item['item_id']}")
+        counts["session_ledgers"] += 1
+
 def validate_bibles():
     index_path = ROOT / "library/_index/bibles.yaml"
     index = load_yaml(index_path)
@@ -285,10 +419,15 @@ def validate_data_safety():
 def render_previews(output_dir: Path):
     output_dir.mkdir(parents=True, exist_ok=True)
     sources = sorted((ROOT / "bibles/presets").glob("*/1.0.0/preview.svg"))
-    sources += sorted((ROOT / "assets/plates").glob("*.svg"))
+    sources += sorted((ROOT / "assets/plates").rglob("*.svg"))
     rendered = []
     for source in sources:
-        png_path = output_dir / (source.parent.parent.name + "-preview.png" if source.name == "preview.svg" else source.stem + ".png")
+        if source.name == "preview.svg":
+            png_name = source.parent.parent.name + "-preview.png"
+        else:
+            # Include the relative directory to prevent same-named sidecars in different refs overwriting each other.
+            png_name = rel(source).replace("/", "__").rsplit(".", 1)[0] + ".png"
+        png_path = output_dir / png_name
         try:
             svg2png(url=str(source), write_to=str(png_path), output_width=960)
             with Image.open(png_path) as im:
@@ -450,6 +589,8 @@ def main():
     validate_all_yaml()
     validate_manifest()
     validate_library()
+    validate_reference_storage()
+    validate_session_ledgers()
     validate_bibles()
     validate_svgs()
     validate_data_safety()

@@ -33,9 +33,10 @@
 - Prefer squash merge for task PRs where linear history is desired.
 
 ## Ingestion completion checklist
-- Canonical card follows schema/card-common.md and schema/ref-card.md.
-- Original image follows assets/images/<ref-id>.<ext>; record storage tier and blob SHA.
-- SVG color plate and layout wireframe exist.
-- Batch journal records source, rights, status, outputs and pending work.
+- Read `docs/REFERENCE-DATA-MAP.md` and `docs/IMAGE-SESSION-TRACKING.md` before decoding or ingesting.
+- Canonical card follows `schema/card-common.md` and `schema/ref-card.md`.
+- Owner manually uploads the original to `assets/images/<ref-id>.<ext>`; agent verifies and records the exact path and blob SHA. Until then, the record is explicitly pending and ingestion is not complete.
+- Every reference has its own `assets/plates/<ref-id>/` directory and independent sidecars.
+- Batch/session journals track each image independently; no combined decode records.
 - Exactly one index row exists; update index last.
-- Re-read every changed path and verify image blob presence.
+- Re-read every changed path and verify image blob presence when marked verified.

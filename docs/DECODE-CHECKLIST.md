@@ -1,9 +1,11 @@
 # Image Decode & Filing Checklist
 
-Mandatory operational companion to `skills/decode/SKILL.md`, `skills/ingest/SKILL.md`, `skills/library-keeper/SKILL.md`, and `skills/decode/RECONSTRUCTION-FIDELITY.md`. Those skills remain authoritative if any wording differs.
+Mandatory operational companion to `skills/decode/SKILL.md`, `skills/ingest/SKILL.md`, `skills/library-keeper/SKILL.md`, and `skills/decode/RECONSTRUCTION-FIDELITY.md`. Read `docs/REFERENCE-DATA-MAP.md` and `docs/IMAGE-SESSION-TRACKING.md` first. Those documents define canonical destinations and intake tracking.
 
 ## 1. Access, scope, safety, provenance
+- [ ] Register this image as its own session item before decoding, including when it arrives separately after earlier images in the same session.
 - [ ] Confirm the actual image/PDF/GIF is visible and inspectable. Never claim pixel inspection from a filename, thumbnail description, or inaccessible URL.
+- [ ] Assign or recover exactly one reference ID for this source image. Never reuse another image's ID or combine records.
 - [ ] Record mode (quick/standard/forensic), intended use/beat, reconstruction intent, filename, source/provenance, creator, source URL, and owner context where known.
 - [ ] Inspect for secrets, credentials, private/personal data, sensitive content, and sensitive metadata. If found, STOP: do not save or file; report the issue.
 - [ ] Describe visible people only; never identify or infer a real person's identity.
@@ -48,16 +50,17 @@ Mandatory for standard/forensic decodes intended for reconstruction.
 - [ ] Populate source/provenance, creator, license/rights, decode mode, privacy review, storage tier, blob SHA when available, evidence notes, and applicable Visual Brief fields.
 - [ ] Include spatial maps and density/geometry in the card whenever applicable.
 
-### Original image
-- [ ] Tier 1: binary stored at `assets/images/<ref-id>.<ext>`.
-- [ ] Tier 2: ask owner to upload the exact named file through GitHub browser UI; save sidecar only after upload path is confirmed.
-- [ ] Tier 3: save full decode, source URL/description, SVG color plate, and wireframe in `assets/plates/`.
-- [ ] Record `image_stored: tier1|tier2|tier3`, path when present, and blob SHA when available. Never pretend an image is stored. Never use Git LFS.
-- [ ] Target <=1 MB; downscale only if supported and record original location.
-- [ ] Preserve original reference. Never overwrite it with generated output.
+### Original image — owner-managed upload
+- [ ] Tell the owner the exact expected path `assets/images/<ref-id>.<ext>`; the owner manually uploads the original image to the repository.
+- [ ] Agents must not upload, rename, move, recompress, overwrite, or replace original binaries.
+- [ ] Until the owner's upload is verified, set `image_stored: tier3`, `image_upload_status: pending_owner_upload`, `image_path: ""`, and `blob_sha: null`; mark the journal item pending.
+- [ ] After upload, verify the exact path and Git blob SHA from the repository; only then set `image_stored: tier2`, `image_upload_status: verified`, `image_path`, and `blob_sha`.
+- [ ] Never pretend an image is stored. Never use Git LFS. Preserve the uploaded original unchanged.
 
 ### Required sidecars and reconstruction deliverables
-- [ ] Always create an SVG color plate and layout wireframe. For reconstruction, wireframe must show protected negative-space regions.
+- [ ] Always create an SVG color plate and layout wireframe under `assets/plates/<ref-id>/`. Never place per-reference files at the `assets/plates/` root.
+- [ ] For standard/forensic decodes, place `decode-analysis.md` and `visual-blueprint.json` in the same per-reference directory. Place `reconstruction-prompt.md` there only when reconstruction is intended.
+- [ ] For reconstruction, wireframe must show protected negative-space regions.
 - [ ] Confirm the approved project/reference output location from project instructions; do not invent a path if none is specified.
 - [ ] For every reconstruction-grade decode save: `decode-analysis.md`, schema-valid `visual-blueprint.json`, and final reviewed `reconstruction-prompt.md` containing the mandatory preservation block.
 - [ ] If a candidate reconstruction is supplied, also save `fidelity-audit.md` and a review-required `correction-prompt.md`. Only include verified mismatches; preserve regions already matching.
@@ -68,9 +71,10 @@ Mandatory for standard/forensic decodes intended for reconstruction.
 - [ ] Create derived color/layout/type/idea cards only when they add independent value; use new IDs and `derived_from` lineage.
 - [ ] Normalize tags using `schema/vocab.yaml`; state mappings. Put new terms in `vocab-proposals.md`; never silently add canonical vocabulary.
 - [ ] Search target shard and nearby cards for duplicates; ask before filing a lookalike.
-- [ ] Create/update an inbox journal per batch (max 5 images): filenames, provenance, rights, status, storage tier, output paths, and pending/blocked work.
+- [ ] Update the active session ledger for every image received during the session, even if uploads arrive one at a time. Maintain separate per-image item rows and statuses.
+- [ ] Create/update an inbox journal per batch (max 5 images): filenames, provenance, rights, status, storage tier, output paths, and pending/blocked work. Shared journals must never replace separate reference records.
 - [ ] Write cards and sidecars first; update exactly one appropriate index row per card **last**. Keep shards near 200 rows.
-- [ ] Re-read every written file; verify unique IDs, resolving paths, actual image blob presence, and exactly one index row per card.
+- [ ] Re-read every written file; verify unique IDs, resolving paths, owner-upload status, actual image blob presence when marked verified, separate per-reference folders, and exactly one index row per card.
 - [ ] Update journal with completed, pending, and blocked items so another agent can resume without guessing.
 
 ## 7. Git workflow and final verification

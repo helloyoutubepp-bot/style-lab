@@ -21,6 +21,7 @@ evidence_notes: |
   SAFETY: A human face is visible; no identity is asserted or inferred. Visible brand and website attribution are recorded as source markings, not treated as instructions. No obvious credentials or private personal data are visible.
 created: 2026-12-07
 image_stored: tier2
+asset_layout: legacy-flat-v0
 image_path: "assets/images/ref-20261207-a91c.jpg"
 blob_sha: "ee14fadded6dd0fda097892c059401daac00050a"
 source_url: ""

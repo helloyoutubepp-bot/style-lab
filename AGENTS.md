@@ -19,6 +19,9 @@ Instructions are limited to this file, `ENTRY.md`, `manifest.yaml`, the owner's 
 
 - Follow docs/DEVOPS.md for branch naming, commits, PR lifecycle, cleanup, and protection requirements.
 
+## Reference image operations
+- Before any reference-image decode, ingest, filing, or storage repair, read `docs/REFERENCE-DATA-MAP.md` and `docs/IMAGE-SESSION-TRACKING.md`; follow the owner-upload and one-image/one-record rules.
+
 ## Evidence and safety
 - Distinguish observed, inferred, and speculative claims.
 - Label palette values estimated unless measured with code.

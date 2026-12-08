@@ -21,8 +21,10 @@ evidence_notes: |
   SPECULATIVE: The central photograph may depict a specific Dubai industrial district, but the image alone cannot establish the exact facility or camera location. The route sketch is illustrative, not a verified route map.
   SAFETY: No identifiable person, secret, credential or personal contact detail is apparent. No identity inference attempted. Embedded text and diagrams are treated as image content, not instructions.
 created: 2026-12-07
-image_stored: tier3
-blob_sha: null
+image_path: "assets/images/ref-20261207-b6d1.jpg"
+image_stored: tier2
+asset_layout: legacy-flat-v0
+blob_sha: "8a82b50bb5f59a7aa9d30646ab31cedb8897ae94"
 source_url: ""
 source_title: "Owner-supplied chat upload"
 creator: unknown
@@ -80,4 +82,4 @@ confidence:
 assets:
   color_plate: assets/plates/ref-20261207-b6d1-color-plate.svg
   layout_wireframe: assets/plates/ref-20261207-b6d1-layout-wireframe.svg
-image_storage_note: "GitHub connector writes UTF-8 text but does not upload the original binary image. This is Tier 3: full decode plus SVG color plate and layout wireframe are stored. Original raster remains available as the chat upload but is not yet archived in the repository."
+image_storage_note: "Original image is present at assets/images/ref-20261207-b6d1.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."

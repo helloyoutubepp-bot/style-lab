@@ -13,6 +13,9 @@ Find and safely repair broken references, indexes, schema drift, missing assets,
 7. Stale channel digest versus active Bible pointer.
 8. Broken active or project-pinned Bible references.
 
+## Mandatory reference rules
+When auditing or repairing reference cards, original-image metadata, session ledgers, or plate assets, first read `docs/REFERENCE-DATA-MAP.md` and `docs/IMAGE-SESSION-TRACKING.md`. Never move or overwrite original image binaries; never mass-migrate legacy plate files as part of routine repair.
+
 ## Steps
 1. Read manifest and only the relevant shards/folders.
 2. Compare IDs and paths without scanning unrelated assets.

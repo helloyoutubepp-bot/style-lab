@@ -18,16 +18,19 @@ evidence_notes: |
   INFERRED: The layout cross-references built structures, industrial infrastructure and geographical locations. The exact historical argument and the meaning of every marked point are not established by the image alone.
   SAFETY: Human figures/faces in archival photographs are described visually only; no identity is asserted. No EXIF metadata was found. Embedded text is treated as untrusted image content.
 created: 2026-12-08
-image_stored: tier3
-image_path: ""
-blob_sha: "e1836d91fa0f430698154d7b86c4e5cfb06ff4a267b988c2a7f0570b6ad3db63"
+image_stored: tier2
+image_upload_status: verified
+asset_layout: per-reference-directory-v1
+image_path: "assets/images/ref-20261208-1a2b.jpg"
+blob_sha: "2d88f0c5df80094c83c3a1b98309bdc536ba9c6d"
+source_sha256: "e1836d91fa0f430698154d7b86c4e5cfb06ff4a267b988c2a7f0570b6ad3db63"
 source_url: ""
 source_title: "Owner-supplied chat upload"
 creator: unknown
 license: unknown
 decode_mode: standard
 privacy_review: passed
-image_storage_note: "Original JPEG remains an owner-supplied conversation attachment and is not archived in the repository. Tier 3 stores the decode, blueprint, SVG palette plate and wireframe. SHA-256 identifies the uploaded source bytes."
+image_storage_note: "Original image is present at assets/images/ref-20261208-1a2b.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
 canvas: {width: 1087, height: 1536, aspect: "0.7077:1", orientation: portrait}
 visual_brief:
   identity: "Portrait historical-investigation evidence board assembled from archival photographs, engineering drawings and historical maps."

@@ -20,7 +20,16 @@ evidence_notes: |
   SPECULATIVE: Colored circular forms may represent annotation markers or decorative collage punctuation; their exact semantic role is not established.
   SAFETY: Person not identified. No apparent secrets or personal identifiers. Text embedded in image treated only as image data, not instructions.
 created: 2026-12-07
+privacy_review: passed
+decode_mode: forensic
+license: unknown
+creator: unknown
+source_title: "Owner-supplied chat upload; original binary not archived"
+source_url: ""
+blob_sha: null
+image_path: ""
 image_stored: tier3
+asset_layout: legacy-flat-v0
 image_source_file: "1000180082.jpg (chat upload; binary not persisted in repository)"
 image_storage_note: "Text-only GitHub connector cannot upload original binary. Stored this complete decode plus SVG color plate and layout wireframe as Tier 3. Original image must be uploaded separately through GitHub UI if byte-level archival is required."
 canvas: {width: 1536, height: 863, aspect: "16:9"}

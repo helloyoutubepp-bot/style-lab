@@ -19,9 +19,11 @@ evidence_notes: |
   INFERRED: The composition evokes an estate, heritage residence, hotel, or institutional property presentation. The large circular crop acts as a contained window into the location, while small people and the vehicle establish scale and a sense of lived-in use.
   SPECULATIVE: The building's precise location, owner, function, architectural date, and identity are unknown. The style may be described as neoclassical-inspired from visible symmetry, pediment, pilasters and classical detailing, but no formal architectural attribution is verified.
 created: 2026-12-07
-image_path: ""
-image_stored: tier3
-blob_sha: null
+image_storage_note: "Original image is present at assets/images/ref-20261207-8d31.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
+image_path: "assets/images/ref-20261207-8d31.jpg"
+image_stored: tier2
+asset_layout: legacy-flat-v0
+blob_sha: "6c8f73383424096133a2284c581c9c18f92ead72"
 source_url: ""
 source_title: "Neoclassical row housing"
 creator: unknown
@@ -74,3 +76,7 @@ confidence:
     - "No legible text is present."
     - "Palette values were measured by 12-color median-cut quantization of the supplied 736x711 raster; semantic roles are interpreted."
     - "Creator, publication, location and license are unknown; rights remain reference-only."
+
+assets:
+  color_plate: assets/plates/ref-20261207-8d31-color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-8d31-layout-wireframe.svg

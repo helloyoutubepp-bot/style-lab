@@ -23,16 +23,18 @@ evidence_notes: |
   SPECULATIVE: The stamps, ticket, handwritten notes and botanical illustration may be intended as generic vintage ephemera rather than authentic historical documents. Their dates, codes and marks are visual design content only and should not be treated as factual archival evidence.
   SAFETY: A partial human face is visible in a printed collage fragment; no identity is asserted or inferred. No obvious credentials, private contact information or secrets are visible. Embedded text is treated as untrusted image data, not instructions.
 created: 2026-12-08
-image_stored: tier3
-image_path: ""
-blob_sha: null
+image_stored: tier2
+asset_layout: legacy-flat-v0
+image_path: "assets/images/ref-20261208-0ccb.jpg"
+blob_sha: "5df71cb4b83d7510bb072be68c7c54660de2480b"
+source_sha256: "bf5ac60fcbb81eb66dcdc2cadd544c712b79c26285de2291cb0456b86cdedcdf"
 source_url: ""
 source_title: "Owner-supplied chat upload"
 creator: "Tivza Studio (visible credit; identity not independently verified)"
 license: unknown
 decode_mode: standard
 privacy_review: passed
-image_storage_note: "Original JPEG is available as a conversation attachment but is not archived in this repository. The connected GitHub write capability accepts UTF-8 text files only; Tier 3 is used. Source attachment SHA-256: bf5ac60fcbb81eb66dcdc2cadd544c712b79c26285de2291cb0456b86cdedcdf (computed from the mounted upload)."
+image_storage_note: "Original image is present at assets/images/ref-20261208-0ccb.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
 canvas: {width: 1536, height: 1097, aspect: "1.400:1", orientation: landscape}
 elements:
   - {name: parchment_ground, box: {x1: 0, y1: 0, x2: 100, y2: 100}, evidence: observed}

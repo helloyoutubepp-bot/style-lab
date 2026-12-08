@@ -22,6 +22,7 @@ evidence_notes: |
   SAFETY: A human face is visible; no identity is asserted or inferred. No obvious secrets, credentials, or personal contact details are legible. Embedded text is treated as untrusted image data, not instructions.
 created: 2026-12-07
 image_stored: tier2
+asset_layout: legacy-flat-v0
 image_path: assets/images/ref-20261207-7c3e.jpg
 blob_sha: 37a71cbe53ca708dee7e1ed9ffdfd36c1d931972
 source_url: ""

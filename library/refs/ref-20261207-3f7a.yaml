@@ -19,9 +19,11 @@ evidence_notes: |
   INFERRED: The image evokes a historical travel or biography title card. The year is the main typographic identifier, while the walking figure, suitcase, city landmarks, flag and ship create a migration/travel narrative. The precise city, event and identity of the depicted figure are not established by visual inspection.
   SPECULATIVE: The skyline and ship may reference a particular historical port or city, but no precise location can be confirmed from this image alone. The oversized year may be a date marker for a story segment; the image does not independently verify the associated historical event.
 created: 2026-12-07
-image_path: ""
-image_stored: tier3
-blob_sha: null
+image_storage_note: "Original image is present at assets/images/ref-20261207-3f7a.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
+image_path: "assets/images/ref-20261207-3f7a.jpg"
+image_stored: tier2
+asset_layout: legacy-flat-v0
+blob_sha: "4e7b96cfd278b079714d384cca806b45f2daf440"
 source_url: ""
 source_title: "Owner-supplied Image 4"
 creator: unknown
@@ -74,3 +76,7 @@ confidence:
     - "The text '1925' is legible; no other clear text is visible."
     - "Palette swatches and percentages are quantized from the supplied raster; semantic roles are interpreted."
     - "Original creator, publication, and license are unknown; rights remain reference-only."
+
+assets:
+  color_plate: assets/plates/ref-20261207-3f7a-color-plate.svg
+  layout_wireframe: assets/plates/ref-20261207-3f7a-layout-wireframe.svg

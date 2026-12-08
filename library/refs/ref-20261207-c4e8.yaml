@@ -19,9 +19,11 @@ evidence_notes: |
   INFERRED: The imagery suggests an editorial explainer about ancient music, archaeology, sound, or cultural history. The flute-like forms, musicians, rock-art circle, figurine and waveform motifs collectively support that interpretation, but the exact historical culture, site, objects and period are not established by this image.
   SPECULATIVE: The central circular artwork may reference prehistoric rock art; the foreground objects may represent ancient flutes; the right illustration may be an archaeological reconstruction. These are visual hypotheses only, not artifact identifications.
 created: 2026-12-07
-image_path: ""
-image_stored: tier3
-blob_sha: null
+image_storage_note: "Original image is present at assets/images/ref-20261207-c4e8.jpg. The recorded blob_sha is the Git blob SHA verified against the main-branch tree. This confirms repository storage, not byte-for-byte identity with an unavailable source upload."
+image_path: "assets/images/ref-20261207-c4e8.jpg"
+image_stored: tier2
+asset_layout: legacy-flat-v0
+blob_sha: "07108c3ab0bec28457949cbde16e925f9046b7ca"
 source_url: ""
 source_title: "Owner-supplied archaeological editorial collage"
 creator: unknown
