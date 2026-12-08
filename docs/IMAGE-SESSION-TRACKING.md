@@ -50,3 +50,7 @@ When resuming a session, read the ledger first. Match by reference ID and source
 ## Batch versus session
 
 A batch is a convenient group of at most five images processed together. A session may contain multiple batches and sequential arrivals. The batch journal records the batch; the session ledger records the complete set of image arrivals across the session. Both are tracking documents only.
+
+## Batch journal placement and naming
+
+All batch/intake journals belong under `inbox/batches/`; keep the `inbox/` root for its `batches/` and `sessions/` directories only. Name new batch journals `batch-YYYYMMDD-<short-slug>.yaml` or `.md`. Existing historical batch filenames are retained to preserve their recorded identity and references; do not rename them as a bulk cleanup. A journal may contain one or more images, but each image remains a separate item with its own reference ID and independent outputs.
