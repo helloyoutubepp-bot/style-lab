@@ -242,14 +242,17 @@ def validate_reference_storage():
         upload_status = card.get("image_upload_status")
         asset_layout = card.get("asset_layout")
         if upload_status is not None:
-            if upload_status not in {"pending_owner_upload", "verified"}:
-                fail(f"{label}: image_upload_status must be pending_owner_upload or verified")
+            if upload_status not in {"pending_owner_upload", "verified", "withheld_privacy"}:
+                fail(f"{label}: image_upload_status must be pending_owner_upload, verified, or withheld_privacy")
             elif upload_status == "pending_owner_upload":
                 if tier != "tier3" or image_path not in ("", None) or blob_sha is not None:
                     fail(f"{label}: pending owner upload requires tier3, empty image_path, and null blob_sha")
             elif upload_status == "verified":
                 if tier != "tier2" or not isinstance(image_path, str) or not image_path.startswith("assets/images/"):
                     fail(f"{label}: verified owner upload requires tier2 and an assets/images path")
+            elif upload_status == "withheld_privacy":
+                if tier != "tier3" or image_path not in ("", None) or blob_sha is not None:
+                    fail(f"{label}: privacy-withheld originals must remain tier3 with empty image_path and null blob_sha")
         if asset_layout not in {"per-reference-directory-v1", "legacy-flat-v0"}:
             fail(f"{label}: asset_layout must explicitly identify canonical or legacy storage")
         elif asset_layout == "legacy-flat-v0":
