@@ -1,0 +1,18 @@
+session_id: session-20261208-9f31
+opened: 2026-12-08
+status: active
+items:
+  - item_id: image-001
+    reference_id: ref-20261208-f4a9
+    received_order: 1
+    received_at: 2026-12-08
+    source_filename: "Mood_ __Travel ootd _ linen outfit _ wardrobe inspo _ slow fashion _ crafted to last _ made in India__#travelmood #romecity #wheninrome🇮🇹 #linenlove #linencollection.jpg"
+    source_sha256: ea229b9efa18ffb77e1d68f94f7dd7e1dc49f0909e8601f6c2a84ae4d67e81ef
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261208-f4a9.yaml
+      directory: assets/plates/ref-20261208-f4a9/
+    notes: "Standard independent travel-scrapbook decode; original binary remains owner-upload pending. No reconstruction prompt requested."
