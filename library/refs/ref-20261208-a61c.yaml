@@ -18,10 +18,10 @@ evidence_notes: |
   INFERRED: Evokes a historical/scientific investigation dossier connected visually to geography and secrecy.
   UNKNOWN: The people, documents, institutional marks and historical context are not authenticated. No face identification is made.
 created: 2026-12-08
-image_path: ""
-image_stored: tier3
-image_upload_status: pending_owner_upload
-blob_sha: null
+image_path: "assets/images/ref-20261208-a61c.jpg"
+image_stored: tier2
+image_upload_status: verified
+blob_sha: "8f6c23f9964262cd373dd7f7f312ae5be733faaa"
 asset_layout: per-reference-directory-v1
 source_url: ""
 source_title: "Owner-supplied image: Vintage portrait collage illustration.jpg"
@@ -87,3 +87,6 @@ visual_brief:
     reconstruction_prompt: ""
     fidelity_audit: ""
     correction_prompt: ""
+assets:
+  color_plate: "assets/plates/ref-20261208-a61c/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261208-a61c/layout-wireframe.svg"
