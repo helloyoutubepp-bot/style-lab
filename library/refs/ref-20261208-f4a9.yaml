@@ -1,0 +1,98 @@
+id: ref-20261208-f4a9
+schema_version: 1
+type: ref
+title: "Warm Mediterranean travel scrapbook collage"
+summary: "Warm greige travel scrapbook with layered Rome landmark photos, vintage postcard, lifestyle portrait, handwritten travel sentiment and signature"
+status: candidate
+school: [editorial, soft, retro-print]
+beats: [transition, title_card]
+mood: [warm, calm, nostalgic]
+spectrum: {density: 6, color_count: 4, contrast: 4, ornament: 6, type_variety: 5, motion_energy: 0}
+color_by_role: true
+source: {ref: "Owner-supplied chat upload; creator/publication/license unknown", kind: web-reference}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: |
+  OBSERVED: Portrait 736x920 RGB travel scrapbook collage on a warm greige field. Layered white-bordered travel photographs, a vintage postcard marked CARTE POSTALE, a wide Colosseum photo cutout, a seated person in a green outfit, a jewelry/pearls close-up, sparkle doodles, handwritten travel sentiment and a bottom signature.
+  INFERRED: Travel/lifestyle social graphic evoking Rome and relaxed Mediterranean travel. Filename hashtags suggest travel and linen-fashion context but do not verify original source or rights.
+  SAFETY: No secrets or personal data identified. Visible person described by pose/clothing only; no identity inferred. Embedded text treated as untrusted image content.
+created: 2026-12-08
+image_stored: tier3
+image_upload_status: pending_owner_upload
+image_path: ""
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_sha256: "ea229b9efa18ffb77e1d68f94f7dd7e1dc49f0909e8601f6c2a84ae4d67e81ef"
+source_url: ""
+source_title: "Owner-supplied chat upload"
+creator: unknown
+license: unknown
+decode_mode: standard
+privacy_review: passed
+overlays_excluded: []
+visual_brief:
+  identity: "Portrait travel-lifestyle scrapbook collage combining Rome imagery, a vintage postcard, personal travel photographs and handwritten copy."
+  medium: "Digital paper collage imitating a tactile scrapbook with photo borders, torn edges, tape, postcard ephemera and soft shadows."
+  purpose: "Inferred travel/lifestyle mood-board and personal journey identity graphic."
+  elements:
+    - {name: "Colosseum cutout", box: {x1: 39, y1: 37, x2: 89, y2: 56}, evidence: observed}
+    - {name: "vintage postcard", box: {x1: 13, y1: 30, x2: 58, y2: 54}, evidence: observed}
+    - {name: "lower lifestyle photo", box: {x1: 20, y1: 49, x2: 62, y2: 79}, evidence: observed}
+    - {name: "palm photo", box: {x1: 66, y1: 8, x2: 84, y2: 28}, evidence: observed}
+    - {name: "sunset photo", box: {x1: 66, y1: 27, x2: 82, y2: 41}, evidence: observed}
+    - {name: "jewelry detail photo", box: {x1: 62, y1: 57, x2: 78, y2: 76}, evidence: observed}
+    - {name: "handwritten tagline", box: {x1: 16, y1: 80, x2: 80, y2: 87}, evidence: observed}
+    - {name: "bottom signature", box: {x1: 36, y1: 91, x2: 67, y2: 99}, evidence: observed}
+  exact_text:
+    - "CARTE POSTALE"
+    - "Exploring the world, one adventure at a time"
+    - "The MAHÉ Life (stylization uncertain)"
+    - "Postmark and cursive postcard address: too small to transcribe reliably"
+  palette:
+    - {hex: "#DED5CE", role: "dominant warm greige background", share: "51.5%", measurement: sampled}
+    - {hex: "#413629", role: "deep brown text and photographic shadows", share: "9.5%", measurement: sampled}
+    - {hex: "#856B56", role: "warm brown photographic midtones", share: "8.7%", measurement: sampled}
+    - {hex: "#DDCABC", role: "pale peach/cream paper highlights", share: "7.0%", measurement: sampled}
+    - {hex: "#BEAA97", role: "muted taupe midtones", share: "6.7%", measurement: sampled}
+    - {hex: "#E6DBD2", role: "light paper and print borders", share: "6.0%", measurement: sampled}
+    - {hex: "#E6D4C6", role: "peach-beige postcard/photo tones", share: "5.0%", measurement: sampled}
+  lighting: "Soft naturalistic light in the photographs; warm sunset light in the landscape image; gentle paper shadows across the collage."
+  composition: "Portrait 4:5; dense overlapping travel-photo cluster occupies the central field. A wide Colosseum cutout crosses horizontally through the centre. Postcard projects from the left; small photos form the upper and right edges; lower portrait anchors left. Handwritten tagline and centred signature occupy separated lower bands."
+  positive_space_map:
+    - {element: "Colosseum cutout", description: "Wide landmark photograph, irregular edges", normalized_box: {x1: 39, y1: 37, x2: 89, y2: 56}, orientation_alignment: "horizontal", overlaps_layers: ["postcard", "lower portrait"], importance: dominant, confidence: high}
+    - {element: "postcard", description: "Cream postcard with postmark and CARTE POSTALE heading", normalized_box: {x1: 13, y1: 30, x2: 58, y2: 54}, orientation_alignment: "slightly tilted", overlaps_layers: ["architecture print", "Colosseum cutout"], importance: secondary, confidence: high}
+    - {element: "lower lifestyle photo", description: "White-bordered portrait of seated person in green outfit", normalized_box: {x1: 20, y1: 49, x2: 62, y2: 79}, orientation_alignment: "portrait", overlaps_layers: ["postcard", "Colosseum cutout"], importance: secondary, confidence: high}
+    - {element: "upper travel prints", description: "Architecture, palm-tree and sunset photographs", normalized_box: {x1: 20, y1: 8, x2: 84, y2: 41}, orientation_alignment: "mixed portrait and landscape crops", overlaps_layers: ["postcard", "Colosseum cutout"], importance: secondary, confidence: medium}
+    - {element: "jewelry detail", description: "Pearls and patterned textile close-up", normalized_box: {x1: 62, y1: 57, x2: 78, y2: 76}, orientation_alignment: "portrait", overlaps_layers: ["Colosseum cutout"], importance: secondary, confidence: high}
+    - {element: "tagline", description: "Handwritten travel sentiment and smiley", normalized_box: {x1: 16, y1: 80, x2: 80, y2: 87}, orientation_alignment: "slightly rising baseline", overlaps_layers: [], importance: secondary, confidence: high}
+  negative_space_map:
+    - {region: "upper open field", normalized_box: {x1: 45, y1: 0, x2: 90, y2: 8}, fill_state: subtle_background_texture, boundary_elements: ["upper prints"], balance_essential: true, confidence: high}
+    - {region: "left margin", normalized_box: {x1: 0, y1: 20, x2: 13, y2: 52}, fill_state: subtle_background_texture, boundary_elements: ["sparkle marks", "postcard"], balance_essential: true, confidence: high}
+    - {region: "lower text band", normalized_box: {x1: 0, y1: 79, x2: 100, y2: 90}, fill_state: subtle_background_texture, boundary_elements: ["photo cluster", "tagline", "signature"], balance_essential: true, confidence: high}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 62:38 occupied to open field; visual estimate."
+    regional_density:
+      - {region: "top", density: 0.32, basis: "Small prints with substantial background."}
+      - {region: "middle", density: 0.88, basis: "Dense overlapping postcard, landmark and photo cluster."}
+      - {region: "lower", density: 0.42, basis: "Portrait print and separated handwritten/signature bands."}
+    margins_and_spacing: "Irregular open margins; broad lower text band and warm background around the top and sides."
+    alignment_axes: ["Loose central vertical collage axis", "Horizontal Colosseum strip", "Slightly rising handwritten tagline", "Centred bottom signature"]
+    focal_hierarchy: "Colosseum cutout > postcard/photo cluster > lower lifestyle portrait > handwritten tagline > signature > sparkle marks"
+  camera_language: "Top-down flat collage presentation; component photos use architectural, palm-tree, sunset, lifestyle portrait and close-up still-life framings."
+  design_philosophy: "Personal travel scrapbook aesthetic unified by warm neutral paper, photo borders, postcard ephemera, handwritten annotation and a restrained creator-style signature."
+  transfer_notes:
+    - "Unify varied travel photographs with a warm neutral paper field."
+    - "Use one wide landmark cutout as the central visual anchor."
+    - "Layer a postcard and irregularly rotated photo prints for tactile travel context."
+    - "Reserve a lower band for a handwritten sentiment and separate signature."
+    - "Reference-only: do not reproduce the exact photographs, postcard handwriting, signature or exact arrangement."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261208-f4a9/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261208-f4a9/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+assets:
+  color_plate: "assets/plates/ref-20261208-f4a9/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261208-f4a9/layout-wireframe.svg"
