@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "6d5350176695925.64c95ed477491.webp",
+    "sha256": "04dff4476faa9b7e13894f661417550bd75ec1a7c2fcfad238b5131704b9fe42",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1200,
+    "height_px": 900,
+    "aspect_ratio": 1.3333333333,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "EPIGenetics heading",
+      "description": "EPIGenetics heading",
+      "normalized_box": {
+        "x1": 29,
+        "y1": 11,
+        "x2": 66,
+        "y2": 23
+      },
+      "orientation_alignment": "landscape; normalized top-left coordinates",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Main cream-framed DNA card",
+      "description": "Main cream-framed DNA card",
+      "normalized_box": {
+        "x1": 26,
+        "y1": 28,
+        "x2": 76,
+        "y2": 80
+      },
+      "orientation_alignment": "landscape; normalized top-left coordinates",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "DNA helix diagram",
+      "description": "DNA helix diagram",
+      "normalized_box": {
+        "x1": 29,
+        "y1": 39,
+        "x2": 73,
+        "y2": 66
+      },
+      "orientation_alignment": "landscape; normalized top-left coordinates",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Yellow caption strip",
+      "description": "Yellow caption strip",
+      "normalized_box": {
+        "x1": 25,
+        "y1": 68,
+        "x2": 61,
+        "y2": 78
+      },
+      "orientation_alignment": "landscape; normalized top-left coordinates",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Diagonal white DNA sketch strip",
+      "description": "Diagonal white DNA sketch strip",
+      "normalized_box": {
+        "x1": 16,
+        "y1": 36,
+        "x2": 39,
+        "y2": 88
+      },
+      "orientation_alignment": "landscape; normalized top-left coordinates",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Black pen",
+      "description": "Black pen",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 19,
+        "y2": 48
+      },
+      "orientation_alignment": "landscape; normalized top-left coordinates",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Rear tilted evidence card",
+      "description": "Rear tilted evidence card",
+      "normalized_box": {
+        "x1": 65,
+        "y1": 27,
+        "x2": 92,
+        "y2": 81
+      },
+      "orientation_alignment": "landscape; normalized top-left coordinates",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper-right paper margin",
+      "normalized_box": {
+        "x1": 77,
+        "y1": 0,
+        "x2": 100,
+        "y2": 28
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "neighboring evidence objects and paper edges"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-right graph-paper area",
+      "normalized_box": {
+        "x1": 78,
+        "y1": 82,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "neighboring evidence objects and paper edges"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Left midground gap",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 49,
+        "x2": 16,
+        "y2": 76
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "neighboring evidence objects and paper edges"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "58% occupied / 42% open",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.4,
+        "basis": "visual estimate; not pixel segmentation"
+      },
+      {
+        "region": "top-right",
+        "density": 0.4,
+        "basis": "visual estimate; not pixel segmentation"
+      },
+      {
+        "region": "center",
+        "density": 0.7,
+        "basis": "visual estimate; not pixel segmentation"
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.4,
+        "basis": "visual estimate; not pixel segmentation"
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.4,
+        "basis": "visual estimate; not pixel segmentation"
+      }
+    ],
+    "margins": "The main card sits slightly right of center. The title floats above with a gap. A diagonal DNA sketch overlaps the left edge and projects below; the caption overlaps the lower edge.",
+    "alignment_axes": [
+      "horizontal card axes",
+      "top-down flat-lay composition"
+    ],
+    "focal_hierarchy": [
+      "Main cream-framed DNA card",
+      "DNA helix diagram",
+      "Diagonal white DNA sketch strip",
+      "Rear tilted evidence card"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#EAE8DC",
+      "role": "warm paper",
+      "measurement": "estimated",
+      "share_estimate": 0.3
+    },
+    {
+      "hex": "#B8C2D1",
+      "role": "cool graph grid",
+      "measurement": "estimated",
+      "share_estimate": 0.2
+    },
+    {
+      "hex": "#27282D",
+      "role": "charcoal panels",
+      "measurement": "estimated",
+      "share_estimate": 0.1
+    },
+    {
+      "hex": "#E9D64B",
+      "role": "yellow title and label",
+      "measurement": "estimated",
+      "share_estimate": 0.08
+    },
+    {
+      "hex": "#E5D45A",
+      "role": "DNA rungs",
+      "measurement": "estimated",
+      "share_estimate": 0.06
+    },
+    {
+      "hex": "#5274B0",
+      "role": "blue marks",
+      "measurement": "estimated",
+      "share_estimate": 0.05
+    },
+    {
+      "hex": "#7D858A",
+      "role": "gray rails",
+      "measurement": "estimated",
+      "share_estimate": 0.04
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "paper ground",
+      "relationship": "background",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "background ephemera",
+      "relationship": "overlaps or sits above preceding layer",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "framed evidence objects",
+      "relationship": "overlaps or sits above preceding layer",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "diagram or photograph",
+      "relationship": "overlaps or sits above preceding layer",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "caption labels and annotations",
+      "relationship": "overlaps or sits above preceding layer",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Dimensions and SHA-256 measured from uploaded WebP bytes.",
+    "Palette values/shares are estimates.",
+    "Normalized boxes and negative-space boundaries are approximate.",
+    "Creator and license unknown; rights reference-only.",
+    "Visible people described only by appearance; no identity inference."
+  ]
+}

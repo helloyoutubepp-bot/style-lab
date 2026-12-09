@@ -1,0 +1,128 @@
+id: ref-20261209-e102
+schema_version: 1
+type: ref
+title: "Illumina iSCAN and 27,000 locations"
+summary: "Pale laboratory scrapbook with scanner photograph, circled DNA card, 27,000 locations headline and circular multicolor dot field."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal]
+mood: [clinical, curious, nostalgic]
+spectrum: {density: 6, color_count: 6, contrast: 7, ornament: 6, type_variety: 4, motion_energy: 3}
+color_by_role: true
+source: {ref: "d33dd6176695925.64c95ed482046.webp", kind: owner-original}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Owner-supplied attachment; SHA-256 be1877448bf50135a51011bc3157a5a63b102d9e8d74cc0ebb3ba1df26a75b64. Creator/license unknown; observations and inferences separated in decode analysis."
+created: 2026-12-09
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "d33dd6176695925.64c95ed482046.webp"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Pale laboratory scrapbook with scanner photograph, circled DNA card, 27,000 locations headline and circular multicolor dot field."
+  medium: "Top-down paper scrapbook collage with printed cards, tactile labels and soft overhead shadows."
+  purpose: "Inferred documentary/scientific visual explainer; scientific claims not verified."
+  elements:
+    - element: "Upper-right DNA card"
+      description: "Upper-right DNA card"
+      normalized_box: {x1: 44, y1: 5, x2: 98, y2: 47}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "White hand-drawn circle"
+      description: "White hand-drawn circle"
+      normalized_box: {x1: 47, y1: 13, x2: 65, y2: 36}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Left iSCAN device photo card"
+      description: "Left iSCAN device photo card"
+      normalized_box: {x1: 2, y1: 22, x2: 40, y2: 69}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Yellow iSCAN caption"
+      description: "Yellow iSCAN caption"
+      normalized_box: {x1: 0, y1: 59, x2: 27, y2: 69}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "27,000 locations headline"
+      description: "27,000 locations headline"
+      normalized_box: {x1: 40, y1: 70, x2: 62, y2: 82}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Thin connector line"
+      description: "Thin connector line"
+      normalized_box: {x1: 55, y1: 34, x2: 61, y2: 73}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Circular colored dot field"
+      description: "Circular colored dot field"
+      normalized_box: {x1: 62, y1: 53, x2: 88, y2: 86}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+  exact_text: ["Scan", "iSCAN - ILLUMINA", "DNA*", "27,000 locations"]
+  palette:
+    - {hex: "#E8E7DF", role: "off-white paper", measurement: estimated}
+    - {hex: "#29292C", role: "dark photo panels", measurement: estimated}
+    - {hex: "#E9D64D", role: "yellow labels", measurement: estimated}
+    - {hex: "#35C85D", role: "green markers", measurement: estimated}
+    - {hex: "#C94C58", role: "red markers", measurement: estimated}
+    - {hex: "#6F7890", role: "blue-violet accents", measurement: estimated}
+    - {hex: "#A8A9A4", role: "gray instrument", measurement: estimated}
+  lighting: "Diffuse overhead illumination with soft paper-edge shadows."
+  composition: "Asymmetrical two-card layout: scanner at left and DNA card upper right. A rough circle isolates one DNA segment. The headline and dot circle form a lower-right cluster, linked by a thin line."
+  positive_space_map:
+    - {element: "Upper-right DNA card", description: "Upper-right DNA card", normalized_box: {x1: 44, y1: 5, x2: 98, y2: 47}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "White hand-drawn circle", description: "White hand-drawn circle", normalized_box: {x1: 47, y1: 13, x2: 65, y2: 36}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Left iSCAN device photo card", description: "Left iSCAN device photo card", normalized_box: {x1: 2, y1: 22, x2: 40, y2: 69}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Yellow iSCAN caption", description: "Yellow iSCAN caption", normalized_box: {x1: 0, y1: 59, x2: 27, y2: 69}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "27,000 locations headline", description: "27,000 locations headline", normalized_box: {x1: 40, y1: 70, x2: 62, y2: 82}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Thin connector line", description: "Thin connector line", normalized_box: {x1: 55, y1: 34, x2: 61, y2: 73}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Circular colored dot field", description: "Circular colored dot field", normalized_box: {x1: 62, y1: 53, x2: 88, y2: 86}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+  negative_space_map:
+    - {region: "Central paper gap", normalized_box: {x1: 41, y1: 47, x2: 62, y2: 69}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+    - {region: "Upper-left paper margin", normalized_box: {x1: 0, y1: 0, x2: 44, y2: 21}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+    - {region: "Lower-left paper margin", normalized_box: {x1: 0, y1: 70, x2: 39, y2: 95}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "48% occupied / 52% open"
+    regional_density: [{region: center, density: 0.7, basis: visual_estimate}]
+    margins_and_spacing: "Asymmetrical two-card layout: scanner at left and DNA card upper right. A rough circle isolates one DNA segment. The headline and dot circle form a lower-right cluster, linked by a thin line."
+    alignment_axes: ["horizontal card axes", "top-down flat-lay"]
+    focal_hierarchy: "Upper-right DNA card > Left iSCAN device photo card > 27,000 locations headline"
+  camera_language: "Top-down flat-lay with slight perspective."
+  design_philosophy: "Dominant evidence object, restrained tactile labels, subordinate props and protected breathing room."
+  transfer_notes: ["Preserve card hierarchy.", "Use yellow captions sparingly.", "Keep secondary props subordinate.", "Preserve open regions."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261209-e102/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261209-e102/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
