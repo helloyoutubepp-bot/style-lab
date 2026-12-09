@@ -29,6 +29,9 @@ Before every decode, read `docs/REFERENCE-DATA-MAP.md` and `docs/IMAGE-SESSION-T
 10. **Reconstruction prompt.** When reconstruction is intended, write the prompt from the maps. Separate object appearance from spatial instructions. Include the mandatory preservation block in `RECONSTRUCTION-FIDELITY.md`, and specify canvas ratio, margins, alignment, spacing, overlap, relative scale, density, protected empty regions, and subtle-vs-dominant elements.
 11. **Output.** Return a Visual Brief with sections: Identity; Medium and Production Clues; Purpose; Elements; Exact Text; Palette; Lighting; Composition; Positive-Space Map; Negative-Space Map; Density and Margins; Camera Language; Design Philosophy; School; Spectrum; Transfer Notes; Confidence and Unknowns. For non-reconstruction quick decodes, spatial maps may be omitted; for standard/forensic reconstruction decodes they must be present.
 
+## Layout Fidelity Gate
+Before a standard/forensic decode is reconstruction-ready, follow docs/LAYOUT-FIDELITY-GATE.md. Wireframes must use native canvas dimensions; positive and protected negative-space regions must be mapped separately; overlap links must be specific; regional density must use the named 3×3 grid. Run tools/visual_analysis/layout_fidelity_gate.py. Automated success is structural only; human visual sign-off remains mandatory.
+
 ## Reconstruction quality gate
 A reconstruction is not successful merely because its objects, palette, or style look similar. Evaluate spatial fidelity separately: positions, scale, orientation, margins, spacing, overlaps, occupied-to-empty-space balance, regional density, and protected negative-space regions. A major spatial mismatch is a reconstruction failure even when stylistic similarity is high. Use the checklist in `RECONSTRUCTION-FIDELITY.md`.
 
