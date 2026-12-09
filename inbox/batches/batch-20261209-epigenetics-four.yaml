@@ -1,0 +1,73 @@
+batch_id: batch-20261209-epigenetics-four
+session_id: session-20261209-6a4d
+created: '2026-12-09'
+status: pending_owner_upload
+items:
+- item_id: image-006
+  reference_id: ref-20261209-e101
+  source_filename: 53f264176695925.64c95ed47eb49.webp
+  source_sha256: 9c7d563841787c6323fd4c8cb119b2f5418c0cd60fc231b07b34749a15c12c9e
+  rights: reference-only
+  creator: unknown
+  license: unknown
+  decode_status: decoded
+  storage_tier: tier3
+  owner_upload_status: pending_owner_upload
+  outputs:
+    card: library/refs/ref-20261209-e101.yaml
+    analysis: assets/plates/ref-20261209-e101/decode-analysis.md
+    blueprint: assets/plates/ref-20261209-e101/visual-blueprint.json
+    color_plate: assets/plates/ref-20261209-e101/color-plate.svg
+    layout_wireframe: assets/plates/ref-20261209-e101/layout-wireframe.svg
+  notes: Owner upload expected at assets/images/ref-20261209-e101.webp; original not modified.
+- item_id: image-007
+  reference_id: ref-20261209-e102
+  source_filename: d33dd6176695925.64c95ed482046.webp
+  source_sha256: be1877448bf50135a51011bc3157a5a63b102d9e8d74cc0ebb3ba1df26a75b64
+  rights: reference-only
+  creator: unknown
+  license: unknown
+  decode_status: decoded
+  storage_tier: tier3
+  owner_upload_status: pending_owner_upload
+  outputs:
+    card: library/refs/ref-20261209-e102.yaml
+    analysis: assets/plates/ref-20261209-e102/decode-analysis.md
+    blueprint: assets/plates/ref-20261209-e102/visual-blueprint.json
+    color_plate: assets/plates/ref-20261209-e102/color-plate.svg
+    layout_wireframe: assets/plates/ref-20261209-e102/layout-wireframe.svg
+  notes: Owner upload expected at assets/images/ref-20261209-e102.webp; original not modified.
+- item_id: image-008
+  reference_id: ref-20261209-e103
+  source_filename: 6d5350176695925.64c95ed477491.webp
+  source_sha256: 04dff4476faa9b7e13894f661417550bd75ec1a7c2fcfad238b5131704b9fe42
+  rights: reference-only
+  creator: unknown
+  license: unknown
+  decode_status: decoded
+  storage_tier: tier3
+  owner_upload_status: pending_owner_upload
+  outputs:
+    card: library/refs/ref-20261209-e103.yaml
+    analysis: assets/plates/ref-20261209-e103/decode-analysis.md
+    blueprint: assets/plates/ref-20261209-e103/visual-blueprint.json
+    color_plate: assets/plates/ref-20261209-e103/color-plate.svg
+    layout_wireframe: assets/plates/ref-20261209-e103/layout-wireframe.svg
+  notes: Owner upload expected at assets/images/ref-20261209-e103.webp; original not modified.
+- item_id: image-009
+  reference_id: ref-20261209-e104
+  source_filename: a78045176695925.64c95ed480e6e.webp
+  source_sha256: 17c05e0a5c684ab8a0e12ef20390d3c16a477914b8ad43b13be1e4bf3346f226
+  rights: reference-only
+  creator: unknown
+  license: unknown
+  decode_status: decoded
+  storage_tier: tier3
+  owner_upload_status: pending_owner_upload
+  outputs:
+    card: library/refs/ref-20261209-e104.yaml
+    analysis: assets/plates/ref-20261209-e104/decode-analysis.md
+    blueprint: assets/plates/ref-20261209-e104/visual-blueprint.json
+    color_plate: assets/plates/ref-20261209-e104/color-plate.svg
+    layout_wireframe: assets/plates/ref-20261209-e104/layout-wireframe.svg
+  notes: Owner upload expected at assets/images/ref-20261209-e104.webp; original not modified.

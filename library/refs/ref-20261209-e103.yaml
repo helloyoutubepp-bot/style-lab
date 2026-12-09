@@ -1,0 +1,132 @@
+id: ref-20261209-e103
+schema_version: 1
+type: ref
+title: "Epigenetics and methylated DNA"
+summary: "Graph-paper science collage with mixed-type EPIGenetics heading, central DNA diagram card, diagonal DNA sketch strip and yellow caption."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal]
+mood: [clinical, curious, nostalgic]
+spectrum: {density: 6, color_count: 6, contrast: 7, ornament: 6, type_variety: 4, motion_energy: 3}
+color_by_role: true
+source: {ref: "6d5350176695925.64c95ed477491.webp", kind: owner-original}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Owner-supplied attachment; SHA-256 04dff4476faa9b7e13894f661417550bd75ec1a7c2fcfad238b5131704b9fe42. Creator/license unknown; observations and inferences separated in decode analysis."
+created: 2026-12-09
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "6d5350176695925.64c95ed477491.webp"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Graph-paper science collage with mixed-type EPIGenetics heading, central DNA diagram card, diagonal DNA sketch strip and yellow caption."
+  medium: "Top-down paper scrapbook collage with printed cards, tactile labels and soft overhead shadows."
+  purpose: "Inferred documentary/scientific visual explainer; scientific claims not verified."
+  elements:
+    - element: "EPIGenetics heading"
+      description: "EPIGenetics heading"
+      normalized_box: {x1: 29, y1: 11, x2: 66, y2: 23}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Main cream-framed DNA card"
+      description: "Main cream-framed DNA card"
+      normalized_box: {x1: 26, y1: 28, x2: 76, y2: 80}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "DNA helix diagram"
+      description: "DNA helix diagram"
+      normalized_box: {x1: 29, y1: 39, x2: 73, y2: 66}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Yellow caption strip"
+      description: "Yellow caption strip"
+      normalized_box: {x1: 25, y1: 68, x2: 61, y2: 78}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Diagonal white DNA sketch strip"
+      description: "Diagonal white DNA sketch strip"
+      normalized_box: {x1: 16, y1: 36, x2: 39, y2: 88}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Black pen"
+      description: "Black pen"
+      normalized_box: {x1: 0, y1: 0, x2: 19, y2: 48}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Rear tilted evidence card"
+      description: "Rear tilted evidence card"
+      normalized_box: {x1: 65, y1: 27, x2: 92, y2: 81}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+  exact_text: ["EPIGenetics", "METHYLATED DNA"]
+  palette:
+    - {hex: "#EAE8DC", role: "warm paper", measurement: estimated}
+    - {hex: "#B8C2D1", role: "cool graph grid", measurement: estimated}
+    - {hex: "#27282D", role: "charcoal panels", measurement: estimated}
+    - {hex: "#E9D64B", role: "yellow title and label", measurement: estimated}
+    - {hex: "#E5D45A", role: "DNA rungs", measurement: estimated}
+    - {hex: "#5274B0", role: "blue marks", measurement: estimated}
+    - {hex: "#7D858A", role: "gray rails", measurement: estimated}
+  lighting: "Diffuse overhead illumination with soft paper-edge shadows."
+  composition: "The main card sits slightly right of center. The title floats above with a gap. A diagonal DNA sketch overlaps the left edge and projects below; the caption overlaps the lower edge."
+  positive_space_map:
+    - {element: "EPIGenetics heading", description: "EPIGenetics heading", normalized_box: {x1: 29, y1: 11, x2: 66, y2: 23}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Main cream-framed DNA card", description: "Main cream-framed DNA card", normalized_box: {x1: 26, y1: 28, x2: 76, y2: 80}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "DNA helix diagram", description: "DNA helix diagram", normalized_box: {x1: 29, y1: 39, x2: 73, y2: 66}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Yellow caption strip", description: "Yellow caption strip", normalized_box: {x1: 25, y1: 68, x2: 61, y2: 78}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Diagonal white DNA sketch strip", description: "Diagonal white DNA sketch strip", normalized_box: {x1: 16, y1: 36, x2: 39, y2: 88}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Black pen", description: "Black pen", normalized_box: {x1: 0, y1: 0, x2: 19, y2: 48}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Rear tilted evidence card", description: "Rear tilted evidence card", normalized_box: {x1: 65, y1: 27, x2: 92, y2: 81}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+  negative_space_map:
+    - {region: "Upper-right paper margin", normalized_box: {x1: 77, y1: 0, x2: 100, y2: 28}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+    - {region: "Lower-right graph-paper area", normalized_box: {x1: 78, y1: 82, x2: 100, y2: 100}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+    - {region: "Left midground gap", normalized_box: {x1: 0, y1: 49, x2: 16, y2: 76}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "58% occupied / 42% open"
+    regional_density: [{region: center, density: 0.7, basis: visual_estimate}]
+    margins_and_spacing: "The main card sits slightly right of center. The title floats above with a gap. A diagonal DNA sketch overlaps the left edge and projects below; the caption overlaps the lower edge."
+    alignment_axes: ["horizontal card axes", "top-down flat-lay"]
+    focal_hierarchy: "Main cream-framed DNA card > DNA helix diagram > Diagonal white DNA sketch strip > Rear tilted evidence card"
+  camera_language: "Top-down flat-lay with slight perspective."
+  design_philosophy: "Dominant evidence object, restrained tactile labels, subordinate props and protected breathing room."
+  transfer_notes: ["Preserve card hierarchy.", "Use yellow captions sparingly.", "Keep secondary props subordinate.", "Preserve open regions."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261209-e103/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261209-e103/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+
+assets:
+  color_plate: assets/plates/ref-20261209-e103/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261209-e103/layout-wireframe.svg

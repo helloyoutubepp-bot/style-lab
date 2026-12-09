@@ -1,0 +1,150 @@
+id: ref-20261209-e104
+schema_version: 1
+type: ref
+title: "Horvath Brothers saliva test"
+summary: "Pale dotted scrapbook with framed restaurant photograph of two men, HORVATH BROTHERS label, circular sample dish and SALIVA TEST callout."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal]
+mood: [clinical, curious, nostalgic]
+spectrum: {density: 6, color_count: 6, contrast: 7, ornament: 6, type_variety: 4, motion_energy: 3}
+color_by_role: true
+source: {ref: "a78045176695925.64c95ed480e6e.webp", kind: owner-original}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Owner-supplied attachment; SHA-256 17c05e0a5c684ab8a0e12ef20390d3c16a477914b8ad43b13be1e4bf3346f226. Creator/license unknown; observations and inferences separated in decode analysis."
+created: 2026-12-09
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "a78045176695925.64c95ed480e6e.webp"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Pale dotted scrapbook with framed restaurant photograph of two men, HORVATH BROTHERS label, circular sample dish and SALIVA TEST callout."
+  medium: "Top-down paper scrapbook collage with printed cards, tactile labels and soft overhead shadows."
+  purpose: "Inferred documentary/scientific visual explainer; scientific claims not verified."
+  elements:
+    - element: "Main framed photograph of two men"
+      description: "Main framed photograph of two men"
+      normalized_box: {x1: 17, y1: 15, x2: 75, y2: 70}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Yellow HORVATH BROTHERS caption"
+      description: "Yellow HORVATH BROTHERS caption"
+      normalized_box: {x1: 23, y1: 65, x2: 56, y2: 73}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Fingerprint card behind photo"
+      description: "Fingerprint card behind photo"
+      normalized_box: {x1: 72, y1: 14, x2: 85, y2: 38}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Rear dark evidence card"
+      description: "Rear dark evidence card"
+      normalized_box: {x1: 70, y1: 32, x2: 86, y2: 66}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Circular sample dish with cyan dots"
+      description: "Circular sample dish with cyan dots"
+      normalized_box: {x1: 58, y1: 53, x2: 87, y2: 91}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "SALIVA TEST black label"
+      description: "SALIVA TEST black label"
+      normalized_box: {x1: 24, y1: 78, x2: 51, y2: 90}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Arrow and marks"
+      description: "Arrow and marks"
+      normalized_box: {x1: 49, y1: 75, x2: 62, y2: 89}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Yellow corner arc"
+      description: "Yellow corner arc"
+      normalized_box: {x1: 0, y1: 0, x2: 13, y2: 18}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Right ruled document"
+      description: "Right ruled document"
+      normalized_box: {x1: 91, y1: 6, x2: 100, y2: 73}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+  exact_text: ["HORVATH BROTHERS", "SALIVA TEST"]
+  palette:
+    - {hex: "#E8E7DE", role: "pale gray paper", measurement: estimated}
+    - {hex: "#F2EEE2", role: "cream photo borders", measurement: estimated}
+    - {hex: "#25252A", role: "dark photo and label", measurement: estimated}
+    - {hex: "#E9D64B", role: "yellow captions", measurement: estimated}
+    - {hex: "#55B8D0", role: "cyan sample dots", measurement: estimated}
+    - {hex: "#9A6ACB", role: "purple peripheral object", measurement: estimated}
+    - {hex: "#465063", role: "blue-gray shadows", measurement: estimated}
+  lighting: "Diffuse overhead illumination with soft paper-edge shadows."
+  composition: "The photograph anchors the upper-left/center; the circular dish balances it in the lower-right. A small black label and thin arrow connect the evidence elements. The lower-left paper field remains open."
+  positive_space_map:
+    - {element: "Main framed photograph of two men", description: "Main framed photograph of two men", normalized_box: {x1: 17, y1: 15, x2: 75, y2: 70}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Yellow HORVATH BROTHERS caption", description: "Yellow HORVATH BROTHERS caption", normalized_box: {x1: 23, y1: 65, x2: 56, y2: 73}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Fingerprint card behind photo", description: "Fingerprint card behind photo", normalized_box: {x1: 72, y1: 14, x2: 85, y2: 38}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Rear dark evidence card", description: "Rear dark evidence card", normalized_box: {x1: 70, y1: 32, x2: 86, y2: 66}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Circular sample dish with cyan dots", description: "Circular sample dish with cyan dots", normalized_box: {x1: 58, y1: 53, x2: 87, y2: 91}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "SALIVA TEST black label", description: "SALIVA TEST black label", normalized_box: {x1: 24, y1: 78, x2: 51, y2: 90}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Arrow and marks", description: "Arrow and marks", normalized_box: {x1: 49, y1: 75, x2: 62, y2: 89}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Yellow corner arc", description: "Yellow corner arc", normalized_box: {x1: 0, y1: 0, x2: 13, y2: 18}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Right ruled document", description: "Right ruled document", normalized_box: {x1: 91, y1: 6, x2: 100, y2: 73}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+  negative_space_map:
+    - {region: "Upper-right dotted margin", normalized_box: {x1: 86, y1: 0, x2: 100, y2: 18}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+    - {region: "Lower-left open paper", normalized_box: {x1: 0, y1: 74, x2: 23, y2: 100}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+    - {region: "Central lower gap", normalized_box: {x1: 43, y1: 73, x2: 58, y2: 98}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "52% occupied / 48% open"
+    regional_density: [{region: center, density: 0.7, basis: visual_estimate}]
+    margins_and_spacing: "The photograph anchors the upper-left/center; the circular dish balances it in the lower-right. A small black label and thin arrow connect the evidence elements. The lower-left paper field remains open."
+    alignment_axes: ["horizontal card axes", "top-down flat-lay"]
+    focal_hierarchy: "Main framed photograph of two men > Fingerprint card behind photo > Rear dark evidence card"
+  camera_language: "Top-down flat-lay with slight perspective."
+  design_philosophy: "Dominant evidence object, restrained tactile labels, subordinate props and protected breathing room."
+  transfer_notes: ["Preserve card hierarchy.", "Use yellow captions sparingly.", "Keep secondary props subordinate.", "Preserve open regions."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261209-e104/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261209-e104/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+
+assets:
+  color_plate: assets/plates/ref-20261209-e104/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261209-e104/layout-wireframe.svg

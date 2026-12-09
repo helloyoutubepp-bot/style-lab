@@ -1,0 +1,114 @@
+id: ref-20261209-e101
+schema_version: 1
+type: ref
+title: "Methylated DNA evidence card"
+summary: "Cream graph-paper evidence collage with charcoal DNA diagram, red and green methylation markers, yellow rungs and handwritten METHYLATED DNA label."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal]
+mood: [clinical, curious, nostalgic]
+spectrum: {density: 6, color_count: 6, contrast: 7, ornament: 6, type_variety: 4, motion_energy: 3}
+color_by_role: true
+source: {ref: "53f264176695925.64c95ed47eb49.webp", kind: owner-original}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Owner-supplied attachment; SHA-256 9c7d563841787c6323fd4c8cb119b2f5418c0cd60fc231b07b34749a15c12c9e. Creator/license unknown; observations and inferences separated in decode analysis."
+created: 2026-12-09
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "53f264176695925.64c95ed47eb49.webp"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Cream graph-paper evidence collage with charcoal DNA diagram, red and green methylation markers, yellow rungs and handwritten METHYLATED DNA label."
+  medium: "Top-down paper scrapbook collage with printed cards, tactile labels and soft overhead shadows."
+  purpose: "Inferred documentary/scientific visual explainer; scientific claims not verified."
+  elements:
+    - element: "Main cream evidence card"
+      description: "Main cream evidence card"
+      normalized_box: {x1: 7, y1: 18, x2: 95, y2: 86}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Charcoal diagram panel"
+      description: "Charcoal diagram panel"
+      normalized_box: {x1: 11, y1: 25, x2: 90, y2: 80}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "DNA helix and yellow rungs"
+      description: "DNA helix and yellow rungs"
+      normalized_box: {x1: 11, y1: 41, x2: 90, y2: 62}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Colored methylation markers"
+      description: "Colored methylation markers"
+      normalized_box: {x1: 11, y1: 40, x2: 83, y2: 62}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+    - element: "Yellow caption strip"
+      description: "Yellow caption strip"
+      normalized_box: {x1: 34, y1: 74, x2: 68, y2: 83}
+      approximate_size: "see normalized box"
+      orientation_alignment: landscape
+      overlaps_layers: []
+      importance: dominant
+      confidence: high
+  exact_text: ["2", "DNA*", "METHYLATED DNA"]
+  palette:
+    - {hex: "#E9E2D0", role: "warm cream paper", measurement: estimated}
+    - {hex: "#29292B", role: "charcoal panel", measurement: estimated}
+    - {hex: "#E7D64B", role: "yellow label and rungs", measurement: estimated}
+    - {hex: "#36C95D", role: "green markers", measurement: estimated}
+    - {hex: "#C94D58", role: "red markers", measurement: estimated}
+    - {hex: "#85878B", role: "gray DNA rails", measurement: estimated}
+    - {hex: "#B9BFD0", role: "cool grid", measurement: estimated}
+  lighting: "Diffuse overhead illumination with soft paper-edge shadows."
+  composition: "The framed diagram nearly fills the canvas width. The helix is a horizontal midline; the dark panel remains open above and below it. The caption overlaps the lower card edge."
+  positive_space_map:
+    - {element: "Main cream evidence card", description: "Main cream evidence card", normalized_box: {x1: 7, y1: 18, x2: 95, y2: 86}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Charcoal diagram panel", description: "Charcoal diagram panel", normalized_box: {x1: 11, y1: 25, x2: 90, y2: 80}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "DNA helix and yellow rungs", description: "DNA helix and yellow rungs", normalized_box: {x1: 11, y1: 41, x2: 90, y2: 62}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Colored methylation markers", description: "Colored methylation markers", normalized_box: {x1: 11, y1: 40, x2: 83, y2: 62}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "Yellow caption strip", description: "Yellow caption strip", normalized_box: {x1: 34, y1: 74, x2: 68, y2: 83}, approximate_size: "see normalized box", orientation_alignment: landscape, overlaps_layers: [], importance: dominant, confidence: high}
+  negative_space_map:
+    - {region: "Upper dark-panel breathing band", normalized_box: {x1: 12, y1: 26, x2: 89, y2: 40}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+    - {region: "Lower dark-panel breathing band", normalized_box: {x1: 12, y1: 63, x2: 89, y2: 73}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+    - {region: "Graph-paper top margin", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 18}, approximate_size_shape: "approximate rectangular region", fill_state: subtle_background_texture, boundary_elements: ["neighboring evidence objects"], balance_essential: true, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "55% occupied / 45% open"
+    regional_density: [{region: center, density: 0.7, basis: visual_estimate}]
+    margins_and_spacing: "The framed diagram nearly fills the canvas width. The helix is a horizontal midline; the dark panel remains open above and below it. The caption overlaps the lower card edge."
+    alignment_axes: ["horizontal card axes", "top-down flat-lay"]
+    focal_hierarchy: "Main cream evidence card > DNA helix and yellow rungs"
+  camera_language: "Top-down flat-lay with slight perspective."
+  design_philosophy: "Dominant evidence object, restrained tactile labels, subordinate props and protected breathing room."
+  transfer_notes: ["Preserve card hierarchy.", "Use yellow captions sparingly.", "Keep secondary props subordinate.", "Preserve open regions."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261209-e101/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261209-e101/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+
+assets:
+  color_plate: assets/plates/ref-20261209-e101/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261209-e101/layout-wireframe.svg
