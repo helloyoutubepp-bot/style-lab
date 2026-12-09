@@ -1,0 +1,852 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "68.jpg",
+    "sha256": "fa806987a3674b3762da9404de52f5056dbb20da0524d7a539a12b794100e38a",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 466,
+    "height_px": 640,
+    "aspect_ratio": 0.72813,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "kraft ground paper",
+      "description": "Warm orange-brown kraft sheet with a pale vertical strip near the left and darker patches at the right.",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 2,
+        "x2": 97,
+        "y2": 98
+      },
+      "orientation_alignment": "portrait",
+      "overlaps_layers": [
+        "all elements sit on it"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "grayscale vintage man cut-out",
+      "description": "Grayscale photographic cut-out of a man with dark parted hair, dark suit jacket, white shirt and tie, upright, facing the viewer.",
+      "normalized_box": {
+        "x1": 36,
+        "y1": 35,
+        "x2": 64,
+        "y2": 62
+      },
+      "orientation_alignment": "upright, central",
+      "overlaps_layers": [
+        "under CRT monitor, eye bar and ink splash"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "eye-level horizontal bar",
+      "description": "Thin black and cream horizontal strip covering the eye area, extending past the face to both sides.",
+      "normalized_box": {
+        "x1": 30,
+        "y1": 43,
+        "x2": 57,
+        "y2": 45
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over figure's face"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "CRT monitor",
+      "description": "Beige/white vintage CRT terminal with a dark screen.",
+      "normalized_box": {
+        "x1": 33,
+        "y1": 61,
+        "x2": 61,
+        "y2": 79
+      },
+      "orientation_alignment": "upright, slight angle",
+      "overlaps_layers": [
+        "over man's chest; above keyboard"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "keyboard",
+      "description": "Light-gray vintage keyboard in a three-quarter angle.",
+      "normalized_box": {
+        "x1": 20,
+        "y1": 79,
+        "x2": 66,
+        "y2": 93
+      },
+      "orientation_alignment": "slightly rotated clockwise",
+      "overlaps_layers": [
+        "below monitor"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "gray-blue tape band with ink stains",
+      "description": "Pale gray-blue torn tape band with ink blotches along the left middle.",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 57,
+        "x2": 56,
+        "y2": 70
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "under man's torso and monitor"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "stamped letters X and V",
+      "description": "Two large gray stamp-like letters at the tape band's lower left.",
+      "normalized_box": {
+        "x1": 6,
+        "y1": 64,
+        "x2": 24,
+        "y2": 73
+      },
+      "orientation_alignment": "slightly tilted",
+      "overlaps_layers": [
+        "over tape band"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "ink splash",
+      "description": "Black ink splatter near the figure's left shoulder.",
+      "normalized_box": {
+        "x1": 30,
+        "y1": 52,
+        "x2": 43,
+        "y2": 62
+      },
+      "orientation_alignment": "irregular",
+      "overlaps_layers": [
+        "over tape band and figure edge"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "serial-settings paper block",
+      "description": "White paper strip with binary rows, '1 Stop Bit' and '2 Stop Bits' labels with braces, and a numeral row.",
+      "normalized_box": {
+        "x1": 63,
+        "y1": 46,
+        "x2": 74,
+        "y2": 69
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "behind man's shoulder; beside vertical rule"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "rotated WARNING text",
+      "description": "Typed rotated text block on kraft.",
+      "normalized_box": {
+        "x1": 73,
+        "y1": 30,
+        "x2": 80,
+        "y2": 47
+      },
+      "orientation_alignment": "rotated 90°",
+      "overlaps_layers": [
+        "over kraft; beside rule"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "vertical dashed rule and arrow",
+      "description": "Tall black vertical rule, dashed at the top, ending in a leftward arrow at the bottom.",
+      "normalized_box": {
+        "x1": 71,
+        "y1": 12,
+        "x2": 80,
+        "y2": 75
+      },
+      "orientation_alignment": "vertical axis at x≈73–75%",
+      "overlaps_layers": [
+        "over kraft; crosses top-right tape"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "pale gray-blue tape (top right)",
+      "description": "Rectangular pale tape with a dashed vertical edge at the upper right.",
+      "normalized_box": {
+        "x1": 73,
+        "y1": 11,
+        "x2": 97,
+        "y2": 20
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "under W stamp and rule"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "W stamp",
+      "description": "Large gray stamped letter W above the tape.",
+      "normalized_box": {
+        "x1": 77,
+        "y1": 7,
+        "x2": 85,
+        "y2": 15
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "over kraft"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "question mark",
+      "description": "Small typed black question mark above the figure's head.",
+      "normalized_box": {
+        "x1": 49,
+        "y1": 29,
+        "x2": 53,
+        "y2": 32
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "over kraft"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "rotated 'Correio Agro-Pec'",
+      "description": "Small vertical typed text on the right kraft area.",
+      "normalized_box": {
+        "x1": 80,
+        "y1": 53,
+        "x2": 83,
+        "y2": 74
+      },
+      "orientation_alignment": "rotated 90°",
+      "overlaps_layers": [
+        "over kraft"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "rotated 'Bayer' label",
+      "description": "Small quoted label near the keyboard's right end.",
+      "normalized_box": {
+        "x1": 63,
+        "y1": 77,
+        "x2": 67,
+        "y2": 86
+      },
+      "orientation_alignment": "rotated about 80°",
+      "overlaps_layers": [
+        "over kraft"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper kraft field",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 2,
+        "x2": 72,
+        "y2": 29
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "pale tape and W stamp (right)",
+        "man's head and question mark (below)"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "left kraft margin",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 29,
+        "x2": 35,
+        "y2": 56
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "man cut-out (right)",
+        "tape band (below)"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower-left kraft corner",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 73,
+        "x2": 19,
+        "y2": 98
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "tape band (above)",
+        "keyboard (right)"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower-right kraft corner",
+      "normalized_box": {
+        "x1": 68,
+        "y1": 78,
+        "x2": 97,
+        "y2": 98
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Bayer label (left)",
+        "keyboard end (left)",
+        "frame edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "right kraft column",
+      "normalized_box": {
+        "x1": 82,
+        "y1": 20,
+        "x2": 97,
+        "y2": 76
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "vertical rule (left)",
+        "rotated Agro-Pec text (left)",
+        "frame edge"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 40:60 occupied to empty (estimated; textured kraft counted as empty).",
+    "regional_density": [
+      {
+        "region": "upper-left",
+        "density": 0.15,
+        "basis": "plain kraft with one question mark"
+      },
+      {
+        "region": "upper-right",
+        "density": 0.55,
+        "basis": "tape, W stamp, vertical rule and warning text"
+      },
+      {
+        "region": "center",
+        "density": 0.85,
+        "basis": "figure, monitor and serial block"
+      },
+      {
+        "region": "lower-left",
+        "density": 0.5,
+        "basis": "tape band, stamped letters, keyboard edge"
+      },
+      {
+        "region": "lower-right",
+        "density": 0.25,
+        "basis": "keyboard end, small rotated label and kraft"
+      }
+    ],
+    "margins": "Artwork sits inside about a 2–3% white border and thin frame line; the figure–monitor–keyboard column floats about 33% from the left edge and 2–7% above the bottom.",
+    "alignment_axes": [
+      "central vertical column at x≈45% (figure, monitor, keyboard)",
+      "right vertical rule at x≈73–75%",
+      "horizontal tape band at y≈57–70%"
+    ],
+    "focal_hierarchy": [
+      "eye-level bar and face",
+      "CRT monitor",
+      "serial-settings block",
+      "tape band with ink",
+      "vertical rule and W stamp"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#C69267",
+      "role": "mid kraft paper ground",
+      "measurement": "sampled",
+      "share_estimate": 0.19
+    },
+    {
+      "hex": "#D0A178",
+      "role": "light kraft paper and torn highlights",
+      "measurement": "sampled",
+      "share_estimate": 0.32
+    },
+    {
+      "hex": "#9E775A",
+      "role": "brown paper shade and stains",
+      "measurement": "sampled",
+      "share_estimate": 0.12
+    },
+    {
+      "hex": "#45403B",
+      "role": "charcoal figure and monitor shadows",
+      "measurement": "sampled",
+      "share_estimate": 0.11
+    },
+    {
+      "hex": "#CEBEB0",
+      "role": "pale gray tape and aged paper",
+      "measurement": "sampled",
+      "share_estimate": 0.11
+    },
+    {
+      "hex": "#BE9E7F",
+      "role": "tan paper variation",
+      "measurement": "sampled",
+      "share_estimate": 0.09
+    },
+    {
+      "hex": "#DCD3CC",
+      "role": "white typed-paper block and keyboard keys",
+      "measurement": "sampled",
+      "share_estimate": 0.04
+    },
+    {
+      "hex": "#382F22",
+      "role": "black ink bar and splatter",
+      "measurement": "sampled",
+      "share_estimate": 0.02
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "kraft ground",
+      "relationship": "base",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "left gray tape band and top-right pale tape",
+      "relationship": "tape over kraft",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "serial-settings paper block, rotated texts",
+      "relationship": "paper over kraft",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "man cut-out",
+      "relationship": "over tape band and block edge",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "CRT monitor and keyboard",
+      "relationship": "over man's lower body",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "eye bar",
+      "relationship": "over face",
+      "confidence": "high"
+    },
+    {
+      "z_order": 6,
+      "element": "vertical rule, W stamp, question mark, ink splash",
+      "relationship": "topmost marks",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "low_detail_candidates": [
+      {
+        "region": "r2c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 20.0,
+          "x2": 40.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.00059,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 0.0,
+          "x2": 60.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.01621,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 0.0,
+          "x2": 40.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.0163,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 20.0,
+          "x2": 60.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.03989,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 80.0,
+          "x2": 100.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.04595,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      }
+    ],
+    "ocr": {
+      "available": true,
+      "text": "",
+      "note": "OCR is fallible; verify transcription against the reference."
+    },
+    "edge_density_grid": [
+      {
+        "region": "r1c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 20.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.06023,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 0.0,
+          "x2": 40.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.0163,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 0.0,
+          "x2": 60.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.01621,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 0.0,
+          "x2": 80.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.04923,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 0.0,
+          "x2": 100.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.08493,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 20.0,
+          "x2": 20.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.04889,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 20.0,
+          "x2": 40.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.00059,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 20.0,
+          "x2": 60.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.03989,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 20.0,
+          "x2": 80.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.10433,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 20.0,
+          "x2": 100.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.06855,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 40.0,
+          "x2": 20.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.07787,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 40.0,
+          "x2": 40.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.06149,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 40.0,
+          "x2": 60.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.16456,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 40.0,
+          "x2": 80.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.17977,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 40.0,
+          "x2": 100.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.12273,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 60.0,
+          "x2": 20.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.17179,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 60.0,
+          "x2": 40.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.11332,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 60.0,
+          "x2": 60.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.08851,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 60.0,
+          "x2": 80.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.17574,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 60.0,
+          "x2": 100.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.11106,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 80.0,
+          "x2": 20.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.04906,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 80.0,
+          "x2": 40.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.14844,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 80.0,
+          "x2": 60.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.16473,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 80.0,
+          "x2": 80.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.06082,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 80.0,
+          "x2": 100.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.04595,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      }
+    ],
+    "limitations": [
+      "Contours and low-edge areas are candidates only; semantic maps require review."
+    ],
+    "decoder_notes": [
+      "tools/visual_analysis/analyze.py run on the full image; low-detail candidates are not treated as negative space.",
+      "Tesseract installed but OCR output was noise; exact text transcribed manually.",
+      "Palette hexes are code-sampled (k-colour or region median/mean over (12, 12, 454, 628) crop where relevant); semantic roles are the decoder's judgement.",
+      "Coordinates: 0-100 canvas, top-left origin, over the full 466x640 image."
+    ]
+  },
+  "confidence_notes": [
+    "Boxes are visual estimates on a 466×640 canvas excluding the white border and frame line; confidence medium for soft-edged tape and kraft regions.",
+    "Rotated typed text is small and low-resolution; many words are partly legible and marked [unclear].",
+    "The two large gray letters at lower left are uncertain (X/V).",
+    "Kraft texture and stains are treated as background texture, not objects.",
+    "Tesseract OCR returned noise; transcription is manual.",
+    "Face is a visible-traits-only element; no identification made.",
+    "Third-party names (Bayer, Correio Agro-Pec) appear as texture and are not endorsements; rights unknown; reference-only."
+  ]
+}
