@@ -137,12 +137,12 @@ items:
   source_sha256: b72a99a71eb8398a77c5f3e885f4559d2d88751d7791a2073b68ec9bfeb41b96
   intake_mode: multi_upload
   decode_status: decoded
-  owner_upload_status: pending_owner_upload
-  image_path: ''
+  owner_upload_status: verified
+  image_path: assets/images/ref-20261209-b72a.jpg
   outputs:
     card: library/refs/ref-20261209-b72a.yaml
     directory: assets/plates/ref-20261209-b72a/
-  notes: 'Decode and sidecars drafted; owner upload expected at assets/images/ref-20261209-b72a.jpg.'
+  notes: 'Original uploaded by owner; path and Git blob SHA verified from PR file list. Card blob_sha recorded.'
 - item_id: image-011
   reference_id: ref-20261209-efe0
   received_order: 11
@@ -151,12 +151,12 @@ items:
   source_sha256: efe0dffd106959d1ab192d97059d363dc704b737947e3fc2ffe99695faa53de3
   intake_mode: multi_upload
   decode_status: decoded
-  owner_upload_status: pending_owner_upload
-  image_path: ''
+  owner_upload_status: verified
+  image_path: assets/images/ref-20261209-efe0.jpg
   outputs:
     card: library/refs/ref-20261209-efe0.yaml
     directory: assets/plates/ref-20261209-efe0/
-  notes: 'Decode and sidecars drafted; owner upload expected at assets/images/ref-20261209-efe0.jpg.'
+  notes: 'Original uploaded by owner; path and Git blob SHA verified from PR file list. Card blob_sha recorded.'
 - item_id: image-012
   reference_id: ref-20261209-50dd
   received_order: 12
@@ -165,12 +165,12 @@ items:
   source_sha256: 50dd1df3c9da8a1e7933f2d2d93774985f38accce844eb4a5100f59b88b47116
   intake_mode: multi_upload
   decode_status: decoded
-  owner_upload_status: pending_owner_upload
-  image_path: ''
+  owner_upload_status: verified
+  image_path: assets/images/ref-20261209-50dd.jpg
   outputs:
     card: library/refs/ref-20261209-50dd.yaml
     directory: assets/plates/ref-20261209-50dd/
-  notes: 'Decode and sidecars drafted; owner upload expected at assets/images/ref-20261209-50dd.jpg.'
+  notes: 'Original uploaded by owner; path and Git blob SHA verified from PR file list. Card blob_sha recorded.'
 - item_id: image-013
   reference_id: ref-20261209-03f4
   received_order: 13
@@ -179,12 +179,12 @@ items:
   source_sha256: 03f4ce3124aadcda0611c7c50752c7bfa1f1f3be024668e565d186b14c23677e
   intake_mode: multi_upload
   decode_status: decoded
-  owner_upload_status: pending_owner_upload
-  image_path: ''
+  owner_upload_status: verified
+  image_path: assets/images/ref-20261209-03f4.jpg
   outputs:
     card: library/refs/ref-20261209-03f4.yaml
     directory: assets/plates/ref-20261209-03f4/
-  notes: 'Decode and sidecars drafted; owner upload expected at assets/images/ref-20261209-03f4.jpg.'
+  notes: 'Original uploaded by owner; path and Git blob SHA verified from PR file list. Card blob_sha recorded.'
 - item_id: image-014
   reference_id: ref-20261209-03be
   received_order: 14
@@ -193,9 +193,9 @@ items:
   source_sha256: 03be97d5d50977b2a82d3dbfd651b12b7433ab4c7fe79011b989c9c550143f58
   intake_mode: multi_upload
   decode_status: decoded
-  owner_upload_status: pending_owner_upload
-  image_path: ''
+  owner_upload_status: verified
+  image_path: assets/images/ref-20261209-03be.jpg
   outputs:
     card: library/refs/ref-20261209-03be.yaml
     directory: assets/plates/ref-20261209-03be/
-  notes: 'Decode and sidecars drafted; owner upload expected at assets/images/ref-20261209-03be.jpg.'
+  notes: 'Original uploaded by owner; path and Git blob SHA verified from PR file list. Card blob_sha recorded.'
