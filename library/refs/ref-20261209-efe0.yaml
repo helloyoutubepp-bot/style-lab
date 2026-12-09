@@ -1,0 +1,50 @@
+id: ref-20261209-efe0
+schema_version: 1
+type: ref
+title: "Archival portrait and national-symbol collage"
+summary: "Square warm-ivory historical collage with oversized monochrome beret portrait, smaller standing uniformed figure, blue-and-yellow flag, orange hatched map silhouette, star motifs and archival cemetery strip."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal, title_card]
+mood: [authoritative, nostalgic, urgent]
+spectrum: {density: 6, color_count: 5, contrast: 8, ornament: 7, type_variety: 4, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims are separated in decode analysis; source provenance and license unknown."
+created: 2026-12-09
+image_path: assets/images/ref-20261209-efe0.jpg
+image_stored: tier2
+image_upload_status: verified
+blob_sha: 7abfaad4160b7055d87284a9b212d74e80458a0b
+source_filename: 1000180662.jpg
+source_sha256: efe0dffd106959d1ab192d97059d363dc704b737947e3fc2ffe99695faa53de3
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Square warm-ivory historical collage with oversized monochrome beret portrait, smaller standing uniformed figure, blue-and-yellow flag, orange hatched map silhouette, star motifs and archival cemetery strip."
+  medium: "Layered editorial collage with photographic cutouts and paper/graphic elements."
+  purpose: "Archival portrait and national-symbol collage"
+  elements: ["Large central portrait", "Standing figure", "National flag", "Orange hatched map", "Cemetery strip", "Star motifs"]
+  exact_text: []
+  palette: [{hex: "#ECE6D3", role: "warm ivory", measurement: sampled}, {hex: "#524647", role: "charcoal", measurement: sampled}, {hex: "#C6B286", role: "mustard coat", measurement: sampled}, {hex: "#173B86", role: "flag blue", measurement: sampled}, {hex: "#E4B20C", role: "yellow", measurement: sampled}, {hex: "#B64B2E", role: "rust map", measurement: sampled}]
+  lighting: "Flat paper ground with source-photo lighting."
+  composition: "Square warm-ivory historical collage with oversized monochrome beret portrait, smaller standing uniformed figure, blue-and-yellow flag, orange hatched map silhouette, star motifs and archival cemetery strip."
+  positive_space_map: [{"element":"Large central portrait","description":"Visible large central portrait element.","normalized_box":{"x1":10,"y1":11,"x2":91,"y2":72},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["ivory paper","stars and map","rear flags","large portrait","standing figure","cemetery strip","rosette accents"],"importance":"dominant","confidence":"medium"},{"element":"Standing figure","description":"Visible standing figure element.","normalized_box":{"x1":13,"y1":23,"x2":40,"y2":82},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["ivory paper","stars and map","rear flags","large portrait","standing figure","cemetery strip","rosette accents"],"importance":"secondary","confidence":"medium"},{"element":"National flag","description":"Visible national flag element.","normalized_box":{"x1":36,"y1":20,"x2":51,"y2":82},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["ivory paper","stars and map","rear flags","large portrait","standing figure","cemetery strip","rosette accents"],"importance":"secondary","confidence":"medium"},{"element":"Orange hatched map","description":"Visible orange hatched map element.","normalized_box":{"x1":68,"y1":21,"x2":88,"y2":57},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["ivory paper","stars and map","rear flags","large portrait","standing figure","cemetery strip","rosette accents"],"importance":"secondary","confidence":"medium"},{"element":"Cemetery strip","description":"Visible cemetery strip element.","normalized_box":{"x1":52,"y1":70,"x2":91,"y2":83},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["ivory paper","stars and map","rear flags","large portrait","standing figure","cemetery strip","rosette accents"],"importance":"secondary","confidence":"medium"},{"element":"Star motifs","description":"Visible star motifs element.","normalized_box":{"x1":11,"y1":29,"x2":21,"y2":48},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["ivory paper","stars and map","rear flags","large portrait","standing figure","cemetery strip","rosette accents"],"importance":"subtle","confidence":"medium"}]
+  negative_space_map: [{"region":"Top paper margin","normalized_box":{"x1":0,"y1":0,"x2":100,"y2":11},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent collage elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Lower paper margin","normalized_box":{"x1":0,"y1":84,"x2":100,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent collage elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Right breathing space","normalized_box":{"x1":91,"y1":20,"x2":100,"y2":84},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent collage elements and canvas edge"],"balance_essential":true,"confidence":"medium"}]
+  density_and_geometry: {occupied_empty_ratio: "Approximate; see blueprint.", regional_density: [{"region":"top","density":0.3,"basis":"Visual estimate."},{"region":"center","density":0.7,"basis":"Visual estimate."},{"region":"bottom","density":0.4,"basis":"Visual estimate."}], margins_and_spacing: "See blueprint.", alignment_axes: ["Primary collage axis"], focal_hierarchy: ["Large central portrait"]}
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition."
+  transfer_notes: ["Transfer principles only; do not reproduce source-specific imagery."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261209-efe0/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261209-efe0/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: assets/plates/ref-20261209-efe0/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261209-efe0/layout-wireframe.svg

@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "1000180664.jpg",
+    "sha256": "50dd1df3c9da8a1e7933f2d2d93774985f38accce844eb4a5100f59b88b47116",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1497,
+    "height_px": 1536,
+    "aspect_ratio": 0.9746,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Newspaper backdrop",
+      "description": "Visible newspaper backdrop element.",
+      "normalized_box": {
+        "x1": 10,
+        "y1": 6,
+        "x2": 91,
+        "y2": 48
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "distressed paper",
+        "newspaper",
+        "CRT cabinet",
+        "screen portrait",
+        "quote strips over screen",
+        "quote strip below TV"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Vintage CRT television",
+      "description": "Visible vintage crt television element.",
+      "normalized_box": {
+        "x1": 17,
+        "y1": 22,
+        "x2": 87,
+        "y2": 71
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "distressed paper",
+        "newspaper",
+        "CRT cabinet",
+        "screen portrait",
+        "quote strips over screen",
+        "quote strip below TV"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Portrait within screen",
+      "description": "Visible portrait within screen element.",
+      "normalized_box": {
+        "x1": 25,
+        "y1": 7,
+        "x2": 74,
+        "y2": 55
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "distressed paper",
+        "newspaper",
+        "CRT cabinet",
+        "screen portrait",
+        "quote strips over screen",
+        "quote strip below TV"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Quote strips",
+      "description": "Visible quote strips element.",
+      "normalized_box": {
+        "x1": 14,
+        "y1": 47,
+        "x2": 76,
+        "y2": 71
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "distressed paper",
+        "newspaper",
+        "CRT cabinet",
+        "screen portrait",
+        "quote strips over screen",
+        "quote strip below TV"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Final quote line",
+      "description": "Visible final quote line element.",
+      "normalized_box": {
+        "x1": 15,
+        "y1": 76,
+        "x2": 56,
+        "y2": 83
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "distressed paper",
+        "newspaper",
+        "CRT cabinet",
+        "screen portrait",
+        "quote strips over screen",
+        "quote strip below TV"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Lower blank paper",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 84,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Left side margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 10,
+        "y2": 84
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Top paper margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 6
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Visual estimate; see regional density and maps.",
+    "regional_density": [
+      {
+        "region": "top",
+        "density": 0.3,
+        "basis": "Visual estimate."
+      },
+      {
+        "region": "center",
+        "density": 0.7,
+        "basis": "Visual estimate."
+      },
+      {
+        "region": "bottom",
+        "density": 0.4,
+        "basis": "Visual estimate."
+      }
+    ],
+    "margins": "Approximate; mapped in negative-space regions.",
+    "alignment_axes": [
+      "Primary collage axis",
+      "Secondary graphic/annotation axis"
+    ],
+    "focal_hierarchy": [
+      "Vintage CRT television",
+      "Portrait within screen"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#BDB5A9",
+      "role": "gray beige paper",
+      "measurement": "sampled",
+      "share_estimate": 0.15
+    },
+    {
+      "hex": "#ABA195",
+      "role": "warm gray",
+      "measurement": "sampled",
+      "share_estimate": 0.15
+    },
+    {
+      "hex": "#2E2520",
+      "role": "dark CRT",
+      "measurement": "sampled",
+      "share_estimate": 0.12
+    },
+    {
+      "hex": "#CCC3B3",
+      "role": "newspaper",
+      "measurement": "sampled",
+      "share_estimate": 0.12
+    },
+    {
+      "hex": "#5E574F",
+      "role": "charcoal",
+      "measurement": "sampled",
+      "share_estimate": 0.11
+    },
+    {
+      "hex": "#5A777D",
+      "role": "muted blue",
+      "measurement": "sampled",
+      "share_estimate": 0.03
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "distressed paper",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "newspaper",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "CRT cabinet",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "screen portrait",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "quote strips over screen",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "quote strip below TV",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": [
+      1497,
+      1536
+    ],
+    "source_sha256": "50dd1df3c9da8a1e7933f2d2d93774985f38accce844eb4a5100f59b88b47116",
+    "palette_sampling": "Pillow median-cut 8-color quantization; representative clusters.",
+    "ocr": "Manual transcription."
+  },
+  "confidence_notes": [
+    "Normalized boxes are approximate visual bounds, not segmentation masks.",
+    "Palette colors sampled computationally; role assignments interpreted visually.",
+    "Creator, license, and provenance were not provided.",
+    "No real-person identities inferred or named."
+  ]
+}

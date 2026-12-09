@@ -1,0 +1,50 @@
+id: ref-20261209-03be
+schema_version: 1
+type: ref
+title: "Financial growth portrait collage"
+summary: "Wide warm-paper editorial collage combining a smiling grayscale older-woman portrait, mustard circle, cyan upward arrow and bar chart, and a large fanned stack of banknotes held in the foreground."
+status: candidate
+school: [editorial, swiss]
+beats: [setup, emotional, reveal]
+mood: [warm, authoritative, curious]
+spectrum: {density: 6, color_count: 4, contrast: 8, ornament: 4, type_variety: 3, motion_energy: 3}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims are separated in decode analysis; source provenance and license unknown."
+created: 2026-12-09
+image_path: assets/images/ref-20261209-03be.jpg
+image_stored: tier2
+image_upload_status: verified
+blob_sha: 28770dc905443aba6ad6679f5b73ab576a6cc71c
+source_filename: 1000180661.jpg
+source_sha256: 03be97d5d50977b2a82d3dbfd651b12b7433ab4c7fe79011b989c9c550143f58
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Wide warm-paper editorial collage combining a smiling grayscale older-woman portrait, mustard circle, cyan upward arrow and bar chart, and a large fanned stack of banknotes held in the foreground."
+  medium: "Layered editorial collage with photographic cutouts and paper/graphic elements."
+  purpose: "Financial growth portrait collage"
+  elements: ["Portrait", "Mustard circle", "Cyan upward arrow", "Blue bar chart", "Banknotes fan", "Cyan circle"]
+  exact_text: []
+  palette: [{hex: "#E9E1DC", role: "warm paper", measurement: sampled}, {hex: "#958A69", role: "mustard", measurement: sampled}, {hex: "#8CC4D1", role: "cyan", measurement: sampled}, {hex: "#5C5752", role: "photo midtone", measurement: sampled}, {hex: "#E5DBD6", role: "paper highlight", measurement: sampled}, {hex: "#282725", role: "dark detail", measurement: sampled}]
+  lighting: "Flat paper ground with source-photo lighting."
+  composition: "Wide warm-paper editorial collage combining a smiling grayscale older-woman portrait, mustard circle, cyan upward arrow and bar chart, and a large fanned stack of banknotes held in the foreground."
+  positive_space_map: [{"element":"Portrait","description":"Visible portrait element.","normalized_box":{"x1":25,"y1":8,"x2":56,"y2":83},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["warm paper","mustard circle","portrait","cyan chart and arrow","banknotes and hand","cyan circle and drawn line"],"importance":"dominant","confidence":"medium"},{"element":"Mustard circle","description":"Visible mustard circle element.","normalized_box":{"x1":16,"y1":22,"x2":43,"y2":69},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["warm paper","mustard circle","portrait","cyan chart and arrow","banknotes and hand","cyan circle and drawn line"],"importance":"secondary","confidence":"medium"},{"element":"Cyan upward arrow","description":"Visible cyan upward arrow element.","normalized_box":{"x1":16,"y1":7,"x2":61,"y2":70},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["warm paper","mustard circle","portrait","cyan chart and arrow","banknotes and hand","cyan circle and drawn line"],"importance":"dominant","confidence":"medium"},{"element":"Blue bar chart","description":"Visible blue bar chart element.","normalized_box":{"x1":21,"y1":48,"x2":58,"y2":87},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["warm paper","mustard circle","portrait","cyan chart and arrow","banknotes and hand","cyan circle and drawn line"],"importance":"secondary","confidence":"medium"},{"element":"Banknotes fan","description":"Visible banknotes fan element.","normalized_box":{"x1":48,"y1":29,"x2":90,"y2":88},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["warm paper","mustard circle","portrait","cyan chart and arrow","banknotes and hand","cyan circle and drawn line"],"importance":"dominant","confidence":"medium"},{"element":"Cyan circle","description":"Visible cyan circle element.","normalized_box":{"x1":74,"y1":63,"x2":91,"y2":88},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["warm paper","mustard circle","portrait","cyan chart and arrow","banknotes and hand","cyan circle and drawn line"],"importance":"subtle","confidence":"medium"}]
+  negative_space_map: [{"region":"Top-left open paper","normalized_box":{"x1":0,"y1":0,"x2":25,"y2":20},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent collage elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Top-right open paper","normalized_box":{"x1":62,"y1":0,"x2":100,"y2":26},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent collage elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Lower-left margin","normalized_box":{"x1":0,"y1":75,"x2":20,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent collage elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Bottom margin","normalized_box":{"x1":20,"y1":89,"x2":100,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent collage elements and canvas edge"],"balance_essential":true,"confidence":"medium"}]
+  density_and_geometry: {occupied_empty_ratio: "Approximate; see blueprint.", regional_density: [{"region":"top","density":0.3,"basis":"Visual estimate."},{"region":"center","density":0.7,"basis":"Visual estimate."},{"region":"bottom","density":0.4,"basis":"Visual estimate."}], margins_and_spacing: "See blueprint.", alignment_axes: ["Primary collage axis"], focal_hierarchy: ["Portrait", "Cyan upward arrow", "Banknotes fan"]}
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition."
+  transfer_notes: ["Transfer principles only; do not reproduce source-specific imagery."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261209-03be/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261209-03be/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: assets/plates/ref-20261209-03be/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261209-03be/layout-wireframe.svg

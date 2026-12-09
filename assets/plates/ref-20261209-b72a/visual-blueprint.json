@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "1000180663.jpg",
+    "sha256": "b72a99a71eb8398a77c5f3e885f4559d2d88751d7791a2073b68ec9bfeb41b96",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1024,
+    "height_px": 1536,
+    "aspect_ratio": 0.6667,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Headline strip",
+      "description": "Visible headline strip element.",
+      "normalized_box": {
+        "x1": 12,
+        "y1": 10,
+        "x2": 88,
+        "y2": 22
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "paper ground",
+        "newspaper scraps",
+        "headline and annotation",
+        "red circle and landmarks",
+        "statue and architecture",
+        "camera-headed figure",
+        "tram",
+        "hedge and CTA"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Landmark montage",
+      "description": "Visible landmark montage element.",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 27,
+        "x2": 89,
+        "y2": 64
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "paper ground",
+        "newspaper scraps",
+        "headline and annotation",
+        "red circle and landmarks",
+        "statue and architecture",
+        "camera-headed figure",
+        "tram",
+        "hedge and CTA"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Camera-headed figure",
+      "description": "Visible camera-headed figure element.",
+      "normalized_box": {
+        "x1": 62,
+        "y1": 30,
+        "x2": 83,
+        "y2": 61
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "paper ground",
+        "newspaper scraps",
+        "headline and annotation",
+        "red circle and landmarks",
+        "statue and architecture",
+        "camera-headed figure",
+        "tram",
+        "hedge and CTA"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Vintage tram",
+      "description": "Visible vintage tram element.",
+      "normalized_box": {
+        "x1": 34,
+        "y1": 51,
+        "x2": 71,
+        "y2": 73
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "paper ground",
+        "newspaper scraps",
+        "headline and annotation",
+        "red circle and landmarks",
+        "statue and architecture",
+        "camera-headed figure",
+        "tram",
+        "hedge and CTA"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Hedge strip",
+      "description": "Visible hedge strip element.",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 63,
+        "x2": 98,
+        "y2": 68
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "paper ground",
+        "newspaper scraps",
+        "headline and annotation",
+        "red circle and landmarks",
+        "statue and architecture",
+        "camera-headed figure",
+        "tram",
+        "hedge and CTA"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "CTA handwriting",
+      "description": "Visible cta handwriting element.",
+      "normalized_box": {
+        "x1": 43,
+        "y1": 78,
+        "x2": 96,
+        "y2": 93
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "paper ground",
+        "newspaper scraps",
+        "headline and annotation",
+        "red circle and landmarks",
+        "statue and architecture",
+        "camera-headed figure",
+        "tram",
+        "hedge and CTA"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Lower-left open paper",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 74,
+        "x2": 42,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Upper-right paper margin",
+      "normalized_box": {
+        "x1": 93,
+        "y1": 0,
+        "x2": 100,
+        "y2": 27
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Gaps between cutouts",
+      "normalized_box": {
+        "x1": 6,
+        "y1": 22,
+        "x2": 94,
+        "y2": 76
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Visual estimate; see regional density and maps.",
+    "regional_density": [
+      {
+        "region": "top",
+        "density": 0.3,
+        "basis": "Visual estimate."
+      },
+      {
+        "region": "center",
+        "density": 0.7,
+        "basis": "Visual estimate."
+      },
+      {
+        "region": "bottom",
+        "density": 0.4,
+        "basis": "Visual estimate."
+      }
+    ],
+    "margins": "Approximate; mapped in negative-space regions.",
+    "alignment_axes": [
+      "Primary collage axis",
+      "Secondary graphic/annotation axis"
+    ],
+    "focal_hierarchy": [
+      "Headline strip",
+      "Landmark montage",
+      "Vintage tram"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#F3F3F2",
+      "role": "paper",
+      "measurement": "sampled",
+      "share_estimate": 0.18
+    },
+    {
+      "hex": "#685951",
+      "role": "stone/brown",
+      "measurement": "sampled",
+      "share_estimate": 0.13
+    },
+    {
+      "hex": "#402422",
+      "role": "burgundy",
+      "measurement": "sampled",
+      "share_estimate": 0.1
+    },
+    {
+      "hex": "#B1A9A1",
+      "role": "aged gray",
+      "measurement": "sampled",
+      "share_estimate": 0.09
+    },
+    {
+      "hex": "#A43D45",
+      "role": "red annotation",
+      "measurement": "sampled",
+      "share_estimate": 0.04
+    },
+    {
+      "hex": "#242323",
+      "role": "ink",
+      "measurement": "sampled",
+      "share_estimate": 0.08
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "paper ground",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "newspaper scraps",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "headline and annotation",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "red circle and landmarks",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "statue and architecture",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "camera-headed figure",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "tram",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "hedge and CTA",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "source_sha256": "b72a99a71eb8398a77c5f3e885f4559d2d88751d7791a2073b68ec9bfeb41b96",
+    "palette_sampling": "Pillow median-cut 8-color quantization; representative clusters.",
+    "ocr": "Manual transcription."
+  },
+  "confidence_notes": [
+    "Normalized boxes are approximate visual bounds, not segmentation masks.",
+    "Palette colors sampled computationally; role assignments interpreted visually.",
+    "Creator, license, and provenance were not provided.",
+    "No real-person identities inferred or named."
+  ]
+}

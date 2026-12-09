@@ -1,0 +1,50 @@
+id: ref-20261209-03f4
+schema_version: 1
+type: ref
+title: "Monument with blue analytics graphics"
+summary: "Minimal white-field editorial collage featuring a grayscale monumental stone arch, tiny seated laptop user, curved segmented graphic at left, and bright blue rising line and bar-chart overlays."
+status: candidate
+school: [editorial, swiss]
+beats: [setup, reveal, transition]
+mood: [clinical, authoritative, curious]
+spectrum: {density: 4, color_count: 3, contrast: 9, ornament: 2, type_variety: 3, motion_energy: 3}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims are separated in decode analysis; source provenance and license unknown."
+created: 2026-12-09
+image_path: assets/images/ref-20261209-03f4.jpg
+image_stored: tier2
+image_upload_status: verified
+blob_sha: bb7b62ffcf73f660dae1f5d8e4183b24efab9f7b
+source_filename: 1000180660.jpg
+source_sha256: 03f4ce3124aadcda0611c7c50752c7bfa1f1f3be024668e565d186b14c23677e
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Minimal white-field editorial collage featuring a grayscale monumental stone arch, tiny seated laptop user, curved segmented graphic at left, and bright blue rising line and bar-chart overlays."
+  medium: "Layered editorial collage with photographic cutouts and paper/graphic elements."
+  purpose: "Monument with blue analytics graphics"
+  elements: ["Monument", "Seated laptop user", "Blue rising line", "Blue bar chart", "Left segmented arc", "Left blue line"]
+  exact_text: []
+  palette: [{hex: "#FFFFFF", role: "white field", measurement: sampled}, {hex: "#545455", role: "monument gray", measurement: sampled}, {hex: "#252525", role: "deep shadows", measurement: sampled}, {hex: "#6284A6", role: "blue graphic", measurement: sampled}, {hex: "#95A3B1", role: "cool gray blue", measurement: sampled}]
+  lighting: "Flat paper ground with source-photo lighting."
+  composition: "Minimal white-field editorial collage featuring a grayscale monumental stone arch, tiny seated laptop user, curved segmented graphic at left, and bright blue rising line and bar-chart overlays."
+  positive_space_map: [{"element":"Monument","description":"Visible monument element.","normalized_box":{"x1":19,"y1":19,"x2":91,"y2":89},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["white ground","left segmented arc","monument photo","seated figure","blue line graph","blue bars"],"importance":"dominant","confidence":"medium"},{"element":"Seated laptop user","description":"Visible seated laptop user element.","normalized_box":{"x1":47,"y1":16,"x2":58,"y2":39},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["white ground","left segmented arc","monument photo","seated figure","blue line graph","blue bars"],"importance":"subtle","confidence":"medium"},{"element":"Blue rising line","description":"Visible blue rising line element.","normalized_box":{"x1":70,"y1":10,"x2":95,"y2":46},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["white ground","left segmented arc","monument photo","seated figure","blue line graph","blue bars"],"importance":"secondary","confidence":"medium"},{"element":"Blue bar chart","description":"Visible blue bar chart element.","normalized_box":{"x1":54,"y1":43,"x2":66,"y2":89},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["white ground","left segmented arc","monument photo","seated figure","blue line graph","blue bars"],"importance":"secondary","confidence":"medium"},{"element":"Left segmented arc","description":"Visible left segmented arc element.","normalized_box":{"x1":13,"y1":39,"x2":31,"y2":70},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["white ground","left segmented arc","monument photo","seated figure","blue line graph","blue bars"],"importance":"subtle","confidence":"medium"},{"element":"Left blue line","description":"Visible left blue line element.","normalized_box":{"x1":6,"y1":44,"x2":18,"y2":60},"orientation_alignment":"Approximate canvas alignment.","overlaps_layers":["white ground","left segmented arc","monument photo","seated figure","blue line graph","blue bars"],"importance":"secondary","confidence":"medium"}]
+  negative_space_map: [{"region":"Upper-left white field","normalized_box":{"x1":0,"y1":0,"x2":45,"y2":18},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent collage elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Upper-center gap","normalized_box":{"x1":40,"y1":0,"x2":70,"y2":17},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent collage elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Lower-left white field","normalized_box":{"x1":0,"y1":72,"x2":18,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent collage elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Right outer margin","normalized_box":{"x1":95,"y1":0,"x2":100,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent collage elements and canvas edge"],"balance_essential":true,"confidence":"medium"}]
+  density_and_geometry: {occupied_empty_ratio: "Approximate; see blueprint.", regional_density: [{"region":"top","density":0.3,"basis":"Visual estimate."},{"region":"center","density":0.7,"basis":"Visual estimate."},{"region":"bottom","density":0.4,"basis":"Visual estimate."}], margins_and_spacing: "See blueprint.", alignment_axes: ["Primary collage axis"], focal_hierarchy: ["Monument"]}
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition."
+  transfer_notes: ["Transfer principles only; do not reproduce source-specific imagery."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261209-03f4/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261209-03f4/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: assets/plates/ref-20261209-03f4/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261209-03f4/layout-wireframe.svg
