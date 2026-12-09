@@ -1,0 +1,23 @@
+batch_id: batch-20261210-kolkata
+session_id: session-20261210-7b31
+created: '2026-12-10'
+status: pending_owner_upload
+items:
+  - item_id: image-001
+    reference_id: ref-20261210-4d8a
+    source_filename: "kolkata collage.jpg"
+    source_sha256: b858bc5aa243659820ff1018a339cd311d5884aaf21dd29a1405938fcc72ee3b
+    rights: reference-only
+    creator: unknown
+    license: unknown
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    storage_tier: tier3
+    outputs:
+      card: library/refs/ref-20261210-4d8a.yaml
+      analysis: assets/plates/ref-20261210-4d8a/decode-analysis.md
+      visual_blueprint: assets/plates/ref-20261210-4d8a/visual-blueprint.json
+      color_plate: assets/plates/ref-20261210-4d8a/color-plate.svg
+      layout_wireframe: assets/plates/ref-20261210-4d8a/layout-wireframe.svg
+    expected_owner_upload: assets/images/ref-20261210-4d8a.jpg
+    notes: "Independent image record; provenance and license unknown."

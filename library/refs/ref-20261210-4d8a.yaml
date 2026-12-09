@@ -1,0 +1,60 @@
+id: ref-20261210-4d8a
+schema_version: 1
+type: ref
+title: "Kolkata travel scrapbook collage"
+summary: "Portrait ivory-paper city collage with serif KOLKATA title, layered architecture, yellow taxi, green auto-rickshaw, red tram, food cutouts and black marker gestures."
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, title_card, transition]
+mood: [warm, playful, nostalgic]
+spectrum: {density: 7, color_count: 5, contrast: 7, ornament: 6, type_variety: 3, motion_energy: 2}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims separated in decode analysis; landmark identities and exact food names not inferred."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: "kolkata collage.jpg"
+source_sha256: b858bc5aa243659820ff1018a339cd311d5884aaf21dd29a1405938fcc72ee3b
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Portrait travel-editorial scrapbook presenting Kolkata through architecture, transport and food."
+  medium: "Photographic cutouts with white sticker-like borders on wrinkled ivory paper and black marker gestures."
+  purpose: "City identity / travel mood board; inferred."
+  elements: ["KOLKATA headline", "the city of joy subtitle", "architecture", "cycle rickshaw", "green auto-rickshaw", "yellow taxi", "red tram", "food cutouts", "marker gestures"]
+  exact_text: ["KOLKATA", "the city of joy"]
+  palette: [{hex: "#F2F0EA", role: "ivory paper", measurement: estimated}, {hex: "#111111", role: "headline/annotations", measurement: estimated}, {hex: "#D9A52E", role: "taxi yellow", measurement: estimated}, {hex: "#23834F", role: "auto green", measurement: estimated}, {hex: "#B94D3C", role: "tram red", measurement: estimated}, {hex: "#A7A39A", role: "architectural gray", measurement: estimated}]
+  lighting: "Even diffuse presentation."
+  composition: "Top-centered title above a dense central/lower-middle montage; architecture rear, transport foreground, food at the foot; broad top and bottom paper margins."
+  positive_space_map: [{"element":"Headline/subtitle","description":"Centered black serif city title and italic subtitle.","normalized_box":{"x1":27,"y1":2,"x2":74,"y2":14},"orientation_alignment":"Approximate visual placement on portrait canvas.","overlaps_layers":["ivory paper","architecture","transport cutouts","food cutouts","marker gestures"],"importance":"dominant","confidence":"medium"},{"element":"Architecture","description":"Layered grayscale clock tower, dome and ornate façades.","normalized_box":{"x1":15,"y1":16,"x2":91,"y2":61},"orientation_alignment":"Approximate visual placement on portrait canvas.","overlaps_layers":["ivory paper","architecture","transport cutouts","food cutouts","marker gestures"],"importance":"secondary","confidence":"medium"},{"element":"Cycle rickshaw","description":"Dark-canopy cycle rickshaw with red seat.","normalized_box":{"x1":24,"y1":36,"x2":55,"y2":60},"orientation_alignment":"Approximate visual placement on portrait canvas.","overlaps_layers":["ivory paper","architecture","transport cutouts","food cutouts","marker gestures"],"importance":"secondary","confidence":"medium"},{"element":"Green auto-rickshaw","description":"Green and yellow auto-rickshaw.","normalized_box":{"x1":48,"y1":42,"x2":76,"y2":61},"orientation_alignment":"Approximate visual placement on portrait canvas.","overlaps_layers":["ivory paper","architecture","transport cutouts","food cutouts","marker gestures"],"importance":"secondary","confidence":"medium"},{"element":"Yellow taxi","description":"Yellow vintage taxi in lower-left foreground.","normalized_box":{"x1":10,"y1":55,"x2":56,"y2":77},"orientation_alignment":"Approximate visual placement on portrait canvas.","overlaps_layers":["ivory paper","architecture","transport cutouts","food cutouts","marker gestures"],"importance":"dominant","confidence":"medium"},{"element":"Red tram","description":"Red tram spanning lower-right foreground.","normalized_box":{"x1":52,"y1":55,"x2":91,"y2":70},"orientation_alignment":"Approximate visual placement on portrait canvas.","overlaps_layers":["ivory paper","architecture","transport cutouts","food cutouts","marker gestures"],"importance":"secondary","confidence":"medium"},{"element":"Food cutouts","description":"Plate with savory item and bowl of round white sweets.","normalized_box":{"x1":43,"y1":64,"x2":79,"y2":79},"orientation_alignment":"Approximate visual placement on portrait canvas.","overlaps_layers":["ivory paper","architecture","transport cutouts","food cutouts","marker gestures"],"importance":"secondary","confidence":"medium"},{"element":"Marker gestures","description":"Loose black curved hand-drawn framing strokes.","normalized_box":{"x1":9,"y1":16,"x2":96,"y2":88},"orientation_alignment":"Approximate visual placement on portrait canvas.","overlaps_layers":["ivory paper","architecture","transport cutouts","food cutouts","marker gestures"],"importance":"subtle","confidence":"medium"}]
+  negative_space_map: [{"region":"Top header breathing area","normalized_box":{"x1":0,"y1":0,"x2":100,"y2":15},"fill_state":"subtle_background_texture","boundary_elements":["Canvas edge","Adjacent title, marker gestures or collage cutouts"],"balance_essential":true,"confidence":"medium"},{"region":"Left outer margin","normalized_box":{"x1":0,"y1":15,"x2":10,"y2":70},"fill_state":"subtle_background_texture","boundary_elements":["Canvas edge","Adjacent title, marker gestures or collage cutouts"],"balance_essential":true,"confidence":"medium"},{"region":"Right outer margin","normalized_box":{"x1":92,"y1":15,"x2":100,"y2":72},"fill_state":"subtle_background_texture","boundary_elements":["Canvas edge","Adjacent title, marker gestures or collage cutouts"],"balance_essential":true,"confidence":"medium"},{"region":"Bottom paper margin","normalized_box":{"x1":0,"y1":88,"x2":100,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Canvas edge","Adjacent title, marker gestures or collage cutouts"],"balance_essential":true,"confidence":"medium"}]
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 55:45 including marker gestures; visual estimate."
+    regional_density: [{region: "top", density: 0.22}, {region: "center", density: 0.78}, {region: "bottom", density: 0.25}]
+    margins_and_spacing: "Broad top and bottom paper margins; narrow irregular side margins."
+    alignment_axes: ["Centered vertical axis", "Broad horizontal vehicle base"]
+    focal_hierarchy: ["KOLKATA headline", "architecture", "yellow taxi and green auto-rickshaw", "red tram and food"]
+  camera_language: "Flat graphic collage of isolated photographic cutouts."
+  design_philosophy: "City storytelling through a clear wordmark and compact montage of recognizable visual categories."
+  transfer_notes: ["Transfer object storytelling, cutout contours and marker framing; do not copy source photographs or wordmark."]
+  reconstruction_artifacts:
+    analysis: assets/plates/ref-20261210-4d8a/decode-analysis.md
+    visual_blueprint: assets/plates/ref-20261210-4d8a/visual-blueprint.json
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: assets/plates/ref-20261210-4d8a/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261210-4d8a/layout-wireframe.svg
