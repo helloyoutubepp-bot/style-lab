@@ -1,0 +1,47 @@
+id: ref-20261209-03be
+schema_version: 1
+type: ref
+title: "Financial growth portrait collage"
+summary: "Wide warm-paper editorial collage combining a smiling grayscale older-woman portrait, mustard circle, cyan upward arrow and bar chart, and a large fanned stack of banknotes held in the foreground."
+status: candidate
+school: [editorial, swiss]
+beats: [setup, emotional, reveal]
+mood: [warm, authoritative, curious]
+spectrum: {density: 6, color_count: 4, contrast: 8, ornament: 4, type_variety: 3, motion_energy: 3}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims are separated in decode analysis; source provenance and license unknown."
+created: 2026-12-09
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: 1000180661.jpg
+source_sha256: 03be97d5d50977b2a82d3dbfd651b12b7433ab4c7fe79011b989c9c550143f58
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Wide warm-paper editorial collage combining a smiling grayscale older-woman portrait, mustard circle, cyan upward arrow and bar chart, and a large fanned stack of banknotes held in the foreground."
+  medium: "Layered editorial collage with photographic cutouts and paper/graphic elements."
+  purpose: "Financial growth portrait collage"
+  elements: ["Portrait", "Mustard circle", "Cyan upward arrow", "Blue bar chart", "Banknotes fan", "Cyan circle"]
+  exact_text: []
+  palette: [{hex: "#E9E1DC", role: "warm paper", measurement: sampled}, {hex: "#958A69", role: "mustard", measurement: sampled}, {hex: "#8CC4D1", role: "cyan", measurement: sampled}, {hex: "#5C5752", role: "photo midtone", measurement: sampled}, {hex: "#E5DBD6", role: "paper highlight", measurement: sampled}, {hex: "#282725", role: "dark detail", measurement: sampled}]
+  lighting: "Flat paper ground with source-photo lighting."
+  composition: "Wide warm-paper editorial collage combining a smiling grayscale older-woman portrait, mustard circle, cyan upward arrow and bar chart, and a large fanned stack of banknotes held in the foreground."
+  positive_space_map: "assets/plates/ref-20261209-03be/visual-blueprint.json"
+  negative_space_map: "assets/plates/ref-20261209-03be/visual-blueprint.json"
+  density_and_geometry: {occupied_empty_ratio: "Approximate; see blueprint.", regional_density: [top, center, bottom], margins_and_spacing: "See blueprint.", alignment_axes: ["Primary collage axis"], focal_hierarchy: ["Portrait", "Cyan upward arrow", "Banknotes fan"]}
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition."
+  transfer_notes: ["Transfer principles only; do not reproduce source-specific imagery."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261209-03be/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261209-03be/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed

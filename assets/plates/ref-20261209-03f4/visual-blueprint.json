@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "1000180660.jpg",
+    "sha256": "03f4ce3124aadcda0611c7c50752c7bfa1f1f3be024668e565d186b14c23677e",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1536,
+    "height_px": 1294,
+    "aspect_ratio": 1.187,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "Monument",
+      "description": "Visible monument element.",
+      "normalized_box": {
+        "x1": 19,
+        "y1": 19,
+        "x2": 91,
+        "y2": 89
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "white ground",
+        "left segmented arc",
+        "monument photo",
+        "seated figure",
+        "blue line graph",
+        "blue bars"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Seated laptop user",
+      "description": "Visible seated laptop user element.",
+      "normalized_box": {
+        "x1": 47,
+        "y1": 16,
+        "x2": 58,
+        "y2": 39
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "white ground",
+        "left segmented arc",
+        "monument photo",
+        "seated figure",
+        "blue line graph",
+        "blue bars"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "Blue rising line",
+      "description": "Visible blue rising line element.",
+      "normalized_box": {
+        "x1": 70,
+        "y1": 10,
+        "x2": 95,
+        "y2": 46
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "white ground",
+        "left segmented arc",
+        "monument photo",
+        "seated figure",
+        "blue line graph",
+        "blue bars"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Blue bar chart",
+      "description": "Visible blue bar chart element.",
+      "normalized_box": {
+        "x1": 54,
+        "y1": 43,
+        "x2": 66,
+        "y2": 89
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "white ground",
+        "left segmented arc",
+        "monument photo",
+        "seated figure",
+        "blue line graph",
+        "blue bars"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Left segmented arc",
+      "description": "Visible left segmented arc element.",
+      "normalized_box": {
+        "x1": 13,
+        "y1": 39,
+        "x2": 31,
+        "y2": 70
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "white ground",
+        "left segmented arc",
+        "monument photo",
+        "seated figure",
+        "blue line graph",
+        "blue bars"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "Left blue line",
+      "description": "Visible left blue line element.",
+      "normalized_box": {
+        "x1": 6,
+        "y1": 44,
+        "x2": 18,
+        "y2": 60
+      },
+      "orientation_alignment": "Approximate canvas alignment.",
+      "overlaps_layers": [
+        "white ground",
+        "left segmented arc",
+        "monument photo",
+        "seated figure",
+        "blue line graph",
+        "blue bars"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper-left white field",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 45,
+        "y2": 18
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Upper-center gap",
+      "normalized_box": {
+        "x1": 40,
+        "y1": 0,
+        "x2": 70,
+        "y2": 17
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-left white field",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 72,
+        "x2": 18,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Right outer margin",
+      "normalized_box": {
+        "x1": 95,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Visual estimate; see regional density and maps.",
+    "regional_density": [
+      {
+        "region": "top",
+        "density": 0.3,
+        "basis": "Visual estimate."
+      },
+      {
+        "region": "center",
+        "density": 0.7,
+        "basis": "Visual estimate."
+      },
+      {
+        "region": "bottom",
+        "density": 0.4,
+        "basis": "Visual estimate."
+      }
+    ],
+    "margins": "Approximate; mapped in negative-space regions.",
+    "alignment_axes": [
+      "Primary collage axis",
+      "Secondary graphic/annotation axis"
+    ],
+    "focal_hierarchy": [
+      "Monument"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#FFFFFF",
+      "role": "white field",
+      "measurement": "sampled",
+      "share_estimate": 0.665
+    },
+    {
+      "hex": "#545455",
+      "role": "monument gray",
+      "measurement": "sampled",
+      "share_estimate": 0.101
+    },
+    {
+      "hex": "#252525",
+      "role": "deep shadows",
+      "measurement": "sampled",
+      "share_estimate": 0.078
+    },
+    {
+      "hex": "#6284A6",
+      "role": "blue graphic",
+      "measurement": "sampled",
+      "share_estimate": 0.062
+    },
+    {
+      "hex": "#95A3B1",
+      "role": "cool gray blue",
+      "measurement": "sampled",
+      "share_estimate": 0.047
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "white ground",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "left segmented arc",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "monument photo",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "seated figure",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "blue line graph",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "blue bars",
+      "relationship": "Layer order inferred from visible overlap.",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": [
+      1536,
+      1294
+    ],
+    "source_sha256": "03f4ce3124aadcda0611c7c50752c7bfa1f1f3be024668e565d186b14c23677e",
+    "palette_sampling": "Pillow median-cut 8-color quantization; representative clusters.",
+    "ocr": "Manual transcription."
+  },
+  "confidence_notes": [
+    "Normalized boxes are approximate visual bounds, not segmentation masks.",
+    "Palette colors sampled computationally; role assignments interpreted visually.",
+    "Creator, license, and provenance were not provided.",
+    "No real-person identities inferred or named."
+  ]
+}

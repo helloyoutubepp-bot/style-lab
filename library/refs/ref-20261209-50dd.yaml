@@ -1,0 +1,47 @@
+id: ref-20261209-50dd
+schema_version: 1
+type: ref
+title: "Vintage television portrait and quote collage"
+summary: "Near-square distressed gray-beige paper collage with newspaper backdrop, central vintage CRT television displaying a smiling portrait, and oversized serif quote strips layered across and below the screen."
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, emotional, transition]
+mood: [nostalgic, warm, mysterious]
+spectrum: {density: 5, color_count: 4, contrast: 6, ornament: 7, type_variety: 7, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims are separated in decode analysis; source provenance and license unknown."
+created: 2026-12-09
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: 1000180664.jpg
+source_sha256: 50dd1df3c9da8a1e7933f2d2d93774985f38accce844eb4a5100f59b88b47116
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Near-square distressed gray-beige paper collage with newspaper backdrop, central vintage CRT television displaying a smiling portrait, and oversized serif quote strips layered across and below the screen."
+  medium: "Layered editorial collage with photographic cutouts and paper/graphic elements."
+  purpose: "Vintage television portrait and quote collage"
+  elements: ["Newspaper backdrop", "Vintage CRT television", "Portrait within screen", "Quote strips", "Final quote line"]
+  exact_text: ["You will never be free", "until you free yourself", "from the prison of your", "own false thoughts."]
+  palette: [{hex: "#BDB5A9", role: "gray beige paper", measurement: sampled}, {hex: "#ABA195", role: "warm gray", measurement: sampled}, {hex: "#2E2520", role: "dark CRT", measurement: sampled}, {hex: "#CCC3B3", role: "newspaper", measurement: sampled}, {hex: "#5E574F", role: "charcoal", measurement: sampled}, {hex: "#5A777D", role: "muted blue", measurement: sampled}]
+  lighting: "Flat paper ground with source-photo lighting."
+  composition: "Near-square distressed gray-beige paper collage with newspaper backdrop, central vintage CRT television displaying a smiling portrait, and oversized serif quote strips layered across and below the screen."
+  positive_space_map: "assets/plates/ref-20261209-50dd/visual-blueprint.json"
+  negative_space_map: "assets/plates/ref-20261209-50dd/visual-blueprint.json"
+  density_and_geometry: {occupied_empty_ratio: "Approximate; see blueprint.", regional_density: [top, center, bottom], margins_and_spacing: "See blueprint.", alignment_axes: ["Primary collage axis"], focal_hierarchy: ["Vintage CRT television", "Portrait within screen"]}
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition."
+  transfer_notes: ["Transfer principles only; do not reproduce source-specific imagery."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261209-50dd/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261209-50dd/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed

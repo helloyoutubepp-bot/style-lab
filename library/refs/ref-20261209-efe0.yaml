@@ -1,0 +1,47 @@
+id: ref-20261209-efe0
+schema_version: 1
+type: ref
+title: "Archival portrait and national-symbol collage"
+summary: "Square warm-ivory historical collage with oversized monochrome beret portrait, smaller standing uniformed figure, blue-and-yellow flag, orange hatched map silhouette, star motifs and archival cemetery strip."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal, title_card]
+mood: [authoritative, nostalgic, urgent]
+spectrum: {density: 6, color_count: 5, contrast: 8, ornament: 7, type_variety: 4, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims are separated in decode analysis; source provenance and license unknown."
+created: 2026-12-09
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: 1000180662.jpg
+source_sha256: efe0dffd106959d1ab192d97059d363dc704b737947e3fc2ffe99695faa53de3
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Square warm-ivory historical collage with oversized monochrome beret portrait, smaller standing uniformed figure, blue-and-yellow flag, orange hatched map silhouette, star motifs and archival cemetery strip."
+  medium: "Layered editorial collage with photographic cutouts and paper/graphic elements."
+  purpose: "Archival portrait and national-symbol collage"
+  elements: ["Large central portrait", "Standing figure", "National flag", "Orange hatched map", "Cemetery strip", "Star motifs"]
+  exact_text: []
+  palette: [{hex: "#ECE6D3", role: "warm ivory", measurement: sampled}, {hex: "#524647", role: "charcoal", measurement: sampled}, {hex: "#C6B286", role: "mustard coat", measurement: sampled}, {hex: "#173B86", role: "flag blue", measurement: sampled}, {hex: "#E4B20C", role: "yellow", measurement: sampled}, {hex: "#B64B2E", role: "rust map", measurement: sampled}]
+  lighting: "Flat paper ground with source-photo lighting."
+  composition: "Square warm-ivory historical collage with oversized monochrome beret portrait, smaller standing uniformed figure, blue-and-yellow flag, orange hatched map silhouette, star motifs and archival cemetery strip."
+  positive_space_map: "assets/plates/ref-20261209-efe0/visual-blueprint.json"
+  negative_space_map: "assets/plates/ref-20261209-efe0/visual-blueprint.json"
+  density_and_geometry: {occupied_empty_ratio: "Approximate; see blueprint.", regional_density: [top, center, bottom], margins_and_spacing: "See blueprint.", alignment_axes: ["Primary collage axis"], focal_hierarchy: ["Large central portrait"]}
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition."
+  transfer_notes: ["Transfer principles only; do not reproduce source-specific imagery."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261209-efe0/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261209-efe0/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed

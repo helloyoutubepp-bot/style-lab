@@ -1,0 +1,47 @@
+id: ref-20261209-b72a
+schema_version: 1
+type: ref
+title: "Travel landmark social-media collage"
+summary: "Tall torn-paper travel collage with oversized SOCIAL MEDIA headline, red handwritten annotations, landmark montage, camera-headed suited figure, vintage tram and broad lower call-to-action space."
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, title_card, transition]
+mood: [playful, nostalgic, warm]
+spectrum: {density: 7, color_count: 6, contrast: 8, ornament: 8, type_variety: 8, motion_energy: 2}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims are separated in decode analysis; source provenance and license unknown."
+created: 2026-12-09
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: 1000180663.jpg
+source_sha256: b72a99a71eb8398a77c5f3e885f4559d2d88751d7791a2073b68ec9bfeb41b96
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Tall torn-paper travel collage with oversized SOCIAL MEDIA headline, red handwritten annotations, landmark montage, camera-headed suited figure, vintage tram and broad lower call-to-action space."
+  medium: "Layered editorial collage with photographic cutouts and paper/graphic elements."
+  purpose: "Travel landmark social-media collage"
+  elements: ["Headline strip", "Landmark montage", "Camera-headed figure", "Vintage tram", "Hedge strip", "CTA handwriting"]
+  exact_text: ["Trending and modern", "SOCIAL MEDIA", "Collage art style", "POSTS", "Please! Click the Link for more info."]
+  palette: [{hex: "#F3F3F2", role: "paper", measurement: sampled}, {hex: "#685951", role: "stone/brown", measurement: sampled}, {hex: "#402422", role: "burgundy", measurement: sampled}, {hex: "#B1A9A1", role: "aged gray", measurement: sampled}, {hex: "#A43D45", role: "red annotation", measurement: sampled}, {hex: "#242323", role: "ink", measurement: sampled}]
+  lighting: "Flat paper ground with source-photo lighting."
+  composition: "Tall torn-paper travel collage with oversized SOCIAL MEDIA headline, red handwritten annotations, landmark montage, camera-headed suited figure, vintage tram and broad lower call-to-action space."
+  positive_space_map: "assets/plates/ref-20261209-b72a/visual-blueprint.json"
+  negative_space_map: "assets/plates/ref-20261209-b72a/visual-blueprint.json"
+  density_and_geometry: {occupied_empty_ratio: "Approximate; see blueprint.", regional_density: [top, center, bottom], margins_and_spacing: "See blueprint.", alignment_axes: ["Primary collage axis"], focal_hierarchy: ["Headline strip", "Landmark montage", "Vintage tram"]}
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition."
+  transfer_notes: ["Transfer principles only; do not reproduce source-specific imagery."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261209-b72a/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261209-b72a/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed
