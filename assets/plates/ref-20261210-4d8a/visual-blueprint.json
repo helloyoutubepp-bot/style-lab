@@ -1,0 +1,423 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "kolkata collage.jpg",
+    "sha256": "b858bc5aa243659820ff1018a339cd311d5884aaf21dd29a1405938fcc72ee3b",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 1059,
+    "aspect_ratio": 0.6949952785646837,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Headline/subtitle",
+      "description": "Centered black serif city title and italic subtitle.",
+      "normalized_box": {
+        "x1": 27,
+        "y1": 2,
+        "x2": 74,
+        "y2": 14
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Architecture",
+      "description": "Layered grayscale clock tower, dome and ornate façades.",
+      "normalized_box": {
+        "x1": 15,
+        "y1": 16,
+        "x2": 91,
+        "y2": 61
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Cycle rickshaw",
+        "Green auto-rickshaw",
+        "Yellow taxi",
+        "Red tram",
+        "Marker gestures"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Cycle rickshaw",
+      "description": "Dark-canopy cycle rickshaw with red seat.",
+      "normalized_box": {
+        "x1": 24,
+        "y1": 36,
+        "x2": 55,
+        "y2": 60
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Architecture",
+        "Green auto-rickshaw",
+        "Yellow taxi",
+        "Red tram",
+        "Marker gestures"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Green auto-rickshaw",
+      "description": "Green and yellow auto-rickshaw.",
+      "normalized_box": {
+        "x1": 48,
+        "y1": 42,
+        "x2": 76,
+        "y2": 61
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Architecture",
+        "Cycle rickshaw",
+        "Yellow taxi",
+        "Red tram",
+        "Marker gestures"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Yellow taxi",
+      "description": "Yellow vintage taxi in lower-left foreground.",
+      "normalized_box": {
+        "x1": 10,
+        "y1": 55,
+        "x2": 56,
+        "y2": 77
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Architecture",
+        "Cycle rickshaw",
+        "Green auto-rickshaw",
+        "Red tram",
+        "Food cutouts",
+        "Marker gestures"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Red tram",
+      "description": "Red tram spanning lower-right foreground.",
+      "normalized_box": {
+        "x1": 52,
+        "y1": 55,
+        "x2": 91,
+        "y2": 70
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Architecture",
+        "Cycle rickshaw",
+        "Green auto-rickshaw",
+        "Yellow taxi",
+        "Food cutouts",
+        "Marker gestures"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Food cutouts",
+      "description": "Plate with savory item and bowl of round white sweets.",
+      "normalized_box": {
+        "x1": 43,
+        "y1": 64,
+        "x2": 79,
+        "y2": 79
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Yellow taxi",
+        "Red tram",
+        "Marker gestures"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Marker gestures",
+      "description": "Loose black curved hand-drawn framing strokes.",
+      "normalized_box": {
+        "x1": 9,
+        "y1": 16,
+        "x2": 96,
+        "y2": 88
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Architecture",
+        "Cycle rickshaw",
+        "Green auto-rickshaw",
+        "Yellow taxi",
+        "Red tram",
+        "Food cutouts"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Top header breathing area",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 15
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Canvas edge",
+        "Adjacent title, marker gestures or collage cutouts"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Left outer margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 15,
+        "x2": 10,
+        "y2": 70
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Canvas edge",
+        "Adjacent title, marker gestures or collage cutouts"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Right outer margin",
+      "normalized_box": {
+        "x1": 92,
+        "y1": 15,
+        "x2": 100,
+        "y2": 72
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Canvas edge",
+        "Adjacent title, marker gestures or collage cutouts"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Bottom paper margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 88,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Canvas edge",
+        "Adjacent title, marker gestures or collage cutouts"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 55:45 including marker gestures; visual estimate.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.48,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-center",
+        "density": 0.89,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-right",
+        "density": 0.55,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.74,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "center",
+        "density": 0.98,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.86,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.47,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.62,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.55,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      }
+    ],
+    "margins": "Broad top and bottom paper margins; narrow irregular side margins.",
+    "alignment_axes": [
+      "Centered vertical title/collage axis",
+      "Broad horizontal vehicle base"
+    ],
+    "focal_hierarchy": [
+      "KOLKATA headline",
+      "Architecture",
+      "Yellow taxi and green auto-rickshaw",
+      "Red tram and food cutouts",
+      "Marker gestures"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#F2F0EA",
+      "role": "Ivory paper",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#111111",
+      "role": "Headline and annotations",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#D9A52E",
+      "role": "Taxi yellow",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#23834F",
+      "role": "Auto green",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#B94D3C",
+      "role": "Tram red",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#A7A39A",
+      "role": "Architectural gray",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#A65C35",
+      "role": "Food/bowl brown",
+      "measurement": "estimated",
+      "share_estimate": null
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Ivory paper ground",
+      "relationship": "base canvas/ground",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Headline and subtitle",
+      "relationship": "Schematic stack order above Ivory paper ground; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Rear architecture cutouts",
+      "relationship": "Schematic stack order above Headline and subtitle; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Cycle rickshaw and green auto-rickshaw",
+      "relationship": "Schematic stack order above Rear architecture cutouts; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "Yellow taxi and red tram",
+      "relationship": "Schematic stack order above Cycle rickshaw and green auto-rickshaw; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "Food cutouts",
+      "relationship": "Schematic stack order above Yellow taxi and red tram; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "Black marker gestures",
+      "relationship": "Schematic stack order above Food cutouts; confirm actual occlusion against source.",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": [
+      736,
+      1059
+    ],
+    "source_sha256": "b858bc5aa243659820ff1018a339cd311d5884aaf21dd29a1405938fcc72ee3b",
+    "palette_sampling": "Estimated visually; no sampled values claimed.",
+    "ocr": "Manual transcription."
+  },
+  "confidence_notes": [
+    "Coordinates are approximate visual bounds, not segmentation masks.",
+    "Landmark identities and exact food names are not inferred.",
+    "Creator, license and provenance unknown; rights default to reference-only.",
+    "Wireframe geometry corrected to native source dimensions and aspect ratio.",
+    "Generic overlap placeholders replaced with intersecting element-envelope links.",
+    "Human visual sign-off remains pending."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 736,
+      "height_px": 1059,
+      "viewBox": "0 0 736 1059"
+    },
+    "coordinate_method": "existing manual visual estimates; native-canvas wireframe correction",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Object bounds remain manual visual estimates, not pixel segmentation.",
+      "Overlap links are derived from intersecting bounding boxes; actual occlusion requires visual confirmation.",
+      "Density is calculated from approximate box coverage, not source pixels.",
+      "Human review against the original remains mandatory."
+    ]
+  }
+}

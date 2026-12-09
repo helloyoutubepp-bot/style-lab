@@ -1,0 +1,18 @@
+session_id: session-20261210-7b31
+opened: '2026-12-10'
+status: active
+items:
+  - item_id: image-001
+    reference_id: ref-20261210-4d8a
+    received_order: 1
+    received_at: '2026-12-10'
+    source_filename: "kolkata collage.jpg"
+    source_sha256: b858bc5aa243659820ff1018a339cd311d5884aaf21dd29a1405938fcc72ee3b
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-4d8a.yaml
+      directory: assets/plates/ref-20261210-4d8a/
+    notes: "Owner upload expected at assets/images/ref-20261210-4d8a.jpg; original not uploaded by agent."
