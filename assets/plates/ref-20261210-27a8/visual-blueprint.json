@@ -21,13 +21,10 @@
         "x2": 44,
         "y2": 39
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Off-white paper ground",
-        "Blue dashed route",
-        "Four monochrome prints",
         "Red pushpins",
-        "Tiny page marks"
+        "Blue dashed route"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -41,13 +38,9 @@
         "x2": 91,
         "y2": 55
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Off-white paper ground",
-        "Blue dashed route",
-        "Four monochrome prints",
-        "Red pushpins",
-        "Tiny page marks"
+        "Blue dashed route"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -61,13 +54,10 @@
         "x2": 40,
         "y2": 79
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Off-white paper ground",
-        "Blue dashed route",
-        "Four monochrome prints",
         "Red pushpins",
-        "Tiny page marks"
+        "Blue dashed route"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -81,13 +71,9 @@
         "x2": 88,
         "y2": 80
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Off-white paper ground",
-        "Blue dashed route",
-        "Four monochrome prints",
-        "Red pushpins",
-        "Tiny page marks"
+        "Blue dashed route"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -101,13 +87,11 @@
         "x2": 35,
         "y2": 66
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Off-white paper ground",
-        "Blue dashed route",
-        "Four monochrome prints",
-        "Red pushpins",
-        "Tiny page marks"
+        "Upper-left snapshot",
+        "Lower-left wide snapshot",
+        "Blue dashed route"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -121,13 +105,13 @@
         "x2": 100,
         "y2": 88
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Off-white paper ground",
-        "Blue dashed route",
-        "Four monochrome prints",
-        "Red pushpins",
-        "Tiny page marks"
+        "Upper-left snapshot",
+        "Upper-right tall snapshot",
+        "Lower-left wide snapshot",
+        "Lower-right horizontal snapshot",
+        "Red pushpins"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -141,14 +125,8 @@
         "x2": 29,
         "y2": 11
       },
-      "orientation_alignment": "Approximate; see composition notes.",
-      "overlaps_layers": [
-        "Off-white paper ground",
-        "Blue dashed route",
-        "Four monochrome prints",
-        "Red pushpins",
-        "Tiny page marks"
-      ],
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [],
       "importance": "secondary",
       "confidence": "medium"
     },
@@ -161,14 +139,8 @@
         "x2": 98,
         "y2": 4
       },
-      "orientation_alignment": "Approximate; see composition notes.",
-      "overlaps_layers": [
-        "Off-white paper ground",
-        "Blue dashed route",
-        "Four monochrome prints",
-        "Red pushpins",
-        "Tiny page marks"
-      ],
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [],
       "importance": "secondary",
       "confidence": "medium"
     },
@@ -181,14 +153,8 @@
         "x2": 97,
         "y2": 99
       },
-      "orientation_alignment": "Approximate; see composition notes.",
-      "overlaps_layers": [
-        "Off-white paper ground",
-        "Blue dashed route",
-        "Four monochrome prints",
-        "Red pushpins",
-        "Tiny page marks"
-      ],
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [],
       "importance": "secondary",
       "confidence": "medium"
     }
@@ -274,19 +240,49 @@
     "occupied_empty_ratio_estimate": "Approx. 35% occupied / 65% open; empty paper is the dominant visual field.",
     "regional_density": [
       {
-        "region": "upper",
-        "density": 0.45,
-        "basis": "Visual estimate."
+        "region": "top-left",
+        "density": 0.78,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-center",
+        "density": 0.48,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-right",
+        "density": 0.49,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "middle-left",
+        "density": 1.01,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
       },
       {
         "region": "center",
-        "density": 0.75,
-        "basis": "Visual estimate."
+        "density": 0.98,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
       },
       {
-        "region": "lower",
-        "density": 0.55,
-        "basis": "Visual estimate."
+        "region": "middle-right",
+        "density": 0.98,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.64,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.62,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.64,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
       }
     ],
     "margins": "Large perimeter and inter-photo gaps; photos remain separate and do not touch.",
@@ -348,31 +344,31 @@
     {
       "z_order": 0,
       "element": "Off-white paper ground",
-      "relationship": "base ground",
+      "relationship": "base canvas/ground",
       "confidence": "medium"
     },
     {
       "z_order": 1,
       "element": "Blue dashed route",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Off-white paper ground; confirm actual occlusion against source.",
       "confidence": "medium"
     },
     {
       "z_order": 2,
       "element": "Four monochrome prints",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Blue dashed route; confirm actual occlusion against source.",
       "confidence": "medium"
     },
     {
       "z_order": 3,
       "element": "Red pushpins",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Four monochrome prints; confirm actual occlusion against source.",
       "confidence": "medium"
     },
     {
       "z_order": 4,
       "element": "Tiny page marks",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Red pushpins; confirm actual occlusion against source.",
       "confidence": "medium"
     }
   ],
@@ -387,6 +383,28 @@
   "confidence_notes": [
     "Normalized coordinates are visual estimates from the top-left origin.",
     "Palette clusters were sampled computationally; color roles are interpretive.",
-    "Source creator, URL, license and EXIF/GPS status were not verified."
-  ]
+    "Source creator, URL, license and EXIF/GPS status were not verified.",
+    "Wireframe geometry corrected to native canvas dimensions and aspect ratio.",
+    "Generic overlap placeholders replaced with intersecting element-envelope links.",
+    "Human visual sign-off remains pending."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 735,
+      "height_px": 918,
+      "viewBox": "0 0 735 918"
+    },
+    "coordinate_method": "existing manual visual estimates; native-canvas wireframe correction",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Object bounds remain manual visual estimates, not pixel segmentation.",
+      "Overlap links are based on intersecting bounding boxes; actual occlusion needs visual confirmation.",
+      "Density is calculated from approximate box coverage, not source pixels.",
+      "Human review against the original remains mandatory."
+    ]
+  }
 }
