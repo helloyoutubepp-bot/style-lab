@@ -15,10 +15,10 @@ quality: {rating: null, uses: 0}
 derived_from: []
 evidence_notes: "Observed and inferred claims are separated in decode analysis; source provenance and license unknown."
 created: 2026-12-09
-image_path: ""
-image_stored: tier3
-image_upload_status: pending_owner_upload
-blob_sha: null
+image_path: assets/images/ref-20261209-50dd.jpg
+image_stored: tier2
+image_upload_status: verified
+blob_sha: c482d91c6feeaf35d62f2293cc5edf8d763cd411
 source_filename: 1000180664.jpg
 source_sha256: 50dd1df3c9da8a1e7933f2d2d93774985f38accce844eb4a5100f59b88b47116
 asset_layout: per-reference-directory-v1
@@ -45,3 +45,6 @@ visual_brief:
   reconstruction_artifacts: {analysis: "assets/plates/ref-20261209-50dd/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261209-50dd/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
 overlays_excluded: []
 privacy_review: passed
+assets:
+  color_plate: assets/plates/ref-20261209-50dd/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261209-50dd/layout-wireframe.svg
