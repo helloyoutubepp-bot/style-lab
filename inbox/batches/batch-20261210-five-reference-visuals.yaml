@@ -1,0 +1,62 @@
+batch_id: batch-20261210-five-reference-visuals
+session_id: session-20261210-7abc
+created: '2026-12-10'
+status: pending_owner_upload
+intake_mode: multi_upload
+items:
+  - item_id: image-001
+    reference_id: ref-20261210-69f5
+    received_order: 1
+    source_filename: "CONTRALUZ-1104_00.webp"
+    source_sha256: e6bbf6ef22eb887ffa3a865f4e7292af308be5924275a568ba0c7e9aba537553
+    rights: reference-only
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    expected_image_path: assets/images/ref-20261210-69f5.webp
+    card: library/refs/ref-20261210-69f5.yaml
+    plate_directory: assets/plates/ref-20261210-69f5/
+  - item_id: image-002
+    reference_id: ref-20261210-53a3
+    received_order: 2
+    source_filename: "Shashank Pandey Thumbnails (2).webp"
+    source_sha256: 6ae7e10c936f567f9f5b8ebca475d49cc43c848c9b67bee01e952478e0885ed0
+    rights: reference-only
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    expected_image_path: assets/images/ref-20261210-53a3.webp
+    card: library/refs/ref-20261210-53a3.yaml
+    plate_directory: assets/plates/ref-20261210-53a3/
+  - item_id: image-003
+    reference_id: ref-20261210-ae02
+    received_order: 3
+    source_filename: "Shashank Pandey Thumbnails (20).webp"
+    source_sha256: 0ad3c259e66161bba733f46bd7067e1a399462c94a052f7248352e5de1c1ae4c
+    rights: reference-only
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    expected_image_path: assets/images/ref-20261210-ae02.webp
+    card: library/refs/ref-20261210-ae02.yaml
+    plate_directory: assets/plates/ref-20261210-ae02/
+  - item_id: image-004
+    reference_id: ref-20261210-90d0
+    received_order: 4
+    source_filename: "ATELIER-WEN_2.jpg"
+    source_sha256: 128a14592da2f94f27b9ffa8efbeadc6aba2bdfd98548d00676d0eef54814fab
+    rights: reference-only
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    expected_image_path: assets/images/ref-20261210-90d0.jpg
+    card: library/refs/ref-20261210-90d0.yaml
+    plate_directory: assets/plates/ref-20261210-90d0/
+  - item_id: image-005
+    reference_id: ref-20261210-27a8
+    received_order: 5
+    source_filename: "Kid to kid _ photoshop _ Pintrest reference.jpg"
+    source_sha256: d018b809be17824563fbd4ea94a82a46389585fa3a103daf2d3f62363dde1e73
+    rights: reference-only
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    expected_image_path: assets/images/ref-20261210-27a8.jpg
+    card: library/refs/ref-20261210-27a8.yaml
+    plate_directory: assets/plates/ref-20261210-27a8/
+notes: "Five independent references; original binaries require manual owner upload. Index updated after cards and sidecars."

@@ -1,0 +1,316 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "Shashank Pandey Thumbnails (2).webp",
+    "sha256": "6ae7e10c936f567f9f5b8ebca475d49cc43c848c9b67bee01e952478e0885ed0",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1280,
+    "height_px": 720,
+    "aspect_ratio": 1.7778,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "Headline",
+      "description": "Headline",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 9,
+        "x2": 39,
+        "y2": 25
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Green and gray gridded fields",
+        "Headline and highlight",
+        "Grayscale trio",
+        "Yellow contour strokes",
+        "Cropped letters and X mark"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Yellow highlight",
+      "description": "Yellow highlight",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 17,
+        "x2": 38,
+        "y2": 25
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Green and gray gridded fields",
+        "Headline and highlight",
+        "Grayscale trio",
+        "Yellow contour strokes",
+        "Cropped letters and X mark"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Diagonal field split",
+      "description": "Diagonal field split",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 61,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Green and gray gridded fields",
+        "Headline and highlight",
+        "Grayscale trio",
+        "Yellow contour strokes",
+        "Cropped letters and X mark"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Three-person photo group",
+      "description": "Three-person photo group",
+      "normalized_box": {
+        "x1": 33,
+        "y1": 20,
+        "x2": 99,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Green and gray gridded fields",
+        "Headline and highlight",
+        "Grayscale trio",
+        "Yellow contour strokes",
+        "Cropped letters and X mark"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Yellow figure outlines",
+      "description": "Yellow figure outlines",
+      "normalized_box": {
+        "x1": 32,
+        "y1": 19,
+        "x2": 99,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Green and gray gridded fields",
+        "Headline and highlight",
+        "Grayscale trio",
+        "Yellow contour strokes",
+        "Cropped letters and X mark"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Cropped oversized lettering",
+      "description": "Cropped oversized lettering",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 43,
+        "x2": 31,
+        "y2": 69
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Green and gray gridded fields",
+        "Headline and highlight",
+        "Grayscale trio",
+        "Yellow contour strokes",
+        "Cropped letters and X mark"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "X mark",
+      "description": "X mark",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 77,
+        "x2": 17,
+        "y2": 95
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Green and gray gridded fields",
+        "Headline and highlight",
+        "Grayscale trio",
+        "Yellow contour strokes",
+        "Cropped letters and X mark"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper-right gray field",
+      "normalized_box": {
+        "x1": 62,
+        "y1": 0,
+        "x2": 100,
+        "y2": 20
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Gap between headline and group",
+      "normalized_box": {
+        "x1": 28,
+        "y1": 27,
+        "x2": 43,
+        "y2": 42
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-left margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 96,
+        "x2": 34,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approx. 75% occupied / 25% open; lower-right photo group is dense.",
+    "regional_density": [
+      {
+        "region": "upper",
+        "density": 0.45,
+        "basis": "Visual estimate."
+      },
+      {
+        "region": "center",
+        "density": 0.75,
+        "basis": "Visual estimate."
+      },
+      {
+        "region": "lower",
+        "density": 0.55,
+        "basis": "Visual estimate."
+      }
+    ],
+    "margins": "Headline inset about 4%; figures and oversized lettering intentionally crop at canvas edges.",
+    "alignment_axes": [
+      "Primary headline/collage axis",
+      "Secondary graphic alignment"
+    ],
+    "focal_hierarchy": [
+      "Yellow-outlined group",
+      "Highlighted question",
+      "Oversized cropped lettering"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#0B6C3C",
+      "role": "deep green",
+      "measurement": "sampled",
+      "share_estimate": 0.201
+    },
+    {
+      "hex": "#167546",
+      "role": "green",
+      "measurement": "sampled",
+      "share_estimate": 0.186
+    },
+    {
+      "hex": "#607B6B",
+      "role": "green-gray",
+      "measurement": "sampled",
+      "share_estimate": 0.149
+    },
+    {
+      "hex": "#BDBDB6",
+      "role": "photo gray",
+      "measurement": "sampled",
+      "share_estimate": 0.143
+    },
+    {
+      "hex": "#EFEBA7",
+      "role": "yellow accents",
+      "measurement": "sampled",
+      "share_estimate": 0.117
+    },
+    {
+      "hex": "#383D39",
+      "role": "charcoal",
+      "measurement": "sampled",
+      "share_estimate": 0.089
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Green and gray gridded fields",
+      "relationship": "base ground",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Headline and highlight",
+      "relationship": "overlays or intersects earlier layers",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Grayscale trio",
+      "relationship": "overlays or intersects earlier layers",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Yellow contour strokes",
+      "relationship": "overlays or intersects earlier layers",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "Cropped letters and X mark",
+      "relationship": "overlays or intersects earlier layers",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "6ae7e10c936f567f9f5b8ebca475d49cc43c848c9b67bee01e952478e0885ed0",
+    "palette_method": "Pillow median-cut quantization; pixel-cluster shares are approximate; semantic role assignment is interpretive."
+  },
+  "confidence_notes": [
+    "Normalized coordinates are visual estimates from the top-left origin.",
+    "Palette clusters were sampled computationally; color roles are interpretive.",
+    "Source creator, URL, license and EXIF/GPS status were not verified."
+  ]
+}

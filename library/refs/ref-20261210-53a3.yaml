@@ -1,0 +1,60 @@
+id: ref-20261210-53a3
+schema_version: 1
+type: ref
+title: "Shashank Pandey Thumbnails (2).webp"
+summary: "Split green-and-gray grid thumbnail with yellow-highlighted security question and three grayscale cutout figures outlined in yellow."
+status: candidate
+school: [editorial, swiss]
+beats: [hook, title_card]
+mood: [urgent, authoritative]
+spectrum: {density: 7, color_count: 4, contrast: 9, ornament: 4, type_variety: 6, motion_energy: 2}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims separated in analysis; provenance and license unknown."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: "Shashank Pandey Thumbnails (2).webp"
+source_sha256: 6ae7e10c936f567f9f5b8ebca475d49cc43c848c9b67bee01e952478e0885ed0
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Split green-and-gray grid thumbnail with yellow-highlighted security question and three grayscale cutout figures outlined in yellow."
+  medium: "Layered editorial collage with photographic cutouts and graphic elements."
+  purpose: "Current-affairs thumbnail built around a question and three-person group."
+  elements: ["Headline","Yellow highlight","Diagonal field split","Three-person photo group","Yellow figure outlines","Cropped oversized lettering","X mark"]
+  exact_text: ["A threat to","national security?","cropped oversized white lettering","X."]
+  palette: [{"hex":"#0B6C3C","role":"deep green","measurement":"sampled"},{"hex":"#167546","role":"green","measurement":"sampled"},{"hex":"#607B6B","role":"green-gray","measurement":"sampled"},{"hex":"#BDBDB6","role":"photo gray","measurement":"sampled"},{"hex":"#EFEBA7","role":"yellow accents","measurement":"sampled"},{"hex":"#383D39","role":"charcoal","measurement":"sampled"}]
+  lighting: "Flat paper/graphic ground; source photographs retain their own tonal character."
+  composition: "Diagonal split separates headline field from the large lower-right photo group."
+  positive_space_map: [{"element":"Headline","description":"Headline","normalized_box":{"x1":4,"y1":9,"x2":39,"y2":25},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Green and gray gridded fields","Headline and highlight","Grayscale trio","Yellow contour strokes","Cropped letters and X mark"],"importance":"secondary","confidence":"medium"},{"element":"Yellow highlight","description":"Yellow highlight","normalized_box":{"x1":4,"y1":17,"x2":38,"y2":25},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Green and gray gridded fields","Headline and highlight","Grayscale trio","Yellow contour strokes","Cropped letters and X mark"],"importance":"secondary","confidence":"medium"},{"element":"Diagonal field split","description":"Diagonal field split","normalized_box":{"x1":0,"y1":0,"x2":61,"y2":100},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Green and gray gridded fields","Headline and highlight","Grayscale trio","Yellow contour strokes","Cropped letters and X mark"],"importance":"secondary","confidence":"medium"},{"element":"Three-person photo group","description":"Three-person photo group","normalized_box":{"x1":33,"y1":20,"x2":99,"y2":100},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Green and gray gridded fields","Headline and highlight","Grayscale trio","Yellow contour strokes","Cropped letters and X mark"],"importance":"dominant","confidence":"medium"},{"element":"Yellow figure outlines","description":"Yellow figure outlines","normalized_box":{"x1":32,"y1":19,"x2":99,"y2":100},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Green and gray gridded fields","Headline and highlight","Grayscale trio","Yellow contour strokes","Cropped letters and X mark"],"importance":"dominant","confidence":"medium"},{"element":"Cropped oversized lettering","description":"Cropped oversized lettering","normalized_box":{"x1":0,"y1":43,"x2":31,"y2":69},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Green and gray gridded fields","Headline and highlight","Grayscale trio","Yellow contour strokes","Cropped letters and X mark"],"importance":"secondary","confidence":"medium"},{"element":"X mark","description":"X mark","normalized_box":{"x1":4,"y1":77,"x2":17,"y2":95},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Green and gray gridded fields","Headline and highlight","Grayscale trio","Yellow contour strokes","Cropped letters and X mark"],"importance":"secondary","confidence":"medium"}]
+  negative_space_map: [{"region":"Upper-right gray field","normalized_box":{"x1":62,"y1":0,"x2":100,"y2":20},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Gap between headline and group","normalized_box":{"x1":28,"y1":27,"x2":43,"y2":42},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Lower-left margin","normalized_box":{"x1":0,"y1":96,"x2":34,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"}]
+  density_and_geometry:
+    occupied_empty_ratio: "Approx. 75% occupied / 25% open; lower-right photo group is dense."
+    regional_density: [{region: "upper", density: 0.45}, {region: "center", density: 0.75}, {region: "lower", density: 0.55}]
+    margins_and_spacing: "Headline inset about 4%; figures and oversized lettering intentionally crop at canvas edges."
+    alignment_axes: ["Primary headline/collage axis","Secondary graphic alignment"]
+    focal_hierarchy: ["Yellow-outlined group","Highlighted question","Oversized cropped lettering"]
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition with controlled graphic hierarchy."
+  transfer_notes: ["Use a diagonal two-field background.","Use one high-visibility outline color for photo cutouts.","Keep headline compact in a distinct open quadrant."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-53a3/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-53a3/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: "assets/plates/ref-20261210-53a3/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261210-53a3/layout-wireframe.svg"

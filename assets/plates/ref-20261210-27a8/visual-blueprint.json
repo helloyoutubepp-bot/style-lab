@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "Kid to kid _ photoshop _ Pintrest reference.jpg",
+    "sha256": "d018b809be17824563fbd4ea94a82a46389585fa3a103daf2d3f62363dde1e73",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 735,
+    "height_px": 918,
+    "aspect_ratio": 0.8007,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Upper-left snapshot",
+      "description": "Upper-left snapshot",
+      "normalized_box": {
+        "x1": 16,
+        "y1": 19,
+        "x2": 44,
+        "y2": 39
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Off-white paper ground",
+        "Blue dashed route",
+        "Four monochrome prints",
+        "Red pushpins",
+        "Tiny page marks"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Upper-right tall snapshot",
+      "description": "Upper-right tall snapshot",
+      "normalized_box": {
+        "x1": 66,
+        "y1": 27,
+        "x2": 91,
+        "y2": 55
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Off-white paper ground",
+        "Blue dashed route",
+        "Four monochrome prints",
+        "Red pushpins",
+        "Tiny page marks"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Lower-left wide snapshot",
+      "description": "Lower-left wide snapshot",
+      "normalized_box": {
+        "x1": 9,
+        "y1": 58,
+        "x2": 40,
+        "y2": 79
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Off-white paper ground",
+        "Blue dashed route",
+        "Four monochrome prints",
+        "Red pushpins",
+        "Tiny page marks"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Lower-right horizontal snapshot",
+      "description": "Lower-right horizontal snapshot",
+      "normalized_box": {
+        "x1": 51,
+        "y1": 63,
+        "x2": 88,
+        "y2": 80
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Off-white paper ground",
+        "Blue dashed route",
+        "Four monochrome prints",
+        "Red pushpins",
+        "Tiny page marks"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Red pushpins",
+      "description": "Red pushpins",
+      "normalized_box": {
+        "x1": 25,
+        "y1": 18,
+        "x2": 35,
+        "y2": 66
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Off-white paper ground",
+        "Blue dashed route",
+        "Four monochrome prints",
+        "Red pushpins",
+        "Tiny page marks"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Blue dashed route",
+      "description": "Blue dashed route",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 18,
+        "x2": 100,
+        "y2": 88
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Off-white paper ground",
+        "Blue dashed route",
+        "Four monochrome prints",
+        "Red pushpins",
+        "Tiny page marks"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Top-left card and ABCD",
+      "description": "Top-left card and ABCD",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 29,
+        "y2": 11
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Off-white paper ground",
+        "Blue dashed route",
+        "Four monochrome prints",
+        "Red pushpins",
+        "Tiny page marks"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Timestamp",
+      "description": "Timestamp",
+      "normalized_box": {
+        "x1": 91,
+        "y1": 1,
+        "x2": 98,
+        "y2": 4
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Off-white paper ground",
+        "Blue dashed route",
+        "Four monochrome prints",
+        "Red pushpins",
+        "Tiny page marks"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Page number",
+      "description": "Page number",
+      "normalized_box": {
+        "x1": 92,
+        "y1": 96,
+        "x2": 97,
+        "y2": 99
+      },
+      "orientation_alignment": "Approximate; see composition notes.",
+      "overlaps_layers": [
+        "Off-white paper ground",
+        "Blue dashed route",
+        "Four monochrome prints",
+        "Red pushpins",
+        "Tiny page marks"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper-center open paper",
+      "normalized_box": {
+        "x1": 31,
+        "y1": 0,
+        "x2": 66,
+        "y2": 26
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Central loop interior",
+      "normalized_box": {
+        "x1": 34,
+        "y1": 43,
+        "x2": 66,
+        "y2": 62
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-center gap",
+      "normalized_box": {
+        "x1": 41,
+        "y1": 82,
+        "x2": 72,
+        "y2": 95
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Right lower margin",
+      "normalized_box": {
+        "x1": 89,
+        "y1": 57,
+        "x2": 100,
+        "y2": 95
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Left mid margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 40,
+        "x2": 8,
+        "y2": 57
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approx. 35% occupied / 65% open; empty paper is the dominant visual field.",
+    "regional_density": [
+      {
+        "region": "upper",
+        "density": 0.45,
+        "basis": "Visual estimate."
+      },
+      {
+        "region": "center",
+        "density": 0.75,
+        "basis": "Visual estimate."
+      },
+      {
+        "region": "lower",
+        "density": 0.55,
+        "basis": "Visual estimate."
+      }
+    ],
+    "margins": "Large perimeter and inter-photo gaps; photos remain separate and do not touch.",
+    "alignment_axes": [
+      "Primary headline/collage axis",
+      "Secondary graphic alignment"
+    ],
+    "focal_hierarchy": [
+      "Four pinned photographs",
+      "Blue dashed route",
+      "Red pushpins"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#F8F4F2",
+      "role": "warm ivory",
+      "measurement": "sampled",
+      "share_estimate": 0.166
+    },
+    {
+      "hex": "#F6F5F2",
+      "role": "paper white",
+      "measurement": "sampled",
+      "share_estimate": 0.159
+    },
+    {
+      "hex": "#F6F2EF",
+      "role": "warm off-white",
+      "measurement": "sampled",
+      "share_estimate": 0.139
+    },
+    {
+      "hex": "#3C393C",
+      "role": "photo charcoal",
+      "measurement": "sampled",
+      "share_estimate": 0.134
+    },
+    {
+      "hex": "#F7F7F4",
+      "role": "light paper",
+      "measurement": "sampled",
+      "share_estimate": 0.115
+    },
+    {
+      "hex": "#F3F1ED",
+      "role": "paper shadow",
+      "measurement": "sampled",
+      "share_estimate": 0.113
+    },
+    {
+      "hex": "#9A989A",
+      "role": "photo midtone",
+      "measurement": "sampled",
+      "share_estimate": 0.061
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Off-white paper ground",
+      "relationship": "base ground",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Blue dashed route",
+      "relationship": "overlays or intersects earlier layers",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Four monochrome prints",
+      "relationship": "overlays or intersects earlier layers",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Red pushpins",
+      "relationship": "overlays or intersects earlier layers",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "Tiny page marks",
+      "relationship": "overlays or intersects earlier layers",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": [
+      735,
+      918
+    ],
+    "sha256": "d018b809be17824563fbd4ea94a82a46389585fa3a103daf2d3f62363dde1e73",
+    "palette_method": "Pillow median-cut quantization; pixel-cluster shares are approximate; semantic role assignment is interpretive."
+  },
+  "confidence_notes": [
+    "Normalized coordinates are visual estimates from the top-left origin.",
+    "Palette clusters were sampled computationally; color roles are interpretive.",
+    "Source creator, URL, license and EXIF/GPS status were not verified."
+  ]
+}
