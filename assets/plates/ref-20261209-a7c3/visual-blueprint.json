@@ -1,0 +1,706 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "download.jpg",
+    "sha256": "826eee5668f52613c9c11539dc9cbc52ab2bcd5501b78b442d98525bca977849",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 963,
+    "aspect_ratio": 0.76428,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "pale gray-blue ground",
+      "description": "Smooth off-white ground with a slight cool gray tone.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "full canvas",
+      "overlaps_layers": [
+        "behind everything"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "ledger paper strip",
+      "description": "Tall cream ledger page with torn zigzag top, blue and red ruled lines and rotated cursive names.",
+      "normalized_box": {
+        "x1": 48,
+        "y1": 5,
+        "x2": 89,
+        "y2": 94.5
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "under photo panel and eye strip"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "black photo panel with silhouette window",
+      "description": "Dark gray photo panel containing a head-and-shoulders silhouette cut-out through which the ledger shows.",
+      "normalized_box": {
+        "x1": 37.8,
+        "y1": 16.1,
+        "x2": 81.3,
+        "y2": 57.1
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "over ledger; under portrait"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "vintage portrait cut-out",
+      "description": "Grayscale head-and-shoulders portrait of a young man with short dark parted hair, high white collar, dark suit and patterned tie, serious neutral expression, facing the viewer.",
+      "normalized_box": {
+        "x1": 20.4,
+        "y1": 40,
+        "x2": 61.8,
+        "y2": 76.6
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "over panel and ledger edge; under eye strip"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "horizontal handwriting strip",
+      "description": "Cream strip with a numbered cell and cursive handwriting, crossing the whole width at eye level.",
+      "normalized_box": {
+        "x1": 0.4,
+        "y1": 49.1,
+        "x2": 98.1,
+        "y2": 52.8
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over portrait, panel, ledger and manuscript"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "left manuscript piece",
+      "description": "Torn tan paper with black cursive handwriting.",
+      "normalized_box": {
+        "x1": 14,
+        "y1": 32.7,
+        "x2": 37.4,
+        "y2": 68.5
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "under strip; beside portrait"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "lower tan strip",
+      "description": "Torn tan paper strip with ruled lines, cursive fragments and a white torn bottom edge.",
+      "normalized_box": {
+        "x1": 5,
+        "y1": 76.6,
+        "x2": 53,
+        "y2": 90.6
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "under ledger lower-left and portrait base"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper-left white field",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 48,
+        "y2": 32.7
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "ledger left edge",
+        "manuscript piece top",
+        "canvas edges"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "top white band over ledger",
+      "normalized_box": {
+        "x1": 48,
+        "y1": 0,
+        "x2": 100,
+        "y2": 5
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "ledger torn top",
+        "canvas top edge"
+      ],
+      "balance_essential": false,
+      "confidence": "high"
+    },
+    {
+      "region": "right white margin",
+      "normalized_box": {
+        "x1": 89,
+        "y1": 5,
+        "x2": 100,
+        "y2": 94.5
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "ledger right edge",
+        "strip end"
+      ],
+      "balance_essential": false,
+      "confidence": "high"
+    },
+    {
+      "region": "left white margin beside manuscript",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 53,
+        "x2": 14,
+        "y2": 76.6
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "manuscript piece",
+        "lower tan strip",
+        "handwriting strip"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    },
+    {
+      "region": "bottom-left white field",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 90.6,
+        "x2": 49,
+        "y2": 100
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "lower tan strip torn bottom",
+        "canvas bottom"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "bottom white band under ledger",
+      "normalized_box": {
+        "x1": 49,
+        "y1": 94.5,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "ledger bottom",
+        "canvas bottom"
+      ],
+      "balance_essential": false,
+      "confidence": "high"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 50:50 occupied to empty (estimated; about 45% of the canvas is pale ground).",
+    "regional_density": [
+      {
+        "region": "upper-left",
+        "density": 0.1,
+        "basis": "mostly empty ground; manuscript piece begins low"
+      },
+      {
+        "region": "upper-right",
+        "density": 0.75,
+        "basis": "ledger and black panel"
+      },
+      {
+        "region": "center",
+        "density": 0.95,
+        "basis": "portrait, strip and panel overlap"
+      },
+      {
+        "region": "lower-left",
+        "density": 0.6,
+        "basis": "tan strip and manuscript base"
+      },
+      {
+        "region": "lower-right",
+        "density": 0.7,
+        "basis": "ledger lower part and ruled lines"
+      }
+    ],
+    "margins": "Ground margins of about 5% at the top over the ledger, 11% at the right, 5–6% at the bottom, and a large upper-left field; the strip nearly touches both side edges.",
+    "alignment_axes": [
+      "horizontal eye strip at y≈49–53%",
+      "vertical ledger axis at x≈48–89%",
+      "left stack axis at x≈5–53%"
+    ],
+    "focal_hierarchy": [
+      "eye-level strip",
+      "man's face",
+      "silhouette window",
+      "ledger handwriting",
+      "left manuscript pieces"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#C5D0C9",
+      "role": "pale gray-blue ground",
+      "measurement": "sampled",
+      "share_estimate": 0.45
+    },
+    {
+      "hex": "#D2CAA3",
+      "role": "cream ledger paper",
+      "measurement": "sampled",
+      "share_estimate": 0.18
+    },
+    {
+      "hex": "#A89869",
+      "role": "tan manuscript paper",
+      "measurement": "sampled",
+      "share_estimate": 0.08
+    },
+    {
+      "hex": "#30342F",
+      "role": "dark gray photo panel",
+      "measurement": "sampled",
+      "share_estimate": 0.07
+    },
+    {
+      "hex": "#6C7167",
+      "role": "gray portrait midtones",
+      "measurement": "sampled",
+      "share_estimate": 0.04
+    },
+    {
+      "hex": "#282A24",
+      "role": "charcoal suit and ink",
+      "measurement": "sampled",
+      "share_estimate": 0.05
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "pale ground",
+      "relationship": "base",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "ledger strip",
+      "relationship": "tall paper layer",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "black photo panel",
+      "relationship": "over ledger, with silhouette window",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "left manuscript piece and lower tan strip",
+      "relationship": "left paper pieces",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "portrait cut-out",
+      "relationship": "over panel edge and ledger edge",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "horizontal handwriting strip",
+      "relationship": "topmost across portrait, panel and ledger",
+      "confidence": "high"
+    }
+  ],
+  "tool_observations": {
+    "low_detail_candidates": [
+      {
+        "region": "r1c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 0.0,
+          "x2": 40.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.00183,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 20.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.00842,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 80.0,
+          "x2": 20.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.00881,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 60.0,
+          "x2": 20.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.01701,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 20.0,
+          "x2": 20.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.01772,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      }
+    ],
+    "ocr": {
+      "available": true,
+      "text": "",
+      "note": "OCR is fallible; verify transcription against the reference."
+    },
+    "edge_density_grid": [
+      {
+        "region": "r1c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 20.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.00842,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 0.0,
+          "x2": 40.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.00183,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 0.0,
+          "x2": 60.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.03525,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 0.0,
+          "x2": 80.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.06574,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 0.0,
+          "x2": 100.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.02622,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 20.0,
+          "x2": 20.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.01772,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 20.0,
+          "x2": 40.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.02647,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 20.0,
+          "x2": 60.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.05662,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 20.0,
+          "x2": 80.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.07444,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 20.0,
+          "x2": 100.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.05651,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 40.0,
+          "x2": 20.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.05943,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 40.0,
+          "x2": 40.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.08576,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 40.0,
+          "x2": 60.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.10076,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 40.0,
+          "x2": 80.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.10874,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 40.0,
+          "x2": 100.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.06595,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 60.0,
+          "x2": 20.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.01701,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 60.0,
+          "x2": 40.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.01818,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 60.0,
+          "x2": 60.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.05574,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 60.0,
+          "x2": 80.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.12851,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 60.0,
+          "x2": 100.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.06916,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 80.0,
+          "x2": 20.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.00881,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 80.0,
+          "x2": 40.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.01974,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 80.0,
+          "x2": 60.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.053,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 80.0,
+          "x2": 80.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.04755,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 80.0,
+          "x2": 100.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.03176,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      }
+    ],
+    "limitations": [
+      "Contours and low-edge areas are candidates only; semantic maps require review."
+    ],
+    "decoder_notes": [
+      "tools/visual_analysis/analyze.py run on the full image; low-detail candidates are not treated as negative space.",
+      "Tesseract installed but OCR output was noise; exact text transcribed manually.",
+      "Palette hexes are code-sampled (k-colour or region median/mean over (4, 0, 736, 963) crop where relevant); semantic roles are the decoder's judgement.",
+      "Coordinates: 0-100 canvas, top-left origin, over the full 736x963 image."
+    ]
+  },
+  "confidence_notes": [
+    "Boxes are visual estimates on a 736×963 canvas; torn edges are irregular (medium confidence for tan pieces).",
+    "Whether the silhouette is a window or a pasted ledger layer is uncertain; the ledger appears to show through (medium).",
+    "Most handwriting is unclear; transcription is partial and marked [unclear].",
+    "The strip covers the eye area; the eyes are not visible.",
+    "Palette hexes sampled by code; roles and shares estimated.",
+    "Face is a vintage photo cut-out; visible traits only, no identification.",
+    "Source and rights unknown; reference-only."
+  ]
+}
