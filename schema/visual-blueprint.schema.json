@@ -219,6 +219,80 @@
       "items": {
         "type": "string"
       }
+    },
+    "layout_review": {
+      "type": "object",
+      "required": [
+        "coordinate_system",
+        "wireframe_canvas",
+        "coordinate_method",
+        "geometry_status",
+        "semantic_overlap_status",
+        "negative_space_status",
+        "human_visual_signoff",
+        "limitations"
+      ],
+      "properties": {
+        "coordinate_system": {
+          "const": "normalized_0_to_100_top_left_origin"
+        },
+        "wireframe_canvas": {
+          "type": "object",
+          "required": [
+            "width_px",
+            "height_px",
+            "viewBox"
+          ],
+          "properties": {
+            "width_px": {
+              "type": "integer"
+            },
+            "height_px": {
+              "type": "integer"
+            },
+            "viewBox": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "coordinate_method": {
+          "type": "string"
+        },
+        "geometry_status": {
+          "enum": [
+            "corrected_approximate",
+            "verified"
+          ]
+        },
+        "semantic_overlap_status": {
+          "enum": [
+            "direct_relationships_only",
+            "verified"
+          ]
+        },
+        "negative_space_status": {
+          "enum": [
+            "protected_regions_mapped_as_approximate_envelopes",
+            "verified"
+          ]
+        },
+        "human_visual_signoff": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
     }
   },
   "$defs": {
