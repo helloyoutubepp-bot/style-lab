@@ -21,13 +21,12 @@
         "x2": 39,
         "y2": 25
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Green and gray gridded fields",
-        "Headline and highlight",
-        "Grayscale trio",
-        "Yellow contour strokes",
-        "Cropped letters and X mark"
+        "Yellow highlight",
+        "Diagonal field split",
+        "Three-person photo group",
+        "Yellow figure outlines"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -41,13 +40,12 @@
         "x2": 38,
         "y2": 25
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Green and gray gridded fields",
-        "Headline and highlight",
-        "Grayscale trio",
-        "Yellow contour strokes",
-        "Cropped letters and X mark"
+        "Headline",
+        "Diagonal field split",
+        "Three-person photo group",
+        "Yellow figure outlines"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -61,13 +59,14 @@
         "x2": 61,
         "y2": 100
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Green and gray gridded fields",
-        "Headline and highlight",
-        "Grayscale trio",
-        "Yellow contour strokes",
-        "Cropped letters and X mark"
+        "Headline",
+        "Yellow highlight",
+        "Three-person photo group",
+        "Yellow figure outlines",
+        "Cropped oversized lettering",
+        "X mark"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -81,13 +80,12 @@
         "x2": 99,
         "y2": 100
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Green and gray gridded fields",
-        "Headline and highlight",
-        "Grayscale trio",
-        "Yellow contour strokes",
-        "Cropped letters and X mark"
+        "Headline",
+        "Yellow highlight",
+        "Diagonal field split",
+        "Yellow figure outlines"
       ],
       "importance": "dominant",
       "confidence": "medium"
@@ -101,13 +99,12 @@
         "x2": 99,
         "y2": 100
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Green and gray gridded fields",
-        "Headline and highlight",
-        "Grayscale trio",
-        "Yellow contour strokes",
-        "Cropped letters and X mark"
+        "Headline",
+        "Yellow highlight",
+        "Diagonal field split",
+        "Three-person photo group"
       ],
       "importance": "dominant",
       "confidence": "medium"
@@ -121,13 +118,9 @@
         "x2": 31,
         "y2": 69
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Green and gray gridded fields",
-        "Headline and highlight",
-        "Grayscale trio",
-        "Yellow contour strokes",
-        "Cropped letters and X mark"
+        "Diagonal field split"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -141,13 +134,9 @@
         "x2": 17,
         "y2": 95
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Green and gray gridded fields",
-        "Headline and highlight",
-        "Grayscale trio",
-        "Yellow contour strokes",
-        "Cropped letters and X mark"
+        "Diagonal field split"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -204,19 +193,49 @@
     "occupied_empty_ratio_estimate": "Approx. 75% occupied / 25% open; lower-right photo group is dense.",
     "regional_density": [
       {
-        "region": "upper",
-        "density": 0.45,
-        "basis": "Visual estimate."
+        "region": "top-left",
+        "density": 1.04,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-center",
+        "density": 0.91,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-right",
+        "density": 0.43,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "middle-left",
+        "density": 1.01,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
       },
       {
         "region": "center",
-        "density": 0.75,
-        "basis": "Visual estimate."
+        "density": 0.98,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
       },
       {
-        "region": "lower",
-        "density": 0.55,
-        "basis": "Visual estimate."
+        "region": "middle-right",
+        "density": 0.95,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-left",
+        "density": 1.01,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.98,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.95,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
       }
     ],
     "margins": "Headline inset about 4%; figures and oversized lettering intentionally crop at canvas edges.",
@@ -272,31 +291,31 @@
     {
       "z_order": 0,
       "element": "Green and gray gridded fields",
-      "relationship": "base ground",
+      "relationship": "base canvas/ground",
       "confidence": "medium"
     },
     {
       "z_order": 1,
       "element": "Headline and highlight",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Green and gray gridded fields; confirm actual occlusion against source.",
       "confidence": "medium"
     },
     {
       "z_order": 2,
       "element": "Grayscale trio",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Headline and highlight; confirm actual occlusion against source.",
       "confidence": "medium"
     },
     {
       "z_order": 3,
       "element": "Yellow contour strokes",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Grayscale trio; confirm actual occlusion against source.",
       "confidence": "medium"
     },
     {
       "z_order": 4,
       "element": "Cropped letters and X mark",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Yellow contour strokes; confirm actual occlusion against source.",
       "confidence": "medium"
     }
   ],
@@ -311,6 +330,28 @@
   "confidence_notes": [
     "Normalized coordinates are visual estimates from the top-left origin.",
     "Palette clusters were sampled computationally; color roles are interpretive.",
-    "Source creator, URL, license and EXIF/GPS status were not verified."
-  ]
+    "Source creator, URL, license and EXIF/GPS status were not verified.",
+    "Wireframe geometry corrected to native canvas dimensions and aspect ratio.",
+    "Generic overlap placeholders replaced with intersecting element-envelope links.",
+    "Human visual sign-off remains pending."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 1280,
+      "height_px": 720,
+      "viewBox": "0 0 1280 720"
+    },
+    "coordinate_method": "existing manual visual estimates; native-canvas wireframe correction",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Object bounds remain manual visual estimates, not pixel segmentation.",
+      "Overlap links are based on intersecting bounding boxes; actual occlusion needs visual confirmation.",
+      "Density is calculated from approximate box coverage, not source pixels.",
+      "Human review against the original remains mandatory."
+    ]
+  }
 }
