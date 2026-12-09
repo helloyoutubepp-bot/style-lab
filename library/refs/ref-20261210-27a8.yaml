@@ -1,0 +1,60 @@
+id: ref-20261210-27a8
+schema_version: 1
+type: ref
+title: "Kid to kid _ photoshop _ Pintrest reference.jpg"
+summary: "Portrait off-white scrapbook page with four separate monochrome childhood photographs, red pushpins and a looping blue dashed route."
+status: candidate
+school: [editorial, soft, retro-print]
+beats: [emotional, transition]
+mood: [warm, nostalgic, calm]
+spectrum: {density: 5, color_count: 2, contrast: 5, ornament: 5, type_variety: 3, motion_energy: 3}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims separated in analysis; provenance and license unknown."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: "Kid to kid _ photoshop _ Pintrest reference.jpg"
+source_sha256: d018b809be17824563fbd4ea94a82a46389585fa3a103daf2d3f62363dde1e73
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Portrait off-white scrapbook page with four separate monochrome childhood photographs, red pushpins and a looping blue dashed route."
+  medium: "Layered editorial collage with photographic cutouts and graphic elements."
+  purpose: "Personal-memory scrapbook or photo-story page layout; provenance unknown."
+  elements: ["Upper-left snapshot","Upper-right tall snapshot","Lower-left wide snapshot","Lower-right horizontal snapshot","Red pushpins","Blue dashed route","Top-left card and ABCD","Timestamp","Page number"]
+  exact_text: ["ABCD","15:34","51"]
+  palette: [{"hex":"#F8F4F2","role":"warm ivory","measurement":"sampled"},{"hex":"#F6F5F2","role":"paper white","measurement":"sampled"},{"hex":"#F6F2EF","role":"warm off-white","measurement":"sampled"},{"hex":"#3C393C","role":"photo charcoal","measurement":"sampled"},{"hex":"#F7F7F4","role":"light paper","measurement":"sampled"},{"hex":"#F3F1ED","role":"paper shadow","measurement":"sampled"},{"hex":"#9A989A","role":"photo midtone","measurement":"sampled"}]
+  lighting: "Flat paper/graphic ground; source photographs retain their own tonal character."
+  composition: "Four-corner photo distribution connected by a continuous looping dashed route."
+  positive_space_map: [{"element":"Upper-left snapshot","description":"Upper-left snapshot","normalized_box":{"x1":16,"y1":19,"x2":44,"y2":39},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Off-white paper ground","Blue dashed route","Four monochrome prints","Red pushpins","Tiny page marks"],"importance":"secondary","confidence":"medium"},{"element":"Upper-right tall snapshot","description":"Upper-right tall snapshot","normalized_box":{"x1":66,"y1":27,"x2":91,"y2":55},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Off-white paper ground","Blue dashed route","Four monochrome prints","Red pushpins","Tiny page marks"],"importance":"secondary","confidence":"medium"},{"element":"Lower-left wide snapshot","description":"Lower-left wide snapshot","normalized_box":{"x1":9,"y1":58,"x2":40,"y2":79},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Off-white paper ground","Blue dashed route","Four monochrome prints","Red pushpins","Tiny page marks"],"importance":"secondary","confidence":"medium"},{"element":"Lower-right horizontal snapshot","description":"Lower-right horizontal snapshot","normalized_box":{"x1":51,"y1":63,"x2":88,"y2":80},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Off-white paper ground","Blue dashed route","Four monochrome prints","Red pushpins","Tiny page marks"],"importance":"secondary","confidence":"medium"},{"element":"Red pushpins","description":"Red pushpins","normalized_box":{"x1":25,"y1":18,"x2":35,"y2":66},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Off-white paper ground","Blue dashed route","Four monochrome prints","Red pushpins","Tiny page marks"],"importance":"secondary","confidence":"medium"},{"element":"Blue dashed route","description":"Blue dashed route","normalized_box":{"x1":0,"y1":18,"x2":100,"y2":88},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Off-white paper ground","Blue dashed route","Four monochrome prints","Red pushpins","Tiny page marks"],"importance":"secondary","confidence":"medium"},{"element":"Top-left card and ABCD","description":"Top-left card and ABCD","normalized_box":{"x1":0,"y1":0,"x2":29,"y2":11},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Off-white paper ground","Blue dashed route","Four monochrome prints","Red pushpins","Tiny page marks"],"importance":"secondary","confidence":"medium"},{"element":"Timestamp","description":"Timestamp","normalized_box":{"x1":91,"y1":1,"x2":98,"y2":4},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Off-white paper ground","Blue dashed route","Four monochrome prints","Red pushpins","Tiny page marks"],"importance":"secondary","confidence":"medium"},{"element":"Page number","description":"Page number","normalized_box":{"x1":92,"y1":96,"x2":97,"y2":99},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Off-white paper ground","Blue dashed route","Four monochrome prints","Red pushpins","Tiny page marks"],"importance":"secondary","confidence":"medium"}]
+  negative_space_map: [{"region":"Upper-center open paper","normalized_box":{"x1":31,"y1":0,"x2":66,"y2":26},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Central loop interior","normalized_box":{"x1":34,"y1":43,"x2":66,"y2":62},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Lower-center gap","normalized_box":{"x1":41,"y1":82,"x2":72,"y2":95},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Right lower margin","normalized_box":{"x1":89,"y1":57,"x2":100,"y2":95},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Left mid margin","normalized_box":{"x1":0,"y1":40,"x2":8,"y2":57},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"}]
+  density_and_geometry:
+    occupied_empty_ratio: "Approx. 35% occupied / 65% open; empty paper is the dominant visual field."
+    regional_density: [{region: "upper", density: 0.45}, {region: "center", density: 0.75}, {region: "lower", density: 0.55}]
+    margins_and_spacing: "Large perimeter and inter-photo gaps; photos remain separate and do not touch."
+    alignment_axes: ["Primary headline/collage axis","Secondary graphic alignment"]
+    focal_hierarchy: ["Four pinned photographs","Blue dashed route","Red pushpins"]
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition with controlled graphic hierarchy."
+  transfer_notes: ["Distribute photos across a quiet page rather than a dense grid.","Use one continuous dashed route to connect moments.","Preserve generous negative space; keep pins small but vivid."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-27a8/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-27a8/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: "assets/plates/ref-20261210-27a8/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261210-27a8/layout-wireframe.svg"

@@ -33,6 +33,17 @@ Mandatory for standard/forensic decodes intended for reconstruction.
 - [ ] For collages, decode meaningful subregions and the parent composition.
 - [ ] If resolution/ambiguity limits measurement, state it and lower confidence; never invent precision.
 
+### 3A. Layout Fidelity Gate
+- [ ] Native SVG width, height and viewBox match the source canvas.
+- [ ] Positive-space elements have unique names and individual envelopes.
+- [ ] Overlap links are specific; generic all-layer placeholders are prohibited.
+- [ ] Layer stack has ordered z-indices and explicit limitations.
+- [ ] Protected negative-space regions are individually named.
+- [ ] Regional density covers the 3×3 grid with an explicit estimation basis.
+- [ ] layout_review records method, limitations and human sign-off state.
+- [ ] Run the automated Layout Fidelity Gate; treat a pass as structural only.
+- [ ] Human reviewer compares original and wireframe; sign-off remains pending until actually approved.
+
 ## 4. Tooling and reconstruction prompt
 - [ ] For reconstruction-grade standard/forensic work, run `tools/visual_analysis/analyze.py` when image bytes are available.
 - [ ] Treat tool observations as supporting evidence. Review OCR manually; do not infer semantic objects or layer order from edge maps alone.

@@ -1,0 +1,74 @@
+session_id: session-20261210-7abc
+opened: '2026-12-10'
+status: active
+items:
+  - item_id: image-001
+    reference_id: ref-20261210-69f5
+    received_order: 1
+    received_at: '2026-12-10'
+    source_filename: "CONTRALUZ-1104_00.webp"
+    source_sha256: e6bbf6ef22eb887ffa3a865f4e7292af308be5924275a568ba0c7e9aba537553
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-69f5.yaml
+      directory: assets/plates/ref-20261210-69f5/
+    notes: "Decoded independently; owner upload pending at assets/images/ref-20261210-69f5.webp."
+  - item_id: image-002
+    reference_id: ref-20261210-53a3
+    received_order: 2
+    received_at: '2026-12-10'
+    source_filename: "Shashank Pandey Thumbnails (2).webp"
+    source_sha256: 6ae7e10c936f567f9f5b8ebca475d49cc43c848c9b67bee01e952478e0885ed0
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-53a3.yaml
+      directory: assets/plates/ref-20261210-53a3/
+    notes: "Decoded independently; owner upload pending at assets/images/ref-20261210-53a3.webp."
+  - item_id: image-003
+    reference_id: ref-20261210-ae02
+    received_order: 3
+    received_at: '2026-12-10'
+    source_filename: "Shashank Pandey Thumbnails (20).webp"
+    source_sha256: 0ad3c259e66161bba733f46bd7067e1a399462c94a052f7248352e5de1c1ae4c
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-ae02.yaml
+      directory: assets/plates/ref-20261210-ae02/
+    notes: "Decoded independently; owner upload pending at assets/images/ref-20261210-ae02.webp."
+  - item_id: image-004
+    reference_id: ref-20261210-90d0
+    received_order: 4
+    received_at: '2026-12-10'
+    source_filename: "ATELIER-WEN_2.jpg"
+    source_sha256: 128a14592da2f94f27b9ffa8efbeadc6aba2bdfd98548d00676d0eef54814fab
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-90d0.yaml
+      directory: assets/plates/ref-20261210-90d0/
+    notes: "Decoded independently; owner upload pending at assets/images/ref-20261210-90d0.jpg."
+  - item_id: image-005
+    reference_id: ref-20261210-27a8
+    received_order: 5
+    received_at: '2026-12-10'
+    source_filename: "Kid to kid _ photoshop _ Pintrest reference.jpg"
+    source_sha256: d018b809be17824563fbd4ea94a82a46389585fa3a103daf2d3f62363dde1e73
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-27a8.yaml
+      directory: assets/plates/ref-20261210-27a8/
+    notes: "Decoded independently; owner upload pending at assets/images/ref-20261210-27a8.jpg."

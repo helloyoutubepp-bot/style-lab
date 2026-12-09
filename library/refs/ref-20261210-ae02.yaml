@@ -1,0 +1,60 @@
+id: ref-20261210-ae02
+schema_version: 1
+type: ref
+title: "Shashank Pandey Thumbnails (20).webp"
+summary: "Pale gridded data collage juxtaposing Depression-era women demonstrators with a modern march, chart traces, placards and oversized year numerals."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal]
+mood: [clinical, nostalgic, authoritative]
+spectrum: {density: 8, color_count: 3, contrast: 6, ornament: 6, type_variety: 7, motion_energy: 2}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims separated in analysis; provenance and license unknown."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: "Shashank Pandey Thumbnails (20).webp"
+source_sha256: 0ad3c259e66161bba733f46bd7067e1a399462c94a052f7248352e5de1c1ae4c
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Pale gridded data collage juxtaposing Depression-era women demonstrators with a modern march, chart traces, placards and oversized year numerals."
+  medium: "Layered editorial collage with photographic cutouts and graphic elements."
+  purpose: "Historical explainer visual comparing protest and unemployment eras."
+  elements: ["be prepared banner","Full-canvas grid","Chart and percentage labels","Depression-era notes","Historical group","Modern march","Translucent 2023","1930 numerals"]
+  exact_text: ["be prepared!","Depression-era peak: 25.6%","Source: NBER","WE DEMAND JOBS","PUBLIC WORKS JOBS FOR UNEMPLOYED SINGLE WOMEN","1930","2023","20: 14.7% (partially obscured)"]
+  palette: [{"hex":"#E9E9EA","role":"pale grid","measurement":"sampled"},{"hex":"#F9F9FA","role":"paper white","measurement":"sampled"},{"hex":"#F1F1F2","role":"warm gray-white","measurement":"sampled"},{"hex":"#45474B","role":"charcoal","measurement":"sampled"},{"hex":"#EEEEF0","role":"light gray","measurement":"sampled"},{"hex":"#DADADC","role":"grid gray","measurement":"sampled"}]
+  lighting: "Flat paper/graphic ground; source photographs retain their own tonal character."
+  composition: "Historical grayscale and modern muted-color groups are contrasted through chronology, chart traces and oversized years."
+  positive_space_map: [{"element":"be prepared banner","description":"be prepared banner","normalized_box":{"x1":8,"y1":5,"x2":44,"y2":18},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Pale gridded ground","Chart traces and labels","Historical group","Modern march","Banner and notes","Translucent year numerals"],"importance":"secondary","confidence":"medium"},{"element":"Full-canvas grid","description":"Full-canvas grid","normalized_box":{"x1":0,"y1":0,"x2":100,"y2":100},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Pale gridded ground","Chart traces and labels","Historical group","Modern march","Banner and notes","Translucent year numerals"],"importance":"secondary","confidence":"medium"},{"element":"Chart and percentage labels","description":"Chart and percentage labels","normalized_box":{"x1":0,"y1":24,"x2":18,"y2":89},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Pale gridded ground","Chart traces and labels","Historical group","Modern march","Banner and notes","Translucent year numerals"],"importance":"secondary","confidence":"medium"},{"element":"Depression-era notes","description":"Depression-era notes","normalized_box":{"x1":12,"y1":25,"x2":40,"y2":39},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Pale gridded ground","Chart traces and labels","Historical group","Modern march","Banner and notes","Translucent year numerals"],"importance":"secondary","confidence":"medium"},{"element":"Historical group","description":"Historical group","normalized_box":{"x1":18,"y1":39,"x2":57,"y2":82},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Pale gridded ground","Chart traces and labels","Historical group","Modern march","Banner and notes","Translucent year numerals"],"importance":"dominant","confidence":"medium"},{"element":"Modern march","description":"Modern march","normalized_box":{"x1":54,"y1":29,"x2":83,"y2":72},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Pale gridded ground","Chart traces and labels","Historical group","Modern march","Banner and notes","Translucent year numerals"],"importance":"secondary","confidence":"medium"},{"element":"Translucent 2023","description":"Translucent 2023","normalized_box":{"x1":68,"y1":18,"x2":99,"y2":45},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Pale gridded ground","Chart traces and labels","Historical group","Modern march","Banner and notes","Translucent year numerals"],"importance":"secondary","confidence":"medium"},{"element":"1930 numerals","description":"1930 numerals","normalized_box":{"x1":10,"y1":81,"x2":39,"y2":99},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Pale gridded ground","Chart traces and labels","Historical group","Modern march","Banner and notes","Translucent year numerals"],"importance":"secondary","confidence":"medium"}]
+  negative_space_map: [{"region":"Top-right pale grid","normalized_box":{"x1":85,"y1":0,"x2":100,"y2":17},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Lower-right open grid","normalized_box":{"x1":82,"y1":74,"x2":100,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Central gap","normalized_box":{"x1":40,"y1":20,"x2":58,"y2":34},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"}]
+  density_and_geometry:
+    occupied_empty_ratio: "Approx. 70% occupied / 30% open; grid remains background texture."
+    regional_density: [{region: "upper", density: 0.45}, {region: "center", density: 0.75}, {region: "lower", density: 0.55}]
+    margins_and_spacing: "Headline near upper-left; 1930 partly cropped at bottom; groups separated by a diagonal transition."
+    alignment_axes: ["Primary headline/collage axis","Secondary graphic alignment"]
+    focal_hierarchy: ["Historical and modern groups","1930/2023 contrast","be prepared banner"]
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition with controlled graphic hierarchy."
+  transfer_notes: ["Contrast historical grayscale with modern muted color.","Use translucent numerals for chronology.","Keep chart annotations secondary to the figures."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-ae02/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-ae02/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: "assets/plates/ref-20261210-ae02/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261210-ae02/layout-wireframe.svg"

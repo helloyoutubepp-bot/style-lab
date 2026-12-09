@@ -1,0 +1,378 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "Shashank Pandey Thumbnails (20).webp",
+    "sha256": "0ad3c259e66161bba733f46bd7067e1a399462c94a052f7248352e5de1c1ae4c",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1920,
+    "height_px": 1080,
+    "aspect_ratio": 1.7778,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "be prepared banner",
+      "description": "be prepared banner",
+      "normalized_box": {
+        "x1": 8,
+        "y1": 5,
+        "x2": 44,
+        "y2": 18
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Full-canvas grid"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Full-canvas grid",
+      "description": "Full-canvas grid",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "be prepared banner",
+        "Chart and percentage labels",
+        "Depression-era notes",
+        "Historical group",
+        "Modern march",
+        "Translucent 2023",
+        "1930 numerals"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Chart and percentage labels",
+      "description": "Chart and percentage labels",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 24,
+        "x2": 18,
+        "y2": 89
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Full-canvas grid",
+        "Depression-era notes",
+        "1930 numerals"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Depression-era notes",
+      "description": "Depression-era notes",
+      "normalized_box": {
+        "x1": 12,
+        "y1": 25,
+        "x2": 40,
+        "y2": 39
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Full-canvas grid",
+        "Chart and percentage labels"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Historical group",
+      "description": "Historical group",
+      "normalized_box": {
+        "x1": 18,
+        "y1": 39,
+        "x2": 57,
+        "y2": 82
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Full-canvas grid",
+        "Modern march",
+        "1930 numerals"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Modern march",
+      "description": "Modern march",
+      "normalized_box": {
+        "x1": 54,
+        "y1": 29,
+        "x2": 83,
+        "y2": 72
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Full-canvas grid",
+        "Historical group",
+        "Translucent 2023"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Translucent 2023",
+      "description": "Translucent 2023",
+      "normalized_box": {
+        "x1": 68,
+        "y1": 18,
+        "x2": 99,
+        "y2": 45
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Full-canvas grid",
+        "Modern march"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "1930 numerals",
+      "description": "1930 numerals",
+      "normalized_box": {
+        "x1": 10,
+        "y1": 81,
+        "x2": 39,
+        "y2": 99
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Full-canvas grid",
+        "Chart and percentage labels",
+        "Historical group"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Top-right pale grid",
+      "normalized_box": {
+        "x1": 85,
+        "y1": 0,
+        "x2": 100,
+        "y2": 17
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-right open grid",
+      "normalized_box": {
+        "x1": 82,
+        "y1": 74,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Central gap",
+      "normalized_box": {
+        "x1": 40,
+        "y1": 20,
+        "x2": 58,
+        "y2": 34
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approx. 70% occupied / 30% open; grid remains background texture.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 1.04,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-center",
+        "density": 1.01,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-right",
+        "density": 1.01,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "middle-left",
+        "density": 1.01,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "center",
+        "density": 0.98,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.98,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-left",
+        "density": 1.01,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.98,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.98,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      }
+    ],
+    "margins": "Headline near upper-left; 1930 partly cropped at bottom; groups separated by a diagonal transition.",
+    "alignment_axes": [
+      "Primary headline/collage axis",
+      "Secondary graphic alignment"
+    ],
+    "focal_hierarchy": [
+      "Historical and modern groups",
+      "1930/2023 contrast",
+      "be prepared banner"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#E9E9EA",
+      "role": "pale grid",
+      "measurement": "sampled",
+      "share_estimate": 0.171
+    },
+    {
+      "hex": "#F9F9FA",
+      "role": "paper white",
+      "measurement": "sampled",
+      "share_estimate": 0.148
+    },
+    {
+      "hex": "#F1F1F2",
+      "role": "warm gray-white",
+      "measurement": "sampled",
+      "share_estimate": 0.147
+    },
+    {
+      "hex": "#45474B",
+      "role": "charcoal",
+      "measurement": "sampled",
+      "share_estimate": 0.136
+    },
+    {
+      "hex": "#EEEEF0",
+      "role": "light gray",
+      "measurement": "sampled",
+      "share_estimate": 0.126
+    },
+    {
+      "hex": "#DADADC",
+      "role": "grid gray",
+      "measurement": "sampled",
+      "share_estimate": 0.115
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Pale gridded ground",
+      "relationship": "base canvas/ground",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Chart traces and labels",
+      "relationship": "Schematic stack order above Pale gridded ground; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Historical group",
+      "relationship": "Schematic stack order above Chart traces and labels; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Modern march",
+      "relationship": "Schematic stack order above Historical group; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "Banner and notes",
+      "relationship": "Schematic stack order above Modern march; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "Translucent year numerals",
+      "relationship": "Schematic stack order above Banner and notes; confirm actual occlusion against source.",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "sha256": "0ad3c259e66161bba733f46bd7067e1a399462c94a052f7248352e5de1c1ae4c",
+    "palette_method": "Pillow median-cut quantization; pixel-cluster shares are approximate; semantic role assignment is interpretive."
+  },
+  "confidence_notes": [
+    "Normalized coordinates are visual estimates from the top-left origin.",
+    "Palette clusters were sampled computationally; color roles are interpretive.",
+    "Source creator, URL, license and EXIF/GPS status were not verified.",
+    "Wireframe geometry corrected to native canvas dimensions and aspect ratio.",
+    "Generic overlap placeholders replaced with intersecting element-envelope links.",
+    "Human visual sign-off remains pending."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 1920,
+      "height_px": 1080,
+      "viewBox": "0 0 1920 1080"
+    },
+    "coordinate_method": "existing manual visual estimates; native-canvas wireframe correction",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Object bounds remain manual visual estimates, not pixel segmentation.",
+      "Overlap links are based on intersecting bounding boxes; actual occlusion needs visual confirmation.",
+      "Density is calculated from approximate box coverage, not source pixels.",
+      "Human review against the original remains mandatory."
+    ]
+  }
+}

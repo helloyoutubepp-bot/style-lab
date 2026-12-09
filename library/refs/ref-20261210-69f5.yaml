@@ -1,0 +1,60 @@
+id: ref-20261210-69f5
+schema_version: 1
+type: ref
+title: "CONTRALUZ-1104_00.webp"
+summary: "Turquoise political collage with a back-facing suited figure, Capitol dome, protest placards, vertical AWAKE and oversized WOKE typography."
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, title_card]
+mood: [urgent, authoritative]
+spectrum: {density: 8, color_count: 5, contrast: 9, ornament: 7, type_variety: 9, motion_energy: 2}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims separated in analysis; provenance and license unknown."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: "CONTRALUZ-1104_00.webp"
+source_sha256: e6bbf6ef22eb887ffa3a865f4e7292af308be5924275a568ba0c7e9aba537553
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Turquoise political collage with a back-facing suited figure, Capitol dome, protest placards, vertical AWAKE and oversized WOKE typography."
+  medium: "Layered editorial collage with photographic cutouts and graphic elements."
+  purpose: "Political commentary thumbnail/editorial graphic."
+  elements: ["Vertical AWAKE","Back-facing figure","Mustard tie","BLACK LIVES MATTER placard","Capitol dome","BLM placard and arms","WOKE lettering and symbol"]
+  exact_text: ["AWAKE","BLACK LIVES MATTER","BLM","WOKE","THEOBJECTIVE"]
+  palette: [{"hex":"#66AAB7","role":"turquoise ground","measurement":"sampled"},{"hex":"#E2BD77","role":"mustard-gold","measurement":"sampled"},{"hex":"#E1D3A1","role":"warm yellow","measurement":"sampled"},{"hex":"#23221C","role":"black ink","measurement":"sampled"},{"hex":"#9B8057","role":"muted ochre","measurement":"sampled"}]
+  lighting: "Flat paper/graphic ground; source photographs retain their own tonal character."
+  composition: "Political collage: vertical type balances a dense central-right photographic cluster; mustard bars anchor the composition."
+  positive_space_map: [{"element":"Vertical AWAKE","description":"Vertical AWAKE","normalized_box":{"x1":5,"y1":12,"x2":17,"y2":86},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Turquoise ground","Mustard blocks and fine line","Back-facing figure and tie","Capitol and protester cutouts","Placards and arms","WOKE type and black symbol"],"importance":"secondary","confidence":"medium"},{"element":"Back-facing figure","description":"Back-facing figure","normalized_box":{"x1":18,"y1":10,"x2":48,"y2":80},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Turquoise ground","Mustard blocks and fine line","Back-facing figure and tie","Capitol and protester cutouts","Placards and arms","WOKE type and black symbol"],"importance":"dominant","confidence":"medium"},{"element":"Mustard tie","description":"Mustard tie","normalized_box":{"x1":20,"y1":40,"x2":32,"y2":77},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Turquoise ground","Mustard blocks and fine line","Back-facing figure and tie","Capitol and protester cutouts","Placards and arms","WOKE type and black symbol"],"importance":"secondary","confidence":"medium"},{"element":"BLACK LIVES MATTER placard","description":"BLACK LIVES MATTER placard","normalized_box":{"x1":43,"y1":27,"x2":57,"y2":58},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Turquoise ground","Mustard blocks and fine line","Back-facing figure and tie","Capitol and protester cutouts","Placards and arms","WOKE type and black symbol"],"importance":"secondary","confidence":"medium"},{"element":"Capitol dome","description":"Capitol dome","normalized_box":{"x1":57,"y1":4,"x2":82,"y2":70},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Turquoise ground","Mustard blocks and fine line","Back-facing figure and tie","Capitol and protester cutouts","Placards and arms","WOKE type and black symbol"],"importance":"dominant","confidence":"medium"},{"element":"BLM placard and arms","description":"BLM placard and arms","normalized_box":{"x1":61,"y1":34,"x2":83,"y2":83},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Turquoise ground","Mustard blocks and fine line","Back-facing figure and tie","Capitol and protester cutouts","Placards and arms","WOKE type and black symbol"],"importance":"secondary","confidence":"medium"},{"element":"WOKE lettering and symbol","description":"WOKE lettering and symbol","normalized_box":{"x1":62,"y1":48,"x2":99,"y2":88},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Turquoise ground","Mustard blocks and fine line","Back-facing figure and tie","Capitol and protester cutouts","Placards and arms","WOKE type and black symbol"],"importance":"dominant","confidence":"medium"}]
+  negative_space_map: [{"region":"Upper-left turquoise margin","normalized_box":{"x1":0,"y1":0,"x2":5,"y2":62},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Top-center turquoise margin","normalized_box":{"x1":30,"y1":0,"x2":62,"y2":12},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Bottom turquoise edge","normalized_box":{"x1":0,"y1":87,"x2":100,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"}]
+  density_and_geometry:
+    occupied_empty_ratio: "Approx. 60% occupied / 40% open. Central-right cluster is densest."
+    regional_density: [{region: "upper", density: 0.45}, {region: "center", density: 0.75}, {region: "lower", density: 0.55}]
+    margins_and_spacing: "Narrow outer margins; turquoise pockets above and between cutouts."
+    alignment_axes: ["Primary headline/collage axis","Secondary graphic alignment"]
+    focal_hierarchy: ["Capitol/protest cluster","Back-facing figure","AWAKE and WOKE typography"]
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition with controlled graphic hierarchy."
+  transfer_notes: ["Use a saturated single-color ground to unify monochrome cutouts.","Balance vertical display type against a dense photographic cluster.","Use broad geometric color blocks as anchors."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-69f5/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-69f5/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: "assets/plates/ref-20261210-69f5/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261210-69f5/layout-wireframe.svg"

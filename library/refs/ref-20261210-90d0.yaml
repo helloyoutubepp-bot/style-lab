@@ -1,0 +1,60 @@
+id: ref-20261210-90d0
+schema_version: 1
+type: ref
+title: "ATELIER-WEN_2.jpg"
+summary: "Monochrome mineralogical collage with central torn-paper specimen, classical statue, tree-and-rock landscape, handwritten notes and tantalum periodic-table tile."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal]
+mood: [clinical, mysterious, nostalgic]
+spectrum: {density: 6, color_count: 3, contrast: 7, ornament: 8, type_variety: 8, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed and inferred claims separated in analysis; provenance and license unknown."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: "ATELIER-WEN_2.jpg"
+source_sha256: 128a14592da2f94f27b9ffa8efbeadc6aba2bdfd98548d00676d0eef54814fab
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Monochrome mineralogical collage with central torn-paper specimen, classical statue, tree-and-rock landscape, handwritten notes and tantalum periodic-table tile."
+  medium: "Layered editorial collage with photographic cutouts and graphic elements."
+  purpose: "Editorial science/element explainer graphic."
+  elements: ["Central torn sheet","Dark mineral specimen","Classical statue","TANTALUS title strip","Handwritten notes","Tree and rocky landscape","Teal band","Periodic-table tile"]
+  exact_text: ["TANTALUS","73","Ta","Tantalum","Cursive explanatory text (partially legible)"]
+  palette: [{"hex":"#DBDBDB","role":"light gray paper","measurement":"sampled"},{"hex":"#BBBBBB","role":"mid-gray paper","measurement":"sampled"},{"hex":"#C4C3C3","role":"warm gray","measurement":"sampled"},{"hex":"#D4D4D4","role":"torn paper","measurement":"sampled"},{"hex":"#E5E5E5","role":"paper highlight","measurement":"sampled"},{"hex":"#333233","role":"charcoal","measurement":"sampled"},{"hex":"#9EA2A1","role":"muted teal-gray","measurement":"sampled"}]
+  lighting: "Flat paper/graphic ground; source photographs retain their own tonal character."
+  composition: "Central mineral specimen anchors a scientific collage with classical and landscape context."
+  positive_space_map: [{"element":"Central torn sheet","description":"Central torn sheet","normalized_box":{"x1":34,"y1":19,"x2":64,"y2":78},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Gray paper ground","Faint lower panel","Central torn sheet","Statue, landscape and mineral","Title and cursive notes","Teal band and periodic tile"],"importance":"secondary","confidence":"medium"},{"element":"Dark mineral specimen","description":"Dark mineral specimen","normalized_box":{"x1":39,"y1":32,"x2":61,"y2":64},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Gray paper ground","Faint lower panel","Central torn sheet","Statue, landscape and mineral","Title and cursive notes","Teal band and periodic tile"],"importance":"dominant","confidence":"medium"},{"element":"Classical statue","description":"Classical statue","normalized_box":{"x1":22,"y1":6,"x2":37,"y2":52},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Gray paper ground","Faint lower panel","Central torn sheet","Statue, landscape and mineral","Title and cursive notes","Teal band and periodic tile"],"importance":"dominant","confidence":"medium"},{"element":"TANTALUS title strip","description":"TANTALUS title strip","normalized_box":{"x1":13,"y1":35,"x2":30,"y2":44},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Gray paper ground","Faint lower panel","Central torn sheet","Statue, landscape and mineral","Title and cursive notes","Teal band and periodic tile"],"importance":"secondary","confidence":"medium"},{"element":"Handwritten notes","description":"Handwritten notes","normalized_box":{"x1":9,"y1":46,"x2":36,"y2":63},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Gray paper ground","Faint lower panel","Central torn sheet","Statue, landscape and mineral","Title and cursive notes","Teal band and periodic tile"],"importance":"secondary","confidence":"medium"},{"element":"Tree and rocky landscape","description":"Tree and rocky landscape","normalized_box":{"x1":56,"y1":9,"x2":86,"y2":50},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Gray paper ground","Faint lower panel","Central torn sheet","Statue, landscape and mineral","Title and cursive notes","Teal band and periodic tile"],"importance":"secondary","confidence":"medium"},{"element":"Teal band","description":"Teal band","normalized_box":{"x1":56,"y1":47,"x2":94,"y2":53},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Gray paper ground","Faint lower panel","Central torn sheet","Statue, landscape and mineral","Title and cursive notes","Teal band and periodic tile"],"importance":"secondary","confidence":"medium"},{"element":"Periodic-table tile","description":"Periodic-table tile","normalized_box":{"x1":64,"y1":58,"x2":74,"y2":77},"orientation_alignment":"Approximate; see composition notes.","overlaps_layers":["Gray paper ground","Faint lower panel","Central torn sheet","Statue, landscape and mineral","Title and cursive notes","Teal band and periodic tile"],"importance":"secondary","confidence":"medium"}]
+  negative_space_map: [{"region":"Upper-left paper margin","normalized_box":{"x1":0,"y1":0,"x2":22,"y2":34},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Upper-center gap","normalized_box":{"x1":38,"y1":0,"x2":78,"y2":8},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Right outer margin","normalized_box":{"x1":87,"y1":0,"x2":100,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Lower-left open paper","normalized_box":{"x1":0,"y1":65,"x2":27,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"},{"region":"Lower-right paper","normalized_box":{"x1":75,"y1":78,"x2":100,"y2":100},"fill_state":"subtle_background_texture","boundary_elements":["Adjacent elements and canvas edge"],"balance_essential":true,"confidence":"medium"}]
+  density_and_geometry:
+    occupied_empty_ratio: "Approx. 45% occupied / 55% open; center dense, perimeter deliberately quiet."
+    regional_density: [{region: "upper", density: 0.45}, {region: "center", density: 0.75}, {region: "lower", density: 0.55}]
+    margins_and_spacing: "Broad right and lower-left margins; central sheet isolated by visible gray ground."
+    alignment_axes: ["Primary headline/collage axis","Secondary graphic alignment"]
+    focal_hierarchy: ["Dark mineral specimen","Statue and TANTALUS title","Tree landscape"]
+  camera_language: "Mixed-source photographic cutouts."
+  design_philosophy: "Editorial juxtaposition with controlled graphic hierarchy."
+  transfer_notes: ["Use a central specimen as the anchor.","Combine scientific labeling with contextual visual metaphors.","Retain generous textured margins and a restrained accent."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-90d0/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-90d0/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: "assets/plates/ref-20261210-90d0/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261210-90d0/layout-wireframe.svg"

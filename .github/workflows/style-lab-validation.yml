@@ -50,6 +50,9 @@ jobs:
       - name: Validate visual blueprint schema and analysis dependencies
         run: python -m compileall -q tools/visual_analysis && python tools/visual_analysis/test_schema.py
 
+      - name: Run Layout Fidelity Gate
+        run: python tools/visual_analysis/layout_fidelity_gate.py
+
       - name: Run repository validation and render visual previews
         run: python .github/scripts/validate_style_lab.py --render-dir validation-artifacts
 

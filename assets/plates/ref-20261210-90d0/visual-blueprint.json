@@ -1,0 +1,409 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "ATELIER-WEN_2.jpg",
+    "sha256": "128a14592da2f94f27b9ffa8efbeadc6aba2bdfd98548d00676d0eef54814fab",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1920,
+    "height_px": 1080,
+    "aspect_ratio": 1.7778,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "Central torn sheet",
+      "description": "Central torn sheet",
+      "normalized_box": {
+        "x1": 34,
+        "y1": 19,
+        "x2": 64,
+        "y2": 78
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Dark mineral specimen",
+        "Classical statue",
+        "Handwritten notes",
+        "Tree and rocky landscape",
+        "Teal band"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Dark mineral specimen",
+      "description": "Dark mineral specimen",
+      "normalized_box": {
+        "x1": 39,
+        "y1": 32,
+        "x2": 61,
+        "y2": 64
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Central torn sheet",
+        "Tree and rocky landscape",
+        "Teal band"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Classical statue",
+      "description": "Classical statue",
+      "normalized_box": {
+        "x1": 22,
+        "y1": 6,
+        "x2": 37,
+        "y2": 52
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Central torn sheet",
+        "TANTALUS title strip",
+        "Handwritten notes"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "TANTALUS title strip",
+      "description": "TANTALUS title strip",
+      "normalized_box": {
+        "x1": 13,
+        "y1": 35,
+        "x2": 30,
+        "y2": 44
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Classical statue"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Handwritten notes",
+      "description": "Handwritten notes",
+      "normalized_box": {
+        "x1": 9,
+        "y1": 46,
+        "x2": 36,
+        "y2": 63
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Central torn sheet",
+        "Classical statue"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Tree and rocky landscape",
+      "description": "Tree and rocky landscape",
+      "normalized_box": {
+        "x1": 56,
+        "y1": 9,
+        "x2": 86,
+        "y2": 50
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Central torn sheet",
+        "Dark mineral specimen",
+        "Teal band"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Teal band",
+      "description": "Teal band",
+      "normalized_box": {
+        "x1": 56,
+        "y1": 47,
+        "x2": 94,
+        "y2": 53
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [
+        "Central torn sheet",
+        "Dark mineral specimen",
+        "Tree and rocky landscape"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Periodic-table tile",
+      "description": "Periodic-table tile",
+      "normalized_box": {
+        "x1": 64,
+        "y1": 58,
+        "x2": 74,
+        "y2": 77
+      },
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper-left paper margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 22,
+        "y2": 34
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Upper-center gap",
+      "normalized_box": {
+        "x1": 38,
+        "y1": 0,
+        "x2": 78,
+        "y2": 8
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Right outer margin",
+      "normalized_box": {
+        "x1": 87,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-left open paper",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 65,
+        "x2": 27,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-right paper",
+      "normalized_box": {
+        "x1": 75,
+        "y1": 78,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent elements and canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approx. 45% occupied / 55% open; center dense, perimeter deliberately quiet.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.3,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-center",
+        "density": 0.58,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-right",
+        "density": 0.43,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.58,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "center",
+        "density": 0.97,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.42,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.32,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.06,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      }
+    ],
+    "margins": "Broad right and lower-left margins; central sheet isolated by visible gray ground.",
+    "alignment_axes": [
+      "Primary headline/collage axis",
+      "Secondary graphic alignment"
+    ],
+    "focal_hierarchy": [
+      "Dark mineral specimen",
+      "Statue and TANTALUS title",
+      "Tree landscape"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#DBDBDB",
+      "role": "light gray paper",
+      "measurement": "sampled",
+      "share_estimate": 0.152
+    },
+    {
+      "hex": "#BBBBBB",
+      "role": "mid-gray paper",
+      "measurement": "sampled",
+      "share_estimate": 0.15
+    },
+    {
+      "hex": "#C4C3C3",
+      "role": "warm gray",
+      "measurement": "sampled",
+      "share_estimate": 0.131
+    },
+    {
+      "hex": "#D4D4D4",
+      "role": "torn paper",
+      "measurement": "sampled",
+      "share_estimate": 0.123
+    },
+    {
+      "hex": "#E5E5E5",
+      "role": "paper highlight",
+      "measurement": "sampled",
+      "share_estimate": 0.119
+    },
+    {
+      "hex": "#333233",
+      "role": "charcoal",
+      "measurement": "sampled",
+      "share_estimate": 0.105
+    },
+    {
+      "hex": "#9EA2A1",
+      "role": "muted teal-gray",
+      "measurement": "sampled",
+      "share_estimate": 0.102
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Gray paper ground",
+      "relationship": "base canvas/ground",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Faint lower panel",
+      "relationship": "Schematic stack order above Gray paper ground; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Central torn sheet",
+      "relationship": "Schematic stack order above Faint lower panel; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Statue, landscape and mineral",
+      "relationship": "Schematic stack order above Central torn sheet; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "Title and cursive notes",
+      "relationship": "Schematic stack order above Statue, landscape and mineral; confirm actual occlusion against source.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "Teal band and periodic tile",
+      "relationship": "Schematic stack order above Title and cursive notes; confirm actual occlusion against source.",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "sha256": "128a14592da2f94f27b9ffa8efbeadc6aba2bdfd98548d00676d0eef54814fab",
+    "palette_method": "Pillow median-cut quantization; pixel-cluster shares are approximate; semantic role assignment is interpretive."
+  },
+  "confidence_notes": [
+    "Normalized coordinates are visual estimates from the top-left origin.",
+    "Palette clusters were sampled computationally; color roles are interpretive.",
+    "Source creator, URL, license and EXIF/GPS status were not verified.",
+    "Wireframe geometry corrected to native canvas dimensions and aspect ratio.",
+    "Generic overlap placeholders replaced with intersecting element-envelope links.",
+    "Human visual sign-off remains pending."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 1920,
+      "height_px": 1080,
+      "viewBox": "0 0 1920 1080"
+    },
+    "coordinate_method": "existing manual visual estimates; native-canvas wireframe correction",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Object bounds remain manual visual estimates, not pixel segmentation.",
+      "Overlap links are based on intersecting bounding boxes; actual occlusion needs visual confirmation.",
+      "Density is calculated from approximate box coverage, not source pixels.",
+      "Human review against the original remains mandatory."
+    ]
+  }
+}
