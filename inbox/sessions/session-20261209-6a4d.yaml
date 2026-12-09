@@ -44,3 +44,31 @@ items:
     card: library/refs/ref-20261209-9d15.yaml
     directory: assets/plates/ref-20261209-9d15/
   notes: 'Independent record. Upload expected: assets/images/ref-20261209-9d15.jpg.'
+- item_id: image-004
+  reference_id: ref-20261209-5e81
+  received_order: 4
+  received_at: '2026-12-09'
+  source_filename: 471752129728082894.jpg
+  source_sha256: c1df1d2db888ffdc48cde25742267d78fefe72099d21417932340ce31e0e97fb
+  intake_mode: sequential_upload
+  decode_status: decoded
+  owner_upload_status: pending_owner_upload
+  image_path: ''
+  outputs:
+    card: library/refs/ref-20261209-5e81.yaml
+    directory: assets/plates/ref-20261209-5e81/
+  notes: 'Independent record. Upload expected: assets/images/ref-20261209-5e81.jpg.'
+- item_id: image-005
+  reference_id: ref-20261209-a7c3
+  received_order: 5
+  received_at: '2026-12-09'
+  source_filename: download.jpg
+  source_sha256: 826eee5668f52613c9c11539dc9cbc52ab2bcd5501b78b442d98525bca977849
+  intake_mode: sequential_upload
+  decode_status: decoded
+  owner_upload_status: pending_owner_upload
+  image_path: ''
+  outputs:
+    card: library/refs/ref-20261209-a7c3.yaml
+    directory: assets/plates/ref-20261209-a7c3/
+  notes: 'Independent record. Upload expected: assets/images/ref-20261209-a7c3.jpg.'
