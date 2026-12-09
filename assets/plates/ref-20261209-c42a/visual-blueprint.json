@@ -1,0 +1,907 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "Milan_Doctor_iamdoctormilan___Instagram_photos_.jpg",
+    "sha256": "fe8a50a8ff61ad83ce2c4e3e71b70b9748b97be95ef262c7bc11623065b80a58",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 735,
+    "aspect_ratio": 1.00136,
+    "orientation": "square"
+  },
+  "positive_space_map": [
+    {
+      "element": "headline newsprint sheet",
+      "description": "Beige torn newsprint sheet with the bold headline ES FAHRT SICH BESSER, small serif body columns and a thin ruled frame.",
+      "normalized_box": {
+        "x1": 17,
+        "y1": 17,
+        "x2": 68,
+        "y2": 42
+      },
+      "orientation_alignment": "horizontal, slight rightward skew",
+      "overlaps_layers": [
+        "under photo, tape and marker bars"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "woman-at-wheel halftone photo",
+      "description": "Sepia halftone photograph of a smiling woman with a voluminous bouffant hairstyle seated at a car steering wheel, looking toward the viewer, car interior behind.",
+      "normalized_box": {
+        "x1": 45,
+        "y1": 28,
+        "x2": 93,
+        "y2": 53
+      },
+      "orientation_alignment": "landscape, upright",
+      "overlaps_layers": [
+        "over headline sheet edge; under marker bars and blue tape"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "photo caption",
+      "description": "Small serif caption '8. Platte auflegen.' below the photo.",
+      "normalized_box": {
+        "x1": 55,
+        "y1": 54,
+        "x2": 89,
+        "y2": 57
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "on lower newsprint sheet"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "crimson watercolor strip",
+      "description": "Torn paper wash in crimson fading to pink, entering from the left edge.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 30,
+        "x2": 29,
+        "y2": 49
+      },
+      "orientation_alignment": "horizontal bleeding to left edge",
+      "overlaps_layers": [
+        "under blue tape and headline sheet"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "blue tape (left-centre)",
+      "description": "Translucent light-blue tape strip crossing the headline sheet and the red strip.",
+      "normalized_box": {
+        "x1": 18,
+        "y1": 46,
+        "x2": 45,
+        "y2": 52
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over headline sheet and red strip"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "blue tape (right)",
+      "description": "Small translucent blue tape rectangle at lower right of the cluster.",
+      "normalized_box": {
+        "x1": 83,
+        "y1": 60,
+        "x2": 93,
+        "y2": 66
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over newsprint edge"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "pale yellow tape (upper right)",
+      "description": "Pale yellow translucent tape across the photo's top-right corner.",
+      "normalized_box": {
+        "x1": 79,
+        "y1": 25,
+        "x2": 97,
+        "y2": 34
+      },
+      "orientation_alignment": "slight diagonal",
+      "overlaps_layers": [
+        "over photo and ink arcs"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "pale yellow tape (lower left)",
+      "description": "Pale yellow tape above the lower-left marker bars.",
+      "normalized_box": {
+        "x1": 20,
+        "y1": 71,
+        "x2": 35,
+        "y2": 76
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over newsprint"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "black marker bars (upper)",
+      "description": "Thick horizontal marker strokes crossing photo and headline sheet.",
+      "normalized_box": {
+        "x1": 38,
+        "y1": 40,
+        "x2": 79,
+        "y2": 51
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over photo bottom and newsprint"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "black marker bars (lower-left)",
+      "description": "Three thick horizontal marker strokes over lower-left newsprint.",
+      "normalized_box": {
+        "x1": 5,
+        "y1": 64,
+        "x2": 35,
+        "y2": 73
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over newsprint scraps"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "lower newsprint body",
+      "description": "Beige newsprint area with MIT MUSIK headline and small text fragments under the photo.",
+      "normalized_box": {
+        "x1": 28,
+        "y1": 42,
+        "x2": 95,
+        "y2": 64
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "under photo and marker bars"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "MIT MUSIK headline",
+      "description": "Bold sans headline fragment smeared by marker.",
+      "normalized_box": {
+        "x1": 36,
+        "y1": 58,
+        "x2": 58,
+        "y2": 61
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over lower newsprint"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "hatchback line drawing",
+      "description": "Thin black ink side-view drawing of a small hatchback car on white.",
+      "normalized_box": {
+        "x1": 9,
+        "y1": 58,
+        "x2": 23,
+        "y2": 64
+      },
+      "orientation_alignment": "horizontal, facing left",
+      "overlaps_layers": [
+        "over curved ink contour"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "ink contour loops and arcs",
+      "description": "Fine-liner curves around the car drawing and arcs at the top right.",
+      "normalized_box": {
+        "x1": 1,
+        "y1": 52,
+        "x2": 29,
+        "y2": 74
+      },
+      "orientation_alignment": "curving",
+      "overlaps_layers": [
+        "under and around the drawing"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "ink arcs upper right",
+      "description": "Large thin arc around the photo's upper right.",
+      "normalized_box": {
+        "x1": 68,
+        "y1": 23,
+        "x2": 90,
+        "y2": 37
+      },
+      "orientation_alignment": "curving",
+      "overlaps_layers": [
+        "over photo and tape"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "car interior line drawing",
+      "description": "Thin ink outline of a steering wheel or seat edge at the headline sheet's left.",
+      "normalized_box": {
+        "x1": 15,
+        "y1": 30,
+        "x2": 29,
+        "y2": 37
+      },
+      "orientation_alignment": "angled",
+      "overlaps_layers": [
+        "over headline sheet"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "vertical numeral strip",
+      "description": "Narrow cream strip with stacked digits and a vertical rule.",
+      "normalized_box": {
+        "x1": 41,
+        "y1": 67,
+        "x2": 49,
+        "y2": 92
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "over terracotta paper"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "terracotta paper block",
+      "description": "Reddish-brown torn paper block under the digit strip.",
+      "normalized_box": {
+        "x1": 45,
+        "y1": 64,
+        "x2": 63,
+        "y2": 82
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "under numeral strip and newsprint"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "thin ink hairline",
+      "description": "Thin horizontal ink line at lower right.",
+      "normalized_box": {
+        "x1": 60,
+        "y1": 79,
+        "x2": 82,
+        "y2": 80
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "none"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "top white band",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 16
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "headline sheet top rule",
+        "canvas top edge"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "upper-left white notch",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 16,
+        "x2": 14,
+        "y2": 30
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "headline sheet",
+        "crimson strip"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "right-edge white column",
+      "normalized_box": {
+        "x1": 97,
+        "y1": 16,
+        "x2": 100,
+        "y2": 66
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "pale yellow tape",
+        "newsprint right edge"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower-left white field",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 76,
+        "x2": 41,
+        "y2": 100
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "lower-left marker bars",
+        "ink contour",
+        "numeral strip"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "lower-right white field with one hairline",
+      "normalized_box": {
+        "x1": 63,
+        "y1": 66,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "blue tape",
+        "terracotta block",
+        "numeral strip"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 50:50 occupied to empty (estimated; about 48% of pixels are near-white).",
+    "regional_density": [
+      {
+        "region": "upper-left",
+        "density": 0.55,
+        "basis": "white band above and headline sheet, red strip"
+      },
+      {
+        "region": "upper-right",
+        "density": 0.45,
+        "basis": "photo corner and tapes; white column at edge"
+      },
+      {
+        "region": "center",
+        "density": 0.95,
+        "basis": "photo, marker bars, newsprint overlap"
+      },
+      {
+        "region": "lower-left",
+        "density": 0.35,
+        "basis": "marker bars and drawing over white"
+      },
+      {
+        "region": "lower-right",
+        "density": 0.25,
+        "basis": "newsprint tail, blue tape, large white field"
+      }
+    ],
+    "margins": "About 16% white above the cluster, 0% on the left (red strip bleeds off), about 3–5% on the right, about 8–25% below; cluster is slightly left of and above centre.",
+    "alignment_axes": [
+      "horizontal marker-bar rhythm at y≈40–51% and y≈64–73%",
+      "vertical numeral strip at x≈41–49%",
+      "headline baseline at y≈24–26%"
+    ],
+    "focal_hierarchy": [
+      "headline ES FAHRT SICH BESSER",
+      "woman's face in photo (≈63,38)",
+      "black marker bars",
+      "MIT MUSIK fragment",
+      "car drawing",
+      "blue tape accents"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#FFFFFF",
+      "role": "white ground and paper highlights",
+      "measurement": "sampled",
+      "share_estimate": 0.48
+    },
+    {
+      "hex": "#DEC2AB",
+      "role": "aged peach newsprint",
+      "measurement": "sampled",
+      "share_estimate": 0.14
+    },
+    {
+      "hex": "#AF897E",
+      "role": "sepia and dusty-rose photo tones",
+      "measurement": "sampled",
+      "share_estimate": 0.13
+    },
+    {
+      "hex": "#572D2B",
+      "role": "dark brown print shadows",
+      "measurement": "sampled",
+      "share_estimate": 0.1
+    },
+    {
+      "hex": "#CE545D",
+      "role": "crimson watercolor strip",
+      "measurement": "sampled",
+      "share_estimate": 0.05
+    },
+    {
+      "hex": "#83A4B7",
+      "role": "translucent blue tape",
+      "measurement": "sampled",
+      "share_estimate": 0.03
+    },
+    {
+      "hex": "#E0CFB5",
+      "role": "pale yellow tape",
+      "measurement": "sampled",
+      "share_estimate": 0.02
+    },
+    {
+      "hex": "#231919",
+      "role": "black marker bars",
+      "measurement": "sampled",
+      "share_estimate": 0.04
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "white scan ground",
+      "relationship": "base",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "crimson strip, terracotta block",
+      "relationship": "coloured paper under newsprint",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "headline and lower newsprint sheets",
+      "relationship": "main paper mass",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "woman-at-wheel photo",
+      "relationship": "laid over newsprint",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "numeral strip",
+      "relationship": "over terracotta",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "marker bars",
+      "relationship": "over photo and newsprint",
+      "confidence": "high"
+    },
+    {
+      "z_order": 6,
+      "element": "blue and yellow tapes",
+      "relationship": "translucent over paper",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "ink drawings and hairline",
+      "relationship": "topmost thin lines",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "low_detail_candidates": [
+      {
+        "region": "r1c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 0.0,
+          "x2": 100.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.0,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 80.0,
+          "x2": 20.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.0,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 80.0,
+          "x2": 40.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.0,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 80.0,
+          "x2": 100.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.0,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 20.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.00454,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      }
+    ],
+    "ocr": {
+      "available": true,
+      "text": "ES FEAT SICH RESSER — >\nMo wle au BN — 25",
+      "note": "OCR is fallible; verify transcription against the reference."
+    },
+    "edge_density_grid": [
+      {
+        "region": "r1c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 20.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.00454,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 0.0,
+          "x2": 40.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.01356,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 0.0,
+          "x2": 60.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.01508,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 0.0,
+          "x2": 80.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.00546,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 0.0,
+          "x2": 100.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.0,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 20.0,
+          "x2": 20.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.05169,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 20.0,
+          "x2": 40.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.15221,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 20.0,
+          "x2": 60.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.18583,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 20.0,
+          "x2": 80.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.1454,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 20.0,
+          "x2": 100.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.05752,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 40.0,
+          "x2": 20.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.0435,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 40.0,
+          "x2": 40.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.10866,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 40.0,
+          "x2": 60.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.18946,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 40.0,
+          "x2": 80.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.18742,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 40.0,
+          "x2": 100.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.09478,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 60.0,
+          "x2": 20.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.11833,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 60.0,
+          "x2": 40.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.15494,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 60.0,
+          "x2": 60.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.08388,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 60.0,
+          "x2": 80.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.04248,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 60.0,
+          "x2": 100.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.01518,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 80.0,
+          "x2": 20.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.0,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 80.0,
+          "x2": 40.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.0,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 80.0,
+          "x2": 60.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.029,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 80.0,
+          "x2": 80.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.00565,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 80.0,
+          "x2": 100.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.0,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      }
+    ],
+    "limitations": [
+      "Contours and low-edge areas are candidates only; semantic maps require review."
+    ],
+    "decoder_notes": [
+      "tools/visual_analysis/analyze.py run on the full image; low-detail candidates are not treated as negative space.",
+      "Tesseract installed but OCR output was noise; exact text transcribed manually.",
+      "Palette hexes are code-sampled (k-colour or region median/mean over (0, 0, 736, 735) crop where relevant); semantic roles are the decoder's judgement.",
+      "Coordinates: 0-100 canvas, top-left origin, over the full 736x735 image."
+    ]
+  },
+  "confidence_notes": [
+    "Boxes are visual estimates on a 736×735 canvas; tape and marker edges are soft (medium confidence).",
+    "German text partly cut by tears and marker; transcription marked [unclear] where letters are hidden.",
+    "Umlaut on 'FAHRT' may be covered; not silently corrected.",
+    "Occupied/empty ratio is estimated from near-white pixel share and visual judgement.",
+    "Tesseract OCR returned noise; transcription is manual.",
+    "Face in the photo is a visible-traits-only element; no identification made.",
+    "Rights unknown; web/Instagram-style source; reference-only."
+  ]
+}

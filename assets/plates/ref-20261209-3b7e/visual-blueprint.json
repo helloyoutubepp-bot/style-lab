@@ -1,0 +1,913 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "710513278755046666.png",
+    "sha256": "6f4b30cd343d686f274b046e840684641a07ec6db28273711d854f3b92733758",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 779,
+    "height_px": 972,
+    "aspect_ratio": 0.80144,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "torn paper backing silhouette",
+      "description": "Large irregular torn-edge paper sheet forming the collage ground, pale warm gray with fibre edges.",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 3,
+        "x2": 96,
+        "y2": 98
+      },
+      "orientation_alignment": "irregular portrait silhouette",
+      "overlaps_layers": [
+        "all elements sit on it"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "cropped male face photograph",
+      "description": "Grayscale-warm photographic portrait of an older man with gray stubble and dark curly hair, serious expression, gaze directed leftward and slightly downward; left part of the face torn away; dark clothing at lower right.",
+      "normalized_box": {
+        "x1": 48,
+        "y1": 21,
+        "x2": 94,
+        "y2": 92
+      },
+      "orientation_alignment": "upright, right of centre",
+      "overlaps_layers": [
+        "overlapped by map strip, redaction bar, tape, coordinate label, grid strip, black card"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "NETFLIX gauze tape",
+      "description": "Open-weave gauze strip across the forehead carrying a red NETFLIX wordmark with white cross-stitches at both ends.",
+      "normalized_box": {
+        "x1": 53,
+        "y1": 17,
+        "x2": 83,
+        "y2": 25
+      },
+      "orientation_alignment": "horizontal, slight tilt",
+      "overlaps_layers": [
+        "over face top and map strip; under tag string"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "sage asset label",
+      "description": "Sage-green paper label with typewriter text, torn lower edge, held by a small brass pin and twine at top right.",
+      "normalized_box": {
+        "x1": 57,
+        "y1": 3,
+        "x2": 83,
+        "y2": 17
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "behind tag string, above gauze tape"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "metal luggage-style tag",
+      "description": "Olive-gray metal tag with stamped K-9-7 / 4-1A / 71, hanging from twine looped through the label.",
+      "normalized_box": {
+        "x1": 82,
+        "y1": 8,
+        "x2": 91,
+        "y2": 25
+      },
+      "orientation_alignment": "vertical, slight tilt",
+      "overlaps_layers": [
+        "overlaps label and tape edge"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "microfilm canister",
+      "description": "Black film canister with cream label and twine wrap, tilted about 25 degrees, casting a soft shadow.",
+      "normalized_box": {
+        "x1": 14,
+        "y1": 17,
+        "x2": 27,
+        "y2": 31
+      },
+      "orientation_alignment": "tilted diagonal",
+      "overlaps_layers": [
+        "over backing paper and top of alley-photo mount"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "street-map strip",
+      "description": "Vertical strip of an aged street map with an orange stamp near its lower end.",
+      "normalized_box": {
+        "x1": 38,
+        "y1": 11,
+        "x2": 53,
+        "y2": 49
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "under redaction bar, tape and face"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "vertical redaction bar with terminal text",
+      "description": "Tall black bar carrying green monospace terminal text in its upper part and vertical white REDACTED lettering lower down.",
+      "normalized_box": {
+        "x1": 37,
+        "y1": 17,
+        "x2": 46,
+        "y2": 71
+      },
+      "orientation_alignment": "vertical axis near x 41%",
+      "overlaps_layers": [
+        "over map strip; beside face"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "black horizontal tape",
+      "description": "Short black tape piece crossing the redaction bar.",
+      "normalized_box": {
+        "x1": 33,
+        "y1": 40,
+        "x2": 43,
+        "y2": 44
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over bar and map strip"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "Hong Kong alley photograph",
+      "description": "Monochrome narrow rainy alley with stairs and a vertical Chinese hotel sign, on a cream mount.",
+      "normalized_box": {
+        "x1": 11,
+        "y1": 33,
+        "x2": 32,
+        "y2": 56
+      },
+      "orientation_alignment": "upright, slightly left",
+      "overlaps_layers": [
+        "over backing paper; above TELEGRAM strip"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "TELEGRAM header strip",
+      "description": "Sage-gray strip with faint TELEGRAM lettering beneath the alley photo.",
+      "normalized_box": {
+        "x1": 8,
+        "y1": 56,
+        "x2": 33,
+        "y2": 63
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "under alley mount, above telegram form"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "telegram form",
+      "description": "Sage-gray form with FROM/TO/DATE header, a round stamp, and sighting/route lines.",
+      "normalized_box": {
+        "x1": 20,
+        "y1": 60,
+        "x2": 37,
+        "y2": 84
+      },
+      "orientation_alignment": "upright, slight tilt",
+      "overlaps_layers": [
+        "over grid scraps; under LIFE LINES title"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "LIFE LINES title",
+      "description": "Large light-cream condensed sans title across the telegram's lower part.",
+      "normalized_box": {
+        "x1": 24,
+        "y1": 77,
+        "x2": 46,
+        "y2": 81
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over telegram and bar base"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "circular Kowloon postmark",
+      "description": "Large faint circular postmark with ring lettering and central date 22 5 24, bleeding onto paper.",
+      "normalized_box": {
+        "x1": 8,
+        "y1": 79,
+        "x2": 24,
+        "y2": 93
+      },
+      "orientation_alignment": "circular",
+      "overlaps_layers": [
+        "over lower-left paper"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "lower-left grid/ledger paper scraps",
+      "description": "Ruled and grid paper fragments under the telegram.",
+      "normalized_box": {
+        "x1": 10,
+        "y1": 62,
+        "x2": 37,
+        "y2": 96
+      },
+      "orientation_alignment": "mixed",
+      "overlaps_layers": [
+        "under telegram and postmark"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "coordinates label",
+      "description": "Small printed coordinate text on the cheek area.",
+      "normalized_box": {
+        "x1": 58,
+        "y1": 52,
+        "x2": 71,
+        "y2": 56
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over face"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "grid-paper strip with KEEP EYES OPEN",
+      "description": "Vertical torn grid-paper strip with printed instruction and small red numerals.",
+      "normalized_box": {
+        "x1": 72,
+        "y1": 48,
+        "x2": 82,
+        "y2": 74
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "over face's right side"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "capsule pill",
+      "description": "Small orange-and-white capsule tilted near the grid strip.",
+      "normalized_box": {
+        "x1": 77,
+        "y1": 56,
+        "x2": 82,
+        "y2": 60
+      },
+      "orientation_alignment": "tilted",
+      "overlaps_layers": [
+        "over grid strip and face"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "black handwritten-style card",
+      "description": "Black card with white cursive text 'He watches where no one looks'.",
+      "normalized_box": {
+        "x1": 57,
+        "y1": 74,
+        "x2": 77,
+        "y2": 86
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over face lower edge and jacket"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "white cross-stitch strip",
+      "description": "Pale fabric strip with white X stitches under the black card.",
+      "normalized_box": {
+        "x1": 57,
+        "y1": 86,
+        "x2": 77,
+        "y2": 90
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "under black card"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper-left pale torn-paper field",
+      "normalized_box": {
+        "x1": 5,
+        "y1": 4,
+        "x2": 36,
+        "y2": 17
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "map strip (right)",
+        "canister (below)",
+        "sage label (upper right)"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "left paper margin beside alley photo",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 32,
+        "x2": 9.5,
+        "y2": 60
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "alley photo mount (right)",
+        "torn left edge"
+      ],
+      "balance_essential": false,
+      "confidence": "low"
+    },
+    {
+      "region": "lower-centre shadowed paper under black card",
+      "normalized_box": {
+        "x1": 56,
+        "y1": 89,
+        "x2": 94,
+        "y2": 98
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "white cross-stitch strip (above)",
+        "torn bottom edge"
+      ],
+      "balance_essential": false,
+      "confidence": "low"
+    },
+    {
+      "region": "right outer backdrop beside torn edge",
+      "normalized_box": {
+        "x1": 96,
+        "y1": 3,
+        "x2": 100,
+        "y2": 97
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "torn right paper edge",
+        "screenshot UI border"
+      ],
+      "balance_essential": false,
+      "confidence": "low"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 90:10 occupied to empty (estimated; pale torn-paper margins counted as empty).",
+    "regional_density": [
+      {
+        "region": "upper-left",
+        "density": 0.7,
+        "basis": "pale paper with canister and map strip"
+      },
+      {
+        "region": "upper-right",
+        "density": 0.92,
+        "basis": "label, tag and red tape band"
+      },
+      {
+        "region": "center",
+        "density": 0.97,
+        "basis": "face, redaction bar and map strip"
+      },
+      {
+        "region": "lower-left",
+        "density": 0.93,
+        "basis": "alley photo, telegram, postmark"
+      },
+      {
+        "region": "lower-right",
+        "density": 0.85,
+        "basis": "black card, dark jacket and pale bottom edge"
+      }
+    ],
+    "margins": "Torn silhouette sits about 3% from the top, 2% from the bottom and 4% from each side; elements never leave the silhouette.",
+    "alignment_axes": [
+      "vertical spine at x≈41% (redaction bar and map strip)",
+      "left column stack at x≈8–37%",
+      "horizontal band at y≈3–25% (label, tape, tag)",
+      "tilt about −25° on canister and pill"
+    ],
+    "focal_hierarchy": [
+      "cropped face and eye (≈62,43)",
+      "red NETFLIX tape",
+      "LIFE LINES title",
+      "left alley photo and telegram column",
+      "top label and tag",
+      "black handwritten card"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#E4DED8",
+      "role": "pale torn-paper ground and highlights",
+      "measurement": "sampled",
+      "share_estimate": 0.22
+    },
+    {
+      "hex": "#96897A",
+      "role": "tan-gray aged paper and face midtones",
+      "measurement": "sampled",
+      "share_estimate": 0.13
+    },
+    {
+      "hex": "#827869",
+      "role": "mid warm-gray portrait and paper midtones",
+      "measurement": "sampled",
+      "share_estimate": 0.15
+    },
+    {
+      "hex": "#4A4640",
+      "role": "deep charcoal shadow in jacket and alley photo",
+      "measurement": "sampled",
+      "share_estimate": 0.1
+    },
+    {
+      "hex": "#232523",
+      "role": "black redaction bar and black card",
+      "measurement": "sampled",
+      "share_estimate": 0.13
+    },
+    {
+      "hex": "#BBAFA1",
+      "role": "light taupe paper",
+      "measurement": "sampled",
+      "share_estimate": 0.1
+    },
+    {
+      "hex": "#797563",
+      "role": "sage-green label and telegram paper",
+      "measurement": "sampled",
+      "share_estimate": 0.06
+    },
+    {
+      "hex": "#A7463C",
+      "role": "NETFLIX red wordmark accent",
+      "measurement": "sampled",
+      "share_estimate": 0.01
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "torn paper backing",
+      "relationship": "ground under everything",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "map strip, grid scraps, TELEGRAM strip",
+      "relationship": "paper layers under photo and bar",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "face photograph",
+      "relationship": "cut-out portrait on backing; left part covered or torn",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "redaction bar and black tape",
+      "relationship": "over map strip, beside face",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "alley photo, telegram form, LIFE LINES title, postmark",
+      "relationship": "left stack, title over telegram",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "sage label, metal tag, gauze tape",
+      "relationship": "top band over face top and map",
+      "confidence": "high"
+    },
+    {
+      "z_order": 6,
+      "element": "grid strip, pill, coordinate label",
+      "relationship": "over face right side",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "black card and cross-stitch strip",
+      "relationship": "over lower face and jacket",
+      "confidence": "high"
+    },
+    {
+      "z_order": 8,
+      "element": "canister",
+      "relationship": "over backing at upper left, casting shadow",
+      "confidence": "high"
+    }
+  ],
+  "tool_observations": {
+    "low_detail_candidates": [
+      {
+        "region": "r1c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 20.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.01553,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 80.0,
+          "x2": 100.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.02062,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 0.0,
+          "x2": 40.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.02075,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 60.0,
+          "x2": 100.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.03711,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 60.0,
+          "x2": 20.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.04625,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      }
+    ],
+    "ocr": {
+      "available": true,
+      "text": "",
+      "note": "OCR is fallible; verify transcription against the reference."
+    },
+    "edge_density_grid": [
+      {
+        "region": "r1c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 20.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.01553,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 0.0,
+          "x2": 40.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.02075,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 0.0,
+          "x2": 60.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.09315,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 0.0,
+          "x2": 80.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.08816,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 0.0,
+          "x2": 100.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.05849,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 20.0,
+          "x2": 20.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.06124,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 20.0,
+          "x2": 40.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.11187,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 20.0,
+          "x2": 60.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.16268,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 20.0,
+          "x2": 80.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.15529,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 20.0,
+          "x2": 100.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.09027,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 40.0,
+          "x2": 20.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.09242,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 40.0,
+          "x2": 40.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.14364,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 40.0,
+          "x2": 60.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.15314,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 40.0,
+          "x2": 80.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.15662,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 40.0,
+          "x2": 100.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.11284,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 60.0,
+          "x2": 20.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.04625,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 60.0,
+          "x2": 40.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.10381,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 60.0,
+          "x2": 60.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.17965,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 60.0,
+          "x2": 80.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.17617,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 60.0,
+          "x2": 100.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.03711,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 80.0,
+          "x2": 20.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.09027,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 80.0,
+          "x2": 40.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.10048,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 80.0,
+          "x2": 60.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.08836,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 80.0,
+          "x2": 80.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.08845,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 80.0,
+          "x2": 100.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.02062,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      }
+    ],
+    "limitations": [
+      "Contours and low-edge areas are candidates only; semantic maps require review."
+    ],
+    "decoder_notes": [
+      "tools/visual_analysis/analyze.py run on the full image; low-detail candidates are not treated as negative space.",
+      "Tesseract installed but OCR output was noise; exact text transcribed manually.",
+      "Palette hexes are code-sampled (k-colour or region median/mean over (10, 10, 768, 945) crop where relevant); semantic roles are the decoder's judgement.",
+      "Coordinates: 0-100 canvas, top-left origin, over the full 779x972 image."
+    ]
+  },
+  "confidence_notes": [
+    "Boxes are normalized to the full screenshot (779×972) including the UI strip; the artwork occupies about x 1–99, y 1–98.",
+    "Chinese sign read as 九龍旅館 at medium confidence; small text on the map strip, postmark ring and terminal lines are unreadable.",
+    "Left side of the face is torn away; whether the map strip or the bar covers it is uncertain (medium).",
+    "Palette from k-colour sampling of the artwork crop plus region medians for sage and red; shares approximate.",
+    "Tesseract OCR returned noise; transcription is manual and marked [unclear] where needed.",
+    "Face is a visible-traits-only element; no identification made.",
+    "Rights: NETFLIX wordmark and LIFE LINES title are third-party/branded; reference-only."
+  ]
+}
