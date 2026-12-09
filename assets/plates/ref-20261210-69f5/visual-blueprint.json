@@ -21,15 +21,8 @@
         "x2": 17,
         "y2": 86
       },
-      "orientation_alignment": "Approximate; see composition notes.",
-      "overlaps_layers": [
-        "Turquoise ground",
-        "Mustard blocks and fine line",
-        "Back-facing figure and tie",
-        "Capitol and protester cutouts",
-        "Placards and arms",
-        "WOKE type and black symbol"
-      ],
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
+      "overlaps_layers": [],
       "importance": "secondary",
       "confidence": "medium"
     },
@@ -42,14 +35,10 @@
         "x2": 48,
         "y2": 80
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Turquoise ground",
-        "Mustard blocks and fine line",
-        "Back-facing figure and tie",
-        "Capitol and protester cutouts",
-        "Placards and arms",
-        "WOKE type and black symbol"
+        "Mustard tie",
+        "BLACK LIVES MATTER placard"
       ],
       "importance": "dominant",
       "confidence": "medium"
@@ -63,14 +52,9 @@
         "x2": 32,
         "y2": 77
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Turquoise ground",
-        "Mustard blocks and fine line",
-        "Back-facing figure and tie",
-        "Capitol and protester cutouts",
-        "Placards and arms",
-        "WOKE type and black symbol"
+        "Back-facing figure"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -84,14 +68,9 @@
         "x2": 57,
         "y2": 58
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Turquoise ground",
-        "Mustard blocks and fine line",
-        "Back-facing figure and tie",
-        "Capitol and protester cutouts",
-        "Placards and arms",
-        "WOKE type and black symbol"
+        "Back-facing figure"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -105,14 +84,10 @@
         "x2": 82,
         "y2": 70
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Turquoise ground",
-        "Mustard blocks and fine line",
-        "Back-facing figure and tie",
-        "Capitol and protester cutouts",
-        "Placards and arms",
-        "WOKE type and black symbol"
+        "BLM placard and arms",
+        "WOKE lettering and symbol"
       ],
       "importance": "dominant",
       "confidence": "medium"
@@ -126,14 +101,10 @@
         "x2": 83,
         "y2": 83
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Turquoise ground",
-        "Mustard blocks and fine line",
-        "Back-facing figure and tie",
-        "Capitol and protester cutouts",
-        "Placards and arms",
-        "WOKE type and black symbol"
+        "Capitol dome",
+        "WOKE lettering and symbol"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -147,14 +118,10 @@
         "x2": 99,
         "y2": 88
       },
-      "orientation_alignment": "Approximate; see composition notes.",
+      "orientation_alignment": "Top-left origin; normalized 0–100. Approximate visual envelope, not segmentation mask.",
       "overlaps_layers": [
-        "Turquoise ground",
-        "Mustard blocks and fine line",
-        "Back-facing figure and tie",
-        "Capitol and protester cutouts",
-        "Placards and arms",
-        "WOKE type and black symbol"
+        "Capitol dome",
+        "BLM placard and arms"
       ],
       "importance": "dominant",
       "confidence": "medium"
@@ -211,19 +178,49 @@
     "occupied_empty_ratio_estimate": "Approx. 60% occupied / 40% open. Central-right cluster is densest.",
     "regional_density": [
       {
-        "region": "upper",
-        "density": 0.45,
-        "basis": "Visual estimate."
+        "region": "top-left",
+        "density": 0.58,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-center",
+        "density": 0.63,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "top-right",
+        "density": 0.41,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.83,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
       },
       {
         "region": "center",
-        "density": 0.75,
-        "basis": "Visual estimate."
+        "density": 0.91,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
       },
       {
-        "region": "lower",
-        "density": 0.55,
-        "basis": "Visual estimate."
+        "region": "middle-right",
+        "density": 0.75,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.39,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.28,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.6,
+        "basis": "Computed union coverage of approximate positive-space bounding boxes; not pixel segmentation or semantic density."
       }
     ],
     "margins": "Narrow outer margins; turquoise pockets above and between cutouts.",
@@ -273,37 +270,37 @@
     {
       "z_order": 0,
       "element": "Turquoise ground",
-      "relationship": "base ground",
+      "relationship": "base canvas/ground",
       "confidence": "medium"
     },
     {
       "z_order": 1,
       "element": "Mustard blocks and fine line",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Turquoise ground; confirm actual occlusion against source.",
       "confidence": "medium"
     },
     {
       "z_order": 2,
       "element": "Back-facing figure and tie",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Mustard blocks and fine line; confirm actual occlusion against source.",
       "confidence": "medium"
     },
     {
       "z_order": 3,
       "element": "Capitol and protester cutouts",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Back-facing figure and tie; confirm actual occlusion against source.",
       "confidence": "medium"
     },
     {
       "z_order": 4,
       "element": "Placards and arms",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Capitol and protester cutouts; confirm actual occlusion against source.",
       "confidence": "medium"
     },
     {
       "z_order": 5,
       "element": "WOKE type and black symbol",
-      "relationship": "overlays or intersects earlier layers",
+      "relationship": "Schematic stack order above Placards and arms; confirm actual occlusion against source.",
       "confidence": "medium"
     }
   ],
@@ -318,6 +315,28 @@
   "confidence_notes": [
     "Normalized coordinates are visual estimates from the top-left origin.",
     "Palette clusters were sampled computationally; color roles are interpretive.",
-    "Source creator, URL, license and EXIF/GPS status were not verified."
-  ]
+    "Source creator, URL, license and EXIF/GPS status were not verified.",
+    "Wireframe geometry corrected to native canvas dimensions and aspect ratio.",
+    "Generic overlap placeholders replaced with intersecting element-envelope links.",
+    "Human visual sign-off remains pending."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 1200,
+      "height_px": 675,
+      "viewBox": "0 0 1200 675"
+    },
+    "coordinate_method": "existing manual visual estimates; native-canvas wireframe correction",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Object bounds remain manual visual estimates, not pixel segmentation.",
+      "Overlap links are based on intersecting bounding boxes; actual occlusion needs visual confirmation.",
+      "Density is calculated from approximate box coverage, not source pixels.",
+      "Human review against the original remains mandatory."
+    ]
+  }
 }
