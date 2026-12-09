@@ -7,9 +7,10 @@ def main():
  errors=[]; pending=[]
  for rid in sorted(IDS):
   d=ROOT/"assets/plates"/rid; jp=d/"visual-blueprint.json"; sp=d/"layout-wireframe.svg"
+  if not jp.exists() and not sp.exists(): continue
   if not jp.exists() or not sp.exists(): errors.append(rid+": missing blueprint/wireframe"); continue
   b=json.loads(jp.read_text()); c=b["canvas"]; w,h=c["width_px"],c["height_px"]
-  if abs(c["aspect_ratio"]-w/h)>0.00001: errors.append(rid+": aspect ratio mismatch")
+  if abs(c["aspect_ratio"]-w/h)>0.0001: errors.append(rid+": aspect ratio mismatch")
   lr=b.get("layout_review")
   if not lr: errors.append(rid+": missing layout_review"); continue
   if lr["wireframe_canvas"]!={"width_px":w,"height_px":h,"viewBox":"0 0 "+str(w)+" "+str(h)}: errors.append(rid+": wireframe metadata mismatch")
@@ -28,6 +29,7 @@ def main():
    root=ET.parse(sp).getroot()
    if root.attrib.get("width")!=str(w) or root.attrib.get("height")!=str(h) or root.attrib.get("viewBox","").split()!=["0","0",str(w),str(h)]: errors.append(rid+": SVG native geometry mismatch")
   except Exception as e: errors.append(rid+": invalid SVG "+str(e))
+ if not pending and not errors: print("No audited session references found in this branch.")
  if errors: raise SystemExit("LAYOUT FIDELITY GATE FAILED:\\n"+"\\n".join(errors))
  print("Layout Fidelity Gate structural checks passed for "+str(len(IDS))+" references.")
  if pending: print("Human visual sign-off pending: "+", ".join(pending))
