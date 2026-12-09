@@ -10,12 +10,12 @@ items:
   source_sha256: 6f4b30cd343d686f274b046e840684641a07ec6db28273711d854f3b92733758
   intake_mode: multi_upload
   decode_status: decoded
-  owner_upload_status: pending_owner_upload
-  image_path: ''
+  owner_upload_status: verified
+  image_path: assets/images/ref-20261209-3b7e.png
   outputs:
     card: library/refs/ref-20261209-3b7e.yaml
     directory: assets/plates/ref-20261209-3b7e/
-  notes: 'Independent record. Upload expected: assets/images/ref-20261209-3b7e.png.'
+  notes: Independent record. Owner upload verified (path and SHA-256 match source); blob SHA recorded on card.
 - item_id: image-002
   reference_id: ref-20261209-c42a
   received_order: 2
@@ -24,12 +24,12 @@ items:
   source_sha256: fe8a50a8ff61ad83ce2c4e3e71b70b9748b97be95ef262c7bc11623065b80a58
   intake_mode: multi_upload
   decode_status: decoded
-  owner_upload_status: pending_owner_upload
-  image_path: ''
+  owner_upload_status: verified
+  image_path: assets/images/ref-20261209-c42a.jpg
   outputs:
     card: library/refs/ref-20261209-c42a.yaml
     directory: assets/plates/ref-20261209-c42a/
-  notes: 'Independent record. Upload expected: assets/images/ref-20261209-c42a.jpg.'
+  notes: Independent record. Owner upload verified (path and SHA-256 match source); blob SHA recorded on card.
 - item_id: image-003
   reference_id: ref-20261209-9d15
   received_order: 3
@@ -38,12 +38,12 @@ items:
   source_sha256: fa806987a3674b3762da9404de52f5056dbb20da0524d7a539a12b794100e38a
   intake_mode: multi_upload
   decode_status: decoded
-  owner_upload_status: pending_owner_upload
-  image_path: ''
+  owner_upload_status: verified
+  image_path: assets/images/ref-20261209-9d15.jpg
   outputs:
     card: library/refs/ref-20261209-9d15.yaml
     directory: assets/plates/ref-20261209-9d15/
-  notes: 'Independent record. Upload expected: assets/images/ref-20261209-9d15.jpg.'
+  notes: Independent record. Owner upload verified (path and SHA-256 match source); blob SHA recorded on card.
 - item_id: image-004
   reference_id: ref-20261209-5e81
   received_order: 4
