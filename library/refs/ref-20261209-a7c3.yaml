@@ -1,0 +1,330 @@
+id: ref-20261209-a7c3
+schema_version: 1
+type: ref
+title: Ledger silhouette collage — vintage portrait with eye-level strip
+summary: 'Portrait paper collage on a pale gray ground: a vintage suited man cut-out over a black silhouette panel and a tall cursive ledger strip, with a horizontal handwritten strip across the eyes and torn tan manuscript pieces'
+status: candidate
+school:
+- editorial
+- retro-print
+beats:
+- hook
+- setup
+- reveal
+mood:
+- mysterious
+- nostalgic
+- clinical
+spectrum:
+  density: 5
+  color_count: 3
+  contrast: 7
+  ornament: 4
+  type_variety: 4
+  motion_energy: 0
+color_by_role: true
+source:
+  ref: ''
+  kind: web-reference
+rights: reference-only
+quality:
+  rating: null
+  uses: 0
+derived_from: []
+evidence_notes: Observed analog paper collage on a pale gray-blue ground. Source and creator not stated (download.jpg). Face is a vintage photographic cut-out used as an artwork element, described by visible traits only; no identity inferred. A thin gray edge at the left is a scan/screenshot border and is excluded.
+created: '2026-12-09'
+image_path: ''
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ''
+source_title: download.jpg (source page and creator not stated)
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: 'Portrait paper collage: a grayscale vintage portrait of a young man in a dark suit, high white collar and patterned tie sits in front of a black photo panel with a head-and-shoulders silhouette window, over a tall ruled ledger sheet covered in cursive names. A cream strip with a numbered cell and handwriting runs horizontally across his eyes; torn tan manuscript pieces sit left and below.'
+  medium: Observed torn and cut paper layers, a halftone-like vintage photograph, a ruled account-ledger page, handwritten ink, and a window cut-out. Appears to be a physical collage scanned flat (inferred, medium confidence).
+  purpose: 'Inferred: editorial artwork about identity, records and anonymity, where the eye-level strip and silhouette show a person reduced to a ledger entry (speculative).'
+  elements:
+  - element: pale gray-blue ground
+    normalized_box: &id001
+      x1: 0
+      y1: 0
+      x2: 100
+      y2: 100
+    importance: subtle
+    confidence: high
+  - element: ledger paper strip
+    normalized_box: &id002
+      x1: 48
+      y1: 5
+      x2: 89
+      y2: 94.5
+    importance: dominant
+    confidence: high
+  - element: black photo panel with silhouette window
+    normalized_box: &id003
+      x1: 37.8
+      y1: 16.1
+      x2: 81.3
+      y2: 57.1
+    importance: dominant
+    confidence: high
+  - element: vintage portrait cut-out
+    normalized_box: &id004
+      x1: 20.4
+      y1: 40
+      x2: 61.8
+      y2: 76.6
+    importance: dominant
+    confidence: high
+  - element: horizontal handwriting strip
+    normalized_box: &id005
+      x1: 0.4
+      y1: 49.1
+      x2: 98.1
+      y2: 52.8
+    importance: secondary
+    confidence: high
+  - element: left manuscript piece
+    normalized_box: &id006
+      x1: 14
+      y1: 32.7
+      x2: 37.4
+      y2: 68.5
+    importance: secondary
+    confidence: high
+  - element: lower tan strip
+    normalized_box: &id007
+      x1: 5
+      y1: 76.6
+      x2: 53
+      y2: 90.6
+    importance: secondary
+    confidence: high
+  exact_text:
+  - 30 (numbered cell at the left end of the strip)
+  - H. Sairsol in full. (cursive on the strip; [unclear] the second word's spelling)
+  - Copyright (large cursive, rotated, in the silhouette window)
+  - '[unclear] Corrigan[?] / Carter[?] / James / [unclear: names and initials] (rotated cursive on the ledger)'
+  - 66 [unclear] (faint numerals near the lower ledger)
+  - '[unclear: cursive lines on the left manuscript piece, e.g. ''ol cum…'', ''a wou…'']'
+  - '[unclear: cursive fragments on the lower tan strip, e.g. ''Jn'']'
+  palette:
+  - hex: '#C5D0C9'
+    role: pale gray-blue ground
+    share_estimate: 0.45
+    measurement: sampled
+  - hex: '#D2CAA3'
+    role: cream ledger paper
+    share_estimate: 0.18
+    measurement: sampled
+  - hex: '#A89869'
+    role: tan manuscript paper
+    share_estimate: 0.08
+    measurement: sampled
+  - hex: '#30342F'
+    role: dark gray photo panel
+    share_estimate: 0.07
+    measurement: sampled
+  - hex: '#6C7167'
+    role: gray portrait midtones
+    share_estimate: 0.04
+    measurement: sampled
+  - hex: '#282A24'
+    role: charcoal suit and ink
+    share_estimate: 0.05
+    measurement: sampled
+  lighting: 'Observed: flat scan lighting, no cast shadows; the portrait has soft studio-style frontal light and gentle shading; the black panel has a subtle top-to-bottom gradient.'
+  composition: 'A vertical ledger strip and a darker panel form a tall block in the right-centre; the man''s portrait sits left of the block at mid-height, overlapped by the horizontal eye strip that spans nearly the full width. A torn manuscript piece and a lower tan strip stack at the left. Generous pale gray ground remains at the upper-left, left, right and bottom. Eye path: eye strip → man''s face → silhouette window → ledger handwriting → left manuscript pieces.'
+  positive_space_map:
+  - element: pale gray-blue ground
+    description: Smooth off-white ground with a slight cool gray tone.
+    normalized_box: *id001
+    approximate_size: 100% × 100%
+    orientation_alignment: full canvas
+    overlaps_layers:
+    - behind everything
+    importance: subtle
+    confidence: high
+  - element: ledger paper strip
+    description: Tall cream ledger page with torn zigzag top, blue and red ruled lines and rotated cursive names.
+    normalized_box: *id002
+    approximate_size: 41% × 90%
+    orientation_alignment: vertical
+    overlaps_layers:
+    - under photo panel and eye strip
+    importance: dominant
+    confidence: high
+  - element: black photo panel with silhouette window
+    description: Dark gray photo panel containing a head-and-shoulders silhouette cut-out through which the ledger shows.
+    normalized_box: *id003
+    approximate_size: 44% × 41%
+    orientation_alignment: upright
+    overlaps_layers:
+    - over ledger; under portrait
+    importance: dominant
+    confidence: high
+  - element: vintage portrait cut-out
+    description: Grayscale head-and-shoulders portrait of a young man with short dark parted hair, high white collar, dark suit and patterned tie, serious neutral expression, facing the viewer.
+    normalized_box: *id004
+    approximate_size: 41% × 37%
+    orientation_alignment: upright
+    overlaps_layers:
+    - over panel and ledger edge; under eye strip
+    importance: dominant
+    confidence: high
+  - element: horizontal handwriting strip
+    description: Cream strip with a numbered cell and cursive handwriting, crossing the whole width at eye level.
+    normalized_box: *id005
+    approximate_size: 98% × 4%
+    orientation_alignment: horizontal
+    overlaps_layers:
+    - over portrait, panel, ledger and manuscript
+    importance: secondary
+    confidence: high
+  - element: left manuscript piece
+    description: Torn tan paper with black cursive handwriting.
+    normalized_box: *id006
+    approximate_size: 23% × 36%
+    orientation_alignment: upright
+    overlaps_layers:
+    - under strip; beside portrait
+    importance: secondary
+    confidence: high
+  - element: lower tan strip
+    description: Torn tan paper strip with ruled lines, cursive fragments and a white torn bottom edge.
+    normalized_box: *id007
+    approximate_size: 48% × 14%
+    orientation_alignment: horizontal
+    overlaps_layers:
+    - under ledger lower-left and portrait base
+    importance: secondary
+    confidence: high
+  negative_space_map:
+  - region: upper-left white field
+    normalized_box:
+      x1: 0
+      y1: 0
+      x2: 48
+      y2: 32.7
+    approximate_size_shape: 48% × 33%
+    fill_state: empty
+    boundary_elements:
+    - ledger left edge
+    - manuscript piece top
+    - canvas edges
+    balance_essential: true
+    confidence: high
+  - region: top white band over ledger
+    normalized_box:
+      x1: 48
+      y1: 0
+      x2: 100
+      y2: 5
+    approximate_size_shape: 52% × 5%
+    fill_state: empty
+    boundary_elements:
+    - ledger torn top
+    - canvas top edge
+    balance_essential: false
+    confidence: high
+  - region: right white margin
+    normalized_box:
+      x1: 89
+      y1: 5
+      x2: 100
+      y2: 94.5
+    approximate_size_shape: 11% × 90%
+    fill_state: empty
+    boundary_elements:
+    - ledger right edge
+    - strip end
+    balance_essential: false
+    confidence: high
+  - region: left white margin beside manuscript
+    normalized_box:
+      x1: 0
+      y1: 53
+      x2: 14
+      y2: 76.6
+    approximate_size_shape: 14% × 24%
+    fill_state: empty
+    boundary_elements:
+    - manuscript piece
+    - lower tan strip
+    - handwriting strip
+    balance_essential: false
+    confidence: medium
+  - region: bottom-left white field
+    normalized_box:
+      x1: 0
+      y1: 90.6
+      x2: 49
+      y2: 100
+    approximate_size_shape: 49% × 9%
+    fill_state: empty
+    boundary_elements:
+    - lower tan strip torn bottom
+    - canvas bottom
+    balance_essential: true
+    confidence: high
+  - region: bottom white band under ledger
+    normalized_box:
+      x1: 49
+      y1: 94.5
+      x2: 100
+      y2: 100
+    approximate_size_shape: 51% × 6%
+    fill_state: empty
+    boundary_elements:
+    - ledger bottom
+    - canvas bottom
+    balance_essential: false
+    confidence: high
+  density_and_geometry:
+    occupied_empty_ratio: Approximately 50:50 occupied to empty (estimated; about 45% of the canvas is pale ground).
+    regional_density:
+    - region: upper-left
+      density: 0.1
+      basis: mostly empty ground; manuscript piece begins low
+    - region: upper-right
+      density: 0.75
+      basis: ledger and black panel
+    - region: center
+      density: 0.95
+      basis: portrait, strip and panel overlap
+    - region: lower-left
+      density: 0.6
+      basis: tan strip and manuscript base
+    - region: lower-right
+      density: 0.7
+      basis: ledger lower part and ruled lines
+    margins_and_spacing: Ground margins of about 5% at the top over the ledger, 11% at the right, 5–6% at the bottom, and a large upper-left field; the strip nearly touches both side edges.
+    alignment_axes:
+    - horizontal eye strip at y≈49–53%
+    - vertical ledger axis at x≈48–89%
+    - left stack axis at x≈5–53%
+    focal_hierarchy: eye-level strip → man's face → silhouette window → ledger handwriting → left manuscript pieces
+  camera_language: Flat, straight-on scan; the portrait is a frontal head-and-shoulders view with a neutral expression (observed).
+  design_philosophy: A formal vintage portrait is partly erased by a ledger entry and a silhouette cut-out, so personhood becomes record-keeping; the pale ground gives the cluster room.
+  transfer_notes:
+  - Use one dominant vintage figure plus a silhouette window that reveals text beneath.
+  - Cross the face with a thin horizontal paper strip to create an anonymity device and a long horizontal axis.
+  - Contrast a black panel and ruled ledger with warm tan torn scraps against a quiet pale ground.
+  - Keep the paper cluster off-centre and leave large empty margins.
+  - Do not copy the specific portrait or the handwriting content.
+  reconstruction_artifacts:
+    analysis: assets/plates/ref-20261209-a7c3/decode-analysis.md
+    visual_blueprint: assets/plates/ref-20261209-a7c3/visual-blueprint.json
+    reconstruction_prompt: ''
+    fidelity_audit: ''
+    correction_prompt: ''
+overlays_excluded:
+- thin gray border strip at the left edge (about 0.5% wide)
+privacy_review: passed
+assets:
+  color_plate: assets/plates/ref-20261209-a7c3/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261209-a7c3/layout-wireframe.svg

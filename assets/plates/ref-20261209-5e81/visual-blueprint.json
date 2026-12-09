@@ -1,0 +1,911 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "471752129728082894.jpg",
+    "sha256": "c1df1d2db888ffdc48cde25742267d78fefe72099d21417932340ce31e0e97fb",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 735,
+    "height_px": 1118,
+    "aspect_ratio": 0.65742,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "brown board and wall",
+      "description": "Flat painted-look brown board behind everything, visible as narrow margins.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 83.6
+      },
+      "orientation_alignment": "full canvas",
+      "overlaps_layers": [
+        "behind the sheet stack"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "main cream paper sheet",
+      "description": "Large aged cream sheet forming the stack's ground.",
+      "normalized_box": {
+        "x1": 4.5,
+        "y1": 5.5,
+        "x2": 93.9,
+        "y2": 77.6
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "over board; under everything"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "cartoon comic clipping",
+      "description": "Yellowed newspaper cartoon with a header, a speech balloon and a whiskered creature by a staircase.",
+      "normalized_box": {
+        "x1": 6.8,
+        "y1": 4.3,
+        "x2": 42.2,
+        "y2": 31.3
+      },
+      "orientation_alignment": "upright, slightly tilted",
+      "overlaps_layers": [
+        "over cream sheet; under ace and tape"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "ace of clubs card",
+      "description": "White playing card showing A and a club pip with a soft shadow.",
+      "normalized_box": {
+        "x1": 31.7,
+        "y1": 8.9,
+        "x2": 54.7,
+        "y2": 25.5
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "over comic and sheet"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "banknote fragment",
+      "description": "Gray-green engraved banknote scrap showing a large 5.",
+      "normalized_box": {
+        "x1": 44.6,
+        "y1": 17.9,
+        "x2": 59.5,
+        "y2": 25.5
+      },
+      "orientation_alignment": "slight tilt",
+      "overlaps_layers": [
+        "over ace and sheet music"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "upper-right sheet music",
+      "description": "Printed score with treble and bass staves running down the right.",
+      "normalized_box": {
+        "x1": 54.4,
+        "y1": 4.5,
+        "x2": 93.9,
+        "y2": 48.3
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "under card and envelope"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "addressed envelope",
+      "description": "Cream envelope with cursive address, circular postmark, blue stamp and a small red mark.",
+      "normalized_box": {
+        "x1": 13.6,
+        "y1": 25.5,
+        "x2": 74.6,
+        "y2": 47.4
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over sheet music; under key"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "black skeleton key",
+      "description": "Ornate black key lying across the envelope with a long soft shadow.",
+      "normalized_box": {
+        "x1": 27.2,
+        "y1": 28.8,
+        "x2": 35.4,
+        "y2": 43.5
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "on top of envelope"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "circular postmark",
+      "description": "Round black cancel mark at the envelope's upper right.",
+      "normalized_box": {
+        "x1": 53,
+        "y1": 27.3,
+        "x2": 61.9,
+        "y2": 34.4
+      },
+      "orientation_alignment": "circular",
+      "overlaps_layers": [
+        "on envelope"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "blue patterned paper fragment",
+      "description": "Folded blue decorative paper sticking out from the envelope.",
+      "normalized_box": {
+        "x1": 61,
+        "y1": 27.9,
+        "x2": 70.7,
+        "y2": 37.1
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "behind postmark, over envelope edge"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "blue postage stamp",
+      "description": "Small blue stamp with a profile portrait at the envelope's lower right.",
+      "normalized_box": {
+        "x1": 65.9,
+        "y1": 42.5,
+        "x2": 73.5,
+        "y2": 48.1
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "on envelope"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "lower-left sheet music",
+      "description": "Printed score with bass and treble staves.",
+      "normalized_box": {
+        "x1": 6.1,
+        "y1": 47.4,
+        "x2": 33.3,
+        "y2": 77.8
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "under left letter"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "left handwritten letter",
+      "description": "Cream letter with vertical-running cursive lines.",
+      "normalized_box": {
+        "x1": 33,
+        "y1": 47.9,
+        "x2": 53.7,
+        "y2": 75.1
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "over lower-left score; under photo"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "right handwritten letter",
+      "description": "Cream letter with cursive lines at the right.",
+      "normalized_box": {
+        "x1": 78.2,
+        "y1": 47.9,
+        "x2": 92.5,
+        "y2": 75.6
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "under photo; partly covered by tan card"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "tan card pieces",
+      "description": "Two brown tag-like cards behind the photograph's left and right sides.",
+      "normalized_box": {
+        "x1": 46.5,
+        "y1": 55.9,
+        "x2": 87.8,
+        "y2": 71.6
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "behind photo; over letters"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "child roller-skate photograph",
+      "description": "Black-and-white snapshot of a small child in a dark coat and bonnet standing on roller skates in a park, in a white-bordered print.",
+      "normalized_box": {
+        "x1": 53.5,
+        "y1": 47.9,
+        "x2": 78.2,
+        "y2": 78.5
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "over letters and cards"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "tape (upper left)",
+      "description": "Translucent cream tape across the comic clipping's upper edge.",
+      "normalized_box": {
+        "x1": 17,
+        "y1": 3.4,
+        "x2": 35.4,
+        "y2": 7.9
+      },
+      "orientation_alignment": "slight diagonal",
+      "overlaps_layers": [
+        "over comic and board"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "tape (top centre)",
+      "description": "Vertical translucent tape at the top edge.",
+      "normalized_box": {
+        "x1": 60.5,
+        "y1": 0.7,
+        "x2": 67.3,
+        "y2": 7.6
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "over sheet and board"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "tape (left)",
+      "description": "Horizontal translucent tape pinning the left sheet to the board.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 36.2,
+        "x2": 13.6,
+        "y2": 40.7
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over left edge and board"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "tape (right)",
+      "description": "Horizontal translucent tape pinning the right sheet to the board.",
+      "normalized_box": {
+        "x1": 88.4,
+        "y1": 64,
+        "x2": 100,
+        "y2": 68.4
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "over right edge and board"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "left brown board margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 5.5,
+        "x2": 4.5,
+        "y2": 83
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "main cream sheet (right)",
+        "left tape"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "right brown board margin",
+      "normalized_box": {
+        "x1": 94,
+        "y1": 5,
+        "x2": 100,
+        "y2": 83
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "main cream sheet (left)",
+        "right tape"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "top brown board band",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 4
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "sheet tops",
+        "upper tapes"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    },
+    {
+      "region": "bottom brown board band",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 78,
+        "x2": 100,
+        "y2": 83.6
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "sheet bottom edges",
+        "photo bottom"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 88:12 occupied to empty inside the artwork area (estimated; excludes the caption panel).",
+    "regional_density": [
+      {
+        "region": "upper-left",
+        "density": 0.9,
+        "basis": "comic, ace, banknote and tape"
+      },
+      {
+        "region": "upper-right",
+        "density": 0.85,
+        "basis": "sheet music with slim board margin"
+      },
+      {
+        "region": "center",
+        "density": 0.95,
+        "basis": "envelope, key, stamp and postmark"
+      },
+      {
+        "region": "lower-left",
+        "density": 0.88,
+        "basis": "score and letter"
+      },
+      {
+        "region": "lower-right",
+        "density": 0.92,
+        "basis": "photo, letters and tan cards"
+      }
+    ],
+    "margins": "Brown board shows about 4–5% on the left and right, about 4–6% at the top and bottom of the artwork; tapes overlap the edges.",
+    "alignment_axes": [
+      "horizontal bands at y≈4–31%, 25–47%, 47–78%",
+      "vertical sheet-music column at x≈54–94%",
+      "black key vertical at x≈27–35%",
+      "photo vertical at x≈53–78%"
+    ],
+    "focal_hierarchy": [
+      "black key on envelope",
+      "child photo",
+      "envelope handwriting and stamp",
+      "ace of clubs",
+      "sheet music"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#8E7550",
+      "role": "brown board and wall",
+      "measurement": "sampled",
+      "share_estimate": 0.14
+    },
+    {
+      "hex": "#E5DEC9",
+      "role": "cream sheet and envelope paper",
+      "measurement": "sampled",
+      "share_estimate": 0.3
+    },
+    {
+      "hex": "#CBBB96",
+      "role": "tan comic and card pieces",
+      "measurement": "sampled",
+      "share_estimate": 0.1
+    },
+    {
+      "hex": "#6C706A",
+      "role": "gray photo midtones",
+      "measurement": "sampled",
+      "share_estimate": 0.05
+    },
+    {
+      "hex": "#272922",
+      "role": "black key and darkest ink",
+      "measurement": "sampled",
+      "share_estimate": 0.04
+    },
+    {
+      "hex": "#949EAE",
+      "role": "blue stamp and patterned paper",
+      "measurement": "sampled",
+      "share_estimate": 0.01
+    },
+    {
+      "hex": "#454337",
+      "role": "dark notation ink",
+      "measurement": "sampled",
+      "share_estimate": 0.03
+    },
+    {
+      "hex": "#D8D2C2",
+      "role": "translucent tape cream",
+      "measurement": "sampled",
+      "share_estimate": 0.02
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "brown board",
+      "relationship": "base",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "main cream sheet",
+      "relationship": "ground for the stack",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "upper-right sheet music, lower-left score, comic clipping",
+      "relationship": "sheet layer",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "ace of clubs, banknote fragment",
+      "relationship": "over comic and score",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "envelope with stamp and postmark, blue paper fragment",
+      "relationship": "over sheets",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "left and right letters, tan cards",
+      "relationship": "lower letters",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "child photograph",
+      "relationship": "over letters and cards",
+      "confidence": "high"
+    },
+    {
+      "z_order": 7,
+      "element": "black key",
+      "relationship": "over envelope",
+      "confidence": "high"
+    },
+    {
+      "z_order": 8,
+      "element": "translucent tapes",
+      "relationship": "over edges and board",
+      "confidence": "high"
+    }
+  ],
+  "tool_observations": {
+    "low_detail_candidates": [
+      {
+        "region": "r5c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 80.0,
+          "x2": 80.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.01889,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 60.0,
+          "x2": 20.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.02315,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 0.0,
+          "x2": 100.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.02791,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 80.0,
+          "x2": 60.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.03177,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 80.0,
+          "x2": 100.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.04079,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      }
+    ],
+    "ocr": {
+      "available": true,
+      "text": "Artodyssey: Anthony Waichulis 448 x 558\nartodyssey1.blogspot.com\n\nOPTI\n\npainter to be granted Living Master status with The Art Ren",
+      "note": "OCR is fallible; verify transcription against the reference."
+    },
+    "edge_density_grid": [
+      {
+        "region": "r1c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 20.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.09964,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 0.0,
+          "x2": 40.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.10298,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 0.0,
+          "x2": 60.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.06347,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 0.0,
+          "x2": 80.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.10383,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r1c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 0.0,
+          "x2": 100.0,
+          "y2": 20.0
+        },
+        "edge_density": 0.02791,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 20.0,
+          "x2": 20.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.05891,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 20.0,
+          "x2": 40.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.07056,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 20.0,
+          "x2": 60.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.07706,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 20.0,
+          "x2": 80.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.17797,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r2c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 20.0,
+          "x2": 100.0,
+          "y2": 40.0
+        },
+        "edge_density": 0.04365,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 40.0,
+          "x2": 20.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.04428,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 40.0,
+          "x2": 40.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.11303,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 40.0,
+          "x2": 60.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.06037,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 40.0,
+          "x2": 80.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.10259,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r3c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 40.0,
+          "x2": 100.0,
+          "y2": 60.0
+        },
+        "edge_density": 0.04249,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 60.0,
+          "x2": 20.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.02315,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 60.0,
+          "x2": 40.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.05134,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 60.0,
+          "x2": 60.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.06296,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 60.0,
+          "x2": 80.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.06031,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r4c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 60.0,
+          "x2": 100.0,
+          "y2": 80.0
+        },
+        "edge_density": 0.04951,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c1",
+        "normalized_box": {
+          "x1": 0.0,
+          "y1": 80.0,
+          "x2": 20.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.04625,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c2",
+        "normalized_box": {
+          "x1": 20.0,
+          "y1": 80.0,
+          "x2": 40.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.06341,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c3",
+        "normalized_box": {
+          "x1": 40.0,
+          "y1": 80.0,
+          "x2": 60.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.03177,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c4",
+        "normalized_box": {
+          "x1": 60.0,
+          "y1": 80.0,
+          "x2": 80.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.01889,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      },
+      {
+        "region": "r5c5",
+        "normalized_box": {
+          "x1": 80.0,
+          "y1": 80.0,
+          "x2": 100.0,
+          "y2": 100.0
+        },
+        "edge_density": 0.04079,
+        "interpretation": "low-detail candidate; verify visually, not an automatic negative-space label"
+      }
+    ],
+    "limitations": [
+      "Contours and low-edge areas are candidates only; semantic maps require review."
+    ],
+    "decoder_notes": [
+      "tools/visual_analysis/analyze.py run on the full image; low-detail candidates are not treated as negative space.",
+      "Tesseract installed but OCR output was noise; exact text transcribed manually.",
+      "Palette hexes are code-sampled (k-colour or region median/mean over (0, 0, 735, 935) crop where relevant); semantic roles are the decoder's judgement.",
+      "Coordinates: 0-100 canvas, top-left origin, over the full 735x1118 image."
+    ]
+  },
+  "confidence_notes": [
+    "Boxes normalized to the full 735×1118 screenshot; artwork occupies about y 0–83.6%; the bottom panel is UI and excluded.",
+    "Most handwriting, postmark and comic text is illegible at this resolution (marked [unclear]).",
+    "Trompe-l'oeil painting reading and creator attribution are inferred from the visible caption and unverified.",
+    "Palette hexes sampled by code over the artwork region; roles and shares estimated.",
+    "Tesseract OCR not used for transcription (low reliability); transcription is manual.",
+    "Child shown in a snapshot; visible traits only, no identification.",
+    "Rights: copyrighted artwork; reference-only."
+  ]
+}
