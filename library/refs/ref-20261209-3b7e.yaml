@@ -33,10 +33,10 @@ quality:
 derived_from: []
 evidence_notes: Observed layered archival-dossier collage. Contains a third-party brand wordmark (NETFLIX) and title text (LIFE LINES); treat as reference-only and do not assume it is an official asset. Face is a photographic portrait used as an artwork element; no identity inferred. Screenshot carries gallery UI (carousel arrows, side/top borders, partial caption row) which is excluded from the artwork. Image metadata contains only a 'Screenshot' user comment; no GPS.
 created: '2026-12-09'
-image_path: ''
-image_stored: tier3
-image_upload_status: pending_owner_upload
-blob_sha: null
+image_path: assets/images/ref-20261209-3b7e.png
+image_stored: tier2
+image_upload_status: verified
+blob_sha: 6155bc150887ff8af9ef55969c6e60baee6c5513
 asset_layout: per-reference-directory-v1
 source_url: ''
 source_title: 710513278755046666.png (gallery screenshot; creator and source page not visible)

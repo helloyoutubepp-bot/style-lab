@@ -33,10 +33,10 @@ quality:
 derived_from: []
 evidence_notes: Observed warm kraft-paper collage with a vintage portrait cut-out and early-computer ephemera. A thin white outer border and black inner frame line (presentation frame) are excluded from the artwork. Source and creator not stated. Face is a visible-traits-only element; no identity inferred.
 created: '2026-12-09'
-image_path: ''
-image_stored: tier3
-image_upload_status: pending_owner_upload
-blob_sha: null
+image_path: assets/images/ref-20261209-9d15.jpg
+image_stored: tier2
+image_upload_status: verified
+blob_sha: 332cc3ec5dd1465655759339a83d322396e4494b
 asset_layout: per-reference-directory-v1
 source_url: ''
 source_title: 68.jpg (source page and creator not stated)
