@@ -10,15 +10,15 @@ items:
   creator: unknown
   license: unknown
   decode_status: decoded
-  storage_tier: tier3
-  owner_upload_status: pending_owner_upload
+  storage_tier: tier2
+  owner_upload_status: verified
   outputs:
     card: library/refs/ref-20261209-3b7e.yaml
     analysis: assets/plates/ref-20261209-3b7e/decode-analysis.md
     blueprint: assets/plates/ref-20261209-3b7e/visual-blueprint.json
     color_plate: assets/plates/ref-20261209-3b7e/color-plate.svg
     layout_wireframe: assets/plates/ref-20261209-3b7e/layout-wireframe.svg
-  notes: Owner must upload original to assets/images/ref-20261209-3b7e.png; agent does not upload or alter originals. Reconstruction prompt not created (not requested).
+  notes: Owner upload verified at assets/images/ref-20261209-3b7e.png; agent did not modify the binary. Reconstruction prompt not created (not requested).
 - item_id: image-002
   reference_id: ref-20261209-c42a
   source_filename: Milan_Doctor_iamdoctormilan___Instagram_photos_.jpg
@@ -26,15 +26,15 @@ items:
   creator: unknown
   license: unknown
   decode_status: decoded
-  storage_tier: tier3
-  owner_upload_status: pending_owner_upload
+  storage_tier: tier2
+  owner_upload_status: verified
   outputs:
     card: library/refs/ref-20261209-c42a.yaml
     analysis: assets/plates/ref-20261209-c42a/decode-analysis.md
     blueprint: assets/plates/ref-20261209-c42a/visual-blueprint.json
     color_plate: assets/plates/ref-20261209-c42a/color-plate.svg
     layout_wireframe: assets/plates/ref-20261209-c42a/layout-wireframe.svg
-  notes: Owner must upload original to assets/images/ref-20261209-c42a.jpg; agent does not upload or alter originals. Reconstruction prompt not created (not requested).
+  notes: Owner upload verified at assets/images/ref-20261209-c42a.jpg; agent did not modify the binary. Reconstruction prompt not created (not requested).
 - item_id: image-003
   reference_id: ref-20261209-9d15
   source_filename: 68.jpg
@@ -42,12 +42,12 @@ items:
   creator: unknown
   license: unknown
   decode_status: decoded
-  storage_tier: tier3
-  owner_upload_status: pending_owner_upload
+  storage_tier: tier2
+  owner_upload_status: verified
   outputs:
     card: library/refs/ref-20261209-9d15.yaml
     analysis: assets/plates/ref-20261209-9d15/decode-analysis.md
     blueprint: assets/plates/ref-20261209-9d15/visual-blueprint.json
     color_plate: assets/plates/ref-20261209-9d15/color-plate.svg
     layout_wireframe: assets/plates/ref-20261209-9d15/layout-wireframe.svg
-  notes: Owner must upload original to assets/images/ref-20261209-9d15.jpg; agent does not upload or alter originals. Reconstruction prompt not created (not requested).
+  notes: Owner upload verified at assets/images/ref-20261209-9d15.jpg; agent did not modify the binary. Reconstruction prompt not created (not requested).
