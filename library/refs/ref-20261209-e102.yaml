@@ -126,3 +126,7 @@ visual_brief:
     correction_prompt: ""
 overlays_excluded: []
 privacy_review: passed
+
+assets:
+  color_plate: assets/plates/ref-20261209-e102/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261209-e102/layout-wireframe.svg
