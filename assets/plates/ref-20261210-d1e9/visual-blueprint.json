@@ -1,0 +1,744 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "contraluz_1804.jpg",
+    "sha256": "49109c5fb879006b63d5e2b2ac799886e80af3a51d799fbca03379c80d349f27",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1200,
+    "height_px": 675,
+    "aspect_ratio": 1.777778,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "Left halftone panel",
+      "description": "Tilted dot-screen panel behind the intake and conveyor",
+      "normalized_box": {
+        "x1": 2.1,
+        "y1": 20.0,
+        "x2": 45.4,
+        "y2": 100.0
+      },
+      "orientation_alignment": "tilted counter-clockwise, runs off bottom edge",
+      "overlaps_layers": [
+        "Upper-left yellow circle"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "Upper-left yellow circle",
+      "description": "Flat yellow-orange disc behind the entering queue",
+      "normalized_box": {
+        "x1": 10.2,
+        "y1": 8.9,
+        "x2": 44.2,
+        "y2": 71.1
+      },
+      "orientation_alignment": "upper-left of centre",
+      "overlaps_layers": [
+        "Left halftone panel"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Lower-right yellow circle",
+      "description": "Flat yellow-orange disc behind gate and walkway",
+      "normalized_box": {
+        "x1": 52.7,
+        "y1": 51.1,
+        "x2": 85.0,
+        "y2": 100.0
+      },
+      "orientation_alignment": "lower-right, cropped by bottom edge",
+      "overlaps_layers": [
+        "Right halftone panel"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Right halftone panel",
+      "description": "Large tilted dot-screen panel behind gate and beacon",
+      "normalized_box": {
+        "x1": 45.4,
+        "y1": 0.0,
+        "x2": 92.5,
+        "y2": 88.1
+      },
+      "orientation_alignment": "tilted clockwise, runs off top edge",
+      "overlaps_layers": [
+        "Lower-right yellow circle"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "Intake housing",
+      "description": "Grey block-like machine mouth with dark opening",
+      "normalized_box": {
+        "x1": 7.0,
+        "y1": 27.7,
+        "x2": 25.0,
+        "y2": 71.4
+      },
+      "orientation_alignment": "upright with slight perspective",
+      "overlaps_layers": [
+        "Left halftone panel",
+        "Upper-left yellow circle"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Toothed-wheel conveyor",
+      "description": "Belt carried on six spoked wheels",
+      "normalized_box": {
+        "x1": 11.4,
+        "y1": 59.0,
+        "x2": 55.4,
+        "y2": 79.3
+      },
+      "orientation_alignment": "slopes gently down to the right",
+      "overlaps_layers": [
+        "Intake housing",
+        "Left halftone panel"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Exit walkway",
+      "description": "Dark slatted belt leaving the gate",
+      "normalized_box": {
+        "x1": 61.4,
+        "y1": 69.3,
+        "x2": 100.0,
+        "y2": 79.0
+      },
+      "orientation_alignment": "slopes gently down, exits right edge",
+      "overlaps_layers": [
+        "Lower-right yellow circle"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Promotion gate",
+      "description": "Weathered grey metal portal with control knobs",
+      "normalized_box": {
+        "x1": 55.4,
+        "y1": 20.7,
+        "x2": 71.7,
+        "y2": 81.5
+      },
+      "orientation_alignment": "upright vertical axis",
+      "overlaps_layers": [
+        "Right halftone panel",
+        "Toothed-wheel conveyor",
+        "Lower-right yellow circle",
+        "Exit walkway"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Entering figure 1",
+      "description": "Long-haired figure with backpack emerging from intake",
+      "normalized_box": {
+        "x1": 15.2,
+        "y1": 37.6,
+        "x2": 21.3,
+        "y2": 60.4
+      },
+      "orientation_alignment": "profile, walking right",
+      "overlaps_layers": [
+        "Intake housing",
+        "Toothed-wheel conveyor"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Entering figure 2",
+      "description": "Figure with black backpack holding paper",
+      "normalized_box": {
+        "x1": 23.6,
+        "y1": 36.1,
+        "x2": 30.4,
+        "y2": 60.9
+      },
+      "orientation_alignment": "profile, walking right",
+      "overlaps_layers": [
+        "Toothed-wheel conveyor"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Entering figure 3",
+      "description": "Figure with black backpack and hooded top",
+      "normalized_box": {
+        "x1": 31.5,
+        "y1": 34.5,
+        "x2": 38.4,
+        "y2": 61.0
+      },
+      "orientation_alignment": "profile, walking right",
+      "overlaps_layers": [
+        "Toothed-wheel conveyor"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Entering figure 4",
+      "description": "Tallest figure, backpack and paper in hand",
+      "normalized_box": {
+        "x1": 39.5,
+        "y1": 31.1,
+        "x2": 47.7,
+        "y2": 61.3
+      },
+      "orientation_alignment": "profile, walking right",
+      "overlaps_layers": [
+        "Toothed-wheel conveyor",
+        "Upper-left yellow circle"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Entering figure 5",
+      "description": "Long-haired figure approaching the gate",
+      "normalized_box": {
+        "x1": 49.2,
+        "y1": 32.4,
+        "x2": 55.4,
+        "y2": 61.5
+      },
+      "orientation_alignment": "profile, walking right",
+      "overlaps_layers": [
+        "Toothed-wheel conveyor",
+        "Right halftone panel"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Exiting figure 1",
+      "description": "Capped figure stepping out of the gate with stamped sheet",
+      "normalized_box": {
+        "x1": 63.9,
+        "y1": 37.9,
+        "x2": 74.0,
+        "y2": 71.4
+      },
+      "orientation_alignment": "profile, walking right",
+      "overlaps_layers": [
+        "Promotion gate",
+        "Exit walkway"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Exiting figure 2",
+      "description": "Figure holding stamped sheet",
+      "normalized_box": {
+        "x1": 74.8,
+        "y1": 38.1,
+        "x2": 82.8,
+        "y2": 72.7
+      },
+      "orientation_alignment": "three-quarter, walking right",
+      "overlaps_layers": [
+        "Exit walkway"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Exiting figure 3",
+      "description": "Figure holding the largest, clearest stamped sheet",
+      "normalized_box": {
+        "x1": 85.4,
+        "y1": 37.3,
+        "x2": 95.2,
+        "y2": 73.8
+      },
+      "orientation_alignment": "three-quarter, walking right",
+      "overlaps_layers": [
+        "Exit walkway"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "SISTEMA EDUCATIVO label",
+      "description": "Black condensed capitals on grey lintel",
+      "normalized_box": {
+        "x1": 11.7,
+        "y1": 28.0,
+        "x2": 24.8,
+        "y2": 36.1
+      },
+      "orientation_alignment": "near-horizontal, slight tilt",
+      "overlaps_layers": [
+        "Intake housing"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "PROMOCIONA sign",
+      "description": "Yellow condensed capitals on grey rectangle",
+      "normalized_box": {
+        "x1": 55.7,
+        "y1": 25.2,
+        "x2": 70.2,
+        "y2": 32.1
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "Promotion gate"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Warning beacon",
+      "description": "Rotating-light cutout on white card with three or more grey rays",
+      "normalized_box": {
+        "x1": 63.8,
+        "y1": 8.9,
+        "x2": 73.5,
+        "y2": 21.5
+      },
+      "orientation_alignment": "centred above gate",
+      "overlaps_layers": [
+        "Promotion gate",
+        "Right halftone panel"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "White face scribbles",
+      "description": "Hand-drawn white strokes obscuring each of eight faces",
+      "normalized_box": {
+        "x1": 17.1,
+        "y1": 31.9,
+        "x2": 92.7,
+        "y2": 45.9
+      },
+      "orientation_alignment": "follows the heads left to right",
+      "overlaps_layers": [
+        "Entering figure 1",
+        "Entering figure 2",
+        "Entering figure 3",
+        "Entering figure 4",
+        "Entering figure 5",
+        "Exiting figure 1",
+        "Exiting figure 2",
+        "Exiting figure 3"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "APROBADO sheets",
+      "description": "Three white sheets with grey rectangular stamps",
+      "normalized_box": {
+        "x1": 68.7,
+        "y1": 44.4,
+        "x2": 95.0,
+        "y2": 56.7
+      },
+      "orientation_alignment": "each slightly tilted",
+      "overlaps_layers": [
+        "Exiting figure 1",
+        "Exiting figure 2",
+        "Exiting figure 3"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Upper-left black scribble",
+      "description": "Thin looping hand-drawn black line",
+      "normalized_box": {
+        "x1": 2.1,
+        "y1": 1.8,
+        "x2": 18.2,
+        "y2": 26.4
+      },
+      "orientation_alignment": "diagonal rising stroke",
+      "overlaps_layers": [
+        "Upper-left yellow circle"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "Lower black scribble",
+      "description": "Long flat looping black line under the gate",
+      "normalized_box": {
+        "x1": 40.2,
+        "y1": 76.3,
+        "x2": 83.9,
+        "y2": 85.3
+      },
+      "orientation_alignment": "near-horizontal",
+      "overlaps_layers": [
+        "Lower-right yellow circle",
+        "Promotion gate"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Top-centre sky",
+      "normalized_box": {
+        "x1": 21.7,
+        "y1": 0.0,
+        "x2": 45.0,
+        "y2": 8.6
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Upper-left black scribble",
+        "Upper-left yellow circle",
+        "Right halftone panel"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Top-right corner",
+      "normalized_box": {
+        "x1": 92.7,
+        "y1": 0.0,
+        "x2": 100.0,
+        "y2": 36.3
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Right halftone panel",
+        "Exiting figure 3"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-left corner",
+      "normalized_box": {
+        "x1": 0.0,
+        "y1": 74.1,
+        "x2": 9.2,
+        "y2": 100.0
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Left halftone panel",
+        "canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-right field",
+      "normalized_box": {
+        "x1": 86.7,
+        "y1": 80.0,
+        "x2": 100.0,
+        "y2": 92.6
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Exit walkway",
+        "publisher wordmark",
+        "Lower-right yellow circle"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approx. 55% occupied / 45% open (colour fields and halftone counted as background)",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.3,
+        "basis": "Manual visual estimate of foreground occupancy; paper grain excluded"
+      },
+      {
+        "region": "top-center",
+        "density": 0.2,
+        "basis": "Manual visual estimate of foreground occupancy; paper grain excluded"
+      },
+      {
+        "region": "top-right",
+        "density": 0.25,
+        "basis": "Manual visual estimate of foreground occupancy; paper grain excluded"
+      },
+      {
+        "region": "middle-left",
+        "density": 0.8,
+        "basis": "Manual visual estimate of foreground occupancy; paper grain excluded"
+      },
+      {
+        "region": "center",
+        "density": 0.85,
+        "basis": "Manual visual estimate of foreground occupancy; paper grain excluded"
+      },
+      {
+        "region": "middle-right",
+        "density": 0.75,
+        "basis": "Manual visual estimate of foreground occupancy; paper grain excluded"
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.3,
+        "basis": "Manual visual estimate of foreground occupancy; paper grain excluded"
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.45,
+        "basis": "Manual visual estimate of foreground occupancy; paper grain excluded"
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.25,
+        "basis": "Manual visual estimate of foreground occupancy; paper grain excluded"
+      }
+    ],
+    "margins": "Wordmark inset about 3% from right and 4% from bottom; walkway bleeds off the right edge; halftone panels bleed off top and bottom; intake starts 7% from left.",
+    "alignment_axes": [
+      "Gently descending left-to-right conveyor line (floor about y=59 at intake to y=74 at exit)",
+      "Vertical gate axis near x=63",
+      "Diagonal pairing of the two yellow circles, upper-left to lower-right"
+    ],
+    "focal_hierarchy": [
+      "Machine and queue as one left-to-right band",
+      "PROMOCIONA gate and beacon",
+      "SISTEMA EDUCATIVO label",
+      "APROBADO sheets on exiting figures"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#BFE8EC",
+      "role": "pale blue paper ground",
+      "measurement": "sampled",
+      "share_estimate": 0.2529
+    },
+    {
+      "hex": "#FBBD4F",
+      "role": "yellow-orange circles and sign lettering",
+      "measurement": "sampled",
+      "share_estimate": 0.1556
+    },
+    {
+      "hex": "#AFD4D7",
+      "role": "shaded blue / halftone field",
+      "measurement": "sampled",
+      "share_estimate": 0.1515
+    },
+    {
+      "hex": "#20201F",
+      "role": "black ink, deep photo shadow",
+      "measurement": "sampled",
+      "share_estimate": 0.1321
+    },
+    {
+      "hex": "#7C7870",
+      "role": "machine and photo midtone grey",
+      "measurement": "sampled",
+      "share_estimate": 0.0948
+    },
+    {
+      "hex": "#CCEEF1",
+      "role": "light paper highlight",
+      "measurement": "sampled",
+      "share_estimate": 0.0672
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Pale blue paper ground",
+      "relationship": "Textured full-canvas base",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Left halftone panel",
+      "relationship": "Directly meets: Upper-left yellow circle",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Upper-left yellow circle",
+      "relationship": "Directly meets: Left halftone panel",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Lower-right yellow circle",
+      "relationship": "Directly meets: Right halftone panel",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "Right halftone panel",
+      "relationship": "Directly meets: Lower-right yellow circle",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "Intake housing",
+      "relationship": "Directly meets: Left halftone panel, Upper-left yellow circle",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "Toothed-wheel conveyor",
+      "relationship": "Directly meets: Intake housing, Left halftone panel",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "Exit walkway",
+      "relationship": "Directly meets: Lower-right yellow circle",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 8,
+      "element": "Promotion gate",
+      "relationship": "Directly meets: Right halftone panel, Toothed-wheel conveyor, Lower-right yellow circle, Exit walkway",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 9,
+      "element": "Entering figure 1",
+      "relationship": "Directly meets: Intake housing, Toothed-wheel conveyor",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 10,
+      "element": "Entering figure 2",
+      "relationship": "Directly meets: Toothed-wheel conveyor",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 11,
+      "element": "Entering figure 3",
+      "relationship": "Directly meets: Toothed-wheel conveyor",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 12,
+      "element": "Entering figure 4",
+      "relationship": "Directly meets: Toothed-wheel conveyor, Upper-left yellow circle",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 13,
+      "element": "Entering figure 5",
+      "relationship": "Directly meets: Toothed-wheel conveyor, Right halftone panel",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 14,
+      "element": "Exiting figure 1",
+      "relationship": "Directly meets: Promotion gate, Exit walkway",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 15,
+      "element": "Exiting figure 2",
+      "relationship": "Directly meets: Exit walkway",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 16,
+      "element": "Exiting figure 3",
+      "relationship": "Directly meets: Exit walkway",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 17,
+      "element": "SISTEMA EDUCATIVO label",
+      "relationship": "Directly meets: Intake housing",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 18,
+      "element": "PROMOCIONA sign",
+      "relationship": "Directly meets: Promotion gate",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 19,
+      "element": "Warning beacon",
+      "relationship": "Directly meets: Promotion gate, Right halftone panel",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 20,
+      "element": "White face scribbles",
+      "relationship": "Directly meets: Entering figure 1, Entering figure 2, Entering figure 3, Entering figure 4, Entering figure 5, Exiting figure 1, Exiting figure 2, Exiting figure 3",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 21,
+      "element": "APROBADO sheets",
+      "relationship": "Directly meets: Exiting figure 1, Exiting figure 2, Exiting figure 3",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 22,
+      "element": "Upper-left black scribble",
+      "relationship": "Directly meets: Upper-left yellow circle",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 23,
+      "element": "Lower black scribble",
+      "relationship": "Directly meets: Lower-right yellow circle, Promotion gate",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "analyzer": "tools/visual_analysis/analyze.py; palette sampled, roles assigned manually",
+    "exif": "No EXIF entries found"
+  },
+  "confidence_notes": [
+    "Z-order between non-touching elements is arbitrary.",
+    "Halftone panel extents are approximate where they fade into the ground."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 1200,
+      "height_px": 675,
+      "viewBox": "0 0 1200 675"
+    },
+    "coordinate_method": "Manual visual estimation from the 1200x675 raster and 2x crops",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Manual box estimates, not pixel segmentation.",
+      "Human side-by-side wireframe review has not occurred.",
+      "Standard decode; not a reconstruction approval."
+    ]
+  }
+}

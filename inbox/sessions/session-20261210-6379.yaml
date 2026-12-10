@@ -1,0 +1,32 @@
+session_id: session-20261210-6379
+opened: '2026-12-10'
+status: active
+items:
+- item_id: image-001
+  reference_id: ref-20261210-d1e9
+  received_order: 1
+  received_at: '2026-12-10'
+  source_filename: contraluz_1804.jpg
+  source_sha256: 49109c5fb879006b63d5e2b2ac799886e80af3a51d799fbca03379c80d349f27
+  intake_mode: multi_upload
+  decode_status: decoded
+  owner_upload_status: pending_owner_upload
+  image_path: ''
+  outputs:
+    card: library/refs/ref-20261210-d1e9.yaml
+    directory: assets/plates/ref-20261210-d1e9/
+  notes: Owner upload pending at assets/images/ref-20261210-d1e9.jpg.
+- item_id: image-002
+  reference_id: ref-20261210-69f5
+  received_order: 2
+  received_at: '2026-12-10'
+  source_filename: CONTRALUZ-1104_00.jpg
+  source_sha256: b25688d7374441fc1fa9790e3273c281d157a6432802db7abce080c3f56cdb5f
+  intake_mode: multi_upload
+  decode_status: decoded
+  owner_upload_status: verified
+  image_path: assets/images/ref-20261210-69f5.jpg
+  outputs:
+    card: library/refs/ref-20261210-69f5.yaml
+    directory: assets/plates/ref-20261210-69f5/
+  notes: 'Exact duplicate: Git blob 1b4a5f0878e4ffbda8c20ca15a88fc35e7aad5c2 matches the stored original. Not decoded again. The existing card still says pending_owner_upload and records the SHA-256 of an earlier .webp source; left unchanged pending owner decision.'
