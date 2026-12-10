@@ -1,0 +1,76 @@
+id: ref-20261210-c8d8
+schema_version: 1
+type: ref
+title: "NBA legacy collage — Staples Center and Lakers legends"
+summary: "Warm peach sports-history collage with grayscale Staples Center facade, oversized ochre script, white-outlined monochrome basketball player cutouts, orange basketball and raised hand gesture."
+status: candidate
+school: [editorial, pop]
+beats: [hook, reveal, title_card]
+mood: [urgent, nostalgic, playful]
+spectrum: {density: 9, color_count: 5, contrast: 8, ornament: 7, type_variety: 6, motion_energy: 0}
+color_by_role: true
+source: {ref: "supplied in ChatGPT conversation; original provenance unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed: peach ground, ochre script, grayscale arena, three player cutouts with white borders, raised hand and orange ball. Visible jersey/team text transcribed without identifying people. Exact script numerals uncertain. Original filename, source, creator, date, ownership and license unknown. Reference-only."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "Chat-uploaded reference image 5"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Sports-history editorial collage on warm peach ground with grayscale arena photo, oversized ochre script and white-outlined player cutouts."
+  medium: "Mixed-media collage using photographic cutouts, flat color ground and die-cut outlines."
+  purpose: "Celebrate basketball legacy through arena backdrop and player montage."
+  elements:
+    - {name: "peach background", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}, importance: dominant}
+    - {name: "oversized ochre script", normalized_box: {x1: 23, y1: 0, x2: 88, y2: 52}, importance: dominant}
+    - {name: "Staples Center arena photo", normalized_box: {x1: 7, y1: 36, x2: 96, y2: 100}, importance: dominant}
+    - {name: "raised hand", normalized_box: {x1: 20, y1: 7, x2: 29, y2: 38}, importance: secondary}
+    - {name: "jersey 6 player cutout", normalized_box: {x1: 64, y1: 21, x2: 82, y2: 64}, importance: dominant}
+    - {name: "jersey 24 player cutout", normalized_box: {x1: 56, y1: 49, x2: 70, y2: 96}, importance: dominant}
+    - {name: "Phoenix jersey 32 player cutout", normalized_box: {x1: 81, y1: 43, x2: 97, y2: 92}, importance: secondary}
+    - {name: "orange basketball", normalized_box: {x1: 19, y1: 70, x2: 31, y2: 84}, importance: secondary}
+  exact_text: ["STAPLES Center", "Lakers", "6", "24", "PHOENIX", "32", "Wilson", "Spalding", "Nike", "bibigo"]
+  palette:
+    - {hex: "#D8B29A", share: "31%", role: "peach ground", measurement: estimated}
+    - {hex: "#A9630C", share: "19%", role: "ochre script", measurement: estimated}
+    - {hex: "#5D5D5A", share: "17%", role: "grayscale photo", measurement: estimated}
+    - {hex: "#292A29", share: "13%", role: "deep shadow", measurement: estimated}
+    - {hex: "#E9E7E0", share: "8%", role: "white cutout", measurement: estimated}
+    - {hex: "#C66A36", share: "6%", role: "basketball", measurement: estimated}
+  lighting: "Grayscale photo elements show moderate-to-strong contrast; peach and ochre graphic layers are flat."
+  composition: "Oversized ochre script fills top; arena spans lower field; three white-outlined athlete cutouts overlap arena on right; raised hand upper-left; orange ball lower-left."
+  positive_space_map:
+    - {element: "arena photograph", normalized_box: {x1: 7, y1: 36, x2: 96, y2: 100}, importance: dominant, confidence: high}
+    - {element: "ochre script", normalized_box: {x1: 23, y1: 0, x2: 88, y2: 52}, importance: dominant, confidence: medium}
+    - {element: "jersey 6 cutout", normalized_box: {x1: 64, y1: 21, x2: 82, y2: 64}, importance: dominant, confidence: high}
+    - {element: "jersey 24 cutout", normalized_box: {x1: 56, y1: 49, x2: 70, y2: 96}, importance: dominant, confidence: high}
+    - {element: "Phoenix jersey 32 cutout", normalized_box: {x1: 81, y1: 43, x2: 97, y2: 92}, importance: secondary, confidence: high}
+  negative_space_map:
+    - {region: "upper-left peach pocket", normalized_box: {x1: 0, y1: 0, x2: 20, y2: 36}, fill_state: subtle_background_texture, boundary_elements: ["canvas", "raised hand", "script"], balance_essential: true, confidence: medium}
+    - {region: "upper-right peach pocket", normalized_box: {x1: 89, y1: 0, x2: 100, y2: 39}, fill_state: subtle_background_texture, boundary_elements: ["canvas", "script"], balance_essential: true, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "82:18"
+    regional_density: ["top-left: 0.42", "top-center: 0.90", "top-right: 0.46", "middle-left: 0.72", "center: 0.98", "middle-right: 0.96", "bottom-left: 0.38", "bottom-center: 0.92", "bottom-right: 0.86"]
+    margins_and_spacing: "Very narrow margins; peach negative space concentrated in upper corners."
+    alignment_axes: ["arena horizontal facade", "script across upper third", "athlete cluster on right"]
+    focal_hierarchy: "jersey 6 cutout > ochre script > arena facade > jersey 24 and Phoenix 32 cutouts"
+  camera_language: "Composite of flat graphic ground, arena photograph and isolated player cutouts."
+  design_philosophy: "Scale contrast, player cutouts and arena identity create a celebratory sports-history montage."
+  transfer_notes: ["Transfer arena-plus-athlete collage construction and white cutout edges.", "Use generic or properly licensed athlete imagery; do not reproduce identifiable likenesses without rights.", "Do not infer the exact oversized script numerals."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-c8d8/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-c8d8/visual-blueprint.json"
+    reconstruction_prompt: "assets/plates/ref-20261210-c8d8/reconstruction-prompt.md"
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
