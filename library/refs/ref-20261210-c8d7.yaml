@@ -15,12 +15,14 @@ quality: {rating: null, uses: 0}
 derived_from: []
 evidence_notes: "Observed visual elements are described in decode-analysis.md. Inferences are labeled. Original source, filename, creator, date, location, ownership and license are unknown. Palette, coordinates and density are estimated from displayed image; original bytes unavailable. Reference-only; no real people identified."
 created: 2026-12-10
-image_path: ""
-image_stored: tier3
-image_upload_status: pending_owner_upload
-blob_sha: null
+image_path: assets/images/ref-20261210-c8d7.jpg
+image_stored: tier2
+image_upload_status: verified
+blob_sha: cdcb94d422c1e9e028a899d6dbe039d5dca50f9b
 asset_layout: per-reference-directory-v1
 source_url: ""
+source_filename: unknown-chat-upload
+source_sha256: null
 source_title: "Chat-uploaded reference image 4"
 creator: unknown
 license: unknown
@@ -145,5 +147,8 @@ visual_brief:
     reconstruction_prompt: "assets/plates/ref-20261210-c8d7/reconstruction-prompt.md"
     fidelity_audit: ""
     correction_prompt: ""
+assets:
+  color_plate: assets/plates/ref-20261210-c8d7/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261210-c8d7/layout-wireframe.svg
 overlays_excluded: []
 privacy_review: passed
