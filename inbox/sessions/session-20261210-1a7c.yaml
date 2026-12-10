@@ -23,13 +23,13 @@ items:
     source_filename: unknown-chat-upload
     source_sha256: null
     intake_mode: multi_upload
-    decode_status: not_started
+    decode_status: decoded
     owner_upload_status: pending_owner_upload
     image_path: ""
     outputs:
       card: library/refs/ref-20261210-c8d5.yaml
       directory: assets/plates/ref-20261210-c8d5/
-    notes: "Received in the same five-image batch; awaiting its individual decode."
+    notes: "Received in the same five-image batch; Decode and per-image text artifacts filed; original upload and verification pending."
   - item_id: image-003
     reference_id: ref-20261210-c8d6
     received_order: 3
@@ -37,13 +37,13 @@ items:
     source_filename: unknown-chat-upload
     source_sha256: null
     intake_mode: multi_upload
-    decode_status: not_started
+    decode_status: decoded
     owner_upload_status: pending_owner_upload
     image_path: ""
     outputs:
       card: library/refs/ref-20261210-c8d6.yaml
       directory: assets/plates/ref-20261210-c8d6/
-    notes: "Received in the same five-image batch; awaiting its individual decode."
+    notes: "Received in the same five-image batch; Decode and per-image text artifacts filed; original upload and verification pending."
   - item_id: image-004
     reference_id: ref-20261210-c8d7
     received_order: 4
@@ -51,13 +51,13 @@ items:
     source_filename: unknown-chat-upload
     source_sha256: null
     intake_mode: multi_upload
-    decode_status: not_started
+    decode_status: decoded
     owner_upload_status: pending_owner_upload
     image_path: ""
     outputs:
       card: library/refs/ref-20261210-c8d7.yaml
       directory: assets/plates/ref-20261210-c8d7/
-    notes: "Received in the same five-image batch; awaiting its individual decode."
+    notes: "Received in the same five-image batch; Decode and per-image text artifacts filed; original upload and verification pending."
   - item_id: image-005
     reference_id: ref-20261210-c8d8
     received_order: 5
@@ -65,10 +65,10 @@ items:
     source_filename: unknown-chat-upload
     source_sha256: null
     intake_mode: multi_upload
-    decode_status: not_started
+    decode_status: decoded
     owner_upload_status: pending_owner_upload
     image_path: ""
     outputs:
       card: library/refs/ref-20261210-c8d8.yaml
       directory: assets/plates/ref-20261210-c8d8/
-    notes: "Received in the same five-image batch; awaiting its individual decode."
+    notes: "Received in the same five-image batch; Decode and per-image text artifacts filed; original upload and verification pending."
