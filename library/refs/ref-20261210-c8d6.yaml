@@ -1,0 +1,73 @@
+id: ref-20261210-c8d6
+schema_version: 1
+type: ref
+title: "Egypt map with port-to-1956 route"
+summary: "Muted archival map of Egypt highlighted in mustard, with a Mediterranean coastal port marker and dotted southbound route to a 1956 point; neighboring countries and Red Sea remain muted."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal]
+mood: [authoritative, nostalgic]
+spectrum: {density: 7, color_count: 3, contrast: 6, ornament: 3, type_variety: 3, motion_energy: 0}
+color_by_role: true
+source: {ref: "supplied in ChatGPT conversation; original provenance unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed visual elements are described in decode-analysis.md. Inferences are labeled. Original source, filename, creator, date, location, ownership and license are unknown. Palette, coordinates and density are estimated from displayed image; original bytes unavailable. Reference-only; no real people identified."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "Chat-uploaded reference image 3"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "A wide vintage-cartographic infographic showing Egypt as a mustard-highlighted territory, with a coastal port marker and a dotted route leading south to a labeled 1956 point."
+  medium: "Flat illustrated map with simplified national boundaries, muted gray-green water, warm parchment land, serif italic geographic labels and clean sans-serif callouts."
+  purpose: "Locate two geographic points within Egypt and connect them through a dotted north–south route."
+  elements:
+    - {name: "Egypt highlighted territory", description: "Large irregular country silhouette filled saturated mustard yellow.", normalized_box: {x1: 21, y1: 7, x2: 70, y2: 89}, approximate_size: "49% × 82%", orientation_alignment: "Irregular geographic polygon; occupies central canvas.", overlaps_layers: ["surrounding countries and sea"], importance: dominant, confidence: high}
+    - {name: "Mediterranean Sea", description: "Dark gray-green sea band across upper portion.", normalized_box: {x1: 14, y1: 0, x2: 71, y2: 20}, approximate_size: "57% × 20%", orientation_alignment: "Horizontal coastal region.", overlaps_layers: ["Egypt coast"], importance: secondary, confidence: high}
+    - {name: "Red Sea", description: "Narrow-to-wide vertical water body along Egypt's eastern edge.", normalized_box: {x1: 56, y1: 32, x2: 79, y2: 100}, approximate_size: "23% × 68%", orientation_alignment: "Long diagonal/vertical water form.", overlaps_layers: ["Egypt and Arabian land"], importance: secondary, confidence: high}
+    - {name: "Port marker", description: "Black dot with pale ring at northern Egypt coast and label PORT with leader.", normalized_box: {x1: 32, y1: 5, x2: 49, y2: 25}, approximate_size: "17% × 20%", orientation_alignment: "Upper-left of map center; leader angles to coastal dot.", overlaps_layers: ["Egypt polygon and sea"], importance: dominant, confidence: high}
+    - {name: "Dotted route", description: "Curving dotted black line from port south toward lower Egypt.", normalized_box: {x1: 48, y1: 22, x2: 55, y2: 76}, approximate_size: "7% × 54%", orientation_alignment: "Near-vertical gently curving route.", overlaps_layers: ["Egypt highlighted territory"], importance: dominant, confidence: high}
+    - {name: "1956 marker and label", description: "Black dot near south of route with white label 1956 and leader.", normalized_box: {x1: 48, y1: 72, x2: 69, y2: 91}, approximate_size: "21% × 19%", orientation_alignment: "Lower center-right; angled leader to dot.", overlaps_layers: ["Egypt and route"], importance: secondary, confidence: high}
+    - {name: "Neighbor labels", description: "LIBYA, ISRAEL, JORDAN, SAUDI ARABIA, SUDAN.", normalized_box: {x1: 7, y1: 24, x2: 97, y2: 96}, approximate_size: "90% × 72%", orientation_alignment: "Muted uppercase labels around Egypt.", overlaps_layers: ["surrounding land"], importance: subtle, confidence: high}
+    - {name: "Egypt label", description: "Large spaced uppercase EGYPT in territory center.", normalized_box: {x1: 33, y1: 49, x2: 48, y2: 58}, approximate_size: "15% × 9%", orientation_alignment: "Centered in yellow land.", overlaps_layers: ["Egypt polygon"], importance: secondary, confidence: high}
+    - {name: "Geographic labels", description: "Mediterranean Sea and Red Sea in italic serif.", normalized_box: {x1: 44, y1: 3, x2: 72, y2: 77}, approximate_size: "28% × 74%", orientation_alignment: "Italic labels following sea regions.", overlaps_layers: ["water shapes"], importance: subtle, confidence: high}
+  exact_text: ["PORT", "Mediterranean Sea", "ISRAEL", "JORDAN", "LIBYA", "EGYPT", "Red Sea", "SAUDI ARABIA", "SUDAN", "1956"]
+  palette:
+    - {hex: "#D8CEB8", share: "38%", role: "aged parchment land", measurement: estimated}
+    - {hex: "#E5B91F", share: "29%", role: "highlighted Egypt", measurement: estimated}
+    - {hex: "#4B514E", share: "18%", role: "sea and dark map features", measurement: estimated}
+    - {hex: "#A9A08D", share: "7%", role: "muted neighboring land", measurement: estimated}
+    - {hex: "#252A27", share: "4%", role: "labels, borders and route", measurement: estimated}
+    - {hex: "#F0E9D9", share: "4%", role: "callout labels and paper highlights", measurement: estimated}
+  lighting: "Flat cartographic illustration with gentle aged-paper shading; no realistic cast shadows."
+  composition: "Egypt's large yellow silhouette dominates the center-left. The Mediterranean is a dark band above; the Red Sea cuts down the right. The route begins near the northern coast and curves south to the 1956 point. Neighboring names occupy peripheral land areas with substantial gaps."
+  positive_space_map: []
+  negative_space_map: []
+  density_and_geometry:
+    occupied_empty_ratio: "58:42"
+    regional_density: ["top-left: 0.45", "top-center: 0.78", "top-right: 0.42", "middle-left: 0.62", "center: 0.94", "middle-right: 0.75", "bottom-left: 0.44", "bottom-center: 0.82", "bottom-right: 0.48"]
+    margins_and_spacing: "Map shapes extend near top and bottom edges; side margins retain muted land labels and open parchment."
+    alignment_axes: ["north-south route axis", "coastal port anchor", "geographic label alignment"]
+    focal_hierarchy: "yellow Egypt silhouette > dotted port-to-south route > PORT and 1956 callouts"
+  camera_language: "Orthographic map projection; stylized simplified geography, not a photographic aerial view."
+  design_philosophy: "A single highlighted territory and a dotted route make geographic sequence readable without a dense legend."
+  transfer_notes:
+    - "Transfer the highlighted-country map treatment and dotted geographic route."
+    - "Keep neighboring territories muted and labels outside the highlighted country where shown."
+    - "Treat the depicted route and year as source graphic content, not verified historical geography."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-c8d6/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-c8d6/visual-blueprint.json"
+    reconstruction_prompt: "assets/plates/ref-20261210-c8d6/reconstruction-prompt.md"
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
