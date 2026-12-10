@@ -1,0 +1,343 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "unknown-chat-upload-4.png",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1000,
+    "height_px": 562,
+    "aspect_ratio": 1.7793594306049823,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "photographic print",
+      "description": "Large monochrome urban construction scene in a pale rectangular photo mount.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 6,
+        "x2": 51,
+        "y2": 90
+      },
+      "orientation_alignment": "Landscape rectangle aligned left; slightly clipped at left and lower edge.",
+      "overlaps_layers": [
+        "construction site",
+        "photo shadow/mount"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "construction site",
+      "description": "Road excavation, cranes/excavators, workers, trucks and city buildings.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 12,
+        "x2": 48,
+        "y2": 86
+      },
+      "orientation_alignment": "Deep urban perspective receding toward upper center.",
+      "overlaps_layers": [
+        "photographic print",
+        "mustard circle"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "mustard circle",
+      "description": "Thick hand-drawn yellow circle around central construction machinery.",
+      "normalized_box": {
+        "x1": 19,
+        "y1": 37,
+        "x2": 39,
+        "y2": 70
+      },
+      "orientation_alignment": "Irregular near-circle; center-left of photo.",
+      "overlaps_layers": [
+        "construction site",
+        "photographic print"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "leader line",
+      "description": "Thin mustard horizontal line from circle toward caption.",
+      "normalized_box": {
+        "x1": 38,
+        "y1": 48,
+        "x2": 56,
+        "y2": 52
+      },
+      "orientation_alignment": "Horizontal, slightly uneven.",
+      "overlaps_layers": [
+        "mustard circle",
+        "caption"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "caption",
+      "description": "Three-line typewriter-style text: “The 1956 / Interstate Act” visually arranged as two lines.",
+      "normalized_box": {
+        "x1": 57,
+        "y1": 39,
+        "x2": 93,
+        "y2": 57
+      },
+      "orientation_alignment": "Right-aligned block, left edge aligned; monospaced type.",
+      "overlaps_layers": [
+        "leader line"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "paper ground",
+      "description": "Warm textured paper across full frame with subtle wear.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Canvas-aligned base.",
+      "overlaps_layers": [
+        "photographic print",
+        "caption"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "photo shadow/mount",
+      "description": "Pale border and soft dark offset shadow around print.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 5,
+        "x2": 55,
+        "y2": 94
+      },
+      "orientation_alignment": "Rectangular mount with lower/right shadow.",
+      "overlaps_layers": [
+        "photographic print",
+        "paper ground"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper-right empty paper",
+      "normalized_box": {
+        "x1": 54,
+        "y1": 0,
+        "x2": 100,
+        "y2": 37
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas",
+        "caption"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "right lower open paper",
+      "normalized_box": {
+        "x1": 56,
+        "y1": 60,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "caption",
+        "canvas"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "upper photo sky/urban haze",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 50,
+        "y2": 15
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "photo edge",
+        "city skyline"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "48:52",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.35,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "top-center",
+        "density": 0.3,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "top-right",
+        "density": 0.12,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.9,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "center",
+        "density": 0.78,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.35,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.7,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.62,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.15,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      }
+    ],
+    "margins": "Image is flush/cropped at left and sits within pale mount; broad right-side paper remains empty around the caption.",
+    "alignment_axes": [
+      "left photo edge",
+      "caption left edge",
+      "horizontal leader"
+    ],
+    "focal_hierarchy": [
+      "circled construction machinery",
+      "archival city construction photo",
+      "1956 Interstate Act caption"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#D7D1C5",
+      "share_estimate": 0.39,
+      "role": "warm gray-beige paper",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#B7B2A7",
+      "share_estimate": 0.18,
+      "role": "photo mount and shadow",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#686963",
+      "share_estimate": 0.15,
+      "role": "grayscale midtones",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#3B3C39",
+      "share_estimate": 0.12,
+      "role": "deep photographic shadows and text",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#929087",
+      "share_estimate": 0.09,
+      "role": "urban haze and concrete",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#CDB51B",
+      "share_estimate": 0.04,
+      "role": "mustard annotation and leader",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#EEE9DF",
+      "share_estimate": 0.03,
+      "role": "mount highlights",
+      "measurement": "estimated"
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "paper ground",
+      "relationship": "Base layer.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "mount and shadow",
+      "relationship": "Layered above paper ground; relationships are visual estimates.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "archival construction photograph",
+      "relationship": "Layered above mount and shadow; relationships are visual estimates.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "yellow circle and leader",
+      "relationship": "Layered above archival construction photograph; relationships are visual estimates.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "caption",
+      "relationship": "Layered above yellow circle and leader; relationships are visual estimates.",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Visual estimates from displayed 1000×562 image; original binary unavailable.",
+    "The caption is transcribed as visible; the image alone does not establish the law's historical details or legal scope."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 1000,
+      "height_px": 562,
+      "viewBox": "0 0 1000 562"
+    },
+    "coordinate_method": "Manual visual estimates from the displayed reference; original binary unavailable.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "No source binary available for exact pixel sampling, OCR or SHA-256.",
+      "Coordinates, palette shares and regional density are visual estimates.",
+      "Human comparison against source and wireframe has not been signed off."
+    ]
+  }
+}

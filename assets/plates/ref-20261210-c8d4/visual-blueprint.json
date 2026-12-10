@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "chat-upload-image-1 (filename unavailable)",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1000,
+    "height_px": 562,
+    "aspect_ratio": 1.7793594306049823,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "main archival crowd photograph",
+      "description": "Large irregularly edged monochrome crowd photograph, slightly skewed and mounted on paper.",
+      "normalized_box": {
+        "x1": 11,
+        "y1": 14,
+        "x2": 87,
+        "y2": 89
+      },
+      "orientation_alignment": "Landscape panel, slight irregular skew; centered with unequal margins.",
+      "overlaps_layers": [
+        "pale mounting fragments"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "circled woman",
+      "description": "Small central figure whose head turns back toward the viewer; do not identify.",
+      "normalized_box": {
+        "x1": 44,
+        "y1": 34,
+        "x2": 54,
+        "y2": 61
+      },
+      "orientation_alignment": "Upright body, head turned back.",
+      "overlaps_layers": [
+        "main archival crowd photograph",
+        "mustard hand-drawn ring"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "mustard hand-drawn ring",
+      "description": "Thick irregular yellow oval surrounding the woman's head and upper torso.",
+      "normalized_box": {
+        "x1": 41,
+        "y1": 29,
+        "x2": 56,
+        "y2": 56
+      },
+      "orientation_alignment": "Near-circular hand-drawn loop.",
+      "overlaps_layers": [
+        "main archival crowd photograph",
+        "circled woman"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "right foreground hat-wearing man",
+      "description": "Large dark grayscale man in a brimmed hat, cropped by lower and right photo edges.",
+      "normalized_box": {
+        "x1": 59,
+        "y1": 43,
+        "x2": 84,
+        "y2": 88
+      },
+      "orientation_alignment": "Three-quarter profile facing left; cropped at photo boundary.",
+      "overlaps_layers": [
+        "monochrome archival crowd photograph"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "pale mounting fragments",
+      "description": "Irregular pale paper/tape strips visible around photograph edges.",
+      "normalized_box": {
+        "x1": 6,
+        "y1": 13,
+        "x2": 92,
+        "y2": 81
+      },
+      "orientation_alignment": "Scattered irregular strips, mainly behind photo.",
+      "overlaps_layers": [
+        "full-frame gray-beige paper ground",
+        "monochrome archival crowd photograph"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper-left exposed paper",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 14,
+        "y2": 47
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edges",
+        "photo and mounting edge"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "upper-right exposed paper",
+      "normalized_box": {
+        "x1": 86,
+        "y1": 0,
+        "x2": 100,
+        "y2": 48
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edges",
+        "photo edge"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "lower-left exposed paper wedge",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 76,
+        "x2": 12,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edges",
+        "photo edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower-right exposed paper corner",
+      "normalized_box": {
+        "x1": 85,
+        "y1": 88,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas edges",
+        "photo edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 58:42 foreground to exposed paper; visual estimate, not pixel segmentation.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.42,
+        "basis": "Visual estimate; photographic content and mounting, excluding paper grain."
+      },
+      {
+        "region": "top-center",
+        "density": 0.78,
+        "basis": "Visual estimate; crowd photograph."
+      },
+      {
+        "region": "top-right",
+        "density": 0.34,
+        "basis": "Visual estimate; photograph edge and exposed paper."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.74,
+        "basis": "Visual estimate; crowd and photo."
+      },
+      {
+        "region": "center",
+        "density": 0.94,
+        "basis": "Visual estimate; focal woman and yellow annotation."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.86,
+        "basis": "Visual estimate; crowd and foreground figure."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.48,
+        "basis": "Visual estimate; photo edge and foreground figures."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.88,
+        "basis": "Visual estimate; dense foreground crowd."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.7,
+        "basis": "Visual estimate; foreground man and photo crop."
+      }
+    ],
+    "margins": "Irregular exposed paper margins; photo begins around x=11%, y=14% and ends around x=87%, y=89%.",
+    "alignment_axes": [
+      "Canvas horizontal and vertical axes",
+      "Slightly skewed photographic panel",
+      "Focal vertical through circled woman"
+    ],
+    "focal_hierarchy": [
+      "Mustard ring and woman inside it",
+      "Crowd photograph",
+      "Right foreground hat-wearing man",
+      "Paper mounting and texture"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#A9A397",
+      "role": "main gray-beige paper ground",
+      "measurement": "estimated",
+      "share_estimate": 0.28
+    },
+    {
+      "hex": "#C2BBAD",
+      "role": "pale paper and mounting fragments",
+      "measurement": "estimated",
+      "share_estimate": 0.18
+    },
+    {
+      "hex": "#77766E",
+      "role": "midtone grayscale photography",
+      "measurement": "estimated",
+      "share_estimate": 0.17
+    },
+    {
+      "hex": "#55554F",
+      "role": "dark crowd and photographic shadow",
+      "measurement": "estimated",
+      "share_estimate": 0.14
+    },
+    {
+      "hex": "#3C3D39",
+      "role": "deep charcoal figures and photo details",
+      "measurement": "estimated",
+      "share_estimate": 0.1
+    },
+    {
+      "hex": "#D0C9BA",
+      "role": "light paper and photographic highlights",
+      "measurement": "estimated",
+      "share_estimate": 0.08
+    },
+    {
+      "hex": "#CDB51B",
+      "role": "mustard-yellow evidence annotation",
+      "measurement": "estimated",
+      "share_estimate": 0.02
+    },
+    {
+      "hex": "#8D897F",
+      "role": "darkened paper edge variation",
+      "measurement": "estimated",
+      "share_estimate": 0.03
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "full-frame gray-beige paper ground",
+      "relationship": "Base surface; visible in all exposed margins.",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "pale mounting/tape fragments",
+      "relationship": "Irregular fragments behind and around the photograph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "monochrome archival crowd photograph",
+      "relationship": "Large skewed rectangular print above the mounting fragments.",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "crowd and foreground figures within photograph",
+      "relationship": "Photographic content; right foreground man is visually closer and overlaps background crowd.",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "mustard hand-drawn annotation ring",
+      "relationship": "Topmost graphic mark around the central woman's head and upper torso.",
+      "confidence": "high"
+    }
+  ],
+  "confidence_notes": [
+    "Coordinates are visual estimates from the displayed 1000 × 562 image, not source-file pixel measurements.",
+    "Palette values and shares are estimated; source bytes were not available for sampling.",
+    "The central figure's exact silhouette is partly blended with nearby crowd figures.",
+    "Original filename, source hash, creator, date, location, license and EXIF are unknown.",
+    "No human visual sign-off has been performed on the wireframe."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 1000,
+      "height_px": 562,
+      "viewBox": "0 0 1000 562"
+    },
+    "coordinate_method": "Manual visual estimation from the displayed source image; boxes are approximate envelopes, not segmentation masks.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Original binary unavailable for pixel measurement or automated analysis.",
+      "SVG is a structural envelope map; it cannot represent exact photographic contours.",
+      "Regional density values are visual estimates, not raw edge density."
+    ]
+  }
+}

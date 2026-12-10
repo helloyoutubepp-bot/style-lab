@@ -1,0 +1,81 @@
+id: ref-20261210-c8d4
+schema_version: 1
+type: ref
+title: "Archival crowd photograph with mustard evidence circle"
+summary: "Monochrome crowded-street photograph mounted on distressed gray-beige paper, with one mustard hand-drawn ring isolating a woman looking back."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal]
+mood: [mysterious, nostalgic, authoritative]
+spectrum: {density: 7, color_count: 2, contrast: 6, ornament: 3, type_variety: 0, motion_energy: 0}
+color_by_role: true
+source: {ref: "supplied in ChatGPT conversation; original provenance unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed: grayscale crowd photograph, aged paper ground, pale mounting fragments, mustard annotation ring, no legible text. Inferred: archival editorial collage and investigative highlighting. Source, creator, date, location, ownership and license are unknown; therefore reference-only. People are not identified. Coordinates and palette are visual estimates because source bytes were not available."
+created: 2026-12-10
+image_path: assets/images/ref-20261210-c8d4.jpg
+image_stored: tier2
+image_upload_status: verified
+blob_sha: 552bbb8b6939a8f4d3b401a5044a3e6f9b8323c1
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_filename: unknown-chat-upload
+source_sha256: null
+source_title: "Chat-uploaded reference image 1"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Wide 16:9 archival documentary still: monochrome crowd photograph on distressed gray-beige paper, with a single mustard-yellow hand-drawn circle."
+  medium: "Photographic print collage with aged paper ground, pale mounting fragments, film grain and marker annotation."
+  purpose: "Direct attention to one individual within a dense crowd."
+  elements:
+    - {name: "main crowd photograph", normalized_box: {x1: 11, y1: 14, x2: 87, y2: 89}, importance: dominant, confidence: high}
+    - {name: "circled woman", normalized_box: {x1: 44, y1: 34, x2: 54, y2: 61}, importance: dominant, confidence: medium}
+    - {name: "mustard ring", normalized_box: {x1: 41, y1: 29, x2: 56, y2: 56}, importance: dominant, confidence: high}
+    - {name: "right foreground man in hat", normalized_box: {x1: 59, y1: 43, x2: 84, y2: 88}, importance: secondary, confidence: high}
+    - {name: "pale mounting fragments", normalized_box: {x1: 6, y1: 13, x2: 92, y2: 81}, importance: subtle, confidence: medium}
+  exact_text: []
+  palette:
+    - {hex: "#A9A397", share: "28%", role: "paper ground", measurement: estimated}
+    - {hex: "#C2BBAD", share: "18%", role: "pale paper and tape", measurement: estimated}
+    - {hex: "#77766E", share: "17%", role: "photographic midtone", measurement: estimated}
+    - {hex: "#55554F", share: "14%", role: "crowd and shadows", measurement: estimated}
+    - {hex: "#3C3D39", share: "10%", role: "deep charcoal", measurement: estimated}
+    - {hex: "#D0C9BA", share: "8%", role: "highlights", measurement: estimated}
+    - {hex: "#CDB51B", share: "2%", role: "evidence annotation", measurement: estimated}
+    - {hex: "#8D897F", share: "3%", role: "edge variation", measurement: estimated}
+  lighting: "Soft diffuse, low-key tonal treatment; subtle photographic grain and darkened edges."
+  composition: "Large slightly skewed landscape print centered on textured paper; woman just left of photo center; yellow ring over the photo; right foreground man provides depth."
+  positive_space_map:
+    - {element: "main crowd photograph", description: "Large skewed monochrome crowd print.", normalized_box: {x1: 11, y1: 14, x2: 87, y2: 89}, approximate_size: "76x75%", orientation_alignment: "Landscape, slightly irregular skew.", overlaps_layers: ["mounting fragments", "paper ground"], importance: dominant, confidence: high}
+    - {element: "circled woman", description: "Figure whose head turns back toward viewer; not identified.", normalized_box: {x1: 44, y1: 34, x2: 54, y2: 61}, approximate_size: "10x27%", orientation_alignment: "Upright body, head turned back.", overlaps_layers: ["crowd photograph", "yellow ring"], importance: dominant, confidence: medium}
+    - {element: "yellow ring", description: "Thick hand-drawn mustard loop around head and upper torso.", normalized_box: {x1: 41, y1: 29, x2: 56, y2: 56}, approximate_size: "15x27%", orientation_alignment: "Irregular oval.", overlaps_layers: ["photograph", "woman"], importance: dominant, confidence: high}
+    - {element: "right foreground man", description: "Dark figure wearing brimmed hat, cropped at photo edges.", normalized_box: {x1: 59, y1: 43, x2: 84, y2: 88}, approximate_size: "25x45%", orientation_alignment: "Three-quarter profile facing left.", overlaps_layers: ["crowd photograph"], importance: secondary, confidence: high}
+  negative_space_map:
+    - {region: "upper-left paper margin", normalized_box: {x1: 0, y1: 0, x2: 14, y2: 47}, approximate_size_shape: "irregular upper-left margin", fill_state: subtle_background_texture, boundary_elements: ["canvas", "photo edge"], balance_essential: true, confidence: high}
+    - {region: "upper-right paper margin", normalized_box: {x1: 86, y1: 0, x2: 100, y2: 48}, approximate_size_shape: "narrow irregular margin", fill_state: subtle_background_texture, boundary_elements: ["canvas", "photo edge"], balance_essential: true, confidence: high}
+    - {region: "lower-left paper wedge", normalized_box: {x1: 0, y1: 76, x2: 12, y2: 100}, approximate_size_shape: "small triangular margin", fill_state: subtle_background_texture, boundary_elements: ["canvas", "photo edge"], balance_essential: true, confidence: medium}
+    - {region: "lower-right paper corner", normalized_box: {x1: 85, y1: 88, x2: 100, y2: 100}, approximate_size_shape: "small exposed corner", fill_state: subtle_background_texture, boundary_elements: ["canvas", "photo edge"], balance_essential: true, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "approximately 58:42, visual estimate"
+    regional_density: ["top-left 0.42", "top-center 0.78", "top-right 0.34", "middle-left 0.74", "center 0.94", "middle-right 0.86", "bottom-left 0.48", "bottom-center 0.88", "bottom-right 0.70"]
+    margins_and_spacing: "Irregular exposed paper margin; photo box x11-87%, y14-89%."
+    alignment_axes: ["canvas axes", "slightly skewed photo", "focal vertical through ring"]
+    focal_hierarchy: ["yellow ring and woman", "crowd photograph", "right foreground man", "paper texture"]
+  camera_language: "Flat documentary graphic presentation of a photographic print; original capture lens and camera are unknown."
+  design_philosophy: "A single restrained annotation isolates a detail inside a complex archival image while preserving the evidence photograph and open paper margins."
+  transfer_notes: ["Transfer the archival print-on-paper construction and one restrained focal annotation.", "Do not copy the source photograph or identify depicted people.", "Do not add labels or decorative evidence elements absent from the reference."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-c8d4/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-c8d4/visual-blueprint.json"
+    reconstruction_prompt: "assets/plates/ref-20261210-c8d4/reconstruction-prompt.md"
+    fidelity_audit: ""
+    correction_prompt: ""
+assets:
+  color_plate: assets/plates/ref-20261210-c8d4/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261210-c8d4/layout-wireframe.svg
+overlays_excluded: []
+privacy_review: passed

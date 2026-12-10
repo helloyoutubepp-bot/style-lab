@@ -1,0 +1,169 @@
+id: ref-20261210-c8d5
+schema_version: 1
+type: ref
+title: "THE SPIKE — minimalist annual cases bar chart"
+summary: "Warm ivory editorial data graphic with oversized condensed THE SPIKE headline and five rising annual bars, the final mustard 2026 bar annotated above 100 thousand cases."
+status: candidate
+school: [editorial, swiss]
+beats: [setup, reveal]
+mood: [authoritative, clinical]
+spectrum: {density: 3, color_count: 2, contrast: 7, ornament: 1, type_variety: 3, motion_energy: 0}
+color_by_role: true
+source: {ref: "supplied in ChatGPT conversation; original provenance unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed visual elements are described in decode-analysis.md. Inferences are labeled. Original source, filename, creator, date, location, ownership and license are unknown. Palette, coordinates and density are estimated from displayed image; original bytes unavailable. Reference-only; no real people identified."
+created: 2026-12-10
+image_path: assets/images/ref-20261210-c8d5.jpg
+image_stored: tier2
+image_upload_status: verified
+blob_sha: 949cb47261bfd3709a636f30f996a1e4274f97bf
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_filename: unknown-chat-upload
+source_sha256: null
+source_title: "Chat-uploaded reference image 2"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "A clean editorial data-visualization still: warm ivory paper, oversized condensed black headline, and a five-bar annual column chart ending in a highlighted mustard bar."
+  medium: "Flat vector-like infographic printed on subtly textured warm cream stock; typography and chart geometry are crisp with a faint grain treatment."
+  purpose: "Communicate a sharp rise in cases through a simple year-by-year bar chart, emphasizing the final year."
+  elements:
+    - {name: "headline", description: "Oversized condensed uppercase title “THE SPIKE” centered across upper third.", normalized_box: {x1: 25, y1: 13, x2: 76, y2: 37}, approximate_size: "51% × 24%", orientation_alignment: "Centered, horizontal baseline; very tall condensed sans serif.", overlaps_layers: ["paper ground"], importance: dominant, confidence: high}
+    - {name: "chart axes", description: "Thin charcoal vertical and horizontal axes with sparse ticks and labels.", normalized_box: {x1: 21, y1: 46, x2: 79, y2: 85}, approximate_size: "58% × 39%", orientation_alignment: "Orthogonal; chart aligned to lower half.", overlaps_layers: ["bars and labels"], importance: secondary, confidence: high}
+    - {name: "bars", description: "Five vertical bars rising left to right for years 2022–2026.", normalized_box: {x1: 25, y1: 46, x2: 75, y2: 84}, approximate_size: "50% × 38%", orientation_alignment: "Evenly spaced vertical rectangles; increasing heights.", overlaps_layers: ["chart axes"], importance: dominant, confidence: high}
+    - {name: "highlight bar", description: "Final 2026 column in mustard yellow, taller than 100 mark.", normalized_box: {x1: 70, y1: 45, x2: 76, y2: 84}, approximate_size: "6% × 39%", orientation_alignment: "Vertical rectangle at far right of chart.", overlaps_layers: ["chart axis, callout"], importance: dominant, confidence: high}
+    - {name: "year labels", description: "2022, 2023, 2024, 2025, 2026 under bars.", normalized_box: {x1: 25, y1: 86, x2: 76, y2: 90}, approximate_size: "51% × 4%", orientation_alignment: "Small dark sans serif, centered under each bar.", overlaps_layers: ["paper ground"], importance: subtle, confidence: high}
+    - {name: "2026 callout", description: "Dark rectangular label “2026” with angled leader to highlighted bar.", normalized_box: {x1: 74, y1: 41, x2: 86, y2: 47}, approximate_size: "12% × 6%", orientation_alignment: "Small label at upper-right of bar.", overlaps_layers: ["highlight bar"], importance: secondary, confidence: high}
+    - {name: "y-axis values", description: "0, 25, 50, 75, 100 labels and short ticks.", normalized_box: {x1: 17, y1: 47, x2: 22, y2: 85}, approximate_size: "5% × 38%", orientation_alignment: "Left-aligned numeric scale.", overlaps_layers: ["axis"], importance: subtle, confidence: high}
+    - {name: "axis descriptor", description: "Two-line “CASES (THOUSANDS)” label above y-axis.", normalized_box: {x1: 14, y1: 39, x2: 22, y2: 45}, approximate_size: "8% × 6%", orientation_alignment: "Small uppercase sans serif.", overlaps_layers: ["paper ground"], importance: subtle, confidence: high}
+  exact_text: ["THE SPIKE", "CASES (THOUSANDS)", "100", "75", "50", "25", "0", "2022", "2023", "2024", "2025", "2026"]
+  palette:
+    - {hex: "#F2EBDD", share: "58%", role: "warm ivory background", measurement: estimated}
+    - {hex: "#171D20", share: "20%", role: "headline and chart ink", measurement: estimated}
+    - {hex: "#27384A", share: "14%", role: "dark blue-gray bars", measurement: estimated}
+    - {hex: "#E7B719", share: "4%", role: "2026 highlight", measurement: estimated}
+    - {hex: "#BDB5A6", share: "2%", role: "paper grain and subtle shadow", measurement: estimated}
+    - {hex: "#FFFFFF", share: "2%", role: "paper highlights", measurement: estimated}
+  lighting: "Even, diffuse flat illumination; paper texture is subtle and no directional shadows dominate."
+  composition: "Oversized title anchors the upper center. The chart occupies the lower middle, with axes and labels carefully spaced. Bars rise from a common baseline; the final mustard column breaks the dark-blue sequence. The right callout sits just above and to the right of that bar."
+  positive_space_map:
+    - element: "headline"
+      description: "Oversized condensed uppercase title “THE SPIKE” centered across upper third."
+      normalized_box: {x1: 25, y1: 13, x2: 76, y2: 37}
+      approximate_size: "51% × 24%"
+      orientation_alignment: "Centered, horizontal baseline; very tall condensed sans serif."
+      overlaps_layers: ["paper ground"]
+      importance: dominant
+      confidence: high
+    - element: "chart axes"
+      description: "Thin charcoal vertical and horizontal axes with sparse ticks and labels."
+      normalized_box: {x1: 21, y1: 46, x2: 79, y2: 85}
+      approximate_size: "58% × 39%"
+      orientation_alignment: "Orthogonal; chart aligned to lower half."
+      overlaps_layers: ["bars and labels"]
+      importance: secondary
+      confidence: high
+    - element: "bars"
+      description: "Five vertical bars rising left to right for years 2022–2026."
+      normalized_box: {x1: 25, y1: 46, x2: 75, y2: 84}
+      approximate_size: "50% × 38%"
+      orientation_alignment: "Evenly spaced vertical rectangles; increasing heights."
+      overlaps_layers: ["chart axes"]
+      importance: dominant
+      confidence: high
+    - element: "highlight bar"
+      description: "Final 2026 column in mustard yellow, taller than 100 mark."
+      normalized_box: {x1: 70, y1: 45, x2: 76, y2: 84}
+      approximate_size: "6% × 39%"
+      orientation_alignment: "Vertical rectangle at far right of chart."
+      overlaps_layers: ["chart axis, callout"]
+      importance: dominant
+      confidence: high
+    - element: "year labels"
+      description: "2022, 2023, 2024, 2025, 2026 under bars."
+      normalized_box: {x1: 25, y1: 86, x2: 76, y2: 90}
+      approximate_size: "51% × 4%"
+      orientation_alignment: "Small dark sans serif, centered under each bar."
+      overlaps_layers: ["paper ground"]
+      importance: subtle
+      confidence: high
+    - element: "2026 callout"
+      description: "Dark rectangular label “2026” with angled leader to highlighted bar."
+      normalized_box: {x1: 74, y1: 41, x2: 86, y2: 47}
+      approximate_size: "12% × 6%"
+      orientation_alignment: "Small label at upper-right of bar."
+      overlaps_layers: ["highlight bar"]
+      importance: secondary
+      confidence: high
+    - element: "y-axis values"
+      description: "0, 25, 50, 75, 100 labels and short ticks."
+      normalized_box: {x1: 17, y1: 47, x2: 22, y2: 85}
+      approximate_size: "5% × 38%"
+      orientation_alignment: "Left-aligned numeric scale."
+      overlaps_layers: ["axis"]
+      importance: subtle
+      confidence: high
+    - element: "axis descriptor"
+      description: "Two-line “CASES (THOUSANDS)” label above y-axis."
+      normalized_box: {x1: 14, y1: 39, x2: 22, y2: 45}
+      approximate_size: "8% × 6%"
+      orientation_alignment: "Small uppercase sans serif."
+      overlaps_layers: ["paper ground"]
+      importance: subtle
+      confidence: high
+  negative_space_map:
+    - region: "upper-left breathing area"
+      normalized_box: {x1: 0, y1: 0, x2: 23, y2: 38}
+      approximate_size_shape: "23% × 38%"
+      fill_state: empty
+      boundary_elements: ["canvas","headline"]
+      balance_essential: true
+      confidence: medium
+    - region: "upper-right breathing area"
+      normalized_box: {x1: 78, y1: 0, x2: 100, y2: 39}
+      approximate_size_shape: "22% × 39%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["canvas","headline"]
+      balance_essential: true
+      confidence: medium
+    - region: "lower-left margin"
+      normalized_box: {x1: 0, y1: 86, x2: 18, y2: 100}
+      approximate_size_shape: "18% × 14%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["canvas","chart"]
+      balance_essential: true
+      confidence: medium
+    - region: "lower-right margin"
+      normalized_box: {x1: 87, y1: 49, x2: 100, y2: 100}
+      approximate_size_shape: "13% × 51%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["canvas","callout"]
+      balance_essential: true
+      confidence: medium
+  density_and_geometry:
+    occupied_empty_ratio: "32:68"
+    regional_density: ["top-left: 0.12", "top-center: 0.38", "top-right: 0.12", "middle-left: 0.28", "center: 0.7", "middle-right: 0.3", "bottom-left: 0.1", "bottom-center: 0.58", "bottom-right: 0.16"]
+    margins_and_spacing: "Headline starts around x25%, y13%; chart spans x21–79%, y46–90%; broad paper margin surrounds all sides."
+    alignment_axes: ["centered title axis", "shared bar baseline", "vertical y-axis"]
+    focal_hierarchy: "oversized THE SPIKE headline > rising bars > mustard 2026 column and callout"
+  camera_language: "Straight-on flat graphic; no camera perspective."
+  design_philosophy: "A minimal data graphic creates a clear visual argument through scale progression and one accent-color exception."
+  transfer_notes:
+    - "Transfer the simple annual bar progression, restrained palette and one highlighted endpoint."
+    - "Keep the data scale, tick labels and year labels legible and accurately placed."
+    - "Do not invent or validate the numerical dataset; the source's numbers are reproduced as visual text only."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-c8d5/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-c8d5/visual-blueprint.json"
+    reconstruction_prompt: "assets/plates/ref-20261210-c8d5/reconstruction-prompt.md"
+    fidelity_audit: ""
+    correction_prompt: ""
+assets:
+  color_plate: assets/plates/ref-20261210-c8d5/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261210-c8d5/layout-wireframe.svg
+overlays_excluded: []
+privacy_review: passed

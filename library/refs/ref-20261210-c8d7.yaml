@@ -1,0 +1,154 @@
+id: ref-20261210-c8d7
+schema_version: 1
+type: ref
+title: "The 1956 Interstate Act — archival construction photograph"
+summary: "Monochrome mid-century urban construction photograph mounted on warm textured paper, with a mustard circle around excavators and a typewriter-style 1956 Interstate Act callout."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal]
+mood: [authoritative, nostalgic]
+spectrum: {density: 5, color_count: 2, contrast: 6, ornament: 3, type_variety: 2, motion_energy: 0}
+color_by_role: true
+source: {ref: "supplied in ChatGPT conversation; original provenance unknown", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed visual elements are described in decode-analysis.md. Inferences are labeled. Original source, filename, creator, date, location, ownership and license are unknown. Palette, coordinates and density are estimated from displayed image; original bytes unavailable. Reference-only; no real people identified."
+created: 2026-12-10
+image_path: assets/images/ref-20261210-c8d7.jpg
+image_stored: tier2
+image_upload_status: verified
+blob_sha: cdcb94d422c1e9e028a899d6dbe039d5dca50f9b
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_filename: unknown-chat-upload
+source_sha256: null
+source_title: "Chat-uploaded reference image 4"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "An archival-photo explainer still: a large black-and-white urban road-construction photograph occupies the left half, while a typewriter-style caption on the right identifies the 1956 Interstate Act."
+  medium: "Grayscale documentary photograph as a mounted print on warm gray-beige paper, with a single mustard marker circle, thin horizontal leader, and black typewriter typography."
+  purpose: "Connect a visible construction scene to a short historical caption."
+  elements:
+    - {name: "photographic print", description: "Large monochrome urban construction scene in a pale rectangular photo mount.", normalized_box: {x1: 0, y1: 6, x2: 51, y2: 90}, approximate_size: "51% × 84%", orientation_alignment: "Landscape rectangle aligned left; slightly clipped at left and lower edge.", overlaps_layers: ["paper ground"], importance: dominant, confidence: high}
+    - {name: "construction site", description: "Road excavation, cranes/excavators, workers, trucks and city buildings.", normalized_box: {x1: 0, y1: 12, x2: 48, y2: 86}, approximate_size: "48% × 74%", orientation_alignment: "Deep urban perspective receding toward upper center.", overlaps_layers: ["within photo"], importance: dominant, confidence: high}
+    - {name: "mustard circle", description: "Thick hand-drawn yellow circle around central construction machinery.", normalized_box: {x1: 19, y1: 37, x2: 39, y2: 70}, approximate_size: "20% × 33%", orientation_alignment: "Irregular near-circle; center-left of photo.", overlaps_layers: ["photo and machinery"], importance: dominant, confidence: high}
+    - {name: "leader line", description: "Thin mustard horizontal line from circle toward caption.", normalized_box: {x1: 38, y1: 48, x2: 56, y2: 52}, approximate_size: "18% × 4%", orientation_alignment: "Horizontal, slightly uneven.", overlaps_layers: ["photo and open background"], importance: secondary, confidence: high}
+    - {name: "caption", description: "Three-line typewriter-style text: “The 1956 / Interstate Act” visually arranged as two lines.", normalized_box: {x1: 57, y1: 39, x2: 93, y2: 57}, approximate_size: "36% × 18%", orientation_alignment: "Right-aligned block, left edge aligned; monospaced type.", overlaps_layers: ["paper ground"], importance: dominant, confidence: high}
+    - {name: "paper ground", description: "Warm textured paper across full frame with subtle wear.", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}, approximate_size: "100% × 100%", orientation_alignment: "Canvas-aligned base.", overlaps_layers: ["all elements"], importance: dominant, confidence: high}
+    - {name: "photo shadow/mount", description: "Pale border and soft dark offset shadow around print.", normalized_box: {x1: 0, y1: 5, x2: 55, y2: 94}, approximate_size: "55% × 89%", orientation_alignment: "Rectangular mount with lower/right shadow.", overlaps_layers: ["paper and photograph"], importance: subtle, confidence: medium}
+  exact_text: ["The 1956", "Interstate Act"]
+  palette:
+    - {hex: "#D7D1C5", share: "39%", role: "warm gray-beige paper", measurement: estimated}
+    - {hex: "#B7B2A7", share: "18%", role: "photo mount and shadow", measurement: estimated}
+    - {hex: "#686963", share: "15%", role: "grayscale midtones", measurement: estimated}
+    - {hex: "#3B3C39", share: "12%", role: "deep photographic shadows and text", measurement: estimated}
+    - {hex: "#929087", share: "9%", role: "urban haze and concrete", measurement: estimated}
+    - {hex: "#CDB51B", share: "4%", role: "mustard annotation and leader", measurement: estimated}
+    - {hex: "#EEE9DF", share: "3%", role: "mount highlights", measurement: estimated}
+  lighting: "Soft diffuse daylight within archival photograph; flat overhead presentation of the print with a subtle lower-right mounting shadow."
+  composition: "Photograph and mount dominate the left 50%. The yellow ring encloses construction machinery near the center-left. A thin yellow leader crosses into the right-side negative space and terminates beside the black monospaced caption. The right half is intentionally sparse."
+  positive_space_map:
+    - element: "photographic print"
+      description: "Large monochrome urban construction scene in a pale rectangular photo mount."
+      normalized_box: {x1: 0, y1: 6, x2: 51, y2: 90}
+      approximate_size: "51% × 84%"
+      orientation_alignment: "Landscape rectangle aligned left; slightly clipped at left and lower edge."
+      overlaps_layers: ["paper ground"]
+      importance: dominant
+      confidence: high
+    - element: "construction site"
+      description: "Road excavation, cranes/excavators, workers, trucks and city buildings."
+      normalized_box: {x1: 0, y1: 12, x2: 48, y2: 86}
+      approximate_size: "48% × 74%"
+      orientation_alignment: "Deep urban perspective receding toward upper center."
+      overlaps_layers: ["within photo"]
+      importance: dominant
+      confidence: high
+    - element: "mustard circle"
+      description: "Thick hand-drawn yellow circle around central construction machinery."
+      normalized_box: {x1: 19, y1: 37, x2: 39, y2: 70}
+      approximate_size: "20% × 33%"
+      orientation_alignment: "Irregular near-circle; center-left of photo."
+      overlaps_layers: ["photo and machinery"]
+      importance: dominant
+      confidence: high
+    - element: "leader line"
+      description: "Thin mustard horizontal line from circle toward caption."
+      normalized_box: {x1: 38, y1: 48, x2: 56, y2: 52}
+      approximate_size: "18% × 4%"
+      orientation_alignment: "Horizontal, slightly uneven."
+      overlaps_layers: ["photo and open background"]
+      importance: secondary
+      confidence: high
+    - element: "caption"
+      description: "Three-line typewriter-style text: “The 1956 / Interstate Act” visually arranged as two lines."
+      normalized_box: {x1: 57, y1: 39, x2: 93, y2: 57}
+      approximate_size: "36% × 18%"
+      orientation_alignment: "Right-aligned block, left edge aligned; monospaced type."
+      overlaps_layers: ["paper ground"]
+      importance: dominant
+      confidence: high
+    - element: "paper ground"
+      description: "Warm textured paper across full frame with subtle wear."
+      normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}
+      approximate_size: "100% × 100%"
+      orientation_alignment: "Canvas-aligned base."
+      overlaps_layers: ["all elements"]
+      importance: dominant
+      confidence: high
+    - element: "photo shadow/mount"
+      description: "Pale border and soft dark offset shadow around print."
+      normalized_box: {x1: 0, y1: 5, x2: 55, y2: 94}
+      approximate_size: "55% × 89%"
+      orientation_alignment: "Rectangular mount with lower/right shadow."
+      overlaps_layers: ["paper and photograph"]
+      importance: subtle
+      confidence: medium
+  negative_space_map:
+    - region: "upper-right empty paper"
+      normalized_box: {x1: 54, y1: 0, x2: 100, y2: 37}
+      approximate_size_shape: "46% × 37%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["canvas","caption"]
+      balance_essential: true
+      confidence: medium
+    - region: "right lower open paper"
+      normalized_box: {x1: 56, y1: 60, x2: 100, y2: 100}
+      approximate_size_shape: "44% × 40%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["caption","canvas"]
+      balance_essential: true
+      confidence: medium
+    - region: "upper photo sky/urban haze"
+      normalized_box: {x1: 0, y1: 0, x2: 50, y2: 15}
+      approximate_size_shape: "50% × 15%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["photo edge","city skyline"]
+      balance_essential: false
+      confidence: medium
+  density_and_geometry:
+    occupied_empty_ratio: "48:52"
+    regional_density: ["top-left: 0.35", "top-center: 0.3", "top-right: 0.12", "middle-left: 0.9", "center: 0.78", "middle-right: 0.35", "bottom-left: 0.7", "bottom-center: 0.62", "bottom-right: 0.15"]
+    margins_and_spacing: "Image is flush/cropped at left and sits within pale mount; broad right-side paper remains empty around the caption."
+    alignment_axes: ["left photo edge", "caption left edge", "horizontal leader"]
+    focal_hierarchy: "circled construction machinery > archival city construction photo > 1956 Interstate Act caption"
+  camera_language: "Flat straight-on presentation of a printed archival photograph; the photograph itself shows an elevated oblique view down a city construction corridor."
+  design_philosophy: "An evidence photograph plus one annotation and one concise caption creates a clear explanatory connection."
+  transfer_notes:
+    - "Transfer the photo-plus-caption split layout and restrained annotation system."
+    - "Keep the photograph on the left and text in the open right field."
+    - "Do not invent additional construction labels or explanatory text."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-c8d7/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-c8d7/visual-blueprint.json"
+    reconstruction_prompt: "assets/plates/ref-20261210-c8d7/reconstruction-prompt.md"
+    fidelity_audit: ""
+    correction_prompt: ""
+assets:
+  color_plate: assets/plates/ref-20261210-c8d7/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261210-c8d7/layout-wireframe.svg
+overlays_excluded: []
+privacy_review: passed
