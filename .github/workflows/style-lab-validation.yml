@@ -30,12 +30,12 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Check out repository history for baseline comparison
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -62,7 +62,7 @@ jobs:
 
       - name: Upload rendered visual review artifact
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: style-lab-visual-review-${{ github.run_number }}
           path: validation-artifacts/
