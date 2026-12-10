@@ -22,9 +22,7 @@
         "y2": 37
       },
       "orientation_alignment": "Centered, horizontal baseline; very tall condensed sans serif.",
-      "overlaps_layers": [
-        "paper ground"
-      ],
+      "overlaps_layers": [],
       "importance": "dominant",
       "confidence": "high"
     },
@@ -39,7 +37,7 @@
       },
       "orientation_alignment": "Orthogonal; chart aligned to lower half.",
       "overlaps_layers": [
-        "bars and labels"
+        "bars"
       ],
       "importance": "secondary",
       "confidence": "high"
@@ -55,7 +53,8 @@
       },
       "orientation_alignment": "Evenly spaced vertical rectangles; increasing heights.",
       "overlaps_layers": [
-        "chart axes"
+        "chart axes",
+        "year labels"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -71,7 +70,8 @@
       },
       "orientation_alignment": "Vertical rectangle at far right of chart.",
       "overlaps_layers": [
-        "chart axis, callout"
+        "bars",
+        "2026 callout"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -87,7 +87,7 @@
       },
       "orientation_alignment": "Small dark sans serif, centered under each bar.",
       "overlaps_layers": [
-        "paper ground"
+        "bars"
       ],
       "importance": "subtle",
       "confidence": "high"
@@ -119,7 +119,7 @@
       },
       "orientation_alignment": "Left-aligned numeric scale.",
       "overlaps_layers": [
-        "axis"
+        "chart axes"
       ],
       "importance": "subtle",
       "confidence": "high"
@@ -135,7 +135,7 @@
       },
       "orientation_alignment": "Small uppercase sans serif.",
       "overlaps_layers": [
-        "paper ground"
+        "chart axes"
       ],
       "importance": "subtle",
       "confidence": "high"
