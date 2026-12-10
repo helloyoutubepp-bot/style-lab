@@ -1,0 +1,494 @@
+id: ref-20261210-d1e9
+schema_version: 1
+type: ref
+title: contraluz_1804.jpg
+summary: 'Pale-blue editorial collage: students with scribbled-out faces ride a monochrome factory conveyor from a SISTEMA EDUCATIVO intake through a PROMOCIONA gate, emerging with APROBADO sheets.'
+status: candidate
+school:
+- editorial
+- retro-print
+beats:
+- setup
+- reveal
+mood:
+- clinical
+- urgent
+spectrum:
+  density: 6
+  color_count: 3
+  contrast: 8
+  ornament: 5
+  type_variety: 3
+  motion_energy: 4
+color_by_role: true
+source:
+  ref: ''
+  kind: client
+rights: reference-only
+quality:
+  rating: null
+  uses: 0
+derived_from: []
+evidence_notes: Visible content observed; purpose, medium, school and scores inferred. Palette sampled with code. Provenance and license unknown; publisher wordmark visible.
+created: '2026-12-10'
+image_path: ''
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: contraluz_1804.jpg
+source_sha256: 49109c5fb879006b63d5e2b2ac799886e80af3a51d799fbca03379c80d349f27
+asset_layout: per-reference-directory-v1
+source_url: ''
+source_title: ''
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: 'Pale-blue editorial collage: students with scribbled-out faces ride a monochrome factory conveyor from a SISTEMA EDUCATIVO intake through a PROMOCIONA gate, emerging with APROBADO sheets.'
+  medium: 'Digital editorial photo-collage: monochrome photo cutouts, flat colour discs, halftone panels, paper texture, hand-drawn strokes.'
+  purpose: 'Inferred: editorial illustration critiquing automatic school promotion.'
+  elements:
+  - Pale blue textured ground
+  - Two yellow-orange circles
+  - Two tilted halftone panels
+  - Intake housing
+  - Toothed-wheel conveyor
+  - Promotion gate with knobs
+  - Warning beacon
+  - Exit walkway
+  - Eight walking figures with backpacks
+  - White face scribbles
+  - APROBADO sheets
+  - Black looping scribbles
+  exact_text:
+  - SISTEMA EDUCATIVO
+  - PROMOCIONA
+  - APROBADO (on three held sheets; the first is small and distorted, middle letters less certain)
+  - THEOBJECTIVE (publisher wordmark, overlay)
+  palette:
+  - hex: '#BFE8EC'
+    role: pale blue paper ground
+    measurement: sampled
+    share_estimate: 0.2529
+  - hex: '#FBBD4F'
+    role: yellow-orange circles and sign lettering
+    measurement: sampled
+    share_estimate: 0.1556
+  - hex: '#AFD4D7'
+    role: shaded blue / halftone field
+    measurement: sampled
+    share_estimate: 0.1515
+  - hex: '#20201F'
+    role: black ink, deep photo shadow
+    measurement: sampled
+    share_estimate: 0.1321
+  - hex: '#7C7870'
+    role: machine and photo midtone grey
+    measurement: sampled
+    share_estimate: 0.0948
+  - hex: '#CCEEF1'
+    role: light paper highlight
+    measurement: sampled
+    share_estimate: 0.0672
+  lighting: Flat graphic ground; photo cutouts keep their own contrasty monochrome light.
+  composition: Single left-to-right processing band across the middle third, split by a tall gate; open pale ground above and below.
+  positive_space_map:
+  - element: Left halftone panel
+    description: Tilted dot-screen panel behind the intake and conveyor
+    normalized_box:
+      x1: 2.1
+      y1: 20.0
+      x2: 45.4
+      y2: 100.0
+    orientation_alignment: tilted counter-clockwise, runs off bottom edge
+    overlaps_layers:
+    - Upper-left yellow circle
+    importance: subtle
+    confidence: medium
+  - element: Upper-left yellow circle
+    description: Flat yellow-orange disc behind the entering queue
+    normalized_box:
+      x1: 10.2
+      y1: 8.9
+      x2: 44.2
+      y2: 71.1
+    orientation_alignment: upper-left of centre
+    overlaps_layers:
+    - Left halftone panel
+    importance: secondary
+    confidence: medium
+  - element: Lower-right yellow circle
+    description: Flat yellow-orange disc behind gate and walkway
+    normalized_box:
+      x1: 52.7
+      y1: 51.1
+      x2: 85.0
+      y2: 100.0
+    orientation_alignment: lower-right, cropped by bottom edge
+    overlaps_layers:
+    - Right halftone panel
+    importance: secondary
+    confidence: medium
+  - element: Right halftone panel
+    description: Large tilted dot-screen panel behind gate and beacon
+    normalized_box:
+      x1: 45.4
+      y1: 0.0
+      x2: 92.5
+      y2: 88.1
+    orientation_alignment: tilted clockwise, runs off top edge
+    overlaps_layers:
+    - Lower-right yellow circle
+    importance: subtle
+    confidence: medium
+  - element: Intake housing
+    description: Grey block-like machine mouth with dark opening
+    normalized_box:
+      x1: 7.0
+      y1: 27.7
+      x2: 25.0
+      y2: 71.4
+    orientation_alignment: upright with slight perspective
+    overlaps_layers:
+    - Left halftone panel
+    - Upper-left yellow circle
+    importance: secondary
+    confidence: high
+  - element: Toothed-wheel conveyor
+    description: Belt carried on six spoked wheels
+    normalized_box:
+      x1: 11.4
+      y1: 59.0
+      x2: 55.4
+      y2: 79.3
+    orientation_alignment: slopes gently down to the right
+    overlaps_layers:
+    - Intake housing
+    - Left halftone panel
+    importance: dominant
+    confidence: high
+  - element: Exit walkway
+    description: Dark slatted belt leaving the gate
+    normalized_box:
+      x1: 61.4
+      y1: 69.3
+      x2: 100.0
+      y2: 79.0
+    orientation_alignment: slopes gently down, exits right edge
+    overlaps_layers:
+    - Lower-right yellow circle
+    importance: secondary
+    confidence: high
+  - element: Promotion gate
+    description: Weathered grey metal portal with control knobs
+    normalized_box:
+      x1: 55.4
+      y1: 20.7
+      x2: 71.7
+      y2: 81.5
+    orientation_alignment: upright vertical axis
+    overlaps_layers:
+    - Right halftone panel
+    - Toothed-wheel conveyor
+    - Lower-right yellow circle
+    - Exit walkway
+    importance: dominant
+    confidence: high
+  - element: Entering figure 1
+    description: Long-haired figure with backpack emerging from intake
+    normalized_box:
+      x1: 15.2
+      y1: 37.6
+      x2: 21.3
+      y2: 60.4
+    orientation_alignment: profile, walking right
+    overlaps_layers:
+    - Intake housing
+    - Toothed-wheel conveyor
+    importance: secondary
+    confidence: high
+  - element: Entering figure 2
+    description: Figure with black backpack holding paper
+    normalized_box:
+      x1: 23.6
+      y1: 36.1
+      x2: 30.4
+      y2: 60.9
+    orientation_alignment: profile, walking right
+    overlaps_layers:
+    - Toothed-wheel conveyor
+    importance: secondary
+    confidence: high
+  - element: Entering figure 3
+    description: Figure with black backpack and hooded top
+    normalized_box:
+      x1: 31.5
+      y1: 34.5
+      x2: 38.4
+      y2: 61.0
+    orientation_alignment: profile, walking right
+    overlaps_layers:
+    - Toothed-wheel conveyor
+    importance: secondary
+    confidence: high
+  - element: Entering figure 4
+    description: Tallest figure, backpack and paper in hand
+    normalized_box:
+      x1: 39.5
+      y1: 31.1
+      x2: 47.7
+      y2: 61.3
+    orientation_alignment: profile, walking right
+    overlaps_layers:
+    - Toothed-wheel conveyor
+    - Upper-left yellow circle
+    importance: secondary
+    confidence: high
+  - element: Entering figure 5
+    description: Long-haired figure approaching the gate
+    normalized_box:
+      x1: 49.2
+      y1: 32.4
+      x2: 55.4
+      y2: 61.5
+    orientation_alignment: profile, walking right
+    overlaps_layers:
+    - Toothed-wheel conveyor
+    - Right halftone panel
+    importance: secondary
+    confidence: high
+  - element: Exiting figure 1
+    description: Capped figure stepping out of the gate with stamped sheet
+    normalized_box:
+      x1: 63.9
+      y1: 37.9
+      x2: 74.0
+      y2: 71.4
+    orientation_alignment: profile, walking right
+    overlaps_layers:
+    - Promotion gate
+    - Exit walkway
+    importance: dominant
+    confidence: high
+  - element: Exiting figure 2
+    description: Figure holding stamped sheet
+    normalized_box:
+      x1: 74.8
+      y1: 38.1
+      x2: 82.8
+      y2: 72.7
+    orientation_alignment: three-quarter, walking right
+    overlaps_layers:
+    - Exit walkway
+    importance: secondary
+    confidence: high
+  - element: Exiting figure 3
+    description: Figure holding the largest, clearest stamped sheet
+    normalized_box:
+      x1: 85.4
+      y1: 37.3
+      x2: 95.2
+      y2: 73.8
+    orientation_alignment: three-quarter, walking right
+    overlaps_layers:
+    - Exit walkway
+    importance: dominant
+    confidence: high
+  - element: SISTEMA EDUCATIVO label
+    description: Black condensed capitals on grey lintel
+    normalized_box:
+      x1: 11.7
+      y1: 28.0
+      x2: 24.8
+      y2: 36.1
+    orientation_alignment: near-horizontal, slight tilt
+    overlaps_layers:
+    - Intake housing
+    importance: dominant
+    confidence: high
+  - element: PROMOCIONA sign
+    description: Yellow condensed capitals on grey rectangle
+    normalized_box:
+      x1: 55.7
+      y1: 25.2
+      x2: 70.2
+      y2: 32.1
+    orientation_alignment: horizontal
+    overlaps_layers:
+    - Promotion gate
+    importance: dominant
+    confidence: high
+  - element: Warning beacon
+    description: Rotating-light cutout on white card with three or more grey rays
+    normalized_box:
+      x1: 63.8
+      y1: 8.9
+      x2: 73.5
+      y2: 21.5
+    orientation_alignment: centred above gate
+    overlaps_layers:
+    - Promotion gate
+    - Right halftone panel
+    importance: secondary
+    confidence: medium
+  - element: White face scribbles
+    description: Hand-drawn white strokes obscuring each of eight faces
+    normalized_box:
+      x1: 17.1
+      y1: 31.9
+      x2: 92.7
+      y2: 45.9
+    orientation_alignment: follows the heads left to right
+    overlaps_layers:
+    - Entering figure 1
+    - Entering figure 2
+    - Entering figure 3
+    - Entering figure 4
+    - Entering figure 5
+    - Exiting figure 1
+    - Exiting figure 2
+    - Exiting figure 3
+    importance: secondary
+    confidence: high
+  - element: APROBADO sheets
+    description: Three white sheets with grey rectangular stamps
+    normalized_box:
+      x1: 68.7
+      y1: 44.4
+      x2: 95.0
+      y2: 56.7
+    orientation_alignment: each slightly tilted
+    overlaps_layers:
+    - Exiting figure 1
+    - Exiting figure 2
+    - Exiting figure 3
+    importance: secondary
+    confidence: high
+  - element: Upper-left black scribble
+    description: Thin looping hand-drawn black line
+    normalized_box:
+      x1: 2.1
+      y1: 1.8
+      x2: 18.2
+      y2: 26.4
+    orientation_alignment: diagonal rising stroke
+    overlaps_layers:
+    - Upper-left yellow circle
+    importance: subtle
+    confidence: high
+  - element: Lower black scribble
+    description: Long flat looping black line under the gate
+    normalized_box:
+      x1: 40.2
+      y1: 76.3
+      x2: 83.9
+      y2: 85.3
+    orientation_alignment: near-horizontal
+    overlaps_layers:
+    - Lower-right yellow circle
+    - Promotion gate
+    importance: subtle
+    confidence: high
+  negative_space_map:
+  - region: Top-centre sky
+    normalized_box:
+      x1: 21.7
+      y1: 0.0
+      x2: 45.0
+      y2: 8.6
+    fill_state: subtle_background_texture
+    boundary_elements:
+    - Upper-left black scribble
+    - Upper-left yellow circle
+    - Right halftone panel
+    balance_essential: true
+    confidence: medium
+  - region: Top-right corner
+    normalized_box:
+      x1: 92.7
+      y1: 0.0
+      x2: 100.0
+      y2: 36.3
+    fill_state: subtle_background_texture
+    boundary_elements:
+    - Right halftone panel
+    - Exiting figure 3
+    balance_essential: true
+    confidence: medium
+  - region: Lower-left corner
+    normalized_box:
+      x1: 0.0
+      y1: 74.1
+      x2: 9.2
+      y2: 100.0
+    fill_state: subtle_background_texture
+    boundary_elements:
+    - Left halftone panel
+    - canvas edge
+    balance_essential: true
+    confidence: medium
+  - region: Lower-right field
+    normalized_box:
+      x1: 86.7
+      y1: 80.0
+      x2: 100.0
+      y2: 92.6
+    fill_state: subtle_background_texture
+    boundary_elements:
+    - Exit walkway
+    - publisher wordmark
+    - Lower-right yellow circle
+    balance_essential: true
+    confidence: medium
+  density_and_geometry:
+    occupied_empty_ratio: Approx. 55% occupied / 45% open (colour fields and halftone counted as background)
+    regional_density:
+    - region: top-left
+      density: 0.3
+    - region: top-center
+      density: 0.2
+    - region: top-right
+      density: 0.25
+    - region: middle-left
+      density: 0.8
+    - region: center
+      density: 0.85
+    - region: middle-right
+      density: 0.75
+    - region: bottom-left
+      density: 0.3
+    - region: bottom-center
+      density: 0.45
+    - region: bottom-right
+      density: 0.25
+    margins_and_spacing: Wordmark inset about 3% from right and 4% from bottom; walkway bleeds off the right edge; halftone panels bleed off top and bottom; intake starts 7% from left.
+    alignment_axes:
+    - Gently descending left-to-right conveyor line (floor about y=59 at intake to y=74 at exit)
+    - Vertical gate axis near x=63
+    - Diagonal pairing of the two yellow circles, upper-left to lower-right
+    focal_hierarchy:
+    - Machine and queue as one left-to-right band
+    - PROMOCIONA gate and beacon
+    - SISTEMA EDUCATIVO label
+    - APROBADO sheets on exiting figures
+  camera_language: Side-on flat staging with slight perspective on the machine; no depth of field.
+  design_philosophy: 'One visual metaphor read in one pass: pupils as units on a production line.'
+  transfer_notes:
+  - Show a system as a literal machine with one clear input, gate and output.
+  - Keep photo material monochrome and let one warm accent and a pale cool ground carry the colour.
+  - Signal change of state across the gate with a repeated prop held by the outgoing figures.
+  - Do not copy the wordmark, the exact wording or the source photographs.
+  reconstruction_artifacts:
+    analysis: assets/plates/ref-20261210-d1e9/decode-analysis.md
+    visual_blueprint: assets/plates/ref-20261210-d1e9/visual-blueprint.json
+    reconstruction_prompt: ''
+    fidelity_audit: ''
+    correction_prompt: ''
+overlays_excluded:
+- THEOBJECTIVE publisher wordmark, bottom right (excluded from palette)
+privacy_review: passed
+assets:
+  color_plate: assets/plates/ref-20261210-d1e9/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261210-d1e9/layout-wireframe.svg
+batch_id: batch-20261210-contraluz-pair
+session_id: session-20261210-6379
