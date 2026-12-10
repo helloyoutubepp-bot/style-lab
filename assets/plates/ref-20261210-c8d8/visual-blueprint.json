@@ -23,7 +23,8 @@
       },
       "orientation_alignment": "Full-frame flat ground.",
       "overlaps_layers": [
-        "all collage elements"
+        "oversized ochre script numerals",
+        "Staples Center arena photo"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -39,7 +40,8 @@
       },
       "orientation_alignment": "Oversized horizontal script, cropped by top edge.",
       "overlaps_layers": [
-        "arena and cutouts"
+        "peach background",
+        "Staples Center arena photo"
       ],
       "importance": "dominant",
       "confidence": "medium"
@@ -55,7 +57,10 @@
       },
       "orientation_alignment": "Wide frontal low-angle arena facade; cropped by lower edge.",
       "overlaps_layers": [
-        "peach background and figures"
+        "peach background",
+        "Lakers jersey 6 player cutout",
+        "Lakers jersey 24 player cutout",
+        "Phoenix jersey 32 player cutout"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -71,7 +76,8 @@
       },
       "orientation_alignment": "Vertical cutout, cropped at top.",
       "overlaps_layers": [
-        "script and arena"
+        "oversized ochre script numerals",
+        "Staples Center arena photo"
       ],
       "importance": "secondary",
       "confidence": "high"
@@ -87,7 +93,8 @@
       },
       "orientation_alignment": "Upright action pose, overlaps arena and script.",
       "overlaps_layers": [
-        "arena, script"
+        "Staples Center arena photo",
+        "oversized ochre script numerals"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -103,7 +110,8 @@
       },
       "orientation_alignment": "Bent athletic stance; overlaps arena facade.",
       "overlaps_layers": [
-        "arena"
+        "Staples Center arena photo",
+        "Lakers jersey 6 player cutout"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -119,7 +127,7 @@
       },
       "orientation_alignment": "Upright shooting pose; cropped near lower/right edge.",
       "overlaps_layers": [
-        "arena"
+        "Staples Center arena photo"
       ],
       "importance": "secondary",
       "confidence": "high"
@@ -135,7 +143,7 @@
       },
       "orientation_alignment": "Near-circular, slightly perspective-distorted.",
       "overlaps_layers": [
-        "arena facade"
+        "Staples Center arena photo"
       ],
       "importance": "secondary",
       "confidence": "high"
@@ -151,7 +159,9 @@
       },
       "orientation_alignment": "Irregular die-cut borders tracing silhouettes.",
       "overlaps_layers": [
-        "all corresponding figures"
+        "Lakers jersey 6 player cutout",
+        "Lakers jersey 24 player cutout",
+        "Phoenix jersey 32 player cutout"
       ],
       "importance": "secondary",
       "confidence": "high"
@@ -167,7 +177,8 @@
       },
       "orientation_alignment": "Horizontal architectural sign; partially hidden by player cutouts.",
       "overlaps_layers": [
-        "arena photo"
+        "Staples Center arena photo",
+        "Lakers jersey 6 player cutout"
       ],
       "importance": "subtle",
       "confidence": "medium"
