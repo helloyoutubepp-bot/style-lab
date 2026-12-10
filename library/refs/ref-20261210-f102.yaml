@@ -1,0 +1,148 @@
+id: ref-20261210-f102
+schema_version: 1
+type: ref
+title: "Dhaka City of Movement Travel Poster"
+summary: "Warm ivory Dhaka travel poster with red sun, historic architecture, grayscale rickshaw driver, ornate colorful rickshaw, food and a river boat."
+status: candidate
+school: [editorial, retro-print]
+beats: [title_card, setup, transition]
+mood: [warm, authoritative, nostalgic, playful]
+spectrum: {density: 7, color_count: 8, contrast: 8, ornament: 7, type_variety: 4, motion_energy: 2}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed features are separated from interpretation. Coordinates, palette shares and density are visual estimates. Source SHA-256 and native dimensions measured from the supplied mounted image file."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: "download(2).jpg"
+source_sha256: 20096202b84e7d1a21db94bb178bfa5922c7815cb55d0edc6797aef73e32f535
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Contemporary editorial travel poster presenting Dhaka through historic architecture, cycle-rickshaw culture, street food and river transport."
+  medium: "Photographic cutouts, printed-paper textures and graphic elements; digital compositing inferred."
+  purpose: "City identity and travel-promotion poster; inferred from title and subject grouping."
+  elements: ["Title and subtitle", "Red sun and birds", "Historic pink building", "Grayscale rickshaw driver", "Ornate rickshaw", "Road sign", "Tea and food plate", "Boat and water"]
+  exact_text: ["DHAKA", "THE CITY OF MOVEMENT", "নবাবপুর রোড", "Nawabpur Road"]
+  palette:
+    - {hex: "#F2EDE3", role: "warm ivory", measurement: estimated}
+    - {hex: "#173F3B", role: "deep green title", measurement: estimated}
+    - {hex: "#C84032", role: "red sun", measurement: estimated}
+    - {hex: "#D77F72", role: "pink architecture", measurement: estimated}
+    - {hex: "#D4A52E", role: "mustard geometry", measurement: estimated}
+    - {hex: "#16847D", role: "teal geometry", measurement: estimated}
+    - {hex: "#292927", role: "grayscale subjects", measurement: estimated}
+    - {hex: "#B7AFA1", role: "architectural midtones", measurement: estimated}
+  lighting: "Matte paper presentation; source cutouts retain their own tonal lighting."
+  composition: "Warm ivory Dhaka travel poster with red sun, historic architecture, grayscale rickshaw driver, ornate colorful rickshaw, food and a river boat. Generous ivory outer margins, especially around title and lower corners; collage concentrated in central 75% of canvas. Approximately 55:45 occupied-to-open background; visual estimate."
+  positive_space_map:
+    - element: "Title and subtitle"
+      description: "Visible title and subtitle element; approximate visual envelope."
+      normalized_box: {x1: 57, y1: 3, x2: 97, y2: 19}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["ivory background", "geometric circles and dotted textures", "distant grayscale architecture"]
+      importance: secondary
+      confidence: medium
+    - element: "Red sun and birds"
+      description: "Visible red sun and birds element; approximate visual envelope."
+      normalized_box: {x1: 15, y1: 14, x2: 47, y2: 34}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["ivory background", "geometric circles and dotted textures", "distant grayscale architecture"]
+      importance: secondary
+      confidence: medium
+    - element: "Historic pink building"
+      description: "Visible historic pink building element; approximate visual envelope."
+      normalized_box: {x1: 24, y1: 13, x2: 87, y2: 55}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["ivory background", "geometric circles and dotted textures", "distant grayscale architecture"]
+      importance: dominant
+      confidence: medium
+    - element: "Grayscale rickshaw driver"
+      description: "Visible grayscale rickshaw driver element; approximate visual envelope."
+      normalized_box: {x1: 12, y1: 29, x2: 46, y2: 82}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["ivory background", "geometric circles and dotted textures", "distant grayscale architecture"]
+      importance: secondary
+      confidence: medium
+    - element: "Ornate rickshaw"
+      description: "Visible ornate rickshaw element; approximate visual envelope."
+      normalized_box: {x1: 34, y1: 35, x2: 76, y2: 79}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["ivory background", "geometric circles and dotted textures", "distant grayscale architecture"]
+      importance: dominant
+      confidence: medium
+    - element: "Road sign"
+      description: "Visible road sign element; approximate visual envelope."
+      normalized_box: {x1: 75, y1: 40, x2: 96, y2: 53}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["ivory background", "geometric circles and dotted textures", "distant grayscale architecture"]
+      importance: secondary
+      confidence: medium
+    - element: "Tea and food plate"
+      description: "Visible tea and food plate element; approximate visual envelope."
+      normalized_box: {x1: 66, y1: 54, x2: 91, y2: 73}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["ivory background", "geometric circles and dotted textures", "distant grayscale architecture"]
+      importance: secondary
+      confidence: medium
+    - element: "Boat and water"
+      description: "Visible boat and water element; approximate visual envelope."
+      normalized_box: {x1: 26, y1: 78, x2: 79, y2: 96}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["ivory background", "geometric circles and dotted textures", "distant grayscale architecture"]
+      importance: secondary
+      confidence: medium
+  negative_space_map:
+    - region: "Upper-left ivory margin"
+      normalized_box: {x1: 0, y1: 0, x2: 22, y2: 13}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+    - region: "Upper-right title margin"
+      normalized_box: {x1: 84, y1: 19, x2: 100, y2: 35}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+    - region: "Lower-left margin"
+      normalized_box: {x1: 0, y1: 83, x2: 20, y2: 100}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+    - region: "Lower-right margin"
+      normalized_box: {x1: 82, y1: 83, x2: 100, y2: 100}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 55:45 occupied-to-open background; visual estimate."
+    regional_density: [{region: "top-left", density: 0.75}, {region: "top-center", density: 0.7}, {region: "top-right", density: 0.75}, {region: "middle-left", density: 0.85}, {region: "middle-center", density: 0.9}, {region: "middle-right", density: 0.8}, {region: "bottom-left", density: 0.85}, {region: "bottom-center", density: 0.85}, {region: "bottom-right", density: 0.75}]
+    margins_and_spacing: "Generous ivory outer margins, especially around title and lower corners; collage concentrated in central 75% of canvas."
+    alignment_axes: ["Primary composition axis", "Secondary overlapping collage axis"]
+    focal_hierarchy: ["DHAKA title", "Historic pink building", "Driver and ornate rickshaw", "Boat", "Food and tea"]
+  camera_language: "Flat editorial photomontage; multiple source-image perspectives do not share one camera viewpoint."
+  design_philosophy: "Juxtapose archival print material and photographic cutouts with a deliberately controlled focal hierarchy; classification is interpretive."
+  transfer_notes: ["Transfer general principles of paper layering, cutout scale, tonal contrast and visual hierarchy.", "Do not reproduce source-specific photographs, text, marks or exact composition in unrelated work."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-f102/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-f102/visual-blueprint.json"
+    reconstruction_prompt: "assets/plates/ref-20261210-f102/reconstruction-prompt.md"
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: "assets/plates/ref-20261210-f102/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261210-f102/layout-wireframe.svg"
