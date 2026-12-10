@@ -72,3 +72,31 @@ items:
       card: library/refs/ref-20261210-27a8.yaml
       directory: assets/plates/ref-20261210-27a8/
     notes: "Decoded independently; owner upload pending at assets/images/ref-20261210-27a8.jpg."
+  - item_id: image-006
+    reference_id: ref-20261210-2c71
+    received_order: 6
+    received_at: '2026-12-10'
+    source_filename: "1000180667.jpg"
+    source_sha256: d3a10e6b4466348dd0c2a28ba44dcd2ec0fcc08e6a9b46eb2085ec24ecb14e0e
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-2c71.yaml
+      directory: assets/plates/ref-20261210-2c71/
+    notes: "Decoded independently; owner upload pending at assets/images/ref-20261210-2c71.jpg."
+  - item_id: image-007
+    reference_id: ref-20261210-9f4b
+    received_order: 7
+    received_at: '2026-12-10'
+    source_filename: "1000180668.jpg"
+    source_sha256: 3b61d886044cc3fd69a06599c6087fcbc623b25bace31f8065dfcfdec95806b3
+    intake_mode: sequential_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-9f4b.yaml
+      directory: assets/plates/ref-20261210-9f4b/
+    notes: "Decoded independently; owner upload pending at assets/images/ref-20261210-9f4b.jpg."

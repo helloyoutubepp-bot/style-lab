@@ -1,0 +1,172 @@
+id: ref-20261210-9f4b
+schema_version: 1
+type: ref
+title: "Three-era political portrait and document collage"
+summary: "Ivory archival collage juxtaposing three monochrome political portraits, handwritten financial notes, a typed letter and institutional architecture with blue and red graphic bars"
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal, transition]
+mood: [authoritative, curious, nostalgic]
+spectrum: {density: 6, color_count: 5, contrast: 7, ornament: 5, type_variety: 5, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed visual features are described separately from inferred purpose/production. Source provenance and creator were not supplied; rights remain reference-only. Palette values and spatial estimates are approximate."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Landscape-to-near-square ivory editorial collage. Three monochrome portraits from different eras are layered across the center, with handwritten notes, a typed letter, government-building photographs and small red/blue geometric accents."
+  medium: "Observed: grayscale photographic and engraved portrait reproductions, archival paper textures, typewritten and handwritten document imagery, cut-paper color bars and circular accents. Inferred: digitally composited archival editorial graphic."
+  purpose: "Inferred: historical comparison or political continuity narrative, using portraits and institutional/document fragments to connect different periods."
+  elements:
+    - {name: "Left portrait panel", description: "Large grayscale historical portrait with handwritten writing visible at bottom.", box: {x1: 11, y1: 18, x2: 29, y2: 70}, orientation: "upright, rectangular crop", layers: ["blue backing panel", "center portrait"], importance: secondary, confidence: high}
+    - {name: "Center-left portrait", description: "Smaller engraved-looking grayscale figure in formal clothing.", box: {x1: 28, y1: 24, x2: 44, y2: 60}, orientation: "upright, narrow crop", layers: ["left portrait panel", "purple vertical accent"], importance: secondary, confidence: high}
+    - {name: "Right-center portrait", description: "Large grayscale modern-era suited portrait, dominant in foreground.", box: {x1: 49, y1: 19, x2: 78, y2: 73}, orientation: "upright, slightly tilted", layers: ["red vertical bar", "typed letter", "White House photograph"], importance: dominant, confidence: high}
+    - {name: "Typed letter", description: "Pale document with small typewriter text in upper-right background.", box: {x1: 68, y1: 0, x2: 100, y2: 35}, orientation: "horizontal, cropped by top/right edges", layers: ["right-center portrait"], importance: subtle, confidence: medium}
+    - {name: "Institutional building photographs", description: "Grayscale architecture fragments at lower left and lower right.", box: {x1: 0, y1: 55, x2: 100, y2: 82}, orientation: "horizontal strips", layers: ["portrait panels", "black framing lines"], importance: secondary, confidence: medium}
+    - {name: "Handwritten financial notes", description: "Tall handwritten calculations below left portrait.", box: {x1: 14, y1: 60, x2: 37, y2: 100}, orientation: "vertical flow", layers: ["left portrait panel"], importance: secondary, confidence: medium}
+    - {name: "Blue and red geometric accents", description: "Blue backing rectangle, red vertical bar, red/blue circles, black arrow and lines.", box: {x1: 7, y1: 12, x2: 100, y2: 78}, orientation: "horizontal/vertical graphic marks", layers: ["portrait panels", "document photographs"], importance: subtle, confidence: high}
+  exact_text:
+    - "Upper-right letter: [unclear: small typewritten text; fragments are not reliably legible]"
+    - "Handwritten notes: [unclear: handwritten figures and calculations]"
+    - "Black right-pointing arrow symbol"
+  palette:
+    - {hex: "#E4E0D8", role: "ivory paper ground", share_estimate: 0.58, measurement: estimated}
+    - {hex: "#C5C1BB", role: "document and photo midtones", share_estimate: 0.19, measurement: estimated}
+    - {hex: "#131A24", role: "near-black portrait and linework", share_estimate: 0.12, measurement: estimated}
+    - {hex: "#174E91", role: "blue backing accent", share_estimate: 0.04, measurement: estimated}
+    - {hex: "#C9272C", role: "red vertical accent and circle", share_estimate: 0.04, measurement: estimated}
+    - {hex: "#4A3154", role: "muted purple accent", share_estimate: 0.03, measurement: estimated}
+  lighting: "Observed: flat, even illumination across paper and photographs, with mild simulated shadows under cutouts. Inferred: soft upper-left ambient light; grayscale tonal contrast carries the hierarchy."
+  composition: "Layered but relatively open horizontal arrangement. The left portrait group sits over a blue frame; a large modern portrait dominates center-right, backed by a red bar. The typed letter occupies the upper-right corner and institutional architecture anchors the lower-right. A small arrow at upper-left points right, reinforcing a left-to-right reading path."
+  positive_space_map:
+    - element: "Left portrait panel"
+      description: "Large grayscale portrait with handwritten lower edge."
+      normalized_box: {x1: 11, y1: 18, x2: 29, y2: 70}
+      approximate_size: "about 18% wide × 52% high"
+      orientation_alignment: "upright rectangle"
+      overlaps_layers: ["blue backing panel", "center portrait"]
+      importance: secondary
+      confidence: high
+    - element: "Center-left portrait"
+      description: "Smaller grayscale engraved portrait."
+      normalized_box: {x1: 28, y1: 24, x2: 44, y2: 60}
+      approximate_size: "about 16% wide × 36% high"
+      orientation_alignment: "upright rectangle"
+      overlaps_layers: ["left portrait panel", "purple accent"]
+      importance: secondary
+      confidence: high
+    - element: "Right-center portrait"
+      description: "Large foreground monochrome suited portrait."
+      normalized_box: {x1: 49, y1: 19, x2: 78, y2: 73}
+      approximate_size: "about 29% wide × 54% high"
+      orientation_alignment: "upright, slightly tilted"
+      overlaps_layers: ["red bar", "typed letter", "building photograph"]
+      importance: dominant
+      confidence: high
+    - element: "Typed letter"
+      description: "Small typewritten document at upper right."
+      normalized_box: {x1: 68, y1: 0, x2: 100, y2: 35}
+      approximate_size: "about 32% wide × 35% high"
+      orientation_alignment: "horizontal, cropped"
+      overlaps_layers: ["right-center portrait"]
+      importance: subtle
+      confidence: medium
+    - element: "Building photographs"
+      description: "Grayscale architecture along lower edges."
+      normalized_box: {x1: 0, y1: 55, x2: 100, y2: 82}
+      approximate_size: "about 100% wide × 27% high"
+      orientation_alignment: "horizontal strips"
+      overlaps_layers: ["portrait panels", "black lines"]
+      importance: secondary
+      confidence: medium
+    - element: "Handwritten notes"
+      description: "Tall handwritten ledger/calculation fragment."
+      normalized_box: {x1: 14, y1: 60, x2: 37, y2: 100}
+      approximate_size: "about 23% wide × 40% high"
+      orientation_alignment: "vertical"
+      overlaps_layers: ["left portrait panel"]
+      importance: secondary
+      confidence: medium
+    - element: "Graphic accents"
+      description: "Blue frame, red bar, colored circles, arrow and black lines."
+      normalized_box: {x1: 7, y1: 12, x2: 100, y2: 78}
+      approximate_size: "about 93% wide × 66% high"
+      orientation_alignment: "mixed geometric directions"
+      overlaps_layers: ["portrait panels", "documents"]
+      importance: subtle
+      confidence: high
+  negative_space_map:
+    - region: "Upper-center open paper"
+      normalized_box: {x1: 24, y1: 0, x2: 66, y2: 18}
+      approximate_size_shape: "approximately 42% × 18% canvas envelope"
+      fill_state: subtle_background_texture
+      boundary_elements: ["left portrait group", "typed letter", "arrow"]
+      balance_essential: true
+      confidence: medium
+    - region: "Center lower open strip"
+      normalized_box: {x1: 39, y1: 74, x2: 65, y2: 100}
+      approximate_size_shape: "approximately 26% × 26% canvas envelope"
+      fill_state: subtle_background_texture
+      boundary_elements: ["handwritten notes", "right portrait", "lower building edge"]
+      balance_essential: true
+      confidence: medium
+    - region: "Far-right margin"
+      normalized_box: {x1: 95, y1: 83, x2: 100, y2: 100}
+      approximate_size_shape: "approximately 5% × 17% canvas envelope"
+      fill_state: subtle_background_texture
+      boundary_elements: ["right building photo", "outer canvas edge"]
+      balance_essential: false
+      confidence: medium
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 62% occupied / 38% open ground; broad ivory intervals remain between clusters."
+    regional_density:
+      - {region: "top-left", density: 0.24, basis: "visual estimate of foreground element coverage; paper grain excluded"}
+      - {region: "top-center", density: 0.19, basis: "visual estimate of foreground element coverage; paper grain excluded"}
+      - {region: "top-right", density: 0.52, basis: "visual estimate of foreground element coverage; paper grain excluded"}
+      - {region: "middle-left", density: 0.75, basis: "visual estimate of foreground element coverage; paper grain excluded"}
+      - {region: "middle-center", density: 0.81, basis: "visual estimate of foreground element coverage; paper grain excluded"}
+      - {region: "middle-right", density: 0.86, basis: "visual estimate of foreground element coverage; paper grain excluded"}
+      - {region: "bottom-left", density: 0.65, basis: "visual estimate of foreground element coverage; paper grain excluded"}
+      - {region: "bottom-center", density: 0.28, basis: "visual estimate of foreground element coverage; paper grain excluded"}
+      - {region: "bottom-right", density: 0.73, basis: "visual estimate of foreground element coverage; paper grain excluded"}
+    margins_and_spacing: "Large ivory ground remains visible around the central collage. The letter is cropped at the top/right. Building strips extend to side edges; handwritten notes continue beyond the lower edge."
+    alignment_axes:
+      - "Main eye path moves left-to-right from arrow and historic portraits to the large right portrait."
+      - "Blue and red vertical bars provide counterbalancing vertical axes."
+      - "Lower architecture creates a horizontal baseline."
+    focal_hierarchy:
+      - "1. Large right-center monochrome portrait"
+      - "2. Two historical portrait reproductions at left"
+      - "3. Typed letter and handwritten notes"
+      - "4. Institutional building photographs and colored graphic marks"
+  camera_language: "Flat, straight-on graphic plane; no photographic depth-of-field. Individual archival photographs retain their own original perspective."
+  design_philosophy: "Use one dominant portrait or headline as the anchor, then support it with context-bearing archival fragments. Restrained red/blue graphic marks connect otherwise separate evidence layers."
+  transfer_notes:
+    - "Adapt the hierarchy, paper layering, monochrome archival treatment and restrained accent geometry."
+    - "Treat the exact portraits, documents, map details, institutional imagery and wording as source-specific; do not reproduce them without rights clearance."
+    - "Keep negative paper intervals open; do not fill them with decorative material."
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-9f4b/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-9f4b/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+
+assets:
+  color_plate: assets/plates/ref-20261210-9f4b/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261210-9f4b/layout-wireframe.svg
+

@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "1000180668.jpg",
+    "sha256": "3b61d886044cc3fd69a06599c6087fcbc623b25bace31f8065dfcfdec95806b3",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1536,
+    "height_px": 1075,
+    "aspect_ratio": 1.4288372,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "Left portrait panel",
+      "description": "Large grayscale portrait with handwritten lower edge.",
+      "normalized_box": {
+        "x1": 11,
+        "y1": 18,
+        "x2": 29,
+        "y2": 70
+      },
+      "orientation_alignment": "upright rectangle",
+      "overlaps_layers": [
+        "blue backing panel",
+        "center portrait"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Center-left portrait",
+      "description": "Smaller grayscale engraved portrait.",
+      "normalized_box": {
+        "x1": 28,
+        "y1": 24,
+        "x2": 44,
+        "y2": 60
+      },
+      "orientation_alignment": "upright rectangle",
+      "overlaps_layers": [
+        "left portrait panel",
+        "purple accent"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Right-center portrait",
+      "description": "Large foreground monochrome suited portrait.",
+      "normalized_box": {
+        "x1": 49,
+        "y1": 19,
+        "x2": 78,
+        "y2": 73
+      },
+      "orientation_alignment": "upright, slightly tilted",
+      "overlaps_layers": [
+        "red bar",
+        "typed letter",
+        "building photograph"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Typed letter",
+      "description": "Small typewritten document at upper right.",
+      "normalized_box": {
+        "x1": 68,
+        "y1": 0,
+        "x2": 100,
+        "y2": 35
+      },
+      "orientation_alignment": "horizontal, cropped",
+      "overlaps_layers": [
+        "right-center portrait"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "Building photographs",
+      "description": "Grayscale architecture along lower edges.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 55,
+        "x2": 100,
+        "y2": 82
+      },
+      "orientation_alignment": "horizontal strips",
+      "overlaps_layers": [
+        "portrait panels",
+        "black lines"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Handwritten notes",
+      "description": "Tall handwritten ledger/calculation fragment.",
+      "normalized_box": {
+        "x1": 14,
+        "y1": 60,
+        "x2": 37,
+        "y2": 100
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "left portrait panel"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Graphic accents",
+      "description": "Blue frame, red bar, colored circles, arrow and black lines.",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 12,
+        "x2": 100,
+        "y2": 78
+      },
+      "orientation_alignment": "mixed geometric directions",
+      "overlaps_layers": [
+        "portrait panels",
+        "documents"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper-center open paper",
+      "normalized_box": {
+        "x1": 24,
+        "y1": 0,
+        "x2": 66,
+        "y2": 18
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "left portrait group",
+        "typed letter",
+        "arrow"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Center lower open strip",
+      "normalized_box": {
+        "x1": 39,
+        "y1": 74,
+        "x2": 65,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "handwritten notes",
+        "right portrait",
+        "lower building edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Far-right margin",
+      "normalized_box": {
+        "x1": 95,
+        "y1": 83,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "right building photo",
+        "outer canvas edge"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 62% occupied / 38% open ground; broad ivory intervals remain between clusters.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.24,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "top-center",
+        "density": 0.19,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "top-right",
+        "density": 0.52,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.75,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "middle-center",
+        "density": 0.81,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.86,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.65,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.28,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.73,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      }
+    ],
+    "margins": "Large ivory ground remains visible around the central collage. The letter is cropped at the top/right. Building strips extend to side edges; handwritten notes continue beyond the lower edge.",
+    "alignment_axes": [
+      "Main eye path moves left-to-right from arrow and historic portraits to the large right portrait.",
+      "Blue and red vertical bars provide counterbalancing vertical axes.",
+      "Lower architecture creates a horizontal baseline."
+    ],
+    "focal_hierarchy": [
+      "1. Large right-center monochrome portrait",
+      "2. Two historical portrait reproductions at left",
+      "3. Typed letter and handwritten notes",
+      "4. Institutional building photographs and colored graphic marks"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#E4E0D8",
+      "role": "ivory paper ground",
+      "measurement": "estimated",
+      "share_estimate": 0.58
+    },
+    {
+      "hex": "#C5C1BB",
+      "role": "document and photo midtones",
+      "measurement": "estimated",
+      "share_estimate": 0.19
+    },
+    {
+      "hex": "#131A24",
+      "role": "near-black portrait and linework",
+      "measurement": "estimated",
+      "share_estimate": 0.12
+    },
+    {
+      "hex": "#174E91",
+      "role": "blue backing accent",
+      "measurement": "estimated",
+      "share_estimate": 0.04
+    },
+    {
+      "hex": "#C9272C",
+      "role": "red vertical accent and circle",
+      "measurement": "estimated",
+      "share_estimate": 0.04
+    },
+    {
+      "hex": "#4A3154",
+      "role": "muted purple accent",
+      "measurement": "estimated",
+      "share_estimate": 0.03
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Ivory paper ground",
+      "relationship": "Base surface.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Rear institutional architecture and typed letter",
+      "relationship": "Low-contrast background fragments.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Blue backing panel and red vertical bar",
+      "relationship": "Color blocks sit behind portrait photographs.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Left portrait panel and center-left portrait",
+      "relationship": "Overlapping historical portrait cluster.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "Right-center portrait",
+      "relationship": "Foreground dominant portrait overlaps red bar and background document.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "Handwritten notes",
+      "relationship": "Lower-left document fragment partially under portrait cluster.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "Black arrow, lines and colored circles",
+      "relationship": "Graphic accents placed above paper/photo layers.",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": "Pillow inspection",
+    "sha256": "Computed from uploaded JPEG bytes",
+    "exif": "No EXIF entries found",
+    "palette": "Estimated visually; quantized RGB colors used only as supporting context, not as semantic swatches."
+  },
+  "confidence_notes": [
+    "Bounding boxes are approximate visual envelopes measured on the supplied raster; not pixel segmentation.",
+    "Small map/document text is not reliably legible.",
+    "Source provenance and license were not supplied; rights default to reference-only."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 1536,
+      "height_px": 1075,
+      "viewBox": "0 0 1536 1075"
+    },
+    "coordinate_method": "Manual visual estimation from the supplied raster; top-left origin; boxes are envelopes.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Manual estimates; not measured object segmentation.",
+      "Human side-by-side wireframe review has not occurred.",
+      "This is a standard decode, not a reconstruction approval."
+    ]
+  }
+}

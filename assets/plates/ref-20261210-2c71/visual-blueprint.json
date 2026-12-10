@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "1000180667.jpg",
+    "sha256": "d3a10e6b4466348dd0c2a28ba44dcd2ec0fcc08e6a9b46eb2085ec24ecb14e0e",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1536,
+    "height_px": 864,
+    "aspect_ratio": 1.7777778,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "Ochre headline strip",
+      "description": "Torn ochre title panel.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 12,
+        "x2": 58,
+        "y2": 38
+      },
+      "orientation_alignment": "wide horizontal band",
+      "overlaps_layers": [
+        "chamber photograph",
+        "portrait cutout"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Suited figure",
+      "description": "Monochrome cutout with red outline and eye bar.",
+      "normalized_box": {
+        "x1": 36,
+        "y1": 4,
+        "x2": 92,
+        "y2": 100
+      },
+      "orientation_alignment": "upright; lower body cropped",
+      "overlaps_layers": [
+        "headline strip",
+        "map fragment",
+        "chamber photograph"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Chamber photograph",
+      "description": "Grayscale parliamentary seating image.",
+      "normalized_box": {
+        "x1": 9,
+        "y1": 32,
+        "x2": 57,
+        "y2": 86
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "headline strip",
+        "suited figure",
+        "red underline"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Map fragment",
+      "description": "Aged map at rear right.",
+      "normalized_box": {
+        "x1": 70,
+        "y1": 15,
+        "x2": 97,
+        "y2": 76
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "suited figure"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "NEW ORDER label",
+      "description": "Small tilted paper label.",
+      "normalized_box": {
+        "x1": 5,
+        "y1": 36,
+        "x2": 20,
+        "y2": 47
+      },
+      "orientation_alignment": "tilted",
+      "overlaps_layers": [
+        "chamber photograph"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "Red underline",
+      "description": "Rough red stroke.",
+      "normalized_box": {
+        "x1": 8,
+        "y1": 80,
+        "x2": 42,
+        "y2": 88
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "chamber photograph"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper-left paper margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 55,
+        "y2": 10
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "outer canvas edge",
+        "headline strip"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-right crop margin",
+      "normalized_box": {
+        "x1": 92,
+        "y1": 78,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "map fragment",
+        "figure crop",
+        "outer canvas edge"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 78% occupied / 22% open ground; estimate from visible foreground envelopes, not pixel segmentation.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.48,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "top-center",
+        "density": 0.65,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "top-right",
+        "density": 0.74,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.78,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "middle-center",
+        "density": 0.82,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.93,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.72,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.85,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.83,
+        "basis": "Visual estimate of foreground element coverage; paper grain excluded."
+      }
+    ],
+    "margins": "Narrow top and side margins; figure intentionally bleeds beyond bottom edge. Headline nearly touches left edge. Chamber photograph has a rough paper margin.",
+    "alignment_axes": [
+      "Headline baseline runs horizontally across upper-left.",
+      "Portrait vertical axis sits right of center.",
+      "Chamber seating arcs create a secondary curved axis."
+    ],
+    "focal_hierarchy": [
+      "1. Large red-outlined monochrome figure",
+      "2. Ochre POWER TRANSFORMED headline",
+      "3. Parliamentary chamber",
+      "4. Historical map and NEW ORDER label"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#E6DCCB",
+      "role": "warm paper ground",
+      "measurement": "estimated",
+      "share_estimate": 0.28
+    },
+    {
+      "hex": "#C4A34A",
+      "role": "ochre headline field",
+      "measurement": "estimated",
+      "share_estimate": 0.22
+    },
+    {
+      "hex": "#171614",
+      "role": "black type and portrait ink",
+      "measurement": "estimated",
+      "share_estimate": 0.18
+    },
+    {
+      "hex": "#A69A83",
+      "role": "aged map and photograph midtone",
+      "measurement": "estimated",
+      "share_estimate": 0.16
+    },
+    {
+      "hex": "#B73536",
+      "role": "red contour and underline accent",
+      "measurement": "estimated",
+      "share_estimate": 0.06
+    },
+    {
+      "hex": "#F2EEE5",
+      "role": "paper highlights",
+      "measurement": "estimated",
+      "share_estimate": 0.1
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Warm paper ground",
+      "relationship": "Base surface.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Rear map and pale archival paper scraps",
+      "relationship": "Map is behind portrait.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Parliamentary chamber photograph",
+      "relationship": "Sits above background and beneath headline/portrait.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Ochre headline strip",
+      "relationship": "Overlaps upper chamber image.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "NEW ORDER label",
+      "relationship": "Floats over chamber's upper-left edge.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "Red underline",
+      "relationship": "Runs across chamber's lower edge.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "Monochrome suited figure",
+      "relationship": "Foreground cutout overlaps title, chamber and map.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "Black eye bar and red contour",
+      "relationship": "Graphic marks attached to portrait cutout.",
+      "confidence": "medium"
+    }
+  ],
+  "tool_observations": {
+    "dimensions": "Pillow inspection",
+    "sha256": "Computed from uploaded JPEG bytes",
+    "exif": "No EXIF entries found",
+    "palette": "Estimated visually; quantized RGB colors used only as supporting context, not as semantic swatches."
+  },
+  "confidence_notes": [
+    "Bounding boxes are approximate visual envelopes measured on the supplied raster; not pixel segmentation.",
+    "Small map/document text is not reliably legible.",
+    "Source provenance and license were not supplied; rights default to reference-only."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 1536,
+      "height_px": 864,
+      "viewBox": "0 0 1536 864"
+    },
+    "coordinate_method": "Manual visual estimation from the supplied raster; top-left origin; boxes are envelopes.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Manual estimates; not measured object segmentation.",
+      "Human side-by-side wireframe review has not occurred.",
+      "This is a standard decode, not a reconstruction approval."
+    ]
+  }
+}
