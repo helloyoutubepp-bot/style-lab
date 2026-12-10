@@ -1,6 +1,6 @@
 session_id: session-20261210-1a7c
 opened: 2026-12-10
-status: active
+status: complete
 items:
   - item_id: image-001
     reference_id: ref-20261210-c8d4
@@ -10,12 +10,12 @@ items:
     source_sha256: null
     intake_mode: multi_upload
     decode_status: decoded
-    owner_upload_status: pending_owner_upload
-    image_path: ""
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261210-c8d4.jpg"
     outputs:
       card: library/refs/ref-20261210-c8d4.yaml
       directory: assets/plates/ref-20261210-c8d4/
-    notes: "Decode documented; owner original upload and verification pending."
+    notes: "Owner upload verified; Git blob SHA 552bbb8b6939a8f4d3b401a5044a3e6f9b8323c1."
   - item_id: image-002
     reference_id: ref-20261210-c8d5
     received_order: 2
@@ -24,12 +24,12 @@ items:
     source_sha256: null
     intake_mode: multi_upload
     decode_status: decoded
-    owner_upload_status: pending_owner_upload
-    image_path: ""
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261210-c8d5.jpg"
     outputs:
       card: library/refs/ref-20261210-c8d5.yaml
       directory: assets/plates/ref-20261210-c8d5/
-    notes: "Received in the same five-image batch; Decode and per-image text artifacts filed; original upload and verification pending."
+    notes: "Owner upload verified; Git blob SHA 949cb47261bfd3709a636f30f996a1e4274f97bf."
   - item_id: image-003
     reference_id: ref-20261210-c8d6
     received_order: 3
@@ -38,12 +38,12 @@ items:
     source_sha256: null
     intake_mode: multi_upload
     decode_status: decoded
-    owner_upload_status: pending_owner_upload
-    image_path: ""
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261210-c8d6.jpg"
     outputs:
       card: library/refs/ref-20261210-c8d6.yaml
       directory: assets/plates/ref-20261210-c8d6/
-    notes: "Received in the same five-image batch; Decode and per-image text artifacts filed; original upload and verification pending."
+    notes: "Owner upload verified; Git blob SHA 579c3adb894f6f0c604b2f7c9f27a7b7442d1b33."
   - item_id: image-004
     reference_id: ref-20261210-c8d7
     received_order: 4
@@ -52,12 +52,12 @@ items:
     source_sha256: null
     intake_mode: multi_upload
     decode_status: decoded
-    owner_upload_status: pending_owner_upload
-    image_path: ""
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261210-c8d7.jpg"
     outputs:
       card: library/refs/ref-20261210-c8d7.yaml
       directory: assets/plates/ref-20261210-c8d7/
-    notes: "Received in the same five-image batch; Decode and per-image text artifacts filed; original upload and verification pending."
+    notes: "Owner upload verified; Git blob SHA cdcb94d422c1e9e028a899d6dbe039d5dca50f9b."
   - item_id: image-005
     reference_id: ref-20261210-c8d8
     received_order: 5
@@ -66,9 +66,9 @@ items:
     source_sha256: null
     intake_mode: multi_upload
     decode_status: decoded
-    owner_upload_status: pending_owner_upload
-    image_path: ""
+    owner_upload_status: verified
+    image_path: "assets/images/ref-20261210-c8d8.jpg"
     outputs:
       card: library/refs/ref-20261210-c8d8.yaml
       directory: assets/plates/ref-20261210-c8d8/
-    notes: "Received in the same five-image batch; Decode and per-image text artifacts filed; original upload and verification pending."
+    notes: "Owner upload verified; Git blob SHA f49782b1ea5a80b40df6c56cf3b576b94744dd8b."
