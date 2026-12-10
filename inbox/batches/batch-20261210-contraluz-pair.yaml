@@ -1,6 +1,6 @@
 session_id: session-20261210-6379
 created: '2026-12-10'
-status: pending_owner_upload
+status: complete
 intake_mode: multi_upload
 items:
 - item_id: image-001
@@ -9,7 +9,7 @@ items:
   source_sha256: 49109c5fb879006b63d5e2b2ac799886e80af3a51d799fbca03379c80d349f27
   rights: reference-only
   decode_status: decoded
-  owner_upload_status: pending_owner_upload
+  owner_upload_status: verified
   expected_image_path: assets/images/ref-20261210-d1e9.jpg
   card: library/refs/ref-20261210-d1e9.yaml
   plate_directory: assets/plates/ref-20261210-d1e9/
