@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "Vintage Collage Illustration.jpg",
+    "sha256": "e3334960e29853b9fefbcdb2b62a866f51feef0fb19dae0e6341647ef39d34fb",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 736,
+    "aspect_ratio": 1,
+    "orientation": "square"
+  },
+  "positive_space_map": [
+    {
+      "element": "SOCIAL and MEDIA heading",
+      "description": "Visible social and media heading element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 7,
+        "x2": 56,
+        "y2": 19
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "beige paper",
+        "technical grid",
+        "botanical fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Botanical cluster",
+      "description": "Visible botanical cluster element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 7,
+        "x2": 31,
+        "y2": 37
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "beige paper",
+        "technical grid",
+        "botanical fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Technical grid",
+      "description": "Visible technical grid element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 54,
+        "y1": 5,
+        "x2": 98,
+        "y2": 48
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "beige paper",
+        "technical grid",
+        "botanical fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Rome photograph",
+      "description": "Visible rome photograph element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 29,
+        "y1": 20,
+        "x2": 91,
+        "y2": 66
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "beige paper",
+        "technical grid",
+        "botanical fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Broken column",
+      "description": "Visible broken column element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 9,
+        "y1": 30,
+        "x2": 40,
+        "y2": 79
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "beige paper",
+        "technical grid",
+        "botanical fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Received Rome stamp",
+      "description": "Visible received rome stamp element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 70,
+        "y1": 9,
+        "x2": 97,
+        "y2": 33
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "beige paper",
+        "technical grid",
+        "botanical fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Cherub sculpture",
+      "description": "Visible cherub sculpture element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 34,
+        "y1": 62,
+        "x2": 62,
+        "y2": 88
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "beige paper",
+        "technical grid",
+        "botanical fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Right botanical and torn paper",
+      "description": "Visible right botanical and torn paper element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 75,
+        "y1": 53,
+        "x2": 100,
+        "y2": 82
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "beige paper",
+        "technical grid",
+        "botanical fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Trending and modern caption",
+      "description": "Visible trending and modern caption element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 68,
+        "x2": 58,
+        "y2": 82
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "beige paper",
+        "technical grid",
+        "botanical fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper-center beige gaps",
+      "normalized_box": {
+        "x1": 32,
+        "y1": 0,
+        "x2": 58,
+        "y2": 18
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements",
+        "Canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-left paper margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 83,
+        "x2": 30,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements",
+        "Canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-right breathing area",
+      "normalized_box": {
+        "x1": 63,
+        "y1": 84,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements",
+        "Canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 70:30 occupied-to-open paper; visual estimate.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.75,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "top-center",
+        "density": 0.7,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "top-right",
+        "density": 0.75,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.85,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "middle-center",
+        "density": 0.9,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.8,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.85,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.85,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.75,
+        "basis": "Human visual estimate; not computational segmentation."
+      }
+    ],
+    "margins": "Narrow irregular margins around collage; lower-left and lower-right retain visible beige breathing areas.",
+    "alignment_axes": [
+      "Primary composition axis",
+      "Secondary overlapping collage axis"
+    ],
+    "focal_hierarchy": [
+      "Rome photograph",
+      "Classical column",
+      "Cherub",
+      "SOCIAL MEDIA heading",
+      "Postal stamp"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#D9C8B0",
+      "role": "warm beige paper",
+      "measurement": "estimated",
+      "share_estimate": 0.42
+    },
+    {
+      "hex": "#403A34",
+      "role": "charcoal type",
+      "measurement": "estimated",
+      "share_estimate": 0.12
+    },
+    {
+      "hex": "#E8DED0",
+      "role": "pale paper",
+      "measurement": "estimated",
+      "share_estimate": 0.14
+    },
+    {
+      "hex": "#A64C40",
+      "role": "postal red",
+      "measurement": "estimated",
+      "share_estimate": 0.08
+    },
+    {
+      "hex": "#C9857C",
+      "role": "muted pink",
+      "measurement": "estimated",
+      "share_estimate": 0.08
+    },
+    {
+      "hex": "#8D806E",
+      "role": "stone midtones",
+      "measurement": "estimated",
+      "share_estimate": 0.16
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "beige paper",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "technical grid",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "botanical fragments",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Rome photograph",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "broken columns",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "postal stamp",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "cherub sculpture",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "right torn-paper floral collage",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 8,
+      "element": "caption and red marks",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Source dimensions and SHA-256 measured from supplied mounted file; original binary not yet in repository.",
+    "Element boxes, palette shares and density are visual estimates, not segmentation or sampled color measurements.",
+    "Small text and irregular cutout boundaries have limited confidence.",
+    "Human visual sign-off pending."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 736,
+      "height_px": 736,
+      "viewBox": "0 0 736 736"
+    },
+    "coordinate_method": "Manual estimate from supplied image; normalized to native canvas.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Approximate envelopes; no pixel segmentation.",
+      "Negative-space boxes identify selected protected regions only.",
+      "Layer order inferred from visible overlap."
+    ]
+  }
+}
