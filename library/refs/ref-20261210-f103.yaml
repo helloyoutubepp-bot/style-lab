@@ -1,0 +1,147 @@
+id: ref-20261210-f103
+schema_version: 1
+type: ref
+title: "Rome Vintage Editorial Scrapbook"
+summary: "Square warm-beige Rome scrapbook with architectural photograph, broken classical columns, cherub sculpture, botanical cutouts and distressed postal stamp."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, transition, title_card]
+mood: [warm, nostalgic, calm, authoritative]
+spectrum: {density: 7, color_count: 6, contrast: 6, ornament: 9, type_variety: 8, motion_energy: 2}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed features are separated from interpretation. Coordinates, palette shares and density are visual estimates. Source SHA-256 and native dimensions measured from the supplied mounted image file."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: "Vintage Collage Illustration.jpg"
+source_sha256: e3334960e29853b9fefbcdb2b62a866f51feef0fb19dae0e6341647ef39d34fb
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Square European archival scrapbook combining Rome architecture, classical sculpture, botanical fragments, postal ephemera and mixed editorial typography."
+  medium: "Photographic cutouts, printed-paper textures and graphic elements; digital compositing inferred."
+  purpose: "Travel/editorial presentation page; exact intended use unknown."
+  elements: ["SOCIAL and MEDIA heading", "Botanical cluster", "Technical grid", "Rome photograph", "Broken column", "Received Rome stamp", "Cherub sculpture", "Right botanical and torn paper", "Trending and modern caption"]
+  exact_text: ["SOCIAL", "MEDIA", "YOUR PRESENT HERE", "ITALY", "RECEIVED", "ROME", "Trending and modern"]
+  palette:
+    - {hex: "#D9C8B0", role: "warm beige paper", measurement: estimated}
+    - {hex: "#403A34", role: "charcoal type", measurement: estimated}
+    - {hex: "#E8DED0", role: "pale paper", measurement: estimated}
+    - {hex: "#A64C40", role: "postal red", measurement: estimated}
+    - {hex: "#C9857C", role: "muted pink", measurement: estimated}
+    - {hex: "#8D806E", role: "stone midtones", measurement: estimated}
+  lighting: "Matte paper presentation; source cutouts retain their own tonal lighting."
+  composition: "Square warm-beige Rome scrapbook with architectural photograph, broken classical columns, cherub sculpture, botanical cutouts and distressed postal stamp. Narrow irregular margins around collage; lower-left and lower-right retain visible beige breathing areas. Approximately 70:30 occupied-to-open paper; visual estimate."
+  positive_space_map:
+    - element: "SOCIAL and MEDIA heading"
+      description: "Visible social and media heading element; approximate visual envelope."
+      normalized_box: {x1: 7, y1: 7, x2: 56, y2: 19}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["beige paper", "technical grid", "botanical fragments"]
+      importance: secondary
+      confidence: medium
+    - element: "Botanical cluster"
+      description: "Visible botanical cluster element; approximate visual envelope."
+      normalized_box: {x1: 3, y1: 7, x2: 31, y2: 37}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["beige paper", "technical grid", "botanical fragments"]
+      importance: secondary
+      confidence: medium
+    - element: "Technical grid"
+      description: "Visible technical grid element; approximate visual envelope."
+      normalized_box: {x1: 54, y1: 5, x2: 98, y2: 48}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["beige paper", "technical grid", "botanical fragments"]
+      importance: secondary
+      confidence: medium
+    - element: "Rome photograph"
+      description: "Visible rome photograph element; approximate visual envelope."
+      normalized_box: {x1: 29, y1: 20, x2: 91, y2: 66}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["beige paper", "technical grid", "botanical fragments"]
+      importance: dominant
+      confidence: medium
+    - element: "Broken column"
+      description: "Visible broken column element; approximate visual envelope."
+      normalized_box: {x1: 9, y1: 30, x2: 40, y2: 79}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["beige paper", "technical grid", "botanical fragments"]
+      importance: dominant
+      confidence: medium
+    - element: "Received Rome stamp"
+      description: "Visible received rome stamp element; approximate visual envelope."
+      normalized_box: {x1: 70, y1: 9, x2: 97, y2: 33}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["beige paper", "technical grid", "botanical fragments"]
+      importance: secondary
+      confidence: medium
+    - element: "Cherub sculpture"
+      description: "Visible cherub sculpture element; approximate visual envelope."
+      normalized_box: {x1: 34, y1: 62, x2: 62, y2: 88}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["beige paper", "technical grid", "botanical fragments"]
+      importance: dominant
+      confidence: medium
+    - element: "Right botanical and torn paper"
+      description: "Visible right botanical and torn paper element; approximate visual envelope."
+      normalized_box: {x1: 75, y1: 53, x2: 100, y2: 82}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["beige paper", "technical grid", "botanical fragments"]
+      importance: secondary
+      confidence: medium
+    - element: "Trending and modern caption"
+      description: "Visible trending and modern caption element; approximate visual envelope."
+      normalized_box: {x1: 7, y1: 68, x2: 58, y2: 82}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["beige paper", "technical grid", "botanical fragments"]
+      importance: secondary
+      confidence: medium
+  negative_space_map:
+    - region: "Upper-center beige gaps"
+      normalized_box: {x1: 32, y1: 0, x2: 58, y2: 18}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+    - region: "Lower-left paper margin"
+      normalized_box: {x1: 0, y1: 83, x2: 30, y2: 100}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+    - region: "Lower-right breathing area"
+      normalized_box: {x1: 63, y1: 84, x2: 100, y2: 100}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 70:30 occupied-to-open paper; visual estimate."
+    regional_density: [{region: "top-left", density: 0.75}, {region: "top-center", density: 0.7}, {region: "top-right", density: 0.75}, {region: "middle-left", density: 0.85}, {region: "middle-center", density: 0.9}, {region: "middle-right", density: 0.8}, {region: "bottom-left", density: 0.85}, {region: "bottom-center", density: 0.85}, {region: "bottom-right", density: 0.75}]
+    margins_and_spacing: "Narrow irregular margins around collage; lower-left and lower-right retain visible beige breathing areas."
+    alignment_axes: ["Primary composition axis", "Secondary overlapping collage axis"]
+    focal_hierarchy: ["Rome photograph", "Classical column", "Cherub", "SOCIAL MEDIA heading", "Postal stamp"]
+  camera_language: "Flat editorial photomontage; multiple source-image perspectives do not share one camera viewpoint."
+  design_philosophy: "Juxtapose archival print material and photographic cutouts with a deliberately controlled focal hierarchy; classification is interpretive."
+  transfer_notes: ["Transfer general principles of paper layering, cutout scale, tonal contrast and visual hierarchy.", "Do not reproduce source-specific photographs, text, marks or exact composition in unrelated work."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-f103/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-f103/visual-blueprint.json"
+    reconstruction_prompt: "assets/plates/ref-20261210-f103/reconstruction-prompt.md"
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: "assets/plates/ref-20261210-f103/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261210-f103/layout-wireframe.svg"

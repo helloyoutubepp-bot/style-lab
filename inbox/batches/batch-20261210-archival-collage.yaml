@@ -1,0 +1,54 @@
+batch_id: batch-20261210-archival-collage
+session_id: session-20261210-a11c
+opened: 2026-12-10
+status: partial_pending_owner_upload_and_duplicate_review
+intake_count: 5
+items:
+  - item_id: image-001
+    reference_id: ref-20261210-f101
+    source_filename: "download (1)(1).jpg"
+    source_sha256: dd9c378e13aa6055cb2bfd01333ea50c95c083407ff7bc857d3164c2f6d4e0c0
+    rights: reference-only
+    decode_status: decoded
+    image_upload_status: pending_owner_upload
+    outputs: [library/refs/ref-20261210-f101.yaml, assets/plates/ref-20261210-f101/]
+  - item_id: image-002
+    reference_id: ref-20261210-f102
+    source_filename: "download(2).jpg"
+    source_sha256: 20096202b84e7d1a21db94bb178bfa5922c7815cb55d0edc6797aef73e32f535
+    rights: reference-only
+    decode_status: decoded
+    image_upload_status: pending_owner_upload
+    outputs: [library/refs/ref-20261210-f102.yaml, assets/plates/ref-20261210-f102/]
+  - item_id: image-003
+    reference_id: ref-20261209-b72a
+    source_filename: "collage art social media designs.jpg"
+    source_sha256: 52735c1987c9fab70f5ed187d85994014d4b9e25f4401648ee47e7f96518c20d
+    rights: reference-only
+    decode_status: blocked
+    image_upload_status: pending_owner_upload
+    outputs: [library/refs/ref-20261209-b72a.yaml, assets/plates/ref-20261209-b72a/]
+    notes: "Possible visual duplicate of existing reference; owner decision required before creating a second card."
+  - item_id: image-004
+    reference_id: ref-20261210-f103
+    source_filename: "Vintage Collage Illustration.jpg"
+    source_sha256: e3334960e29853b9fefbcdb2b62a866f51feef0fb19dae0e6341647ef39d34fb
+    rights: reference-only
+    decode_status: decoded
+    image_upload_status: pending_owner_upload
+    outputs: [library/refs/ref-20261210-f103.yaml, assets/plates/ref-20261210-f103/]
+  - item_id: image-005
+    reference_id: ref-20261210-f104
+    source_filename: "954622452285237893.jpg"
+    source_sha256: 7033e2bfcfdcbdcb23f34208c531a3a144835868d01c9fc1a4aa2ce443fd9e19
+    rights: reference-only
+    decode_status: decoded
+    image_upload_status: pending_owner_upload
+    outputs: [library/refs/ref-20261210-f104.yaml, assets/plates/ref-20261210-f104/]
+pending:
+  - Owner manually uploads originals for images 001, 002, 004 and 005 to their exact assets/images/<ref-id>.<ext> paths.
+  - Owner confirms whether image 003 is a distinct reference or alternate export of ref-20261209-b72a.
+validation:
+  blueprint_schema: not_run_in_GitHub_environment
+  layout_fidelity_gate: not_run_in_GitHub_environment
+  human_visual_signoff: pending

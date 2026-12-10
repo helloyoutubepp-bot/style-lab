@@ -1,0 +1,133 @@
+id: ref-20261210-f104
+schema_version: 1
+type: ref
+title: "Vintage Camera Film Scrapbook"
+summary: "Vertical kraft-paper photography scrapbook with curved film negative, empty central film frame, small stamp and tickets, and oversized halftone camera-hand cutout."
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, transition]
+mood: [nostalgic, mysterious, warm]
+spectrum: {density: 8, color_count: 5, contrast: 9, ornament: 8, type_variety: 4, motion_energy: 2}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed features are separated from interpretation. Coordinates, palette shares and density are visual estimates. Source SHA-256 and native dimensions measured from the supplied mounted image file."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: "954622452285237893.jpg"
+source_sha256: 7033e2bfcfdcbdcb23f34208c531a3a144835868d01c9fc1a4aa2ce443fd9e19
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Vertical analog-photography scrapbook centered on a large monochrome camera-and-hand cutout, with film-strip graphics and paper ephemera."
+  medium: "Photographic cutouts, printed-paper textures and graphic elements; digital compositing inferred."
+  purpose: "Photography-themed decorative/editorial collage; exact use unknown."
+  elements: ["Newspaper and sheet music", "Curved film strip", "Empty film frame", "Postage stamp", "Admission tickets", "Camera and hand cutout", "Botanical fragments"]
+  exact_text: ["11A", "12", "TICKET", "ADMIT ONE"]
+  palette:
+    - {hex: "#CDBB98", role: "kraft paper", measurement: estimated}
+    - {hex: "#E6D9BE", role: "newspaper cream", measurement: estimated}
+    - {hex: "#171614", role: "camera and film black", measurement: estimated}
+    - {hex: "#48443F", role: "halftone grayscale", measurement: estimated}
+    - {hex: "#72949A", role: "muted botanical blue", measurement: estimated}
+    - {hex: "#927B5A", role: "ephemera brown", measurement: estimated}
+  lighting: "Matte paper presentation; source cutouts retain their own tonal lighting."
+  composition: "Vertical kraft-paper photography scrapbook with curved film negative, empty central film frame, small stamp and tickets, and oversized halftone camera-hand cutout. Paper collage extends to canvas edges; camera hand is cropped at lower and left edges by design. Approximately 78:22 occupied-to-open-paper area; visual estimate, with the empty film window intentionally preserved."
+  positive_space_map:
+    - element: "Newspaper and sheet music"
+      description: "Visible newspaper and sheet music element; approximate visual envelope."
+      normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["kraft-paper ground", "newspaper and sheet music", "curved film negative"]
+      importance: secondary
+      confidence: medium
+    - element: "Curved film strip"
+      description: "Visible curved film strip element; approximate visual envelope."
+      normalized_box: {x1: 39, y1: 3, x2: 100, y2: 31}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["kraft-paper ground", "newspaper and sheet music", "curved film negative"]
+      importance: secondary
+      confidence: medium
+    - element: "Empty film frame"
+      description: "Visible empty film frame element; approximate visual envelope."
+      normalized_box: {x1: 27, y1: 18, x2: 95, y2: 50}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["kraft-paper ground", "newspaper and sheet music", "curved film negative"]
+      importance: secondary
+      confidence: medium
+    - element: "Postage stamp"
+      description: "Visible postage stamp element; approximate visual envelope."
+      normalized_box: {x1: 4, y1: 47, x2: 22, y2: 58}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["kraft-paper ground", "newspaper and sheet music", "curved film negative"]
+      importance: secondary
+      confidence: medium
+    - element: "Admission tickets"
+      description: "Visible admission tickets element; approximate visual envelope."
+      normalized_box: {x1: 84, y1: 55, x2: 98, y2: 68}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["kraft-paper ground", "newspaper and sheet music", "curved film negative"]
+      importance: secondary
+      confidence: medium
+    - element: "Camera and hand cutout"
+      description: "Visible camera and hand cutout element; approximate visual envelope."
+      normalized_box: {x1: 3, y1: 59, x2: 93, y2: 100}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["kraft-paper ground", "newspaper and sheet music", "curved film negative"]
+      importance: dominant
+      confidence: medium
+    - element: "Botanical fragments"
+      description: "Visible botanical fragments element; approximate visual envelope."
+      normalized_box: {x1: 84, y1: 78, x2: 100, y2: 99}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["kraft-paper ground", "newspaper and sheet music", "curved film negative"]
+      importance: secondary
+      confidence: medium
+  negative_space_map:
+    - region: "Empty film exposure window"
+      normalized_box: {x1: 31, y1: 26, x2: 91, y2: 45}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+    - region: "Upper-left paper gap"
+      normalized_box: {x1: 0, y1: 10, x2: 27, y2: 43}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+    - region: "Right paper gaps"
+      normalized_box: {x1: 92, y1: 31, x2: 100, y2: 54}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 78:22 occupied-to-open-paper area; visual estimate, with the empty film window intentionally preserved."
+    regional_density: [{region: "top-left", density: 0.75}, {region: "top-center", density: 0.7}, {region: "top-right", density: 0.75}, {region: "middle-left", density: 0.85}, {region: "middle-center", density: 0.9}, {region: "middle-right", density: 0.8}, {region: "bottom-left", density: 0.85}, {region: "bottom-center", density: 0.85}, {region: "bottom-right", density: 0.75}]
+    margins_and_spacing: "Paper collage extends to canvas edges; camera hand is cropped at lower and left edges by design."
+    alignment_axes: ["Primary composition axis", "Secondary overlapping collage axis"]
+    focal_hierarchy: ["Camera lens and hand", "Curved film strip", "Empty film exposure frame", "Paper ephemera"]
+  camera_language: "Flat editorial photomontage; multiple source-image perspectives do not share one camera viewpoint."
+  design_philosophy: "Juxtapose archival print material and photographic cutouts with a deliberately controlled focal hierarchy; classification is interpretive."
+  transfer_notes: ["Transfer general principles of paper layering, cutout scale, tonal contrast and visual hierarchy.", "Do not reproduce source-specific photographs, text, marks or exact composition in unrelated work."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-f104/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-f104/visual-blueprint.json"
+    reconstruction_prompt: "assets/plates/ref-20261210-f104/reconstruction-prompt.md"
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: "assets/plates/ref-20261210-f104/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261210-f104/layout-wireframe.svg"

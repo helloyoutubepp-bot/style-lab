@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "954622452285237893.jpg",
+    "sha256": "7033e2bfcfdcbdcb23f34208c531a3a144835868d01c9fc1a4aa2ce443fd9e19",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 1308,
+    "aspect_ratio": 0.5627,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Newspaper and sheet music",
+      "description": "Visible newspaper and sheet music element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate placement on native portrait canvas.",
+      "overlaps_layers": [
+        "kraft-paper ground",
+        "newspaper and sheet music",
+        "curved film negative"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Curved film strip",
+      "description": "Visible curved film strip element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 39,
+        "y1": 3,
+        "x2": 100,
+        "y2": 31
+      },
+      "orientation_alignment": "Approximate placement on native portrait canvas.",
+      "overlaps_layers": [
+        "kraft-paper ground",
+        "newspaper and sheet music",
+        "curved film negative"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Empty film frame",
+      "description": "Visible empty film frame element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 27,
+        "y1": 18,
+        "x2": 95,
+        "y2": 50
+      },
+      "orientation_alignment": "Approximate placement on native portrait canvas.",
+      "overlaps_layers": [
+        "kraft-paper ground",
+        "newspaper and sheet music",
+        "curved film negative"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Postage stamp",
+      "description": "Visible postage stamp element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 47,
+        "x2": 22,
+        "y2": 58
+      },
+      "orientation_alignment": "Approximate placement on native portrait canvas.",
+      "overlaps_layers": [
+        "kraft-paper ground",
+        "newspaper and sheet music",
+        "curved film negative"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Admission tickets",
+      "description": "Visible admission tickets element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 84,
+        "y1": 55,
+        "x2": 98,
+        "y2": 68
+      },
+      "orientation_alignment": "Approximate placement on native portrait canvas.",
+      "overlaps_layers": [
+        "kraft-paper ground",
+        "newspaper and sheet music",
+        "curved film negative"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Camera and hand cutout",
+      "description": "Visible camera and hand cutout element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 59,
+        "x2": 93,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate placement on native portrait canvas.",
+      "overlaps_layers": [
+        "kraft-paper ground",
+        "newspaper and sheet music",
+        "curved film negative"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Botanical fragments",
+      "description": "Visible botanical fragments element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 84,
+        "y1": 78,
+        "x2": 100,
+        "y2": 99
+      },
+      "orientation_alignment": "Approximate placement on native portrait canvas.",
+      "overlaps_layers": [
+        "kraft-paper ground",
+        "newspaper and sheet music",
+        "curved film negative"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Empty film exposure window",
+      "normalized_box": {
+        "x1": 31,
+        "y1": 26,
+        "x2": 91,
+        "y2": 45
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements",
+        "Canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Upper-left paper gap",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 10,
+        "x2": 27,
+        "y2": 43
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements",
+        "Canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Right paper gaps",
+      "normalized_box": {
+        "x1": 92,
+        "y1": 31,
+        "x2": 100,
+        "y2": 54
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements",
+        "Canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 78:22 occupied-to-open-paper area; visual estimate; empty film window intentionally preserved.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.65,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "top-center",
+        "density": 0.85,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "top-right",
+        "density": 0.9,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.65,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "center",
+        "density": 0.9,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.7,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.95,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.95,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.85,
+        "basis": "Human visual estimate; not computational segmentation."
+      }
+    ],
+    "margins": "Paper collage extends to canvas edges; camera hand is cropped at lower and left edges by design.",
+    "alignment_axes": [
+      "Curved diagonal film strip across top",
+      "Camera lens anchors lower-center",
+      "Hand enters from bottom-left"
+    ],
+    "focal_hierarchy": [
+      "Camera lens and hand",
+      "Curved film strip",
+      "Empty film exposure frame",
+      "Paper ephemera"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#CDBB98",
+      "role": "kraft paper",
+      "measurement": "estimated",
+      "share_estimate": 0.42
+    },
+    {
+      "hex": "#E6D9BE",
+      "role": "newspaper cream",
+      "measurement": "estimated",
+      "share_estimate": 0.2
+    },
+    {
+      "hex": "#171614",
+      "role": "camera and film black",
+      "measurement": "estimated",
+      "share_estimate": 0.18
+    },
+    {
+      "hex": "#48443F",
+      "role": "halftone grayscale",
+      "measurement": "estimated",
+      "share_estimate": 0.12
+    },
+    {
+      "hex": "#72949A",
+      "role": "muted botanical blue",
+      "measurement": "estimated",
+      "share_estimate": 0.04
+    },
+    {
+      "hex": "#927B5A",
+      "role": "ephemera brown",
+      "measurement": "estimated",
+      "share_estimate": 0.04
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "kraft-paper ground",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "newspaper and sheet music",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "curved film negative",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "empty film frame",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "stamp and ticket ephemera",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "botanical fragments",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "camera and hand cutout",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Dimensions and SHA-256 measured from supplied mounted image file; original binary not yet in repository.",
+    "Element boxes, palette shares and density are visual estimates, not segmentation or sampled color measurements.",
+    "Human visual sign-off pending."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 736,
+      "height_px": 1308,
+      "viewBox": "0 0 736 1308"
+    },
+    "coordinate_method": "Manual estimate from supplied image; normalized to native canvas.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Approximate envelopes; no pixel segmentation.",
+      "Negative-space boxes identify selected protected regions only.",
+      "Layer order inferred from visible overlap."
+    ]
+  }
+}

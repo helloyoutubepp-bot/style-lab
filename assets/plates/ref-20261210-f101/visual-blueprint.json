@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "download (1)(1).jpg",
+    "sha256": "dd9c378e13aa6055cb2bfd01333ea50c95c083407ff7bc857d3164c2f6d4e0c0",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 675,
+    "height_px": 1200,
+    "aspect_ratio": 0.5625,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Newsprint",
+      "description": "Visible newsprint element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "aged paper ground",
+        "large newspaper sheets",
+        "small manuscript fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Standing grayscale figure",
+      "description": "Visible standing grayscale figure element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 8,
+        "y1": 18,
+        "x2": 39,
+        "y2": 50
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "aged paper ground",
+        "large newspaper sheets",
+        "small manuscript fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Hand/face fragment",
+      "description": "Visible hand/face fragment element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 60,
+        "y1": 28,
+        "x2": 100,
+        "y2": 55
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "aged paper ground",
+        "large newspaper sheets",
+        "small manuscript fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Sunflower",
+      "description": "Visible sunflower element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 22,
+        "y1": 42,
+        "x2": 78,
+        "y2": 74
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "aged paper ground",
+        "large newspaper sheets",
+        "small manuscript fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Reptile-texture fragment",
+      "description": "Visible reptile-texture fragment element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 71,
+        "y1": 43,
+        "x2": 100,
+        "y2": 82
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "aged paper ground",
+        "large newspaper sheets",
+        "small manuscript fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Camera and hand",
+      "description": "Visible camera and hand element; approximate visual envelope.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 70,
+        "x2": 43,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate placement; see decode analysis.",
+      "overlaps_layers": [
+        "aged paper ground",
+        "large newspaper sheets",
+        "small manuscript fragments"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper-left gaps",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 18,
+        "y2": 18
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements",
+        "Canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Right paper margin",
+      "normalized_box": {
+        "x1": 92,
+        "y1": 0,
+        "x2": 100,
+        "y2": 38
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent collage elements",
+        "Canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Approximately 75:25 occupied-to-open-paper area; visual estimate.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.75,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "top-center",
+        "density": 0.7,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "top-right",
+        "density": 0.75,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.85,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "center",
+        "density": 0.9,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.8,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.85,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.85,
+        "basis": "Human visual estimate; not computational segmentation."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.75,
+        "basis": "Human visual estimate; not computational segmentation."
+      }
+    ],
+    "margins": "Very narrow irregular margins; collage fragments approach or crop against all four edges.",
+    "alignment_axes": [
+      "Primary composition axis",
+      "Secondary overlapping collage axis"
+    ],
+    "focal_hierarchy": [
+      "Sunflower",
+      "Camera and hand",
+      "Standing figure",
+      "Right-side textured fragment",
+      "Archival newsprint"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#D8C7A5",
+      "role": "aged newsprint",
+      "measurement": "estimated",
+      "share_estimate": 0.35
+    },
+    {
+      "hex": "#292723",
+      "role": "deep ink",
+      "measurement": "estimated",
+      "share_estimate": 0.18
+    },
+    {
+      "hex": "#A8A49D",
+      "role": "grayscale midtones",
+      "measurement": "estimated",
+      "share_estimate": 0.17
+    },
+    {
+      "hex": "#F0EBDD",
+      "role": "cream paper",
+      "measurement": "estimated",
+      "share_estimate": 0.12
+    },
+    {
+      "hex": "#F4C21B",
+      "role": "sunflower petals",
+      "measurement": "estimated",
+      "share_estimate": 0.12
+    },
+    {
+      "hex": "#6A573E",
+      "role": "manuscript brown",
+      "measurement": "estimated",
+      "share_estimate": 0.06
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "aged paper ground",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "large newspaper sheets",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "small manuscript fragments",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "grayscale photographic cutouts",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "reptile-texture cutout",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "sunflower",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "camera-hand cutout",
+      "relationship": "Layer sequence inferred from visible overlap.",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Source dimensions and SHA-256 measured from supplied mounted file; original binary not yet in repository.",
+    "Element boxes, palette shares and density are visual estimates, not segmentation or sampled color measurements.",
+    "Small text and irregular cutout boundaries have limited confidence.",
+    "Human visual sign-off pending."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 675,
+      "height_px": 1200,
+      "viewBox": "0 0 675 1200"
+    },
+    "coordinate_method": "Manual estimate from supplied image; normalized to native canvas.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Approximate envelopes; no pixel segmentation.",
+      "Negative-space boxes identify selected protected regions only.",
+      "Layer order inferred from visible overlap."
+    ]
+  }
+}
