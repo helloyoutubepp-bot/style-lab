@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PLATES_ROOT = ROOT / "assets" / "plates"
-REFERENCE_ID = re.compile(r"^ref-\\d{8}-[0-9a-f]{4}$")
+REFERENCE_ID = re.compile(r"^ref-\d{8}-[0-9a-f]{4}$")
 REQUIRED_DENSITY_REGIONS = {
     "top-left", "top-center", "top-right",
     "middle-left", "center", "middle-right",
@@ -127,6 +127,24 @@ def check_reference(reference_dir: Path) -> tuple[list[str], bool]:
             for target in overlaps:
                 if not isinstance(target, str) or not target.strip() or target not in known_names or target == name:
                     errors.append(f"{rid}: invalid overlap target {target!r} for {name}")
+
+        negative_space = blueprint["negative_space_map"]
+        if not isinstance(negative_space, list):
+            raise TypeError("negative_space_map must be an array")
+        negative_names = [item["region"] for item in negative_space]
+        if len(negative_names) != len(set(negative_names)):
+            errors.append(f"{rid}: duplicate negative-space region names")
+        for region in negative_space:
+            region_name = region["region"]
+            box = region["normalized_box"]
+            coords = [box[key] for key in ("x1", "y1", "x2", "y2")]
+            if not all(isinstance(value, (int, float)) and not isinstance(value, bool) for value in coords):
+                errors.append(f"{rid}: non-numeric negative-space bounds for {region_name}")
+            elif not (0 <= box["x1"] < box["x2"] <= 100 and 0 <= box["y1"] < box["y2"] <= 100):
+                errors.append(f"{rid}: invalid negative-space bounds for {region_name}")
+            boundaries = region.get("boundary_elements")
+            if not isinstance(boundaries, list) or not boundaries or not all(isinstance(x, str) and x.strip() for x in boundaries):
+                errors.append(f"{rid}: missing boundary elements for negative-space region {region_name}")
 
         density = blueprint["density_and_geometry"]["regional_density"]
         if not isinstance(density, list):
