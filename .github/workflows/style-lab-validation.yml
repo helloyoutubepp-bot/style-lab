@@ -54,7 +54,7 @@ jobs:
 
       - name: Run Layout Fidelity Gate
         env:
-          LAYOUT_FIDELITY_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before || '' }}
+          LAYOUT_FIDELITY_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before || github.event.repository.default_branch }}
         run: python tools/visual_analysis/layout_fidelity_gate.py
 
       - name: Run repository validation and render visual previews
