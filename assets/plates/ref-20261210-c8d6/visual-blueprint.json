@@ -1,0 +1,385 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "unknown-chat-upload-3.png",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1000,
+    "height_px": 562,
+    "aspect_ratio": 1.7793594306049823,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "Egypt highlighted territory",
+      "description": "Large irregular country silhouette filled saturated mustard yellow.",
+      "normalized_box": {
+        "x1": 21,
+        "y1": 7,
+        "x2": 70,
+        "y2": 89
+      },
+      "orientation_alignment": "Irregular geographic polygon; occupies central canvas.",
+      "overlaps_layers": [
+        "surrounding countries and sea"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Mediterranean Sea",
+      "description": "Dark gray-green sea band across upper portion.",
+      "normalized_box": {
+        "x1": 14,
+        "y1": 0,
+        "x2": 71,
+        "y2": 20
+      },
+      "orientation_alignment": "Horizontal coastal region.",
+      "overlaps_layers": [
+        "Egypt coast"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Red Sea",
+      "description": "Narrow-to-wide vertical water body along Egypt's eastern edge.",
+      "normalized_box": {
+        "x1": 56,
+        "y1": 32,
+        "x2": 79,
+        "y2": 100
+      },
+      "orientation_alignment": "Long diagonal/vertical water form.",
+      "overlaps_layers": [
+        "Egypt and Arabian land"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Port marker",
+      "description": "Black dot with pale ring at northern Egypt coast and label PORT with leader.",
+      "normalized_box": {
+        "x1": 32,
+        "y1": 5,
+        "x2": 49,
+        "y2": 25
+      },
+      "orientation_alignment": "Upper-left of map center; leader angles to coastal dot.",
+      "overlaps_layers": [
+        "Egypt polygon and sea"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Dotted route",
+      "description": "Curving dotted black line from port south toward lower Egypt.",
+      "normalized_box": {
+        "x1": 48,
+        "y1": 22,
+        "x2": 55,
+        "y2": 76
+      },
+      "orientation_alignment": "Near-vertical gently curving route.",
+      "overlaps_layers": [
+        "Egypt highlighted territory"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "1956 marker and label",
+      "description": "Black dot near south of route with white label 1956 and leader.",
+      "normalized_box": {
+        "x1": 48,
+        "y1": 72,
+        "x2": 69,
+        "y2": 91
+      },
+      "orientation_alignment": "Lower center-right; angled leader to dot.",
+      "overlaps_layers": [
+        "Egypt and route"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Neighbor labels",
+      "description": "LIBYA, ISRAEL, JORDAN, SAUDI ARABIA, SUDAN.",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 24,
+        "x2": 97,
+        "y2": 96
+      },
+      "orientation_alignment": "Muted uppercase labels around Egypt.",
+      "overlaps_layers": [
+        "surrounding land"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "Egypt label",
+      "description": "Large spaced uppercase EGYPT in territory center.",
+      "normalized_box": {
+        "x1": 33,
+        "y1": 49,
+        "x2": 48,
+        "y2": 58
+      },
+      "orientation_alignment": "Centered in yellow land.",
+      "overlaps_layers": [
+        "Egypt polygon"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Geographic labels",
+      "description": "Mediterranean Sea and Red Sea in italic serif.",
+      "normalized_box": {
+        "x1": 44,
+        "y1": 3,
+        "x2": 72,
+        "y2": 77
+      },
+      "orientation_alignment": "Italic labels following sea regions.",
+      "overlaps_layers": [
+        "water shapes"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "western parchment margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 20,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas",
+        "Libya/Egypt boundary"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "upper-right land margin",
+      "normalized_box": {
+        "x1": 72,
+        "y1": 0,
+        "x2": 100,
+        "y2": 29
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas",
+        "Israel/Jordan labels"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower-left land margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 88,
+        "x2": 20,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas",
+        "Sudan boundary"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower-right Saudi land margin",
+      "normalized_box": {
+        "x1": 80,
+        "y1": 65,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas",
+        "Red Sea"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "58:42",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.45,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "top-center",
+        "density": 0.78,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "top-right",
+        "density": 0.42,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.62,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "center",
+        "density": 0.94,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.75,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.44,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.82,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.48,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      }
+    ],
+    "margins": "Map shapes extend near top and bottom edges; side margins retain muted land labels and open parchment.",
+    "alignment_axes": [
+      "north-south route axis",
+      "coastal port anchor",
+      "geographic label alignment"
+    ],
+    "focal_hierarchy": [
+      "yellow Egypt silhouette",
+      "dotted port-to-south route",
+      "PORT and 1956 callouts"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#D8CEB8",
+      "share_estimate": 0.38,
+      "role": "aged parchment land",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#E5B91F",
+      "share_estimate": 0.29,
+      "role": "highlighted Egypt",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#4B514E",
+      "share_estimate": 0.18,
+      "role": "sea and dark map features",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#A9A08D",
+      "share_estimate": 0.07,
+      "role": "muted neighboring land",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#252A27",
+      "share_estimate": 0.04,
+      "role": "labels, borders and route",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#F0E9D9",
+      "share_estimate": 0.04,
+      "role": "callout labels and paper highlights",
+      "measurement": "estimated"
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "parchment base",
+      "relationship": "Base layer.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "neighboring land and water shapes",
+      "relationship": "Layered above parchment base; relationships are visual estimates.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "country borders",
+      "relationship": "Layered above neighboring land and water shapes; relationships are visual estimates.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Egypt yellow fill",
+      "relationship": "Layered above country borders; relationships are visual estimates.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "route and location markers",
+      "relationship": "Layered above Egypt yellow fill; relationships are visual estimates.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "labels and callout leaders",
+      "relationship": "Layered above route and location markers; relationships are visual estimates.",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Visual estimates from displayed 1000×562 image; no original image bytes were available.",
+    "Geographic boundary accuracy and the historical significance of the route are not verified."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 1000,
+      "height_px": 562,
+      "viewBox": "0 0 1000 562"
+    },
+    "coordinate_method": "Manual visual estimates from the displayed reference; original binary unavailable.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "No source binary available for exact pixel sampling, OCR or SHA-256.",
+      "Coordinates, palette shares and regional density are visual estimates.",
+      "Human comparison against source and wireframe has not been signed off."
+    ]
+  }
+}
