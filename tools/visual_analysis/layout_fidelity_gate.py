@@ -38,7 +38,7 @@ def changed_reference_ids(baseline_ref: str) -> set[str]:
     """Return ref IDs with any added, modified, renamed, or deleted files vs baseline."""
     try:
         result = subprocess.run(
-            ["git", "diff", "--name-only", f"{baseline_ref}...HEAD"],
+            ["git", "diff", "--no-renames", "--name-only", f"{baseline_ref}...HEAD"],
             cwd=ROOT, check=True, capture_output=True, text=True,
         )
     except (OSError, subprocess.CalledProcessError) as exc:
