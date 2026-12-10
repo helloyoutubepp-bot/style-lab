@@ -1,0 +1,395 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "unknown-chat-upload-5.png",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 1600,
+    "height_px": 900,
+    "aspect_ratio": 1.7777777777777777,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "peach background",
+      "description": "Flat warm peach/tan canvas field.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Full-frame flat ground.",
+      "overlaps_layers": [
+        "all collage elements"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "oversized ochre script numerals",
+      "description": "Very large looping ochre-brown calligraphic characters spanning upper background; exact numeral sequence is partially obscured and uncertain.",
+      "normalized_box": {
+        "x1": 23,
+        "y1": 0,
+        "x2": 88,
+        "y2": 52
+      },
+      "orientation_alignment": "Oversized horizontal script, cropped by top edge.",
+      "overlaps_layers": [
+        "arena and cutouts"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Staples Center arena photo",
+      "description": "Large grayscale architectural facade photograph across lower two-thirds.",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 36,
+        "x2": 96,
+        "y2": 100
+      },
+      "orientation_alignment": "Wide frontal low-angle arena facade; cropped by lower edge.",
+      "overlaps_layers": [
+        "peach background and figures"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "raised hand gesture",
+      "description": "Isolated grayscale hand/forearm making a two-finger V sign near upper-left.",
+      "normalized_box": {
+        "x1": 20,
+        "y1": 7,
+        "x2": 29,
+        "y2": 38
+      },
+      "orientation_alignment": "Vertical cutout, cropped at top.",
+      "overlaps_layers": [
+        "script and arena"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "Lakers jersey 6 player cutout",
+      "description": "Large grayscale basketball player holding a ball, white die-cut border, upper-right.",
+      "normalized_box": {
+        "x1": 64,
+        "y1": 21,
+        "x2": 82,
+        "y2": 64
+      },
+      "orientation_alignment": "Upright action pose, overlaps arena and script.",
+      "overlaps_layers": [
+        "arena, script"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Lakers jersey 24 player cutout",
+      "description": "Grayscale player holding/dribbling a ball, white die-cut border, lower-center.",
+      "normalized_box": {
+        "x1": 56,
+        "y1": 49,
+        "x2": 70,
+        "y2": 96
+      },
+      "orientation_alignment": "Bent athletic stance; overlaps arena facade.",
+      "overlaps_layers": [
+        "arena"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "Phoenix jersey 32 player cutout",
+      "description": "Grayscale player holding a basketball in shooting position at far right, white die-cut border.",
+      "normalized_box": {
+        "x1": 81,
+        "y1": 43,
+        "x2": 97,
+        "y2": 92
+      },
+      "orientation_alignment": "Upright shooting pose; cropped near lower/right edge.",
+      "overlaps_layers": [
+        "arena"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "orange basketball",
+      "description": "Color basketball near lower-left foreground.",
+      "normalized_box": {
+        "x1": 19,
+        "y1": 70,
+        "x2": 31,
+        "y2": 84
+      },
+      "orientation_alignment": "Near-circular, slightly perspective-distorted.",
+      "overlaps_layers": [
+        "arena facade"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "white cutout outlines",
+      "description": "Thick white contour around each athlete and raised hand.",
+      "normalized_box": {
+        "x1": 19,
+        "y1": 7,
+        "x2": 97,
+        "y2": 96
+      },
+      "orientation_alignment": "Irregular die-cut borders tracing silhouettes.",
+      "overlaps_layers": [
+        "all corresponding figures"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "arena signage",
+      "description": "Large partially occluded arena lettering across facade.",
+      "normalized_box": {
+        "x1": 48,
+        "y1": 42,
+        "x2": 79,
+        "y2": 52
+      },
+      "orientation_alignment": "Horizontal architectural sign; partially hidden by player cutouts.",
+      "overlaps_layers": [
+        "arena photo"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper-left peach pocket",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 20,
+        "y2": 36
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas",
+        "hand cutout",
+        "script"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "upper-right peach pocket",
+      "normalized_box": {
+        "x1": 89,
+        "y1": 0,
+        "x2": 100,
+        "y2": 39
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas",
+        "script"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower-left arena/photo margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 88,
+        "x2": 7,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "canvas",
+        "arena photo"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "82:18",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.42,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "top-center",
+        "density": 0.9,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "top-right",
+        "density": 0.46,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.72,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "center",
+        "density": 0.98,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.96,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.38,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.92,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.86,
+        "basis": "Visual estimate of foreground occupancy, excluding subtle paper grain; source image bytes unavailable."
+      }
+    ],
+    "margins": "Very narrow outer margins; arena and cutouts approach the bottom and right edges. Peach negative space is concentrated in upper corners.",
+    "alignment_axes": [
+      "arena horizontal facade",
+      "large script arc across upper third",
+      "athlete cutout cluster on right"
+    ],
+    "focal_hierarchy": [
+      "largest player cutout in jersey 6",
+      "oversized ochre script",
+      "Staples Center arena facade",
+      "lower-center jersey 24 cutout",
+      "right-side Phoenix jersey 32 cutout"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#D8B29A",
+      "share_estimate": 0.31,
+      "role": "warm peach background",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#A9630C",
+      "share_estimate": 0.19,
+      "role": "ochre-brown oversized script",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#5D5D5A",
+      "share_estimate": 0.17,
+      "role": "grayscale arena and figures",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#292A29",
+      "share_estimate": 0.13,
+      "role": "deep grayscale shadows",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#E9E7E0",
+      "share_estimate": 0.08,
+      "role": "white die-cut outlines",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#C66A36",
+      "share_estimate": 0.06,
+      "role": "orange basketball",
+      "measurement": "estimated"
+    },
+    {
+      "hex": "#B4B0A8",
+      "share_estimate": 0.06,
+      "role": "arena concrete and photo highlights",
+      "measurement": "estimated"
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "peach ground",
+      "relationship": "Base layer.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "oversized ochre script",
+      "relationship": "Layered above peach ground; relationships are visual estimates.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "arena photograph",
+      "relationship": "Layered above oversized ochre script; relationships are visual estimates.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "raised hand cutout",
+      "relationship": "Layered above arena photograph; relationships are visual estimates.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "player cutouts with white borders",
+      "relationship": "Layered above raised hand cutout; relationships are visual estimates.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "basketball foreground",
+      "relationship": "Layered above player cutouts with white borders; relationships are visual estimates.",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Displayed canvas is 1600×900 (16:9) as presented; no source file bytes or metadata were available.",
+    "The stylized script appears year-like but exact characters are obscured; do not assert a specific year.",
+    "Visible jersey/team text is transcribed without identifying the people."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 1600,
+      "height_px": 900,
+      "viewBox": "0 0 1600 900"
+    },
+    "coordinate_method": "Manual visual estimates from the displayed reference; original binary unavailable.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "No source binary available for exact pixel sampling, OCR or SHA-256.",
+      "Coordinates, palette shares and regional density are visual estimates.",
+      "Human comparison against source and wireframe has not been signed off."
+    ]
+  }
+}
