@@ -29,8 +29,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Check out repository
+      - name: Check out repository history for baseline comparison
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -51,6 +53,8 @@ jobs:
         run: python -m compileall -q tools/visual_analysis && python tools/visual_analysis/test_schema.py
 
       - name: Run Layout Fidelity Gate
+        env:
+          LAYOUT_FIDELITY_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before || '' }}
         run: python tools/visual_analysis/layout_fidelity_gate.py
 
       - name: Run repository validation and render visual previews
