@@ -1,0 +1,120 @@
+id: ref-20261210-f101
+schema_version: 1
+type: ref
+title: "Sunflower and Camera Archival Scrapbook"
+summary: "Dense vertical archival collage with layered newsprint, monochrome human and camera cutouts, crocodile texture and a dominant saturated sunflower."
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, transition]
+mood: [nostalgic, curious, warm, mysterious]
+spectrum: {density: 9, color_count: 6, contrast: 8, ornament: 9, type_variety: 7, motion_energy: 2}
+color_by_role: true
+source: {ref: "", kind: client}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed features are separated from interpretation. Coordinates, palette shares and density are visual estimates. Source SHA-256 and native dimensions measured from the supplied mounted image file."
+created: 2026-12-10
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_filename: "download (1)(1).jpg"
+source_sha256: dd9c378e13aa6055cb2bfd01333ea50c95c083407ff7bc857d3164c2f6d4e0c0
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Dense vertical archival scrapbook collage contrasting aged newspaper and manuscript fragments, monochrome photographic cutouts, a vivid sunflower and a high-contrast reptile-texture fragment."
+  medium: "Photographic cutouts, printed-paper textures and graphic elements; digital compositing inferred."
+  purpose: "Expressive editorial/mood-board collage; exact original purpose unknown."
+  elements: ["Newsprint", "Standing grayscale figure", "Hand/face fragment", "Sunflower", "Reptile-texture fragment", "Camera and hand"]
+  exact_text: ["METROPOLITAN GAZETTE [partially cropped]", "THE HEART OF THE CITY", "FRENCH DISH [partially cropped]"]
+  palette:
+    - {hex: "#D8C7A5", role: "aged newsprint", measurement: estimated}
+    - {hex: "#292723", role: "deep ink", measurement: estimated}
+    - {hex: "#A8A49D", role: "grayscale midtones", measurement: estimated}
+    - {hex: "#F0EBDD", role: "cream paper", measurement: estimated}
+    - {hex: "#F4C21B", role: "sunflower petals", measurement: estimated}
+    - {hex: "#6A573E", role: "manuscript brown", measurement: estimated}
+  lighting: "Matte paper presentation; source cutouts retain their own tonal lighting."
+  composition: "Dense vertical archival collage with layered newsprint, monochrome human and camera cutouts, crocodile texture and a dominant saturated sunflower. Very narrow irregular margins; collage fragments approach or crop against all four edges. Approximately 75:25 occupied-to-open-paper area; visual estimate."
+  positive_space_map:
+    - element: "Newsprint"
+      description: "Visible newsprint element; approximate visual envelope."
+      normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["aged paper ground", "large newspaper sheets", "small manuscript fragments"]
+      importance: secondary
+      confidence: medium
+    - element: "Standing grayscale figure"
+      description: "Visible standing grayscale figure element; approximate visual envelope."
+      normalized_box: {x1: 8, y1: 18, x2: 39, y2: 50}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["aged paper ground", "large newspaper sheets", "small manuscript fragments"]
+      importance: secondary
+      confidence: medium
+    - element: "Hand/face fragment"
+      description: "Visible hand/face fragment element; approximate visual envelope."
+      normalized_box: {x1: 60, y1: 28, x2: 100, y2: 55}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["aged paper ground", "large newspaper sheets", "small manuscript fragments"]
+      importance: secondary
+      confidence: medium
+    - element: "Sunflower"
+      description: "Visible sunflower element; approximate visual envelope."
+      normalized_box: {x1: 22, y1: 42, x2: 78, y2: 74}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["aged paper ground", "large newspaper sheets", "small manuscript fragments"]
+      importance: dominant
+      confidence: medium
+    - element: "Reptile-texture fragment"
+      description: "Visible reptile-texture fragment element; approximate visual envelope."
+      normalized_box: {x1: 71, y1: 43, x2: 100, y2: 82}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["aged paper ground", "large newspaper sheets", "small manuscript fragments"]
+      importance: secondary
+      confidence: medium
+    - element: "Camera and hand"
+      description: "Visible camera and hand element; approximate visual envelope."
+      normalized_box: {x1: 0, y1: 70, x2: 43, y2: 100}
+      orientation_alignment: "Approximate placement on native canvas."
+      overlaps_layers: ["aged paper ground", "large newspaper sheets", "small manuscript fragments"]
+      importance: dominant
+      confidence: medium
+  negative_space_map:
+    - region: "Upper-left gaps"
+      normalized_box: {x1: 0, y1: 0, x2: 18, y2: 18}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+    - region: "Right paper margin"
+      normalized_box: {x1: 92, y1: 0, x2: 100, y2: 38}
+      fill_state: subtle_background_texture
+      boundary_elements: ["Adjacent collage elements", "Canvas edge"]
+      balance_essential: true
+      confidence: medium
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 75:25 occupied-to-open-paper area; visual estimate."
+    regional_density: [{region: "top-left", density: 0.75}, {region: "top-center", density: 0.7}, {region: "top-right", density: 0.75}, {region: "middle-left", density: 0.85}, {region: "middle-center", density: 0.9}, {region: "middle-right", density: 0.8}, {region: "bottom-left", density: 0.85}, {region: "bottom-center", density: 0.85}, {region: "bottom-right", density: 0.75}]
+    margins_and_spacing: "Very narrow irregular margins; collage fragments approach or crop against all four edges."
+    alignment_axes: ["Primary composition axis", "Secondary overlapping collage axis"]
+    focal_hierarchy: ["Sunflower", "Camera and hand", "Standing figure", "Right-side textured fragment", "Archival newsprint"]
+  camera_language: "Flat editorial photomontage; multiple source-image perspectives do not share one camera viewpoint."
+  design_philosophy: "Juxtapose archival print material and photographic cutouts with a deliberately controlled focal hierarchy; classification is interpretive."
+  transfer_notes: ["Transfer general principles of paper layering, cutout scale, tonal contrast and visual hierarchy.", "Do not reproduce source-specific photographs, text, marks or exact composition in unrelated work."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261210-f101/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261210-f101/visual-blueprint.json"
+    reconstruction_prompt: "assets/plates/ref-20261210-f101/reconstruction-prompt.md"
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
+assets:
+  color_plate: "assets/plates/ref-20261210-f101/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261210-f101/layout-wireframe.svg"
