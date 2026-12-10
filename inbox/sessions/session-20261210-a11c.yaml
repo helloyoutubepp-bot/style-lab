@@ -1,0 +1,74 @@
+session_id: session-20261210-a11c
+opened: 2026-12-10
+status: active
+items:
+  - item_id: image-001
+    reference_id: ref-20261210-f101
+    received_order: 1
+    received_at: 2026-12-10
+    source_filename: "download (1)(1).jpg"
+    source_sha256: dd9c378e13aa6055cb2bfd01333ea50c95c083407ff7bc857d3164c2f6d4e0c0
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-f101.yaml
+      directory: assets/plates/ref-20261210-f101/
+    notes: "Native dimensions 675x1200 measured from mounted upload. Independent decode filed on branch; original repository upload pending."
+  - item_id: image-002
+    reference_id: ref-20261210-f102
+    received_order: 2
+    received_at: 2026-12-10
+    source_filename: "download(2).jpg"
+    source_sha256: 20096202b84e7d1a21db94bb178bfa5922c7815cb55d0edc6797aef73e32f535
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-f102.yaml
+      directory: assets/plates/ref-20261210-f102/
+    notes: "Native dimensions 736x981 measured from mounted upload. Independent decode filed on branch; original repository upload pending."
+  - item_id: image-003
+    reference_id: ref-20261209-b72a
+    received_order: 3
+    received_at: 2026-12-10
+    source_filename: "collage art social media designs.jpg"
+    source_sha256: 52735c1987c9fab70f5ed187d85994014d4b9e25f4401648ee47e7f96518c20d
+    intake_mode: multi_upload
+    decode_status: blocked
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261209-b72a.yaml
+      directory: assets/plates/ref-20261209-b72a/
+    notes: "Visual duplicate candidate: this upload closely matches existing ref-20261209-b72a (Travel landmark social-media collage). Source filename and SHA differ; do not create a duplicate record until owner confirms whether this is a distinct reference or alternate export."
+  - item_id: image-004
+    reference_id: ref-20261210-f103
+    received_order: 4
+    received_at: 2026-12-10
+    source_filename: "Vintage Collage Illustration.jpg"
+    source_sha256: e3334960e29853b9fefbcdb2b62a866f51feef0fb19dae0e6341647ef39d34fb
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-f103.yaml
+      directory: assets/plates/ref-20261210-f103/
+    notes: "Native dimensions 736x736 measured from mounted upload. Independent decode filed on branch; original repository upload pending."
+  - item_id: image-005
+    reference_id: ref-20261210-f104
+    received_order: 5
+    received_at: 2026-12-10
+    source_filename: "954622452285237893.jpg"
+    source_sha256: 7033e2bfcfdcbdcb23f34208c531a3a144835868d01c9fc1a4aa2ce443fd9e19
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261210-f104.yaml
+      directory: assets/plates/ref-20261210-f104/
+    notes: "Native dimensions 736x1308 measured from mounted upload. Independent decode filed on branch; original repository upload pending."
