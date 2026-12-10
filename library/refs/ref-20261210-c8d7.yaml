@@ -48,8 +48,85 @@ visual_brief:
     - {hex: "#EEE9DF", share: "3%", role: "mount highlights", measurement: estimated}
   lighting: "Soft diffuse daylight within archival photograph; flat overhead presentation of the print with a subtle lower-right mounting shadow."
   composition: "Photograph and mount dominate the left 50%. The yellow ring encloses construction machinery near the center-left. A thin yellow leader crosses into the right-side negative space and terminates beside the black monospaced caption. The right half is intentionally sparse."
-  positive_space_map: []
-  negative_space_map: []
+  positive_space_map:
+    - element: "photographic print"
+      description: "Large monochrome urban construction scene in a pale rectangular photo mount."
+      normalized_box: {x1: 0, y1: 6, x2: 51, y2: 90}
+      approximate_size: "51% × 84%"
+      orientation_alignment: "Landscape rectangle aligned left; slightly clipped at left and lower edge."
+      overlaps_layers: ["paper ground"]
+      importance: dominant
+      confidence: high
+    - element: "construction site"
+      description: "Road excavation, cranes/excavators, workers, trucks and city buildings."
+      normalized_box: {x1: 0, y1: 12, x2: 48, y2: 86}
+      approximate_size: "48% × 74%"
+      orientation_alignment: "Deep urban perspective receding toward upper center."
+      overlaps_layers: ["within photo"]
+      importance: dominant
+      confidence: high
+    - element: "mustard circle"
+      description: "Thick hand-drawn yellow circle around central construction machinery."
+      normalized_box: {x1: 19, y1: 37, x2: 39, y2: 70}
+      approximate_size: "20% × 33%"
+      orientation_alignment: "Irregular near-circle; center-left of photo."
+      overlaps_layers: ["photo and machinery"]
+      importance: dominant
+      confidence: high
+    - element: "leader line"
+      description: "Thin mustard horizontal line from circle toward caption."
+      normalized_box: {x1: 38, y1: 48, x2: 56, y2: 52}
+      approximate_size: "18% × 4%"
+      orientation_alignment: "Horizontal, slightly uneven."
+      overlaps_layers: ["photo and open background"]
+      importance: secondary
+      confidence: high
+    - element: "caption"
+      description: "Three-line typewriter-style text: “The 1956 / Interstate Act” visually arranged as two lines."
+      normalized_box: {x1: 57, y1: 39, x2: 93, y2: 57}
+      approximate_size: "36% × 18%"
+      orientation_alignment: "Right-aligned block, left edge aligned; monospaced type."
+      overlaps_layers: ["paper ground"]
+      importance: dominant
+      confidence: high
+    - element: "paper ground"
+      description: "Warm textured paper across full frame with subtle wear."
+      normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}
+      approximate_size: "100% × 100%"
+      orientation_alignment: "Canvas-aligned base."
+      overlaps_layers: ["all elements"]
+      importance: dominant
+      confidence: high
+    - element: "photo shadow/mount"
+      description: "Pale border and soft dark offset shadow around print."
+      normalized_box: {x1: 0, y1: 5, x2: 55, y2: 94}
+      approximate_size: "55% × 89%"
+      orientation_alignment: "Rectangular mount with lower/right shadow."
+      overlaps_layers: ["paper and photograph"]
+      importance: subtle
+      confidence: medium
+  negative_space_map:
+    - region: "upper-right empty paper"
+      normalized_box: {x1: 54, y1: 0, x2: 100, y2: 37}
+      approximate_size_shape: "46% × 37%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["canvas","caption"]
+      balance_essential: true
+      confidence: medium
+    - region: "right lower open paper"
+      normalized_box: {x1: 56, y1: 60, x2: 100, y2: 100}
+      approximate_size_shape: "44% × 40%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["caption","canvas"]
+      balance_essential: true
+      confidence: medium
+    - region: "upper photo sky/urban haze"
+      normalized_box: {x1: 0, y1: 0, x2: 50, y2: 15}
+      approximate_size_shape: "50% × 15%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["photo edge","city skyline"]
+      balance_essential: false
+      confidence: medium
   density_and_geometry:
     occupied_empty_ratio: "48:52"
     regional_density: ["top-left: 0.35", "top-center: 0.3", "top-right: 0.12", "middle-left: 0.9", "center: 0.78", "middle-right: 0.35", "bottom-left: 0.7", "bottom-center: 0.62", "bottom-right: 0.15"]
