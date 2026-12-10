@@ -26,13 +26,13 @@ items:
     provenance: "Supplied directly in ChatGPT conversation; original source unknown."
     rights: reference-only
     safety_status: passed_visual_review_no_identity_claims
-    decode_status: not_started
+    decode_status: decoded
     storage_tier: tier3
     owner_upload_status: pending_owner_upload
     original_expected_path: assets/images/ref-20261210-c8d5.png
     card_path: library/refs/ref-20261210-c8d5.yaml
     plate_directory: assets/plates/ref-20261210-c8d5/
-    pending: "Individual decode and all per-image artifacts are pending."
+    pending: "Decode and per-image text artifacts filed; original upload and verification pending."
   - item_id: image-003
     reference_id: ref-20261210-c8d6
     received_order: 3
@@ -40,13 +40,13 @@ items:
     provenance: "Supplied directly in ChatGPT conversation; original source unknown."
     rights: reference-only
     safety_status: passed_visual_review_no_identity_claims
-    decode_status: not_started
+    decode_status: decoded
     storage_tier: tier3
     owner_upload_status: pending_owner_upload
     original_expected_path: assets/images/ref-20261210-c8d6.png
     card_path: library/refs/ref-20261210-c8d6.yaml
     plate_directory: assets/plates/ref-20261210-c8d6/
-    pending: "Individual decode and all per-image artifacts are pending."
+    pending: "Decode and per-image text artifacts filed; original upload and verification pending."
   - item_id: image-004
     reference_id: ref-20261210-c8d7
     received_order: 4
@@ -54,13 +54,13 @@ items:
     provenance: "Supplied directly in ChatGPT conversation; original source unknown."
     rights: reference-only
     safety_status: passed_visual_review_no_identity_claims
-    decode_status: not_started
+    decode_status: decoded
     storage_tier: tier3
     owner_upload_status: pending_owner_upload
     original_expected_path: assets/images/ref-20261210-c8d7.png
     card_path: library/refs/ref-20261210-c8d7.yaml
     plate_directory: assets/plates/ref-20261210-c8d7/
-    pending: "Individual decode and all per-image artifacts are pending."
+    pending: "Decode and per-image text artifacts filed; original upload and verification pending."
   - item_id: image-005
     reference_id: ref-20261210-c8d8
     received_order: 5
@@ -68,14 +68,14 @@ items:
     provenance: "Supplied directly in ChatGPT conversation; original source unknown."
     rights: reference-only
     safety_status: passed_visual_review_no_identity_claims
-    decode_status: not_started
+    decode_status: decoded
     storage_tier: tier3
     owner_upload_status: pending_owner_upload
     original_expected_path: assets/images/ref-20261210-c8d8.png
     card_path: library/refs/ref-20261210-c8d8.yaml
     plate_directory: assets/plates/ref-20261210-c8d8/
-    pending: "Individual decode and all per-image artifacts are pending."
+    pending: "Decode and per-image text artifacts filed; original upload and verification pending."
 notes:
   - "Five independent images are tracked; do not combine their decodes."
-  - "Only image 1 has been decoded and filed in this commit."
+  - "All five images have independent decode records and per-reference artifacts on this branch."
   - "Owner manually uploads each original image. Agents must not upload or alter original binaries."
