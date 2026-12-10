@@ -23,8 +23,7 @@
       },
       "orientation_alignment": "Landscape panel, slight irregular skew; centered with unequal margins.",
       "overlaps_layers": [
-        "pale mounting fragments",
-        "paper ground"
+        "pale mounting fragments"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -40,8 +39,8 @@
       },
       "orientation_alignment": "Upright body, head turned back.",
       "overlaps_layers": [
-        "crowd photograph",
-        "mustard annotation ring"
+        "main archival crowd photograph",
+        "mustard hand-drawn ring"
       ],
       "importance": "dominant",
       "confidence": "medium"
@@ -74,7 +73,7 @@
       },
       "orientation_alignment": "Three-quarter profile facing left; cropped at photo boundary.",
       "overlaps_layers": [
-        "crowd photograph"
+        "monochrome archival crowd photograph"
       ],
       "importance": "secondary",
       "confidence": "high"
@@ -90,8 +89,8 @@
       },
       "orientation_alignment": "Scattered irregular strips, mainly behind photo.",
       "overlaps_layers": [
-        "paper ground",
-        "main archival crowd photograph"
+        "full-frame gray-beige paper ground",
+        "monochrome archival crowd photograph"
       ],
       "importance": "subtle",
       "confidence": "medium"
@@ -187,7 +186,7 @@
         "basis": "Visual estimate; crowd and photo."
       },
       {
-        "region": "middle-center",
+        "region": "center",
         "density": 0.94,
         "basis": "Visual estimate; focal woman and yellow annotation."
       },
