@@ -24,6 +24,10 @@ A green check means these automated checks passed for the commit. It does **not*
 
 The artifact also contains individual full-resolution PNGs and SVG source fixtures.
 
+## Reference layout gate and legacy records
+
+The layout gate discovers every `assets/plates/ref-*` directory automatically and excludes the shared `seed/` folder. All references are inspected. New or modified reference folders must pass the current structural rules; unchanged legacy folders with older-format findings are listed as warnings and are not rewritten. This preserves historical records while ensuring new work cannot bypass validation. A local run without a baseline treats every reference as blocking.
+
 ## Human review is still required
 
 The 42 beat fixtures are synthetic test compositions with placeholder data. They are not finished storyboard frames, do not represent a real case, and do not establish narrative or evidence accuracy.
