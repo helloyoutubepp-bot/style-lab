@@ -179,7 +179,7 @@
         "basis": "Human visual estimate; not computational segmentation."
       },
       {
-        "region": "middle-center",
+        "region": "center",
         "density": 0.9,
         "basis": "Human visual estimate; not computational segmentation."
       },
