@@ -23,7 +23,9 @@
       },
       "orientation_alignment": "Irregular geographic polygon; occupies central canvas.",
       "overlaps_layers": [
-        "surrounding countries and sea"
+        "Mediterranean Sea",
+        "Red Sea",
+        "Dotted route"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -39,7 +41,7 @@
       },
       "orientation_alignment": "Horizontal coastal region.",
       "overlaps_layers": [
-        "Egypt coast"
+        "Egypt highlighted territory"
       ],
       "importance": "secondary",
       "confidence": "high"
@@ -55,7 +57,7 @@
       },
       "orientation_alignment": "Long diagonal/vertical water form.",
       "overlaps_layers": [
-        "Egypt and Arabian land"
+        "Egypt highlighted territory"
       ],
       "importance": "secondary",
       "confidence": "high"
@@ -71,7 +73,8 @@
       },
       "orientation_alignment": "Upper-left of map center; leader angles to coastal dot.",
       "overlaps_layers": [
-        "Egypt polygon and sea"
+        "Egypt highlighted territory",
+        "Dotted route"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -87,7 +90,9 @@
       },
       "orientation_alignment": "Near-vertical gently curving route.",
       "overlaps_layers": [
-        "Egypt highlighted territory"
+        "Egypt highlighted territory",
+        "Port marker",
+        "1956 marker and label"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -103,7 +108,8 @@
       },
       "orientation_alignment": "Lower center-right; angled leader to dot.",
       "overlaps_layers": [
-        "Egypt and route"
+        "Egypt highlighted territory",
+        "Dotted route"
       ],
       "importance": "secondary",
       "confidence": "high"
@@ -119,7 +125,7 @@
       },
       "orientation_alignment": "Muted uppercase labels around Egypt.",
       "overlaps_layers": [
-        "surrounding land"
+        "Egypt highlighted territory"
       ],
       "importance": "subtle",
       "confidence": "high"
@@ -135,7 +141,7 @@
       },
       "orientation_alignment": "Centered in yellow land.",
       "overlaps_layers": [
-        "Egypt polygon"
+        "Egypt highlighted territory"
       ],
       "importance": "secondary",
       "confidence": "high"
@@ -151,7 +157,8 @@
       },
       "orientation_alignment": "Italic labels following sea regions.",
       "overlaps_layers": [
-        "water shapes"
+        "Mediterranean Sea",
+        "Red Sea"
       ],
       "importance": "subtle",
       "confidence": "high"
