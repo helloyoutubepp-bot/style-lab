@@ -31,10 +31,10 @@ quality:
 derived_from: []
 evidence_notes: Visible content observed; purpose, medium, school and scores inferred. Palette sampled with code. Provenance and license unknown; publisher wordmark visible.
 created: '2026-12-10'
-image_path: ''
-image_stored: tier3
-image_upload_status: pending_owner_upload
-blob_sha: null
+image_path: assets/images/ref-20261210-d1e9.jpg
+image_stored: tier2
+image_upload_status: verified
+blob_sha: 6b94b101d1a46f63a5b610671589845a5ba0d031
 source_filename: contraluz_1804.jpg
 source_sha256: 49109c5fb879006b63d5e2b2ac799886e80af3a51d799fbca03379c80d349f27
 asset_layout: per-reference-directory-v1

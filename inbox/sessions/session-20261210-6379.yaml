@@ -10,12 +10,12 @@ items:
   source_sha256: 49109c5fb879006b63d5e2b2ac799886e80af3a51d799fbca03379c80d349f27
   intake_mode: multi_upload
   decode_status: decoded
-  owner_upload_status: pending_owner_upload
-  image_path: ''
+  owner_upload_status: verified
+  image_path: assets/images/ref-20261210-d1e9.jpg
   outputs:
     card: library/refs/ref-20261210-d1e9.yaml
     directory: assets/plates/ref-20261210-d1e9/
-  notes: Owner upload pending at assets/images/ref-20261210-d1e9.jpg.
+  notes: Owner upload verified at assets/images/ref-20261210-d1e9.jpg (blob 6b94b101d1a46f63a5b610671589845a5ba0d031).
 - item_id: image-002
   reference_id: ref-20261210-69f5
   received_order: 2
