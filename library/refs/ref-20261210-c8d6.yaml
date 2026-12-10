@@ -49,8 +49,108 @@ visual_brief:
     - {hex: "#F0E9D9", share: "4%", role: "callout labels and paper highlights", measurement: estimated}
   lighting: "Flat cartographic illustration with gentle aged-paper shading; no realistic cast shadows."
   composition: "Egypt's large yellow silhouette dominates the center-left. The Mediterranean is a dark band above; the Red Sea cuts down the right. The route begins near the northern coast and curves south to the 1956 point. Neighboring names occupy peripheral land areas with substantial gaps."
-  positive_space_map: []
-  negative_space_map: []
+  positive_space_map:
+    - element: "Egypt highlighted territory"
+      description: "Large irregular country silhouette filled saturated mustard yellow."
+      normalized_box: {x1: 21, y1: 7, x2: 70, y2: 89}
+      approximate_size: "49% × 82%"
+      orientation_alignment: "Irregular geographic polygon; occupies central canvas."
+      overlaps_layers: ["surrounding countries and sea"]
+      importance: dominant
+      confidence: high
+    - element: "Mediterranean Sea"
+      description: "Dark gray-green sea band across upper portion."
+      normalized_box: {x1: 14, y1: 0, x2: 71, y2: 20}
+      approximate_size: "57% × 20%"
+      orientation_alignment: "Horizontal coastal region."
+      overlaps_layers: ["Egypt coast"]
+      importance: secondary
+      confidence: high
+    - element: "Red Sea"
+      description: "Narrow-to-wide vertical water body along Egypt's eastern edge."
+      normalized_box: {x1: 56, y1: 32, x2: 79, y2: 100}
+      approximate_size: "23% × 68%"
+      orientation_alignment: "Long diagonal/vertical water form."
+      overlaps_layers: ["Egypt and Arabian land"]
+      importance: secondary
+      confidence: high
+    - element: "Port marker"
+      description: "Black dot with pale ring at northern Egypt coast and label PORT with leader."
+      normalized_box: {x1: 32, y1: 5, x2: 49, y2: 25}
+      approximate_size: "17% × 20%"
+      orientation_alignment: "Upper-left of map center; leader angles to coastal dot."
+      overlaps_layers: ["Egypt polygon and sea"]
+      importance: dominant
+      confidence: high
+    - element: "Dotted route"
+      description: "Curving dotted black line from port south toward lower Egypt."
+      normalized_box: {x1: 48, y1: 22, x2: 55, y2: 76}
+      approximate_size: "7% × 54%"
+      orientation_alignment: "Near-vertical gently curving route."
+      overlaps_layers: ["Egypt highlighted territory"]
+      importance: dominant
+      confidence: high
+    - element: "1956 marker and label"
+      description: "Black dot near south of route with white label 1956 and leader."
+      normalized_box: {x1: 48, y1: 72, x2: 69, y2: 91}
+      approximate_size: "21% × 19%"
+      orientation_alignment: "Lower center-right; angled leader to dot."
+      overlaps_layers: ["Egypt and route"]
+      importance: secondary
+      confidence: high
+    - element: "Neighbor labels"
+      description: "LIBYA, ISRAEL, JORDAN, SAUDI ARABIA, SUDAN."
+      normalized_box: {x1: 7, y1: 24, x2: 97, y2: 96}
+      approximate_size: "90% × 72%"
+      orientation_alignment: "Muted uppercase labels around Egypt."
+      overlaps_layers: ["surrounding land"]
+      importance: subtle
+      confidence: high
+    - element: "Egypt label"
+      description: "Large spaced uppercase EGYPT in territory center."
+      normalized_box: {x1: 33, y1: 49, x2: 48, y2: 58}
+      approximate_size: "15% × 9%"
+      orientation_alignment: "Centered in yellow land."
+      overlaps_layers: ["Egypt polygon"]
+      importance: secondary
+      confidence: high
+    - element: "Geographic labels"
+      description: "Mediterranean Sea and Red Sea in italic serif."
+      normalized_box: {x1: 44, y1: 3, x2: 72, y2: 77}
+      approximate_size: "28% × 74%"
+      orientation_alignment: "Italic labels following sea regions."
+      overlaps_layers: ["water shapes"]
+      importance: subtle
+      confidence: high
+  negative_space_map:
+    - region: "western parchment margin"
+      normalized_box: {x1: 0, y1: 0, x2: 20, y2: 100}
+      approximate_size_shape: "20% × 100%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["canvas","Libya/Egypt boundary"]
+      balance_essential: true
+      confidence: medium
+    - region: "upper-right land margin"
+      normalized_box: {x1: 72, y1: 0, x2: 100, y2: 29}
+      approximate_size_shape: "28% × 29%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["canvas","Israel/Jordan labels"]
+      balance_essential: true
+      confidence: medium
+    - region: "lower-left land margin"
+      normalized_box: {x1: 0, y1: 88, x2: 20, y2: 100}
+      approximate_size_shape: "20% × 12%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["canvas","Sudan boundary"]
+      balance_essential: true
+      confidence: medium
+    - region: "lower-right Saudi land margin"
+      normalized_box: {x1: 80, y1: 65, x2: 100, y2: 100}
+      approximate_size_shape: "20% × 35%"
+      fill_state: subtle_background_texture
+      boundary_elements: ["canvas","Red Sea"]
+      balance_essential: true
+      confidence: medium
   density_and_geometry:
     occupied_empty_ratio: "58:42"
     regional_density: ["top-left: 0.45", "top-center: 0.78", "top-right: 0.42", "middle-left: 0.62", "center: 0.94", "middle-right: 0.75", "bottom-left: 0.44", "bottom-center: 0.82", "bottom-right: 0.48"]
