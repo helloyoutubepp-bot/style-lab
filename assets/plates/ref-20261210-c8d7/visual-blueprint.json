@@ -23,7 +23,8 @@
       },
       "orientation_alignment": "Landscape rectangle aligned left; slightly clipped at left and lower edge.",
       "overlaps_layers": [
-        "paper ground"
+        "construction site",
+        "photo shadow/mount"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -39,7 +40,8 @@
       },
       "orientation_alignment": "Deep urban perspective receding toward upper center.",
       "overlaps_layers": [
-        "within photo"
+        "photographic print",
+        "mustard circle"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -55,7 +57,8 @@
       },
       "orientation_alignment": "Irregular near-circle; center-left of photo.",
       "overlaps_layers": [
-        "photo and machinery"
+        "construction site",
+        "photographic print"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -71,7 +74,8 @@
       },
       "orientation_alignment": "Horizontal, slightly uneven.",
       "overlaps_layers": [
-        "photo and open background"
+        "mustard circle",
+        "caption"
       ],
       "importance": "secondary",
       "confidence": "high"
@@ -87,7 +91,7 @@
       },
       "orientation_alignment": "Right-aligned block, left edge aligned; monospaced type.",
       "overlaps_layers": [
-        "paper ground"
+        "leader line"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -103,7 +107,8 @@
       },
       "orientation_alignment": "Canvas-aligned base.",
       "overlaps_layers": [
-        "all elements"
+        "photographic print",
+        "caption"
       ],
       "importance": "dominant",
       "confidence": "high"
@@ -119,7 +124,8 @@
       },
       "orientation_alignment": "Rectangular mount with lower/right shadow.",
       "overlaps_layers": [
-        "paper and photograph"
+        "photographic print",
+        "paper ground"
       ],
       "importance": "subtle",
       "confidence": "medium"
