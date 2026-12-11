@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "768637861453283181.jpg",
+    "sha256": "8b3d113c96772c431741497d91d41bdebeac909fd3e63eb5ab5a56259f8ed97",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 1308,
+    "aspect_ratio": 0.5626911314984709,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "oversized grayscale face",
+      "description": "Observed collage element: oversized grayscale face.",
+      "normalized_box": {
+        "x1": 25,
+        "y1": 28,
+        "x2": 100,
+        "y2": 86
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "red vertical filmstrip",
+      "description": "Observed collage element: red vertical filmstrip.",
+      "normalized_box": {
+        "x1": 83,
+        "y1": 7,
+        "x2": 100,
+        "y2": 48
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "ochre translucent tape",
+      "description": "Observed collage element: ochre translucent tape.",
+      "normalized_box": {
+        "x1": 47,
+        "y1": 8,
+        "x2": 66,
+        "y2": 39
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "clipped landscape photo",
+      "description": "Observed collage element: clipped landscape photo.",
+      "normalized_box": {
+        "x1": 5,
+        "y1": 57,
+        "x2": 39,
+        "y2": 89
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "lower landscape strip",
+      "description": "Observed collage element: lower landscape strip.",
+      "normalized_box": {
+        "x1": 15,
+        "y1": 83,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "black photo blocks",
+      "description": "Observed collage element: black photo blocks.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 41,
+        "x2": 56,
+        "y2": 89
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Arabic/Latin logo",
+      "description": "Observed collage element: Arabic/Latin logo.",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 2,
+        "x2": 35,
+        "y2": 9
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "paper substrate gap 1",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 48,
+        "y2": 38
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent paper and cutout edges"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    },
+    {
+      "region": "paper substrate gap 2",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 38,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent paper and cutout edges"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "~78% occupied; pale paper and cracks account for remaining space.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.65,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "top-center",
+        "density": 0.7,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "top-right",
+        "density": 0.72,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.78,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "center",
+        "density": 0.8,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.78,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.82,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.85,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.83,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      }
+    ],
+    "margins": "Irregular edge-to-edge collage; preserve source crops.",
+    "alignment_axes": [
+      "Portrait vertical axis",
+      "Local axes of newspaper, film and camera objects."
+    ],
+    "focal_hierarchy": [
+      "oversized grayscale face",
+      "red vertical filmstrip",
+      "ochre translucent tape"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#E8E4DB",
+      "role": "background paper",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#1C1C1D",
+      "role": "dark image/ink",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#8C8A85",
+      "role": "mid-tone paper or image",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#A52322",
+      "role": "accent",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#D5B77A",
+      "role": "secondary accent",
+      "measurement": "estimated",
+      "share_estimate": null
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "oversized grayscale face",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "red vertical filmstrip",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "ochre translucent tape",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "clipped landscape photo",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "lower landscape strip",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "black photo blocks",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "Arabic/Latin logo",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Element envelopes and density are visual estimates, not segmentation masks.",
+    "Palette swatches are estimated, not sampled.",
+    "Source creator, URL and license unknown; rights set to reference-only.",
+    "No human visual sign-off recorded."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 736,
+      "height_px": 1308,
+      "viewBox": "0 0 736 1308"
+    },
+    "coordinate_method": "Manual visual estimates from uploaded image.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Approximate envelopes only; not pixel-accurate tracing.",
+      "Layer order is semantic and incomplete.",
+      "Human visual sign-off pending."
+    ]
+  }
+}
