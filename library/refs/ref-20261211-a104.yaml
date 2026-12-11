@@ -1,0 +1,71 @@
+id: ref-20261211-a104
+schema_version: 1
+type: ref
+title: "Red-accent monochrome memory and film collage"
+summary: "Portrait distressed collage with oversized cropped grayscale face, red vertical filmstrip, translucent ochre tape, landscape prints and cracked paper."
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, emotional, transition]
+mood: [mysterious, cold, nostalgic]
+spectrum: {density: 7, color_count: 5, contrast: 10, ornament: 8, type_variety: 8, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: web-reference}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed visual traits; design purpose and transfer notes include inference. Creator, source URL and license unknown."
+created: 2026-12-11
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Portrait distressed collage with oversized cropped grayscale face, red vertical filmstrip, translucent ochre tape, landscape prints and cracked paper."
+  medium: "Scanned/photographic paper collage."
+  purpose: "Inferred editorial scrapbook or moodboard."
+  elements:
+    - {element: "oversized grayscale face", description: "Observed visual element", normalized_box: {x1: 25, y1: 28, x2: 100, y2: 86}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "red vertical filmstrip", description: "Observed visual element", normalized_box: {x1: 83, y1: 7, x2: 100, y2: 48}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "ochre translucent tape", description: "Observed visual element", normalized_box: {x1: 47, y1: 8, x2: 66, y2: 39}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "clipped landscape photo", description: "Observed visual element", normalized_box: {x1: 5, y1: 57, x2: 39, y2: 89}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "lower landscape strip", description: "Observed visual element", normalized_box: {x1: 15, y1: 83, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "black photo blocks", description: "Observed visual element", normalized_box: {x1: 0, y1: 41, x2: 56, y2: 89}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "Arabic/Latin logo", description: "Observed visual element", normalized_box: {x1: 7, y1: 2, x2: 35, y2: 9}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+  exact_text: ["فحوى; هنا; FHWA; HNA; ..."]
+  palette:
+    - {hex: "#E8E4DB", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#1C1C1D", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#8C8A85", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#A52322", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#D5B77A", share: "estimated", role: "visual palette", measurement: estimated}
+  lighting: "Flat scanned collage; mixed source-photo lighting."
+  composition: "Stark memory collage; a giant face and fractured photo fields are counterweighted by one saturated red filmstrip."
+  positive_space_map:
+    - {element: "oversized grayscale face", description: "Observed collage element: oversized grayscale face.", normalized_box: {x1: 25, y1: 28, x2: 100, y2: 86}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: dominant, confidence: medium}
+    - {element: "red vertical filmstrip", description: "Observed collage element: red vertical filmstrip.", normalized_box: {x1: 83, y1: 7, x2: 100, y2: 48}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "ochre translucent tape", description: "Observed collage element: ochre translucent tape.", normalized_box: {x1: 47, y1: 8, x2: 66, y2: 39}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "clipped landscape photo", description: "Observed collage element: clipped landscape photo.", normalized_box: {x1: 5, y1: 57, x2: 39, y2: 89}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "lower landscape strip", description: "Observed collage element: lower landscape strip.", normalized_box: {x1: 15, y1: 83, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "black photo blocks", description: "Observed collage element: black photo blocks.", normalized_box: {x1: 0, y1: 41, x2: 56, y2: 89}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "Arabic/Latin logo", description: "Observed collage element: Arabic/Latin logo.", normalized_box: {x1: 7, y1: 2, x2: 35, y2: 9}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+  negative_space_map:
+    - {region: "paper substrate gap 1", normalized_box: {x1: 0, y1: 0, x2: 48, y2: 38}, approximate_size_shape: "estimated", fill_state: subtle_background_texture, boundary_elements: ["paper/cutout edges"], balance_essential: false, confidence: medium}
+    - {region: "paper substrate gap 2", normalized_box: {x1: 0, y1: 38, x2: 100, y2: 100}, approximate_size_shape: "estimated", fill_state: subtle_background_texture, boundary_elements: ["paper/cutout edges"], balance_essential: false, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "~78% occupied; pale paper and cracks account for remaining space."
+    regional_density: ["top-left: estimated", "top-center: estimated", "top-right: estimated", "middle-left: estimated", "center: estimated", "middle-right: estimated", "bottom-left: estimated", "bottom-center: estimated", "bottom-right: estimated"]
+    margins_and_spacing: "Irregular edge crop; see approximate envelopes."
+    alignment_axes: ["portrait vertical axis"]
+    focal_hierarchy: ["oversized grayscale face", "red vertical filmstrip", "ochre translucent tape"]
+  camera_language: "Flat-lay scanned collage."
+  design_philosophy: "Stark memory collage; a giant face and fractured photo fields are counterweighted by one saturated red filmstrip."
+  transfer_notes: ["Use an oversized cropped portrait, fractured monochrome fields, one red film element and translucent tape. Preserve pale upper-left breathing room."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261211-a104/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261211-a104/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed
