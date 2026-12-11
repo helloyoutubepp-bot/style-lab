@@ -1,3 +1,4 @@
 schema_version: 1
 rows:
   - {id: ref-20261211-4f7c, summary: "Portrait surrealist paper collage with grayscale ape-like animal perched on vintage metal hydrant, layered newsprint, red handwritten 15 and vertical London clipping", school: [editorial, retro-print], beats: [hook, setup, reveal, title_card], mood: [playful, mysterious, nostalgic], quality: {rating: null, uses: 0}, path: library/refs/ref-20261211-4f7c.yaml}
+  - {id: ref-20261211-4f7c, summary: "Portrait surrealist paper collage with grayscale ape-like animal perched on vintage metal hydrant, layered newsprint, red handwritten 15 and vertical London clipping", school: [editorial, retro-print], beats: [hook, setup, reveal, title_card], mood: [playful, mysterious, nostalgic], quality: {rating: null, uses: 0}, path: library/refs/ref-20261211-4f7c.yaml}
