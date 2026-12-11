@@ -1,0 +1,76 @@
+id: ref-20261211-a101
+schema_version: 1
+type: ref
+title: "Spanish cinema-history archival collage"
+summary: "Dense Spanish-language cinema scrapbook: clapperboards, golden award, newspaper headline, camera operators, film reels, tickets and cinematography diagrams."
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, reveal, title_card]
+mood: [nostalgic, authoritative, warm]
+spectrum: {density: 8, color_count: 6, contrast: 7, ornament: 8, type_variety: 8, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: web-reference}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed visual traits; design purpose and transfer notes include inference. Creator, source URL and license unknown."
+created: 2026-12-11
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+assets:
+  color_plate: "assets/plates/ref-20261211-a101/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261211-a101/layout-wireframe.svg"
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Dense Spanish-language cinema scrapbook: clapperboards, golden award, newspaper headline, camera operators, film reels, tickets and cinematography diagrams."
+  medium: "Scanned/photographic paper collage."
+  purpose: "Inferred editorial scrapbook or moodboard."
+  elements:
+    - {element: "clapperboard", description: "Observed visual element", normalized_box: {x1: 0, y1: 0, x2: 51, y2: 31}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "gold statuette", description: "Observed visual element", normalized_box: {x1: 56, y1: 0, x2: 100, y2: 31}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "newspaper headline", description: "Observed visual element", normalized_box: {x1: 29, y1: 23, x2: 100, y2: 47}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "filmmaker cutouts", description: "Observed visual element", normalized_box: {x1: 0, y1: 31, x2: 39, y2: 73}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "film reels and strips", description: "Observed visual element", normalized_box: {x1: 30, y1: 38, x2: 91, y2: 70}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "cinematography diagrams", description: "Observed visual element", normalized_box: {x1: 0, y1: 70, x2: 41, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "foreground camera operator and director", description: "Observed visual element", normalized_box: {x1: 26, y1: 73, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "red ticket stack", description: "Observed visual element", normalized_box: {x1: 76, y1: 33, x2: 100, y2: 55}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+  exact_text: ["El Arte del Cine; Técnicas de iluminación; OCTUBRE, 1941; MADRID; INTERNACIONAL / LA CULTURA MODERNA; REPORTAJE ESPECIAL SOBRE LA EDAD DE ORO DEL CINE ESPAÑOL; NUEVOS MÉTODOS DE PRODUCCIÓN EN HOLLYWOOD; GOOD TIMES; CINEMATOGRAFÍA; PLANO GENERAL; ALFRED HITCHCOCK; ESCENA: 42; TOMA: 3; LUZ: DÍA"]
+  palette:
+    - {hex: "#D8C29A", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#171B20", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#B9B3A6", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#B33A32", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#C69A35", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#F0E3C9", share: "estimated", role: "visual palette", measurement: estimated}
+  lighting: "Flat scanned collage; mixed source-photo lighting."
+  composition: "Encyclopedic film-history scrapbook; headline and oversized production tools organize dense press ephemera."
+  positive_space_map:
+    - {element: "clapperboard", description: "Observed collage element: clapperboard.", normalized_box: {x1: 0, y1: 0, x2: 51, y2: 31}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: dominant, confidence: medium}
+    - {element: "gold statuette", description: "Observed collage element: gold statuette.", normalized_box: {x1: 56, y1: 0, x2: 100, y2: 31}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "newspaper headline", description: "Observed collage element: newspaper headline.", normalized_box: {x1: 29, y1: 23, x2: 100, y2: 47}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "filmmaker cutouts", description: "Observed collage element: filmmaker cutouts.", normalized_box: {x1: 0, y1: 31, x2: 39, y2: 73}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "film reels and strips", description: "Observed collage element: film reels and strips.", normalized_box: {x1: 30, y1: 38, x2: 91, y2: 70}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "cinematography diagrams", description: "Observed collage element: cinematography diagrams.", normalized_box: {x1: 0, y1: 70, x2: 41, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "foreground camera operator and director", description: "Observed collage element: foreground camera operator and director.", normalized_box: {x1: 26, y1: 73, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "red ticket stack", description: "Observed collage element: red ticket stack.", normalized_box: {x1: 76, y1: 33, x2: 100, y2: 55}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+  negative_space_map:
+    - {region: "paper substrate gap 1", normalized_box: {x1: 0, y1: 34, x2: 100, y2: 70}, approximate_size_shape: "estimated", fill_state: subtle_background_texture, boundary_elements: ["paper/cutout edges"], balance_essential: false, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "~88% occupied; dense, almost edge-to-edge layered collage."
+    regional_density: ["top-left: estimated", "top-center: estimated", "top-right: estimated", "middle-left: estimated", "center: estimated", "middle-right: estimated", "bottom-left: estimated", "bottom-center: estimated", "bottom-right: estimated"]
+    margins_and_spacing: "Irregular edge crop; see approximate envelopes."
+    alignment_axes: ["portrait vertical axis"]
+    focal_hierarchy: ["clapperboard", "gold statuette", "newspaper headline"]
+  camera_language: "Flat-lay scanned collage."
+  design_philosophy: "Encyclopedic film-history scrapbook; headline and oversized production tools organize dense press ephemera."
+  transfer_notes: ["Transfer layered cinema ephemera, oversized equipment cutouts and varied paper scales. Spanish copy and named references are source-specific."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261211-a101/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261211-a101/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed

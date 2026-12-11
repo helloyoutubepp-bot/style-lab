@@ -1,0 +1,66 @@
+id: ref-20261211-a105
+schema_version: 1
+type: ref
+title: "Minimal wishlist graph-paper scrapbook"
+summary: "Tall minimalist stationery collage with torn ransom-note WISHLIST heading, large crumpled graph-paper field, newspaper border and single grayscale rose."
+status: candidate
+school: [editorial, soft, retro-print]
+beats: [title_card, transition]
+mood: [calm, nostalgic, warm]
+spectrum: {density: 4, color_count: 4, contrast: 6, ornament: 5, type_variety: 7, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: web-reference}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed visual traits; editorial/stationery purpose inferred. Creator, source URL and license unknown."
+created: 2026-12-11
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+assets:
+  color_plate: "assets/plates/ref-20261211-a105/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261211-a105/layout-wireframe.svg"
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Minimal stationery collage with a large blank wrinkled graph-paper field."
+  medium: "Scanned paper collage and monochrome cutout."
+  purpose: "Inferred wishlist / stationery layout."
+  elements:
+    - {element: "central graph sheet", description: "Large crumpled graph-paper sheet", normalized_box: {x1: 7, y1: 13, x2: 92, y2: 94}, approximate_size: "85% x 81%", orientation_alignment: "portrait centered", overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "WISHLIST title", description: "Irregular ransom-note letter collage", normalized_box: {x1: 11, y1: 6, x2: 82, y2: 14}, approximate_size: "71% x 8%", orientation_alignment: "horizontal top", overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "rose cutout", description: "Single grayscale rose with stem", normalized_box: {x1: 4, y1: 77, x2: 27, y2: 98}, approximate_size: "23% x 21%", orientation_alignment: "diagonal lower-left", overlaps_layers: [], importance: secondary, confidence: high}
+    - {element: "newspaper border", description: "Monochrome clippings frame canvas edges", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}, approximate_size: "full canvas frame", orientation_alignment: "irregular perimeter", overlaps_layers: [], importance: secondary, confidence: high}
+    - {element: "starburst", description: "Small metallic-looking four-point star", normalized_box: {x1: 82, y1: 0, x2: 100, y2: 10}, approximate_size: "18% x 10%", orientation_alignment: "upper-right", overlaps_layers: [], importance: subtle, confidence: medium}
+  exact_text: ["WISHLIST", "Newspaper fragments too small/cropped for reliable transcription"]
+  palette:
+    - {hex: "#F1EEE7", share: "54%", role: "warm off-white paper", measurement: estimated}
+    - {hex: "#D8D5CF", share: "27%", role: "crumpled graph paper", measurement: estimated}
+    - {hex: "#242322", share: "14%", role: "newspaper and title ink", measurement: estimated}
+    - {hex: "#8D8A83", share: "5%", role: "rose and shadows", measurement: estimated}
+  lighting: "Soft flat scan-like paper reproduction with gentle wrinkle shadows."
+  composition: "A busy newspaper frame encloses a huge blank wrinkled graph-paper center. The single rose anchors the lower-left."
+  positive_space_map:
+    - {element: "central graph sheet", description: "Large crumpled graph-paper sheet", normalized_box: {x1: 7, y1: 13, x2: 92, y2: 94}, approximate_size: "85% x 81%", orientation_alignment: "centered portrait", overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "WISHLIST title", description: "Ransom-note heading", normalized_box: {x1: 11, y1: 6, x2: 82, y2: 14}, approximate_size: "71% x 8%", orientation_alignment: "horizontal", overlaps_layers: [], importance: dominant, confidence: high}
+    - {element: "rose cutout", description: "Grayscale rose", normalized_box: {x1: 4, y1: 77, x2: 27, y2: 98}, approximate_size: "23% x 21%", orientation_alignment: "diagonal", overlaps_layers: [], importance: secondary, confidence: high}
+  negative_space_map:
+    - {region: "blank writing field", normalized_box: {x1: 17, y1: 17, x2: 88, y2: 92}, approximate_size_shape: "large central rectangle", fill_state: subtle_background_texture, boundary_elements: ["graph sheet and newspaper border"], balance_essential: true, confidence: high}
+  density_and_geometry:
+    occupied_empty_ratio: "Approximately 28% foreground elements / 72% protected open graph-paper writing field."
+    regional_density: ["top-left: medium", "top-center: low", "top-right: medium", "middle-left: low", "center: very low", "middle-right: low", "bottom-left: medium", "bottom-center: low", "bottom-right: low"]
+    margins_and_spacing: "Large central sheet leaves narrow irregular newspaper frame; preserve all edges."
+    alignment_axes: ["portrait vertical axis", "central sheet vertical edges"]
+    focal_hierarchy: ["blank graph-paper writing field", "WISHLIST title", "rose cutout"]
+  camera_language: "Flat-lay stationery scrapbook."
+  design_philosophy: "Sparse central writing field balanced by dense newspaper scraps around the perimeter."
+  transfer_notes: ["Preserve the huge blank writing area, paper wrinkles, monochrome palette and single rose. Do not add notes, icons or decoration."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261211-a105/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261211-a105/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed

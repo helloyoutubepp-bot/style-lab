@@ -1,0 +1,73 @@
+id: ref-20261211-a102
+schema_version: 1
+type: ref
+title: "Monochrome camera and botanical newspaper scrapbook"
+summary: "Tall grayscale newspaper collage with oversized vintage cameras, dark flower, white daisy, clipped poetry and dense print texture."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, transition, title_card]
+mood: [nostalgic, calm, warm]
+spectrum: {density: 8, color_count: 5, contrast: 7, ornament: 8, type_variety: 8, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: web-reference}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed visual traits; design purpose and transfer notes include inference. Creator, source URL and license unknown."
+created: 2026-12-11
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+assets:
+  color_plate: "assets/plates/ref-20261211-a102/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261211-a102/layout-wireframe.svg"
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Tall grayscale newspaper collage with oversized vintage cameras, dark flower, white daisy, clipped poetry and dense print texture."
+  medium: "Scanned/photographic paper collage."
+  purpose: "Inferred editorial scrapbook or moodboard."
+  elements:
+    - {element: "dark flower", description: "Observed visual element", normalized_box: {x1: 37, y1: 0, x2: 65, y2: 18}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "newspaper collage field", description: "Observed visual element", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "white daisy and stems", description: "Observed visual element", normalized_box: {x1: 68, y1: 16, x2: 100, y2: 52}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "oversized vintage camera", description: "Observed visual element", normalized_box: {x1: 0, y1: 39, x2: 69, y2: 77}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "small lower-right camera", description: "Observed visual element", normalized_box: {x1: 70, y1: 88, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "clipped type fragments", description: "Observed visual element", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "small architectural photograph", description: "Observed visual element", normalized_box: {x1: 53, y1: 73, x2: 81, y2: 90}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+  exact_text: ["For the la[ cropped]; Work & Times; END OF THE WAR!; REVOLUTIONISTS; EGGS FOR ORDER; TO HOLLAND; BAKERY; LOTION; You"]
+  palette:
+    - {hex: "#D6D4CE", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#242321", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#A6A39C", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#E8E1D2", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#D8B84A", share: "estimated", role: "visual palette", measurement: estimated}
+  lighting: "Flat scanned collage; mixed source-photo lighting."
+  composition: "Restrained monochrome camera scrapbook. Large camera anchors the lower-left; botanical forms soften the newspaper texture."
+  positive_space_map:
+    - {element: "dark flower", description: "Observed collage element: dark flower.", normalized_box: {x1: 37, y1: 0, x2: 65, y2: 18}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: dominant, confidence: medium}
+    - {element: "newspaper collage field", description: "Observed collage element: newspaper collage field.", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "white daisy and stems", description: "Observed collage element: white daisy and stems.", normalized_box: {x1: 68, y1: 16, x2: 100, y2: 52}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "oversized vintage camera", description: "Observed collage element: oversized vintage camera.", normalized_box: {x1: 0, y1: 39, x2: 69, y2: 77}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "small lower-right camera", description: "Observed collage element: small lower-right camera.", normalized_box: {x1: 70, y1: 88, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "clipped type fragments", description: "Observed collage element: clipped type fragments.", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "small architectural photograph", description: "Observed collage element: small architectural photograph.", normalized_box: {x1: 53, y1: 73, x2: 81, y2: 90}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+  negative_space_map:
+    - {region: "paper substrate gap 1", normalized_box: {x1: 40, y1: 19, x2: 67, y2: 39}, approximate_size_shape: "estimated", fill_state: subtle_background_texture, boundary_elements: ["paper/cutout edges"], balance_essential: false, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "~91% occupied; newspaper substrate remains visible between cutouts."
+    regional_density: ["top-left: estimated", "top-center: estimated", "top-right: estimated", "middle-left: estimated", "center: estimated", "middle-right: estimated", "bottom-left: estimated", "bottom-center: estimated", "bottom-right: estimated"]
+    margins_and_spacing: "Irregular edge crop; see approximate envelopes."
+    alignment_axes: ["portrait vertical axis"]
+    focal_hierarchy: ["dark flower", "newspaper collage field", "white daisy and stems"]
+  camera_language: "Flat-lay scanned collage."
+  design_philosophy: "Restrained monochrome camera scrapbook. Large camera anchors the lower-left; botanical forms soften the newspaper texture."
+  transfer_notes: ["Use grayscale newspaper as continuous substrate, one oversized vintage object and sparse botanical accents. Small newspaper text remains texture."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261211-a102/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261211-a102/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed
