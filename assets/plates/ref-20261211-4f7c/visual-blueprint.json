@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "download (3).jpg",
+    "sha256": "71be6d448f9434e53058159f2784d6a76a8c4dbe48b621269cb29a0cd11c96ea",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 1308,
+    "aspect_ratio": 0.5626911314984709,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "ape-like animal",
+      "description": "Dominant grayscale ape-like photographic cutout",
+      "normalized_box": {
+        "x1": 14,
+        "y1": 27,
+        "x2": 67,
+        "y2": 63
+      },
+      "orientation_alignment": "centered; limbs angled outward",
+      "overlaps_layers": [
+        "rear cream sheets",
+        "metal hydrant-like fixture"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "metal hydrant-like fixture",
+      "description": "Vintage cylindrical metallic street fixture",
+      "normalized_box": {
+        "x1": 33,
+        "y1": 57,
+        "x2": 72,
+        "y2": 85
+      },
+      "orientation_alignment": "vertical center",
+      "overlaps_layers": [
+        "ape-like animal",
+        "rear cream sheets"
+      ],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "right black clipping",
+      "description": "Tall black paper strip with white vertical type",
+      "normalized_box": {
+        "x1": 71,
+        "y1": 31,
+        "x2": 90,
+        "y2": 80
+      },
+      "orientation_alignment": "vertical right edge",
+      "overlaps_layers": [
+        "patterned strip"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "red-number clipping",
+      "description": "Aged paper fragment with red handwritten 15-like numerals",
+      "normalized_box": {
+        "x1": 3,
+        "y1": 48,
+        "x2": 28,
+        "y2": 75
+      },
+      "orientation_alignment": "left middle",
+      "overlaps_layers": [
+        "rear cream sheets"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "rear cream sheets",
+      "description": "Layered cream and tan newsprint backing",
+      "normalized_box": {
+        "x1": 15,
+        "y1": 26,
+        "x2": 70,
+        "y2": 84
+      },
+      "orientation_alignment": "irregular portrait stack",
+      "overlaps_layers": [
+        "ape-like animal",
+        "metal hydrant-like fixture",
+        "right black clipping"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "patterned strip",
+      "description": "Narrow black-and-white ornamental printed strip",
+      "normalized_box": {
+        "x1": 62,
+        "y1": 36,
+        "x2": 73,
+        "y2": 67
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "rear cream sheets",
+        "right black clipping"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "upper outer grey field",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 25
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "top collage edge"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "lower outer grey field",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 86,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "bottom collage edge"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "left outer margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 26,
+        "x2": 3,
+        "y2": 86
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "left collage edge"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    },
+    {
+      "region": "right outer margin",
+      "normalized_box": {
+        "x1": 91,
+        "y1": 26,
+        "x2": 100,
+        "y2": 86
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "right clipping edge"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "Estimated collage footprint 55–60%; outer grey field 40–45%.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.05,
+        "basis": "Manual visual estimate of foreground collage occupancy; outer grey background excluded."
+      },
+      {
+        "region": "top-center",
+        "density": 0.03,
+        "basis": "Manual visual estimate of foreground collage occupancy; outer grey background excluded."
+      },
+      {
+        "region": "top-right",
+        "density": 0.04,
+        "basis": "Manual visual estimate of foreground collage occupancy; outer grey background excluded."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.5,
+        "basis": "Manual visual estimate of foreground collage occupancy; outer grey background excluded."
+      },
+      {
+        "region": "center",
+        "density": 0.9,
+        "basis": "Manual visual estimate of foreground collage occupancy; outer grey background excluded."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.8,
+        "basis": "Manual visual estimate of foreground collage occupancy; outer grey background excluded."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.5,
+        "basis": "Manual visual estimate of foreground collage occupancy; outer grey background excluded."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.8,
+        "basis": "Manual visual estimate of foreground collage occupancy; outer grey background excluded."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.2,
+        "basis": "Manual visual estimate of foreground collage occupancy; outer grey background excluded."
+      }
+    ],
+    "margins": "Broad upper and lower grey bands; narrow side margins around irregular collage cluster.",
+    "alignment_axes": [
+      "portrait vertical axis through animal and fixture",
+      "right vertical clipping edge"
+    ],
+    "focal_hierarchy": [
+      "ape-like animal",
+      "metal hydrant-like fixture",
+      "right black typography strip",
+      "red handwritten numerals",
+      "paper fragments"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#E7E7E7",
+      "role": "outer pale grey ground",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#EAD9BE",
+      "role": "cream paper",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#C9A878",
+      "role": "aged tan paper",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#171719",
+      "role": "black printed typography",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#4A4A49",
+      "role": "grayscale photographic tones",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#66715D",
+      "role": "muted green scraps",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#B83228",
+      "role": "red handwritten accent",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#A8A8A6",
+      "role": "metallic grey fixture",
+      "measurement": "estimated",
+      "share_estimate": null
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "pale grey background",
+      "relationship": "full-canvas ground behind all collage layers",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "rear cream and tan paper sheets",
+      "relationship": "irregular backing cluster",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "left red-number clipping",
+      "relationship": "overlaps rear paper at left",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "right black typographic clipping",
+      "relationship": "vertical backing panel at right",
+      "confidence": "high"
+    },
+    {
+      "z_order": 4,
+      "element": "patterned black-white strip",
+      "relationship": "overlaps paper layers near right-center",
+      "confidence": "high"
+    },
+    {
+      "z_order": 5,
+      "element": "ape-like animal",
+      "relationship": "foreground photographic cutout above backing sheets",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "metal hydrant-like fixture",
+      "relationship": "foreground central object; animal feet rest on upper rim",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Manual visual estimates; no pixel segmentation used.",
+    "Animal species and exact fixture type remain uncertain.",
+    "Small newspaper copy is not reliably legible.",
+    "Source, creator and license unknown."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 736,
+      "height_px": 1308,
+      "viewBox": "0 0 736 1308"
+    },
+    "coordinate_method": "Manual visual estimate from the uploaded 736x1308 image; boxes are envelopes, not segmentation masks.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Approximate envelopes only; irregular torn edges are not traced.",
+      "No human side-by-side wireframe sign-off.",
+      "Palette and regional density are estimated."
+    ]
+  }
+}
