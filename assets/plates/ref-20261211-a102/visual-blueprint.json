@@ -1,0 +1,291 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "1009721178974566975.jpg",
+    "sha256": "ff8915a2ffffdea5870297ba66d5ce9e0b1d8c55d6c090fa2020ce5cebd7ab97",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 1308,
+    "aspect_ratio": 0.5626911314984709,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "dark flower",
+      "description": "Observed collage element: dark flower.",
+      "normalized_box": {
+        "x1": 37,
+        "y1": 0,
+        "x2": 65,
+        "y2": 18
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "newspaper collage field",
+      "description": "Observed collage element: newspaper collage field.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "white daisy and stems",
+      "description": "Observed collage element: white daisy and stems.",
+      "normalized_box": {
+        "x1": 68,
+        "y1": 16,
+        "x2": 100,
+        "y2": 52
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "oversized vintage camera",
+      "description": "Observed collage element: oversized vintage camera.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 39,
+        "x2": 69,
+        "y2": 77
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "small lower-right camera",
+      "description": "Observed collage element: small lower-right camera.",
+      "normalized_box": {
+        "x1": 70,
+        "y1": 88,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "clipped type fragments",
+      "description": "Observed collage element: clipped type fragments.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "small architectural photograph",
+      "description": "Observed collage element: small architectural photograph.",
+      "normalized_box": {
+        "x1": 53,
+        "y1": 73,
+        "x2": 81,
+        "y2": 90
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "paper substrate gap 1",
+      "normalized_box": {
+        "x1": 40,
+        "y1": 19,
+        "x2": 67,
+        "y2": 39
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent paper and cutout edges"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "~91% occupied; newspaper substrate remains visible between cutouts.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.65,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "top-center",
+        "density": 0.7,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "top-right",
+        "density": 0.72,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.78,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "center",
+        "density": 0.8,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.78,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.82,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.85,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.83,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      }
+    ],
+    "margins": "Irregular edge-to-edge collage; preserve source crops.",
+    "alignment_axes": [
+      "Portrait vertical axis",
+      "Local axes of newspaper, film and camera objects."
+    ],
+    "focal_hierarchy": [
+      "dark flower",
+      "newspaper collage field",
+      "white daisy and stems"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#D6D4CE",
+      "role": "background paper",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#242321",
+      "role": "dark image/ink",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#A6A39C",
+      "role": "mid-tone paper or image",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#E8E1D2",
+      "role": "accent",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#D8B84A",
+      "role": "secondary accent",
+      "measurement": "estimated",
+      "share_estimate": null
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "dark flower",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "newspaper collage field",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "white daisy and stems",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "oversized vintage camera",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "small lower-right camera",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "clipped type fragments",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "small architectural photograph",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Element envelopes and density are visual estimates, not segmentation masks.",
+    "Palette swatches are estimated, not sampled.",
+    "Source creator, URL and license unknown; rights set to reference-only.",
+    "No human visual sign-off recorded."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 736,
+      "height_px": 1308,
+      "viewBox": "0 0 736 1308"
+    },
+    "coordinate_method": "Manual visual estimates from uploaded image.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Approximate envelopes only; not pixel-accurate tracing.",
+      "Layer order is semantic and incomplete.",
+      "Human visual sign-off pending."
+    ]
+  }
+}
