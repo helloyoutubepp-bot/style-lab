@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "854558098093339423.jpg",
+    "sha256": "20e31bea773c8eb2221d93647e9ffe7b0d78a56d4b6751f69c1f4d4601131189",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 675,
+    "height_px": 1200,
+    "aspect_ratio": 0.5625,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "clapperboard",
+      "description": "Observed collage element: clapperboard.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 51,
+        "y2": 31
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "gold statuette",
+      "description": "Observed collage element: gold statuette.",
+      "normalized_box": {
+        "x1": 56,
+        "y1": 0,
+        "x2": 100,
+        "y2": 31
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "newspaper headline",
+      "description": "Observed collage element: newspaper headline.",
+      "normalized_box": {
+        "x1": 29,
+        "y1": 23,
+        "x2": 100,
+        "y2": 47
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "filmmaker cutouts",
+      "description": "Observed collage element: filmmaker cutouts.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 31,
+        "x2": 39,
+        "y2": 73
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "film reels and strips",
+      "description": "Observed collage element: film reels and strips.",
+      "normalized_box": {
+        "x1": 30,
+        "y1": 38,
+        "x2": 91,
+        "y2": 70
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "cinematography diagrams",
+      "description": "Observed collage element: cinematography diagrams.",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 70,
+        "x2": 41,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "foreground camera operator and director",
+      "description": "Observed collage element: foreground camera operator and director.",
+      "normalized_box": {
+        "x1": 26,
+        "y1": 73,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "red ticket stack",
+      "description": "Observed collage element: red ticket stack.",
+      "normalized_box": {
+        "x1": 76,
+        "y1": 33,
+        "x2": 100,
+        "y2": 55
+      },
+      "orientation_alignment": "Approximate visual envelope; portrait layout.",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "paper substrate gap 1",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 34,
+        "x2": 100,
+        "y2": 70
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "Adjacent paper and cutout edges"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "~88% occupied; dense, almost edge-to-edge layered collage.",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.65,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "top-center",
+        "density": 0.7,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "top-right",
+        "density": 0.72,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.78,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "center",
+        "density": 0.8,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.78,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.82,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.85,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.83,
+        "basis": "Human visual estimate; collage objects counted, substrate excluded where distinguishable."
+      }
+    ],
+    "margins": "Irregular edge-to-edge collage; preserve source crops.",
+    "alignment_axes": [
+      "Portrait vertical axis",
+      "Local axes of newspaper, film and camera objects."
+    ],
+    "focal_hierarchy": [
+      "clapperboard",
+      "gold statuette",
+      "newspaper headline"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#D8C29A",
+      "role": "background paper",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#171B20",
+      "role": "dark image/ink",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#B9B3A6",
+      "role": "mid-tone paper or image",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#B33A32",
+      "role": "accent",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#C69A35",
+      "role": "secondary accent",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#F0E3C9",
+      "role": "light paper",
+      "measurement": "estimated",
+      "share_estimate": null
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "clapperboard",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "gold statuette",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "newspaper headline",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "filmmaker cutouts",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "film reels and strips",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "cinematography diagrams",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "foreground camera operator and director",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "red ticket stack",
+      "relationship": "Approximate semantic stack; not a full occlusion graph.",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Element envelopes and density are visual estimates, not segmentation masks.",
+    "Palette swatches are estimated, not sampled.",
+    "Source creator, URL and license unknown; rights set to reference-only.",
+    "No human visual sign-off recorded."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 675,
+      "height_px": 1200,
+      "viewBox": "0 0 675 1200"
+    },
+    "coordinate_method": "Manual visual estimates from uploaded image.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Approximate envelopes only; not pixel-accurate tracing.",
+      "Layer order is semantic and incomplete.",
+      "Human visual sign-off pending."
+    ]
+  }
+}
