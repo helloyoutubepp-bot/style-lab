@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "1061582943437176391.jpg",
+    "sha256": "cfa7d38954bbfd7c08d58e8dba5e3c75efa3c0234b287e464d1156128b96e65b",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 675,
+    "height_px": 1200,
+    "aspect_ratio": 0.5625,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "WISHLIST title",
+      "description": "Torn ransom-note heading",
+      "normalized_box": {
+        "x1": 11,
+        "y1": 6,
+        "x2": 82,
+        "y2": 14
+      },
+      "orientation_alignment": "horizontal top",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "central graph sheet",
+      "description": "Large crumpled graph-paper writing field",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 13,
+        "x2": 92,
+        "y2": 94
+      },
+      "orientation_alignment": "centered portrait",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "rose cutout",
+      "description": "Single grayscale rose at lower-left",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 77,
+        "x2": 27,
+        "y2": 98
+      },
+      "orientation_alignment": "diagonal",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "newspaper border",
+      "description": "Monochrome scraps around outer perimeter",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "irregular frame",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "protected blank writing field",
+      "normalized_box": {
+        "x1": 17,
+        "y1": 17,
+        "x2": 88,
+        "y2": 92
+      },
+      "fill_state": "subtle_background_texture",
+      "boundary_elements": [
+        "graph paper and newspaper border"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "28% foreground / 72% protected blank graph-paper field",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.55,
+        "basis": "Human estimate; central blank field excluded from foreground occupancy."
+      },
+      {
+        "region": "top-center",
+        "density": 0.35,
+        "basis": "Human estimate; central blank field excluded from foreground occupancy."
+      },
+      {
+        "region": "top-right",
+        "density": 0.5,
+        "basis": "Human estimate; central blank field excluded from foreground occupancy."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.2,
+        "basis": "Human estimate; central blank field excluded from foreground occupancy."
+      },
+      {
+        "region": "center",
+        "density": 0.1,
+        "basis": "Human estimate; central blank field excluded from foreground occupancy."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.2,
+        "basis": "Human estimate; central blank field excluded from foreground occupancy."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.55,
+        "basis": "Human estimate; central blank field excluded from foreground occupancy."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.2,
+        "basis": "Human estimate; central blank field excluded from foreground occupancy."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.2,
+        "basis": "Human estimate; central blank field excluded from foreground occupancy."
+      }
+    ],
+    "margins": "Large central sheet within irregular newspaper frame.",
+    "alignment_axes": [
+      "portrait vertical axis",
+      "central sheet edges"
+    ],
+    "focal_hierarchy": [
+      "blank writing field",
+      "WISHLIST title",
+      "rose cutout"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#F1EEE7",
+      "role": "warm paper",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#D8D5CF",
+      "role": "graph paper",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#242322",
+      "role": "ink",
+      "measurement": "estimated",
+      "share_estimate": null
+    },
+    {
+      "hex": "#8D8A83",
+      "role": "grayscale rose",
+      "measurement": "estimated",
+      "share_estimate": null
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "newspaper perimeter",
+      "relationship": "base paper collage",
+      "confidence": "high"
+    },
+    {
+      "z_order": 1,
+      "element": "central graph sheet",
+      "relationship": "overlaid central field",
+      "confidence": "high"
+    },
+    {
+      "z_order": 2,
+      "element": "WISHLIST heading",
+      "relationship": "overlaps top edge of graph sheet",
+      "confidence": "high"
+    },
+    {
+      "z_order": 3,
+      "element": "rose cutout",
+      "relationship": "overlaps lower-left edge of graph sheet",
+      "confidence": "high"
+    }
+  ],
+  "confidence_notes": [
+    "Manual visual estimates.",
+    "Blank central field is intentionally protected.",
+    "Creator/source/license unknown."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 675,
+      "height_px": 1200,
+      "viewBox": "0 0 675 1200"
+    },
+    "coordinate_method": "Manual visual estimate from uploaded image.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Approximate bounding envelopes only.",
+      "No human sign-off."
+    ]
+  }
+}
