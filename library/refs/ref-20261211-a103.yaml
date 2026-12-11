@@ -1,0 +1,74 @@
+id: ref-20261211-a103
+schema_version: 1
+type: ref
+title: "Analog film noir technical revision collage"
+summary: "Warm drafting sheet combines engineering annotations, silhouetted figure, dark studio still, large vintage camera and revision header."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, reveal, transition]
+mood: [mysterious, clinical, nostalgic]
+spectrum: {density: 8, color_count: 6, contrast: 7, ornament: 8, type_variety: 8, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: web-reference}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed visual traits; design purpose and transfer notes include inference. Creator, source URL and license unknown."
+created: 2026-12-11
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Warm drafting sheet combines engineering annotations, silhouetted figure, dark studio still, large vintage camera and revision header."
+  medium: "Scanned/photographic paper collage."
+  purpose: "Inferred editorial scrapbook or moodboard."
+  elements:
+    - {element: "technical drafting sheet", description: "Observed visual element", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "engineering diagrams", description: "Observed visual element", normalized_box: {x1: 0, y1: 5, x2: 43, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "vertical film still", description: "Observed visual element", normalized_box: {x1: 31, y1: 3, x2: 47, y2: 32}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "dark studio scene", description: "Observed visual element", normalized_box: {x1: 46, y1: 6, x2: 96, y2: 96}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "small standing figure", description: "Observed visual element", normalized_box: {x1: 22, y1: 19, x2: 33, y2: 39}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "woman with Bell & Howell camera", description: "Observed visual element", normalized_box: {x1: 7, y1: 40, x2: 60, y2: 91}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "camera-lens inset", description: "Observed visual element", normalized_box: {x1: 42, y1: 61, x2: 53, y2: 73}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "REVISIONS header", description: "Observed visual element", normalized_box: {x1: 61, y1: 5, x2: 93, y2: 13}, approximate_size: "estimated", orientation_alignment: "portrait collage", overlaps_layers: [], importance: secondary, confidence: medium}
+  exact_text: ["REVISIONS; date; no.; DETAIL; SCALE; TURNBUCKLE [partially legible]; Bell & Howell; 16 MM"]
+  palette:
+    - {hex: "#D8B98B", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#222326", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#8B8174", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#B8C0BF", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#B65A35", share: "estimated", role: "visual palette", measurement: estimated}
+    - {hex: "#E8D8B8", share: "estimated", role: "visual palette", measurement: estimated}
+  lighting: "Flat scanned collage; mixed source-photo lighting."
+  composition: "Technical-noir construction dossier juxtaposes precise drafting with shadow-heavy cinematic photography."
+  positive_space_map:
+    - {element: "technical drafting sheet", description: "Observed collage element: technical drafting sheet.", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: dominant, confidence: medium}
+    - {element: "engineering diagrams", description: "Observed collage element: engineering diagrams.", normalized_box: {x1: 0, y1: 5, x2: 43, y2: 100}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "vertical film still", description: "Observed collage element: vertical film still.", normalized_box: {x1: 31, y1: 3, x2: 47, y2: 32}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "dark studio scene", description: "Observed collage element: dark studio scene.", normalized_box: {x1: 46, y1: 6, x2: 96, y2: 96}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "small standing figure", description: "Observed collage element: small standing figure.", normalized_box: {x1: 22, y1: 19, x2: 33, y2: 39}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "woman with Bell & Howell camera", description: "Observed collage element: woman with Bell & Howell camera.", normalized_box: {x1: 7, y1: 40, x2: 60, y2: 91}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "camera-lens inset", description: "Observed collage element: camera-lens inset.", normalized_box: {x1: 42, y1: 61, x2: 53, y2: 73}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+    - {element: "REVISIONS header", description: "Observed collage element: REVISIONS header.", normalized_box: {x1: 61, y1: 5, x2: 93, y2: 13}, approximate_size: "estimated", orientation_alignment: "portrait", overlaps_layers: [], importance: secondary, confidence: medium}
+  negative_space_map:
+    - {region: "paper substrate gap 1", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 3}, approximate_size_shape: "estimated", fill_state: subtle_background_texture, boundary_elements: ["paper/cutout edges"], balance_essential: false, confidence: medium}
+    - {region: "paper substrate gap 2", normalized_box: {x1: 64, y1: 68, x2: 95, y2: 93}, approximate_size_shape: "estimated", fill_state: subtle_background_texture, boundary_elements: ["paper/cutout edges"], balance_essential: false, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "~86% occupied; visible drafting paper and blue-gray floor provide breathing areas."
+    regional_density: ["top-left: estimated", "top-center: estimated", "top-right: estimated", "middle-left: estimated", "center: estimated", "middle-right: estimated", "bottom-left: estimated", "bottom-center: estimated", "bottom-right: estimated"]
+    margins_and_spacing: "Irregular edge crop; see approximate envelopes."
+    alignment_axes: ["portrait vertical axis"]
+    focal_hierarchy: ["technical drafting sheet", "engineering diagrams", "vertical film still"]
+  camera_language: "Flat-lay scanned collage."
+  design_philosophy: "Technical-noir construction dossier juxtaposes precise drafting with shadow-heavy cinematic photography."
+  transfer_notes: ["Combine technical drafting marks with a cinematic panel and analog-camera cutout. Preserve the irregular paper border and separation of diagram and photo zones."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261211-a103/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261211-a103/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed
