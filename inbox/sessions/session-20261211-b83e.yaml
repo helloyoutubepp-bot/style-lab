@@ -1,0 +1,42 @@
+session_id: session-20261211-b83e
+opened: '2026-12-11'
+status: active
+items:
+- item_id: image-001
+  reference_id: ref-20261211-ece8
+  received_order: 1
+  received_at: '2026-12-11'
+  source_filename: download_3.jpg
+  source_sha256: 71be6d448f9434e53058159f2784d6a76a8c4dbe48b621269cb29a0cd11c96ea
+  intake_mode: multi_upload
+  decode_status: decoded
+  owner_upload_status: pending_owner_upload
+  image_path: ''
+  outputs:
+    card: library/refs/ref-20261211-ece8.yaml
+    directory: assets/plates/ref-20261211-ece8/
+  notes: ''
+- item_id: image-002
+  reference_id: ref-20261211-820c
+  received_order: 2
+  received_at: '2026-12-11'
+  source_filename: download_2.jpg
+  source_sha256: beac0449d6d143fe3752ef064180138dc7760485f70af740a4e7ae51bfd525c5
+  intake_mode: multi_upload
+  decode_status: blocked
+  owner_upload_status: withheld_privacy
+  image_path: ''
+  outputs: {}
+  notes: 'Safety gate: personal data visible. Not decoded or filed; do not upload. Awaiting owner decision.'
+- item_id: image-003
+  reference_id: ref-20261211-5e29
+  received_order: 3
+  received_at: '2026-12-11'
+  source_filename: download_1.jpg
+  source_sha256: 991f6a48e2fa8331b6133352876957f9a4916e7b4ceca382c6884656c67c8ff2
+  intake_mode: multi_upload
+  decode_status: blocked
+  owner_upload_status: withheld_privacy
+  image_path: ''
+  outputs: {}
+  notes: 'Safety gate: personal data visible. Not decoded or filed; do not upload. Awaiting owner decision.'

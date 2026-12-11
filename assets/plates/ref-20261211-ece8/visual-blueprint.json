@@ -1,0 +1,550 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "download_3.jpg",
+    "sha256": "71be6d448f9434e53058159f2784d6a76a8c4dbe48b621269cb29a0cd11c96ea",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 1308,
+    "aspect_ratio": 0.5627,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "sage top scrap",
+      "description": "Torn muted-green paper tab",
+      "normalized_box": {
+        "x1": 17.7,
+        "y1": 27.0,
+        "x2": 31.2,
+        "y2": 30.0
+      },
+      "orientation_alignment": "upper-left, slight tilt",
+      "overlaps_layers": [],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "cream back sheet",
+      "description": "Tall torn cream sheet behind the figure",
+      "normalized_box": {
+        "x1": 48.2,
+        "y1": 25.8,
+        "x2": 66.8,
+        "y2": 39.8
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "pale print sheet"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "pale print sheet",
+      "description": "Aged sheet with a bare-branch print",
+      "normalized_box": {
+        "x1": 17.3,
+        "y1": 29.7,
+        "x2": 60.9,
+        "y2": 47.4
+      },
+      "orientation_alignment": "upright, upper left",
+      "overlaps_layers": [
+        "sage top scrap",
+        "cream back sheet"
+      ],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "bottom green and kraft base",
+      "description": "Torn sage and kraft strips with vertical lettering",
+      "normalized_box": {
+        "x1": 17.7,
+        "y1": 73.5,
+        "x2": 75.4,
+        "y2": 85.9
+      },
+      "orientation_alignment": "horizontal base",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "black lettered panel",
+      "description": "Torn black panel with white vertical serif and script",
+      "normalized_box": {
+        "x1": 70.4,
+        "y1": 31.6,
+        "x2": 89.9,
+        "y2": 79.5
+      },
+      "orientation_alignment": "vertical, right edge",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "ledger list sheet",
+      "description": "Aged ruled ledger with typed list and red 15",
+      "normalized_box": {
+        "x1": 6.8,
+        "y1": 47.2,
+        "x2": 23.9,
+        "y2": 76.5
+      },
+      "orientation_alignment": "upright, left edge",
+      "overlaps_layers": [
+        "pale print sheet",
+        "bottom green and kraft base"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "burlap patch",
+      "description": "Small woven fibre swatch",
+      "normalized_box": {
+        "x1": 4.5,
+        "y1": 60.8,
+        "x2": 16.8,
+        "y2": 69.2
+      },
+      "orientation_alignment": "left, near square",
+      "overlaps_layers": [
+        "ledger list sheet"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "yellowed paper tab",
+      "description": "Translucent ochre paper",
+      "normalized_box": {
+        "x1": 63.2,
+        "y1": 33.0,
+        "x2": 73.4,
+        "y2": 50.5
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "cream back sheet"
+      ],
+      "importance": "subtle",
+      "confidence": "medium"
+    },
+    {
+      "element": "dictionary strip",
+      "description": "Vertically set definition fragment",
+      "normalized_box": {
+        "x1": 56.8,
+        "y1": 38.6,
+        "x2": 63.9,
+        "y2": 50.8
+      },
+      "orientation_alignment": "rotated 90 degrees",
+      "overlaps_layers": [
+        "cream back sheet"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "wave pattern strip",
+      "description": "Black strip with white concentric arcs",
+      "normalized_box": {
+        "x1": 62.8,
+        "y1": 36.3,
+        "x2": 68.6,
+        "y2": 59.1
+      },
+      "orientation_alignment": "vertical",
+      "overlaps_layers": [
+        "dictionary strip",
+        "yellowed paper tab"
+      ],
+      "importance": "secondary",
+      "confidence": "high"
+    },
+    {
+      "element": "bird print card",
+      "description": "Black-framed print of a perched bird on a branch",
+      "normalized_box": {
+        "x1": 24.2,
+        "y1": 38.6,
+        "x2": 64.5,
+        "y2": 73.5
+      },
+      "orientation_alignment": "upright",
+      "overlaps_layers": [
+        "pale print sheet",
+        "ledger list sheet",
+        "bottom green and kraft base"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "tan caption scrap",
+      "description": "Kraft clipping with serif word ending",
+      "normalized_box": {
+        "x1": 59.8,
+        "y1": 63.9,
+        "x2": 76.1,
+        "y2": 70.6
+      },
+      "orientation_alignment": "horizontal",
+      "overlaps_layers": [
+        "black lettered panel"
+      ],
+      "importance": "subtle",
+      "confidence": "high"
+    },
+    {
+      "element": "domed tower top",
+      "description": "Monochrome cutout of a tiered domed tower",
+      "normalized_box": {
+        "x1": 34.0,
+        "y1": 58.1,
+        "x2": 71.7,
+        "y2": 84.1
+      },
+      "orientation_alignment": "vertical, centred",
+      "overlaps_layers": [
+        "bird print card",
+        "tan caption scrap",
+        "bottom green and kraft base"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    },
+    {
+      "element": "giant ape cutout",
+      "description": "Monochrome ape figure gripping the dome, arm outstretched, small aircraft in raised hand",
+      "normalized_box": {
+        "x1": 14.9,
+        "y1": 28.1,
+        "x2": 65.2,
+        "y2": 61.5
+      },
+      "orientation_alignment": "diagonal gesture toward left",
+      "overlaps_layers": [
+        "domed tower top",
+        "bird print card",
+        "pale print sheet",
+        "cream back sheet",
+        "dictionary strip",
+        "wave pattern strip"
+      ],
+      "importance": "dominant",
+      "confidence": "high"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "top open field",
+      "normalized_box": {
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 100.0,
+        "y2": 25.7
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "canvas edge",
+        "cream back sheet",
+        "sage top scrap"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "bottom open field",
+      "normalized_box": {
+        "x1": 0.0,
+        "y1": 86.0,
+        "x2": 100.0,
+        "y2": 100.0
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "bottom green and kraft base",
+        "canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "upper left margin",
+      "normalized_box": {
+        "x1": 0.0,
+        "y1": 25.7,
+        "x2": 14.7,
+        "y2": 45.3
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "canvas edge",
+        "pale print sheet",
+        "giant ape cutout"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "lower left margin",
+      "normalized_box": {
+        "x1": 0.0,
+        "y1": 76.5,
+        "x2": 17.0,
+        "y2": 86.0
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "canvas edge",
+        "ledger list sheet",
+        "bottom green and kraft base"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    },
+    {
+      "region": "right margin",
+      "normalized_box": {
+        "x1": 90.4,
+        "y1": 25.7,
+        "x2": 100.0,
+        "y2": 86.0
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "canvas edge",
+        "black lettered panel"
+      ],
+      "balance_essential": true,
+      "confidence": "high"
+    },
+    {
+      "region": "lower right notch",
+      "normalized_box": {
+        "x1": 76.1,
+        "y1": 79.9,
+        "x2": 90.4,
+        "y2": 86.0
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "black lettered panel",
+        "bottom green and kraft base"
+      ],
+      "balance_essential": false,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "about 43 occupied / 57 empty (visual estimate)",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.04,
+        "basis": "visual estimate of collage coverage per 3x3 cell"
+      },
+      {
+        "region": "top-center",
+        "density": 0.15,
+        "basis": "visual estimate of collage coverage per 3x3 cell"
+      },
+      {
+        "region": "top-right",
+        "density": 0.04,
+        "basis": "visual estimate of collage coverage per 3x3 cell"
+      },
+      {
+        "region": "middle-left",
+        "density": 0.5,
+        "basis": "visual estimate of collage coverage per 3x3 cell"
+      },
+      {
+        "region": "center",
+        "density": 0.97,
+        "basis": "visual estimate of collage coverage per 3x3 cell"
+      },
+      {
+        "region": "middle-right",
+        "density": 0.65,
+        "basis": "visual estimate of collage coverage per 3x3 cell"
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.25,
+        "basis": "visual estimate of collage coverage per 3x3 cell"
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.55,
+        "basis": "visual estimate of collage coverage per 3x3 cell"
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.2,
+        "basis": "visual estimate of collage coverage per 3x3 cell"
+      }
+    ],
+    "margins": "Open field about 26% above and 14% below the cluster; about 4% left and 10% right.",
+    "alignment_axes": [
+      "tower and figure slightly left of centre",
+      "black panel vertical right edge",
+      "bird card frame"
+    ],
+    "focal_hierarchy": [
+      "giant ape cutout",
+      "domed tower top",
+      "bird print card",
+      "black lettered panel",
+      "red 15 on ledger"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#E5E5E5",
+      "role": "bg",
+      "measurement": "sampled",
+      "share_estimate": 0.59
+    },
+    {
+      "hex": "#423E3E",
+      "role": "shadow",
+      "measurement": "sampled",
+      "share_estimate": 0.2
+    },
+    {
+      "hex": "#C5B9AC",
+      "role": "surface",
+      "measurement": "sampled",
+      "share_estimate": 0.18
+    },
+    {
+      "hex": "#5F6B61",
+      "role": "accent",
+      "measurement": "sampled",
+      "share_estimate": 0.02
+    },
+    {
+      "hex": "#A82E1C",
+      "role": "highlight",
+      "measurement": "sampled",
+      "share_estimate": 0.01
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "sage top scrap",
+      "relationship": "over: background",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "cream back sheet",
+      "relationship": "over: pale print sheet",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "pale print sheet",
+      "relationship": "over: sage top scrap, cream back sheet",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "bottom green and kraft base",
+      "relationship": "over: background",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "black lettered panel",
+      "relationship": "over: background",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "ledger list sheet",
+      "relationship": "over: pale print sheet, bottom green and kraft base",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "burlap patch",
+      "relationship": "over: ledger list sheet",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "yellowed paper tab",
+      "relationship": "over: cream back sheet",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 8,
+      "element": "dictionary strip",
+      "relationship": "over: cream back sheet",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 9,
+      "element": "wave pattern strip",
+      "relationship": "over: dictionary strip, yellowed paper tab",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 10,
+      "element": "bird print card",
+      "relationship": "over: pale print sheet, ledger list sheet, bottom green and kraft base",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 11,
+      "element": "tan caption scrap",
+      "relationship": "over: black lettered panel",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 12,
+      "element": "domed tower top",
+      "relationship": "over: bird print card, tan caption scrap, bottom green and kraft base",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 13,
+      "element": "giant ape cutout",
+      "relationship": "over: domed tower top, bird print card, pale print sheet, cream back sheet, dictionary strip, wave pattern strip",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Boxes are visual envelopes on a 736x1308 JPEG, not segmentation masks.",
+    "Layer order between non-touching scraps is inferred.",
+    "Palette shares are approximate; sampled from the compressed JPEG."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 736,
+      "height_px": 1308,
+      "viewBox": "0 0 736 1308"
+    },
+    "coordinate_method": "manual visual estimation from the source pixels",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Torn edges approximated by rectangles.",
+      "No human comparison yet."
+    ]
+  }
+}

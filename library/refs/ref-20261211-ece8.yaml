@@ -1,0 +1,390 @@
+id: ref-20261211-ece8
+schema_version: 1
+type: ref
+title: Tower-top ape archival paper collage
+summary: Monochrome ape-on-tower cutout over a compact stack of torn archival papers on a wide pale grey field
+status: candidate
+school:
+- editorial
+- retro-print
+beats:
+- hook
+- title_card
+- reveal
+mood:
+- urgent
+- nostalgic
+- mysterious
+spectrum:
+  density: 6
+  color_count: 4
+  contrast: 8
+  ornament: 7
+  type_variety: 6
+  motion_energy: 2
+color_by_role: true
+source:
+  ref: ''
+  kind: web-reference
+rights: reference-only
+quality:
+  rating: null
+  uses: 0
+derived_from: []
+evidence_notes: Observed visual traits; purpose and film-imagery origin inferred. Creator, source URL and license unknown.
+created: '2026-12-11'
+image_path: ''
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+source_sha256: 71be6d448f9434e53058159f2784d6a76a8c4dbe48b621269cb29a0cd11c96ea
+asset_layout: per-reference-directory-v1
+assets:
+  color_plate: assets/plates/ref-20261211-ece8/color-plate.svg
+  layout_wireframe: assets/plates/ref-20261211-ece8/layout-wireframe.svg
+source_url: ''
+source_title: download_3.jpg
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: Archival paper collage with a monochrome ape on a tower top.
+  medium: Digital cut-paper and photo-cutout collage.
+  purpose: Inferred editorial poster or wallpaper.
+  elements:
+  - sage top scrap
+  - cream back sheet
+  - pale print sheet
+  - bottom green and kraft base
+  - black lettered panel
+  - ledger list sheet
+  - burlap patch
+  - yellowed paper tab
+  - dictionary strip
+  - wave pattern strip
+  - bird print card
+  - tan caption scrap
+  - domed tower top
+  - giant ape cutout
+  exact_text:
+  - '15'
+  - 'Typed list (partly cropped): "[unclear: Mustar...]", "[unclear: Bucket]", "[unclear: Tea fl...]", "Pepper", "Pickle[unclear]", "Walnut[unclear]", "Tomato"'
+  - '":male flower; s, stigr" / "male flowers;" / "wer has" (cropped)'
+  - '"y." / "veness." (cropped)'
+  - '"PTAIN" / "[unclear: M]RRYAT" (partly hidden)'
+  - '"LONDON"'
+  - 'Script, partly legible: "[unclear: Autho...]", "[unclear: 183?]"'
+  - 'Vertical, cropped: "[unclear: ...CHER]"'
+  palette:
+  - hex: '#E5E5E5'
+    share: 59%
+    role: bg
+    measurement: sampled
+  - hex: '#423E3E'
+    share: 20%
+    role: shadow
+    measurement: sampled
+  - hex: '#C5B9AC'
+    share: 18%
+    role: surface
+    measurement: sampled
+  - hex: '#5F6B61'
+    share: 2%
+    role: accent
+    measurement: sampled
+  - hex: '#A82E1C'
+    share: 1%
+    role: highlight
+    measurement: sampled
+  lighting: Contrasty monochrome cutouts; flat paper and background.
+  composition: Compact vertical cluster with limbs breaking the paper edges; large open top and bottom.
+  positive_space_map:
+  - element: sage top scrap
+    description: Torn muted-green paper tab
+    normalized_box:
+      x1: 17.7
+      y1: 27.0
+      x2: 31.2
+      y2: 30.0
+    orientation_alignment: upper-left, slight tilt
+    overlaps_layers: []
+    importance: subtle
+    confidence: high
+  - element: cream back sheet
+    description: Tall torn cream sheet behind the figure
+    normalized_box:
+      x1: 48.2
+      y1: 25.8
+      x2: 66.8
+      y2: 39.8
+    orientation_alignment: upright
+    overlaps_layers:
+    - pale print sheet
+    importance: secondary
+    confidence: medium
+  - element: pale print sheet
+    description: Aged sheet with a bare-branch print
+    normalized_box:
+      x1: 17.3
+      y1: 29.7
+      x2: 60.9
+      y2: 47.4
+    orientation_alignment: upright, upper left
+    overlaps_layers:
+    - sage top scrap
+    - cream back sheet
+    importance: secondary
+    confidence: medium
+  - element: bottom green and kraft base
+    description: Torn sage and kraft strips with vertical lettering
+    normalized_box:
+      x1: 17.7
+      y1: 73.5
+      x2: 75.4
+      y2: 85.9
+    orientation_alignment: horizontal base
+    overlaps_layers: []
+    importance: secondary
+    confidence: high
+  - element: black lettered panel
+    description: Torn black panel with white vertical serif and script
+    normalized_box:
+      x1: 70.4
+      y1: 31.6
+      x2: 89.9
+      y2: 79.5
+    orientation_alignment: vertical, right edge
+    overlaps_layers: []
+    importance: dominant
+    confidence: high
+  - element: ledger list sheet
+    description: Aged ruled ledger with typed list and red 15
+    normalized_box:
+      x1: 6.8
+      y1: 47.2
+      x2: 23.9
+      y2: 76.5
+    orientation_alignment: upright, left edge
+    overlaps_layers:
+    - pale print sheet
+    - bottom green and kraft base
+    importance: secondary
+    confidence: high
+  - element: burlap patch
+    description: Small woven fibre swatch
+    normalized_box:
+      x1: 4.5
+      y1: 60.8
+      x2: 16.8
+      y2: 69.2
+    orientation_alignment: left, near square
+    overlaps_layers:
+    - ledger list sheet
+    importance: subtle
+    confidence: high
+  - element: yellowed paper tab
+    description: Translucent ochre paper
+    normalized_box:
+      x1: 63.2
+      y1: 33.0
+      x2: 73.4
+      y2: 50.5
+    orientation_alignment: upright
+    overlaps_layers:
+    - cream back sheet
+    importance: subtle
+    confidence: medium
+  - element: dictionary strip
+    description: Vertically set definition fragment
+    normalized_box:
+      x1: 56.8
+      y1: 38.6
+      x2: 63.9
+      y2: 50.8
+    orientation_alignment: rotated 90 degrees
+    overlaps_layers:
+    - cream back sheet
+    importance: subtle
+    confidence: high
+  - element: wave pattern strip
+    description: Black strip with white concentric arcs
+    normalized_box:
+      x1: 62.8
+      y1: 36.3
+      x2: 68.6
+      y2: 59.1
+    orientation_alignment: vertical
+    overlaps_layers:
+    - dictionary strip
+    - yellowed paper tab
+    importance: secondary
+    confidence: high
+  - element: bird print card
+    description: Black-framed print of a perched bird on a branch
+    normalized_box:
+      x1: 24.2
+      y1: 38.6
+      x2: 64.5
+      y2: 73.5
+    orientation_alignment: upright
+    overlaps_layers:
+    - pale print sheet
+    - ledger list sheet
+    - bottom green and kraft base
+    importance: dominant
+    confidence: high
+  - element: tan caption scrap
+    description: Kraft clipping with serif word ending
+    normalized_box:
+      x1: 59.8
+      y1: 63.9
+      x2: 76.1
+      y2: 70.6
+    orientation_alignment: horizontal
+    overlaps_layers:
+    - black lettered panel
+    importance: subtle
+    confidence: high
+  - element: domed tower top
+    description: Monochrome cutout of a tiered domed tower
+    normalized_box:
+      x1: 34.0
+      y1: 58.1
+      x2: 71.7
+      y2: 84.1
+    orientation_alignment: vertical, centred
+    overlaps_layers:
+    - bird print card
+    - tan caption scrap
+    - bottom green and kraft base
+    importance: dominant
+    confidence: high
+  - element: giant ape cutout
+    description: Monochrome ape figure gripping the dome, arm outstretched, small aircraft in raised hand
+    normalized_box:
+      x1: 14.9
+      y1: 28.1
+      x2: 65.2
+      y2: 61.5
+    orientation_alignment: diagonal gesture toward left
+    overlaps_layers:
+    - domed tower top
+    - bird print card
+    - pale print sheet
+    - cream back sheet
+    - dictionary strip
+    - wave pattern strip
+    importance: dominant
+    confidence: high
+  negative_space_map:
+  - region: top open field
+    normalized_box:
+      x1: 0.0
+      y1: 0.0
+      x2: 100.0
+      y2: 25.7
+    fill_state: empty
+    boundary_elements:
+    - canvas edge
+    - cream back sheet
+    - sage top scrap
+    balance_essential: true
+    confidence: high
+  - region: bottom open field
+    normalized_box:
+      x1: 0.0
+      y1: 86.0
+      x2: 100.0
+      y2: 100.0
+    fill_state: empty
+    boundary_elements:
+    - bottom green and kraft base
+    - canvas edge
+    balance_essential: true
+    confidence: high
+  - region: upper left margin
+    normalized_box:
+      x1: 0.0
+      y1: 25.7
+      x2: 14.7
+      y2: 45.3
+    fill_state: empty
+    boundary_elements:
+    - canvas edge
+    - pale print sheet
+    - giant ape cutout
+    balance_essential: true
+    confidence: medium
+  - region: lower left margin
+    normalized_box:
+      x1: 0.0
+      y1: 76.5
+      x2: 17.0
+      y2: 86.0
+    fill_state: empty
+    boundary_elements:
+    - canvas edge
+    - ledger list sheet
+    - bottom green and kraft base
+    balance_essential: false
+    confidence: medium
+  - region: right margin
+    normalized_box:
+      x1: 90.4
+      y1: 25.7
+      x2: 100.0
+      y2: 86.0
+    fill_state: empty
+    boundary_elements:
+    - canvas edge
+    - black lettered panel
+    balance_essential: true
+    confidence: high
+  - region: lower right notch
+    normalized_box:
+      x1: 76.1
+      y1: 79.9
+      x2: 90.4
+      y2: 86.0
+    fill_state: empty
+    boundary_elements:
+    - black lettered panel
+    - bottom green and kraft base
+    balance_essential: false
+    confidence: medium
+  density_and_geometry:
+    occupied_empty_ratio: about 43 occupied / 57 empty (visual estimate)
+    regional_density:
+    - 'top-left: 0.04'
+    - 'top-center: 0.15'
+    - 'top-right: 0.04'
+    - 'middle-left: 0.5'
+    - 'center: 0.97'
+    - 'middle-right: 0.65'
+    - 'bottom-left: 0.25'
+    - 'bottom-center: 0.55'
+    - 'bottom-right: 0.2'
+    margins_and_spacing: Open field about 26% above and 14% below the cluster; about 4% left and 10% right.
+    alignment_axes:
+    - tower and figure slightly left of centre
+    - black panel vertical right edge
+    - bird card frame
+    focal_hierarchy:
+    - giant ape cutout
+    - domed tower top
+    - bird print card
+    - black lettered panel
+    - red 15 on ledger
+  camera_language: Flat-lay collage; frontal, slightly low photo cutout.
+  design_philosophy: One dominant silhouette over quiet archival layers with generous air.
+  transfer_notes:
+  - Let one cutout break the paper stack; keep the plain field empty.
+  - Do not copy the ape, tower, aircraft or clippings.
+  reconstruction_artifacts:
+    analysis: assets/plates/ref-20261211-ece8/decode-analysis.md
+    visual_blueprint: assets/plates/ref-20261211-ece8/visual-blueprint.json
+    reconstruction_prompt: ''
+    fidelity_audit: ''
+    correction_prompt: ''
+overlays_excluded: []
+privacy_review: passed
