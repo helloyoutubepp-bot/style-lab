@@ -41,7 +41,7 @@
       "orientation_alignment": "vertical center",
       "overlaps_layers": [
         "ape-like animal",
-        "lower paper scraps"
+        "rear cream sheets"
       ],
       "importance": "dominant",
       "confidence": "medium"
@@ -90,8 +90,8 @@
       "orientation_alignment": "irregular portrait stack",
       "overlaps_layers": [
         "ape-like animal",
-        "fixture",
-        "right clipping"
+        "metal hydrant-like fixture",
+        "right black clipping"
       ],
       "importance": "secondary",
       "confidence": "medium"
@@ -107,8 +107,8 @@
       },
       "orientation_alignment": "vertical",
       "overlaps_layers": [
-        "rear sheets",
-        "right clipping"
+        "rear cream sheets",
+        "right black clipping"
       ],
       "importance": "subtle",
       "confidence": "high"
