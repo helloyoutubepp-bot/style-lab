@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "the 1975 page.jpg",
+    "sha256": "38e23061258165424e3ceed062ba05745d0aed4f58e0ede49d1a95ea8bcfc5d1",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 989,
+    "aspect_ratio": 0.74419,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Notebook paper",
+      "description": "Pale crumpled ruled notebook sheet",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Upper-left title and metadata",
+      "description": "Blue handwritten album title with ruled metadata below",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 1,
+        "x2": 47,
+        "y2": 31
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Crowned cutout",
+      "description": "Grayscale cloaked figure near upper center",
+      "normalized_box": {
+        "x1": 25,
+        "y1": 7,
+        "x2": 54,
+        "y2": 32
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Upper-right photo",
+      "description": "Tilted black-framed monochrome beach photograph",
+      "normalized_box": {
+        "x1": 56,
+        "y1": 0,
+        "x2": 98,
+        "y2": 31
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Central photo montage",
+      "description": "Large framed performance image and blue ribbon",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 31,
+        "x2": 76,
+        "y2": 65
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Tracklist",
+      "description": "Handwritten list on torn paper at right",
+      "normalized_box": {
+        "x1": 70,
+        "y1": 32,
+        "x2": 100,
+        "y2": 67
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Lower lyric headline",
+      "description": "Large blue handwritten lyric across lower left",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 65,
+        "x2": 57,
+        "y2": 88
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Band cutout",
+      "description": "Blue-outlined group photograph at lower right",
+      "normalized_box": {
+        "x1": 54,
+        "y1": 70,
+        "x2": 98,
+        "y2": 100
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Bottom quote strip",
+      "description": "Dark torn strip with white handwriting",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 88,
+        "x2": 58,
+        "y2": 100
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Lower-left breathing strip",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 63,
+        "x2": 52,
+        "y2": 69
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "Notebook paper",
+        "Lower lyric headline",
+        "Bottom quote strip",
+        "outer canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Right edge gaps",
+      "normalized_box": {
+        "x1": 93,
+        "y1": 40,
+        "x2": 100,
+        "y2": 68
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "Tracklist",
+        "Upper-right photo",
+        "Band cutout",
+        "outer canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "approximately 70% occupied / 30% open or low-detail",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.45,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "top-center",
+        "density": 0.6,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "top-right",
+        "density": 0.66,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.7,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "center",
+        "density": 0.82,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.72,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.62,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.55,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.48,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      }
+    ],
+    "margins": "Approximate; refer to individual spatial envelopes.",
+    "alignment_axes": [
+      "dominant vertical/horizontal photo and paper edges"
+    ],
+    "focal_hierarchy": [
+      "Upper-left title and metadata",
+      "Crowned cutout",
+      "Upper-right photo",
+      "Central photo montage"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#F0E9D8",
+      "role": "aged notebook paper",
+      "measurement": "estimated",
+      "share_estimate": 0.48
+    },
+    {
+      "hex": "#243C9B",
+      "role": "cobalt handwritten ink",
+      "measurement": "estimated",
+      "share_estimate": 0.16
+    },
+    {
+      "hex": "#77766F",
+      "role": "grayscale photographic imagery",
+      "measurement": "estimated",
+      "share_estimate": 0.15
+    },
+    {
+      "hex": "#B58B55",
+      "role": "kraft-paper frame",
+      "measurement": "estimated",
+      "share_estimate": 0.1
+    },
+    {
+      "hex": "#202020",
+      "role": "dark photo and text",
+      "measurement": "estimated",
+      "share_estimate": 0.07
+    },
+    {
+      "hex": "#A7B9C8",
+      "role": "blue ruled lines",
+      "measurement": "estimated",
+      "share_estimate": 0.04
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Notebook paper",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Upper-left title and metadata",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Crowned cutout",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Upper-right photo",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "Central photo montage",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "Tracklist",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "Lower lyric headline",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "Band cutout",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 8,
+      "element": "Bottom quote strip",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Text transcription is selective; small tracklist entries are partly obscured/cropped and should be marked uncertain rather than completed.",
+    "All normalized coordinates and palette shares are visual estimates, not pixel-segmented measurements."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 736,
+      "height_px": 989,
+      "viewBox": "0 0 736 989"
+    },
+    "coordinate_method": "Manual visual estimation from supplied raster; top-left origin; boxes are envelopes, not pixel segmentation.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Coordinates, regional density and palette shares are manual estimates.",
+      "Human side-by-side wireframe review has not occurred.",
+      "Structural validation does not establish semantic visual fidelity."
+    ]
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "download (1)(2).jpg",
+    "sha256": "991f6a48e2fa8331b6133352876957f9a4916e7b4ceca382c6884656c67c8ff2",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 675,
+    "height_px": 1200,
+    "aspect_ratio": 0.5625,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Black background",
+      "description": "Near-black full-bleed background",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Upper photo",
+      "description": "Color image with seated person and storefront graphics",
+      "normalized_box": {
+        "x1": 22,
+        "y1": 17,
+        "x2": 89,
+        "y2": 42
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Safety-pin motif",
+      "description": "Large metal safety pin above upper photo",
+      "normalized_box": {
+        "x1": 54,
+        "y1": 14,
+        "x2": 74,
+        "y2": 26
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Handwritten greeting",
+      "description": "White note at upper-right",
+      "normalized_box": {
+        "x1": 68,
+        "y1": 24,
+        "x2": 95,
+        "y2": 37
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Cassette graphic",
+      "description": "Small tilted cassette overlapping left photo",
+      "normalized_box": {
+        "x1": 17,
+        "y1": 40,
+        "x2": 44,
+        "y2": 48
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Middle-left photo",
+      "description": "Color full-length fashion image",
+      "normalized_box": {
+        "x1": 12,
+        "y1": 47,
+        "x2": 57,
+        "y2": 71
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "CHAE cutout",
+      "description": "Oversized monochrome ransom-style lettering",
+      "normalized_box": {
+        "x1": 50,
+        "y1": 43,
+        "x2": 84,
+        "y2": 55
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Monochrome photo",
+      "description": "Black-and-white image at right-middle",
+      "normalized_box": {
+        "x1": 53,
+        "y1": 50,
+        "x2": 92,
+        "y2": 72
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Bottom photo",
+      "description": "Large color portrait near lower center",
+      "normalized_box": {
+        "x1": 28,
+        "y1": 67,
+        "x2": 78,
+        "y2": 87
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Lower handwritten quote",
+      "description": "White handwriting left of bottom photo",
+      "normalized_box": {
+        "x1": 7,
+        "y1": 72,
+        "x2": 41,
+        "y2": 83
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Footer credit",
+      "description": "Small white centered text near bottom",
+      "normalized_box": {
+        "x1": 29,
+        "y1": 95,
+        "x2": 71,
+        "y2": 98
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Top-left dark field",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 52,
+        "y2": 15
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "Upper photo",
+        "Safety-pin motif",
+        "outer canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Central lower dark field",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 82,
+        "x2": 100,
+        "y2": 94
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "Middle-left photo",
+        "Bottom photo",
+        "Lower handwritten quote"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Bottom margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 98,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "empty",
+      "boundary_elements": [
+        "Bottom photo",
+        "Footer credit",
+        "outer canvas edge"
+      ],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "approximately 40% occupied / 60% negative space",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.2,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "top-center",
+        "density": 0.45,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "top-right",
+        "density": 0.52,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "middle-left",
+        "density": 0.58,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "center",
+        "density": 0.72,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "middle-right",
+        "density": 0.6,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.48,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.55,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.4,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
+      }
+    ],
+    "margins": "Approximate; refer to individual spatial envelopes.",
+    "alignment_axes": [
+      "dominant vertical/horizontal photo and paper edges"
+    ],
+    "focal_hierarchy": [
+      "Upper photo",
+      "Safety-pin motif",
+      "Handwritten greeting",
+      "Cassette graphic"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#101010",
+      "role": "black ground",
+      "measurement": "estimated",
+      "share_estimate": 0.73
+    },
+    {
+      "hex": "#D8D0BE",
+      "role": "warm neutral clothing and architecture",
+      "measurement": "estimated",
+      "share_estimate": 0.09
+    },
+    {
+      "hex": "#77766D",
+      "role": "monochrome photography",
+      "measurement": "estimated",
+      "share_estimate": 0.07
+    },
+    {
+      "hex": "#A77B43",
+      "role": "warm interior and tan accents",
+      "measurement": "estimated",
+      "share_estimate": 0.05
+    },
+    {
+      "hex": "#E8E5DD",
+      "role": "handwriting and paper lettering",
+      "measurement": "estimated",
+      "share_estimate": 0.04
+    },
+    {
+      "hex": "#53645B",
+      "role": "muted foliage",
+      "measurement": "estimated",
+      "share_estimate": 0.02
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Black background",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Upper photo",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Safety-pin motif",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Handwritten greeting",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "Cassette graphic",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "Middle-left photo",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "CHAE cutout",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "Monochrome photo",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 8,
+      "element": "Bottom photo",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 9,
+      "element": "Lower handwritten quote",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 10,
+      "element": "Footer credit",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Some handwriting is difficult to resolve at supplied resolution; no assumptions about the depicted person.",
+    "All normalized coordinates and palette shares are visual estimates, not pixel-segmented measurements."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 675,
+      "height_px": 1200,
+      "viewBox": "0 0 675 1200"
+    },
+    "coordinate_method": "Manual visual estimation from supplied raster; top-left origin; boxes are envelopes, not pixel segmentation.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "Coordinates, regional density and palette shares are manual estimates.",
+      "Human side-by-side wireframe review has not occurred.",
+      "Structural validation does not establish semantic visual fidelity."
+    ]
+  }
+}

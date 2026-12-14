@@ -1,0 +1,60 @@
+session_id: session-20261214-b81e
+opened: 2026-12-14
+status: active
+items:
+  - item_id: image-001
+    reference_id: ref-20261214-a201
+    received_order: 1
+    received_at: 2026-12-14
+    source_filename: "the 1975 page.jpg"
+    source_sha256: 38e23061258165424e3ceed062ba05745d0aed4f58e0ede49d1a95ea8bcfc5d1
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261214-a201.yaml
+      directory: assets/plates/ref-20261214-a201/
+    notes: "Decoded from current chat upload; owner upload to assets/images/ is still required."
+  - item_id: image-002
+    reference_id: ref-20261214-a202
+    received_order: 2
+    received_at: 2026-12-14
+    source_filename: "download (2).jpg"
+    source_sha256: beac0449d6d143fe3752ef064180138dc7760485f70af740a4e7ae51bfd525c5
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261214-a202.yaml
+      directory: assets/plates/ref-20261214-a202/
+    notes: "Decoded from current chat upload; owner upload to assets/images/ is still required."
+  - item_id: image-003
+    reference_id: ref-20261214-a203
+    received_order: 3
+    received_at: 2026-12-14
+    source_filename: "download (1)(2).jpg"
+    source_sha256: 991f6a48e2fa8331b6133352876957f9a4916e7b4ceca382c6884656c67c8ff2
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261214-a203.yaml
+      directory: assets/plates/ref-20261214-a203/
+    notes: "Decoded from current chat upload; owner upload to assets/images/ is still required."
+  - item_id: image-004
+    reference_id: ref-20261214-a204
+    received_order: 4
+    received_at: 2026-12-14
+    source_filename: "download(3).jpg"
+    source_sha256: 27195b9f0aa7c143e61ec8ca95671e4918fac60c8ebf22a639a3646210796051
+    intake_mode: multi_upload
+    decode_status: decoded
+    owner_upload_status: pending_owner_upload
+    image_path: ""
+    outputs:
+      card: library/refs/ref-20261214-a204.yaml
+      directory: assets/plates/ref-20261214-a204/
+    notes: "Decoded from current chat upload; owner upload to assets/images/ is still required."
