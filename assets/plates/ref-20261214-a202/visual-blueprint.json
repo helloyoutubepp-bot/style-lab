@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "download (2).jpg",
+    "sha256": "beac0449d6d143fe3752ef064180138dc7760485f70af740a4e7ae51bfd525c5",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 736,
+    "height_px": 920,
+    "aspect_ratio": 0.8,
+    "orientation": "portrait"
+  },
+  "positive_space_map": [
+    {
+      "element": "Dark background",
+      "description": "Near-black matte field",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Player identity table",
+      "description": "Small ruled data grid at upper left",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 2,
+        "x2": 51,
+        "y2": 8
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Chase headline",
+      "description": "Oversized mixed cut-paper lettering",
+      "normalized_box": {
+        "x1": 22,
+        "y1": 15,
+        "x2": 66,
+        "y2": 27
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Main player portrait",
+      "description": "Color football portrait in orange jersey",
+      "normalized_box": {
+        "x1": 29,
+        "y1": 22,
+        "x2": 80,
+        "y2": 55
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Handwritten note",
+      "description": "White handwritten question at upper right",
+      "normalized_box": {
+        "x1": 67,
+        "y1": 29,
+        "x2": 93,
+        "y2": 37
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Trait card",
+      "description": "White card with rough red border",
+      "normalized_box": {
+        "x1": 65,
+        "y1": 37,
+        "x2": 92,
+        "y2": 54
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Historic player photo",
+      "description": "Grayscale oval-cropped portrait at left",
+      "normalized_box": {
+        "x1": 18,
+        "y1": 49,
+        "x2": 51,
+        "y2": 73
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Action photograph",
+      "description": "Color football action photo at lower center-right",
+      "normalized_box": {
+        "x1": 44,
+        "y1": 54,
+        "x2": 83,
+        "y2": 84
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Quote",
+      "description": "White handwritten quote at lower left",
+      "normalized_box": {
+        "x1": 12,
+        "y1": 73,
+        "x2": 50,
+        "y2": 87
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Mascot sticker",
+      "description": "Red outlined hand mascot lower right",
+      "normalized_box": {
+        "x1": 78,
+        "y1": 74,
+        "x2": 91,
+        "y2": 86
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Brand mark",
+      "description": "Small white/red mark at bottom left",
+      "normalized_box": {
+        "x1": 4,
+        "y1": 94,
+        "x2": 22,
+        "y2": 98
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Upper margin",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 14
+      },
+      "fill_state": "empty",
+      "boundary_elements": [],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Right margin",
+      "normalized_box": {
+        "x1": 93,
+        "y1": 48,
+        "x2": 100,
+        "y2": 72
+      },
+      "fill_state": "empty",
+      "boundary_elements": [],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Lower-right gap",
+      "normalized_box": {
+        "x1": 67,
+        "y1": 88,
+        "x2": 97,
+        "y2": 98
+      },
+      "fill_state": "empty",
+      "boundary_elements": [],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "approximately 43% occupied / 57% negative space",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.55,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "top-center",
+        "density": 0.65,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "top-right",
+        "density": 0.62,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "middle-left",
+        "density": 0.72,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "middle-center",
+        "density": 0.78,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "middle-right",
+        "density": 0.62,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.58,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.58,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.54,
+        "basis": "visual estimate"
+      }
+    ],
+    "margins": "Approximate; refer to individual spatial envelopes.",
+    "alignment_axes": [
+      "dominant vertical/horizontal photo and paper edges"
+    ],
+    "focal_hierarchy": [
+      "Player identity table",
+      "Chase headline",
+      "Main player portrait",
+      "Handwritten note"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#171717",
+      "role": "charcoal ground",
+      "measurement": "estimated",
+      "share_estimate": 0.66
+    },
+    {
+      "hex": "#E8E4DB",
+      "role": "paper and white lettering",
+      "measurement": "estimated",
+      "share_estimate": 0.1
+    },
+    {
+      "hex": "#D84A22",
+      "role": "orange jersey and red accents",
+      "measurement": "estimated",
+      "share_estimate": 0.09
+    },
+    {
+      "hex": "#777777",
+      "role": "grayscale archival photo",
+      "measurement": "estimated",
+      "share_estimate": 0.07
+    },
+    {
+      "hex": "#B7A58C",
+      "role": "warm skin and paper",
+      "measurement": "estimated",
+      "share_estimate": 0.05
+    },
+    {
+      "hex": "#B51F2A",
+      "role": "mascot red",
+      "measurement": "estimated",
+      "share_estimate": 0.03
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Dark background",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Player identity table",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Chase headline",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Main player portrait",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "Handwritten note",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "Trait card",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "Historic player photo",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "Action photograph",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 8,
+      "element": "Quote",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 9,
+      "element": "Mascot sticker",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 10,
+      "element": "Brand mark",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "Small quote text is partly legible; preserve uncertain words as unclear. Personal identity is not inferred.",
+    "All normalized coordinates and palette shares are visual estimates, not pixel-segmented measurements."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 736,
+      "height_px": 920,
+      "viewBox": "0 0 736 920"
+    },
+    "coordinate_method": "Manual visual estimate from supplied raster; not automated semantic segmentation.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "No human side-by-side wireframe sign-off yet.",
+      "Text smaller than legible resolution is marked uncertain.",
+      "Coordinates, palette shares and regional density are approximate."
+    ]
+  }
+}
