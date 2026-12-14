@@ -70,3 +70,14 @@ A structured Visual Brief suitable for a ref card and derived idea/color/layout 
 - Quick: identify a paper-cutout editorial composition, palette roles, and one transferable visual metaphor.
 - Standard reconstruction: map each major object and protected empty region to normalized boxes, estimate density and margins, then draft a spatially explicit prompt.
 - Forensic reconstruction: map every salient object and significant empty region, transcribe all legible text, record layering and confidence, and audit a generated result for spatial and stylistic mismatches separately.
+
+## Mandatory machine-readable Layout Fidelity Gate contract
+For every blueprint submitted in a PR, satisfy the exact current contract in `tools/visual_analysis/layout_fidelity_gate.py` and `schema/visual-blueprint.schema.json`:
+
+- `layout_review` must include `coordinate_system: normalized_0_to_100_top_left_origin`, exact native `wireframe_canvas` dimensions and `viewBox`, `coordinate_method`, allowed status values, `human_visual_signoff: pending` until a person actually approves, and at least one limitation.
+- `negative_space_map[*].boundary_elements` must be a non-empty array of concrete nearby element names (or the outer canvas edge). Do not leave it empty or write a vague phrase; name the objects that actually bound the protected empty region.
+- `density_and_geometry.regional_density` must contain each of these nine names exactly once: `top-left`, `top-center`, `top-right`, `middle-left`, `center`, `middle-right`, `bottom-left`, `bottom-center`, `bottom-right`. Each entry needs a numeric `density` from 0 to 1 and a `basis` explaining the estimate. Do not use `middle-center`; the canonical center label is `center`.
+- `layout_review.wireframe_canvas` must exactly match the SVG root `width`, `height`, and `viewBox` in native pixels: `0 0 <width_px> <height_px>`.
+- Every `overlaps_layers` target must exactly match a named positive-space or layer-stack element. Use canonical names and only direct, observed relationships.
+- Run both JSON Schema validation and `python tools/visual_analysis/layout_fidelity_gate.py --baseline-ref <base-sha>` before opening the PR. Resolve every blocking error in changed/new references; legacy warnings must not be “fixed” by silently rewriting unrelated historical records.
+- Never fabricate precision to pass CI. If a boundary, overlap, or density is uncertain, mark confidence/limitations honestly while still providing the required structural field.
