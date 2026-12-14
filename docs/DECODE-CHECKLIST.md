@@ -41,6 +41,8 @@ Mandatory for standard/forensic decodes intended for reconstruction.
 - [ ] Protected negative-space regions are individually named.
 - [ ] Regional density covers the 3×3 grid with an explicit estimation basis.
 - [ ] layout_review records method, limitations and human sign-off state.
+- [ ] Validate every `overlaps_layers` target by exact string equality against the canonical `element` names in `positive_space_map` or `layer_stack`; reject aliases, shortened names, and paraphrases.
+- [ ] Run the Layout Fidelity Gate on the actual branch before opening a PR; do not treat JSON Schema validation or a successful JSON parse as a substitute.
 - [ ] Run the automated Layout Fidelity Gate; treat a pass as structural only.
 - [ ] Human reviewer compares original and wireframe; sign-off remains pending until actually approved.
 

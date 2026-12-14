@@ -1,0 +1,82 @@
+id: ref-20261211-4f7c
+schema_version: 1
+type: ref
+title: "Surreal ape and hydrant archival collage"
+summary: "Portrait surrealist paper collage with a dominant grayscale ape-like animal perched on a vintage metal hydrant, layered newsprint, red handwritten 15 and vertical London clipping."
+status: candidate
+school: [editorial, retro-print]
+beats: [hook, setup, reveal, title_card]
+mood: [playful, mysterious, nostalgic]
+spectrum: {density: 7, color_count: 5, contrast: 8, ornament: 6, type_variety: 5, motion_energy: 1}
+color_by_role: true
+source: {ref: "", kind: web-reference}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed: grayscale ape-like animal, hydrant-like metal fixture, paper clippings, red numerals and vertical LONDON text. Inferred: editorial/art-collage purpose. Animal species, source, creator and license unknown."
+created: 2026-12-11
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+assets:
+  color_plate: "assets/plates/ref-20261211-4f7c/color-plate.svg"
+  layout_wireframe: "assets/plates/ref-20261211-4f7c/layout-wireframe.svg"
+source_url: ""
+source_title: ""
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Tall surreal archival paper collage on a pale grey field, centered on an ape-like animal perched on a vintage metal street fixture."
+  medium: "Grayscale photographic cutouts layered over aged paper, newsprint and torn printed strips."
+  purpose: "Inferred expressive editorial/art collage; exact narrative unknown."
+  elements:
+    - {element: "ape-like animal", description: "Large grayscale ape-like photographic cutout with limbs spread and one raised hand", normalized_box: {x1: 14, y1: 27, x2: 67, y2: 63}, approximate_size: "53% x 36%", orientation_alignment: "centered, angled limbs", overlaps_layers: ["rear cream sheets", "hydrant-like fixture"], importance: dominant, confidence: medium}
+    - {element: "metal hydrant-like fixture", description: "Vintage cylindrical metal street fixture beneath the animal", normalized_box: {x1: 33, y1: 57, x2: 72, y2: 85}, approximate_size: "39% x 28%", orientation_alignment: "vertical center", overlaps_layers: ["animal", "lower paper fragments"], importance: dominant, confidence: medium}
+    - {element: "right black clipping", description: "Tall black printed strip with white vertical typography including LONDON", normalized_box: {x1: 71, y1: 31, x2: 90, y2: 80}, approximate_size: "19% x 49%", orientation_alignment: "vertical right", overlaps_layers: ["patterned strip", "hydrant edge"], importance: secondary, confidence: high}
+    - {element: "red-number clipping", description: "Aged paper fragment with red handwritten numerals appearing to read 15", normalized_box: {x1: 3, y1: 48, x2: 28, y2: 75}, approximate_size: "25% x 27%", orientation_alignment: "left middle", overlaps_layers: ["rear paper sheets"], importance: secondary, confidence: high}
+    - {element: "rear cream newsprint sheets", description: "Layered cream and tan printed paper backing", normalized_box: {x1: 15, y1: 26, x2: 70, y2: 84}, approximate_size: "55% x 58%", orientation_alignment: "irregular portrait stack", overlaps_layers: ["animal", "hydrant", "right clipping"], importance: secondary, confidence: medium}
+    - {element: "patterned black-white strip", description: "Narrow high-contrast ornamental printed clipping", normalized_box: {x1: 62, y1: 36, x2: 73, y2: 67}, approximate_size: "11% x 31%", orientation_alignment: "vertical", overlaps_layers: ["rear sheets", "right clipping"], importance: subtle, confidence: high}
+  exact_text: ["LONDON", "15 (red handwritten numerals; reading likely)", "[unclear: partially obscured vertical lettering]", "[unclear: small newspaper fragments]"]
+  palette:
+    - {hex: "#E7E7E7", share: "40%", role: "outer pale grey ground", measurement: estimated}
+    - {hex: "#EAD9BE", share: "18%", role: "cream paper", measurement: estimated}
+    - {hex: "#C9A878", share: "10%", role: "aged tan paper", measurement: estimated}
+    - {hex: "#171719", share: "10%", role: "black printed typography", measurement: estimated}
+    - {hex: "#4A4A49", share: "12%", role: "grayscale photographic tones", measurement: estimated}
+    - {hex: "#66715D", share: "4%", role: "muted green scraps", measurement: estimated}
+    - {hex: "#B83228", share: "2%", role: "red handwritten accent", measurement: estimated}
+    - {hex: "#A8A8A6", share: "4%", role: "metallic grey fixture", measurement: estimated}
+  lighting: "Flat scan-like reproduction; tonal depth is carried by monochrome cutouts and printed shadows."
+  composition: "Collage occupies approximately x=3–90%, y=26–86%. Animal and hydrant stack centrally; black vertical clipping anchors right; red 15 clipping counterbalances at left; broad pale-grey outer field remains open."
+  positive_space_map:
+    - {element: "ape-like animal", description: "Dominant grayscale cutout", normalized_box: {x1: 14, y1: 27, x2: 67, y2: 63}, approximate_size: "53% x 36%", orientation_alignment: "centered, angled limbs", overlaps_layers: ["rear cream sheets", "hydrant-like fixture"], importance: dominant, confidence: medium}
+    - {element: "metal hydrant-like fixture", description: "Central vertical metallic object", normalized_box: {x1: 33, y1: 57, x2: 72, y2: 85}, approximate_size: "39% x 28%", orientation_alignment: "vertical center", overlaps_layers: ["animal", "lower paper fragments"], importance: dominant, confidence: medium}
+    - {element: "right black clipping", description: "Vertical typography strip", normalized_box: {x1: 71, y1: 31, x2: 90, y2: 80}, approximate_size: "19% x 49%", orientation_alignment: "vertical right", overlaps_layers: ["patterned strip"], importance: secondary, confidence: high}
+    - {element: "red-number clipping", description: "Red handwritten numerals on aged paper", normalized_box: {x1: 3, y1: 48, x2: 28, y2: 75}, approximate_size: "25% x 27%", orientation_alignment: "left middle", overlaps_layers: ["rear sheets"], importance: secondary, confidence: high}
+    - {element: "rear cream sheets", description: "Layered paper backing", normalized_box: {x1: 15, y1: 26, x2: 70, y2: 84}, approximate_size: "55% x 58%", orientation_alignment: "irregular portrait stack", overlaps_layers: ["animal", "fixture"], importance: secondary, confidence: medium}
+    - {element: "patterned strip", description: "Black-and-white ornamental print", normalized_box: {x1: 62, y1: 36, x2: 73, y2: 67}, approximate_size: "11% x 31%", orientation_alignment: "vertical", overlaps_layers: ["rear sheets", "right clipping"], importance: subtle, confidence: high}
+  negative_space_map:
+    - {region: "upper outer grey field", normalized_box: {x1: 0, y1: 0, x2: 100, y2: 25}, approximate_size_shape: "full-width upper band", fill_state: subtle_background_texture, boundary_elements: ["top collage edge"], balance_essential: true, confidence: high}
+    - {region: "lower outer grey field", normalized_box: {x1: 0, y1: 86, x2: 100, y2: 100}, approximate_size_shape: "full-width lower band", fill_state: subtle_background_texture, boundary_elements: ["bottom collage edge"], balance_essential: true, confidence: high}
+    - {region: "left outer margin", normalized_box: {x1: 0, y1: 26, x2: 3, y2: 86}, approximate_size_shape: "narrow vertical strip", fill_state: subtle_background_texture, boundary_elements: ["left collage edge"], balance_essential: false, confidence: medium}
+    - {region: "right outer margin", normalized_box: {x1: 91, y1: 26, x2: 100, y2: 86}, approximate_size_shape: "narrow vertical strip", fill_state: subtle_background_texture, boundary_elements: ["right clipping edge"], balance_essential: false, confidence: medium}
+  density_and_geometry:
+    occupied_empty_ratio: "Estimated collage footprint 55–60%; outer pale-grey field 40–45%."
+    regional_density: ["top-left: very low", "top-center: very low", "top-right: very low", "middle-left: medium", "center: high", "middle-right: high", "bottom-left: medium", "bottom-center: high", "bottom-right: low"]
+    margins_and_spacing: "Broad upper and lower grey bands; narrow side margins around an irregular collage cluster."
+    alignment_axes: ["portrait vertical axis through animal and fixture", "right vertical clipping edge"]
+    focal_hierarchy: ["ape-like animal", "metal hydrant-like fixture", "right black typography strip", "red handwritten numerals", "paper fragments"]
+  camera_language: "Flat, front-facing scan/collage presentation."
+  design_philosophy: "A single surreal photographic pairing dominates while printed ephemera frames and contextualizes it."
+  transfer_notes: ["Use one oversized photographic subject with one supporting object.", "Keep paper scraps subordinate to the focal image.", "Use one restrained handwritten accent and one typographic anchor.", "Preserve generous outer negative space.", "Treat the exact source clippings and central pairing as reference-specific."]
+  reconstruction_artifacts:
+    analysis: "assets/plates/ref-20261211-4f7c/decode-analysis.md"
+    visual_blueprint: "assets/plates/ref-20261211-4f7c/visual-blueprint.json"
+    reconstruction_prompt: ""
+    fidelity_audit: ""
+    correction_prompt: ""
+overlays_excluded: []
+privacy_review: passed
