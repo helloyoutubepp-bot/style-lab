@@ -1,0 +1,366 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "filename": "download(3).jpg",
+    "sha256": "27195b9f0aa7c143e61ec8ca95671e4918fac60c8ebf22a639a3646210796051",
+    "source_path": null
+  },
+  "canvas": {
+    "width_px": 735,
+    "height_px": 490,
+    "aspect_ratio": 1.5,
+    "orientation": "landscape"
+  },
+  "positive_space_map": [
+    {
+      "element": "Parchment ground",
+      "description": "Wide warm paper with stains and grain",
+      "normalized_box": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 100,
+        "y2": 100
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Satellite dish and waveform",
+      "description": "Engraved dish with signal waveform upper-left",
+      "normalized_box": {
+        "x1": 5,
+        "y1": 7,
+        "x2": 31,
+        "y2": 27
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Jet engraving",
+      "description": "Large diagonal aircraft from lower-left toward upper-right",
+      "normalized_box": {
+        "x1": 20,
+        "y1": 18,
+        "x2": 77,
+        "y2": 67
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "dominant",
+      "confidence": "medium"
+    },
+    {
+      "element": "Concentric arcs",
+      "description": "Fine circular/radar arcs behind aircraft",
+      "normalized_box": {
+        "x1": 37,
+        "y1": 5,
+        "x2": 76,
+        "y2": 66
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Orange triangular field",
+      "description": "Large orange geometric wedge upper-right",
+      "normalized_box": {
+        "x1": 66,
+        "y1": 7,
+        "x2": 91,
+        "y2": 39
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Wind sock",
+      "description": "Orange-and-white windsock at right",
+      "normalized_box": {
+        "x1": 77,
+        "y1": 18,
+        "x2": 95,
+        "y2": 39
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Graph and plot",
+      "description": "Small plotted technical chart left-middle",
+      "normalized_box": {
+        "x1": 5,
+        "y1": 35,
+        "x2": 26,
+        "y2": 50
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Teal and red blocks",
+      "description": "Geometric paper blocks behind central subject",
+      "normalized_box": {
+        "x1": 25,
+        "y1": 15,
+        "x2": 77,
+        "y2": 75
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Frequency ruler",
+      "description": "Yellow frequency scale at right-middle",
+      "normalized_box": {
+        "x1": 63,
+        "y1": 51,
+        "x2": 95,
+        "y2": 61
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    },
+    {
+      "element": "Mach figure",
+      "description": "Large torn paper numeral and Mach label lower-left/center",
+      "normalized_box": {
+        "x1": 18,
+        "y1": 65,
+        "x2": 65,
+        "y2": 89
+      },
+      "orientation_alignment": "as observed; approximate",
+      "overlaps_layers": [],
+      "importance": "secondary",
+      "confidence": "medium"
+    }
+  ],
+  "negative_space_map": [
+    {
+      "region": "Right lower open parchment",
+      "normalized_box": {
+        "x1": 81,
+        "y1": 68,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "empty",
+      "boundary_elements": [],
+      "balance_essential": true,
+      "confidence": "medium"
+    },
+    {
+      "region": "Bottom-right margin",
+      "normalized_box": {
+        "x1": 68,
+        "y1": 88,
+        "x2": 100,
+        "y2": 100
+      },
+      "fill_state": "empty",
+      "boundary_elements": [],
+      "balance_essential": true,
+      "confidence": "medium"
+    }
+  ],
+  "density_and_geometry": {
+    "occupied_empty_ratio_estimate": "approximately 72% occupied / 28% open parchment",
+    "regional_density": [
+      {
+        "region": "top-left",
+        "density": 0.55,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "top-center",
+        "density": 0.65,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "top-right",
+        "density": 0.62,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "middle-left",
+        "density": 0.72,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "middle-center",
+        "density": 0.78,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "middle-right",
+        "density": 0.62,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "bottom-left",
+        "density": 0.58,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "bottom-center",
+        "density": 0.58,
+        "basis": "visual estimate"
+      },
+      {
+        "region": "bottom-right",
+        "density": 0.54,
+        "basis": "visual estimate"
+      }
+    ],
+    "margins": "Approximate; refer to individual spatial envelopes.",
+    "alignment_axes": [
+      "dominant vertical/horizontal photo and paper edges"
+    ],
+    "focal_hierarchy": [
+      "Satellite dish and waveform",
+      "Jet engraving",
+      "Concentric arcs",
+      "Orange triangular field"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#E9D9B8",
+      "role": "aged parchment",
+      "measurement": "estimated",
+      "share_estimate": 0.52
+    },
+    {
+      "hex": "#252321",
+      "role": "engraving and technical ink",
+      "measurement": "estimated",
+      "share_estimate": 0.18
+    },
+    {
+      "hex": "#4C9B92",
+      "role": "muted teal blocks",
+      "measurement": "estimated",
+      "share_estimate": 0.1
+    },
+    {
+      "hex": "#D94B2D",
+      "role": "signal red-orange triangle",
+      "measurement": "estimated",
+      "share_estimate": 0.08
+    },
+    {
+      "hex": "#D6B34F",
+      "role": "mustard yellow",
+      "measurement": "estimated",
+      "share_estimate": 0.07
+    },
+    {
+      "hex": "#B9A88B",
+      "role": "aged paper shadow",
+      "measurement": "estimated",
+      "share_estimate": 0.05
+    }
+  ],
+  "layer_stack": [
+    {
+      "z_order": 0,
+      "element": "Parchment ground",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 1,
+      "element": "Satellite dish and waveform",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 2,
+      "element": "Jet engraving",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 3,
+      "element": "Concentric arcs",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 4,
+      "element": "Orange triangular field",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 5,
+      "element": "Wind sock",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 6,
+      "element": "Graph and plot",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 7,
+      "element": "Teal and red blocks",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 8,
+      "element": "Frequency ruler",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    },
+    {
+      "z_order": 9,
+      "element": "Mach figure",
+      "relationship": "approximate visual stacking; see analysis",
+      "confidence": "medium"
+    }
+  ],
+  "confidence_notes": [
+    "The displayed numeric text reads '3,68 Mach' as printed; retain comma and spacing exactly. Frequency scale labels are tiny.",
+    "All normalized coordinates and palette shares are visual estimates, not pixel-segmented measurements."
+  ],
+  "layout_review": {
+    "coordinate_system": "normalized_0_to_100_top_left_origin",
+    "wireframe_canvas": {
+      "width_px": 735,
+      "height_px": 490,
+      "viewBox": "0 0 735 490"
+    },
+    "coordinate_method": "Manual visual estimate from supplied raster; not automated semantic segmentation.",
+    "geometry_status": "corrected_approximate",
+    "semantic_overlap_status": "direct_relationships_only",
+    "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
+    "human_visual_signoff": "pending",
+    "limitations": [
+      "No human side-by-side wireframe sign-off yet.",
+      "Text smaller than legible resolution is marked uncertain.",
+      "Coordinates, palette shares and regional density are approximate."
+    ]
+  }
+}
