@@ -149,7 +149,12 @@
         "y2": 69
       },
       "fill_state": "empty",
-      "boundary_elements": [],
+      "boundary_elements": [
+        "Notebook paper",
+        "Lower lyric headline",
+        "Bottom quote strip",
+        "outer canvas edge"
+      ],
       "balance_essential": true,
       "confidence": "medium"
     },
@@ -162,7 +167,12 @@
         "y2": 68
       },
       "fill_state": "empty",
-      "boundary_elements": [],
+      "boundary_elements": [
+        "Tracklist",
+        "Upper-right photo",
+        "Band cutout",
+        "outer canvas edge"
+      ],
       "balance_essential": true,
       "confidence": "medium"
     }
@@ -172,48 +182,48 @@
     "regional_density": [
       {
         "region": "top-left",
-        "density": 0.55,
-        "basis": "visual estimate"
+        "density": 0.45,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
       },
       {
         "region": "top-center",
-        "density": 0.65,
-        "basis": "visual estimate"
+        "density": 0.6,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
       },
       {
         "region": "top-right",
-        "density": 0.62,
-        "basis": "visual estimate"
+        "density": 0.66,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
       },
       {
         "region": "middle-left",
-        "density": 0.72,
-        "basis": "visual estimate"
+        "density": 0.7,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
       },
       {
-        "region": "middle-center",
-        "density": 0.78,
-        "basis": "visual estimate"
+        "region": "center",
+        "density": 0.82,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
       },
       {
         "region": "middle-right",
-        "density": 0.62,
-        "basis": "visual estimate"
+        "density": 0.72,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
       },
       {
         "region": "bottom-left",
-        "density": 0.58,
-        "basis": "visual estimate"
+        "density": 0.62,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
       },
       {
         "region": "bottom-center",
-        "density": 0.58,
-        "basis": "visual estimate"
+        "density": 0.55,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
       },
       {
         "region": "bottom-right",
-        "density": 0.54,
-        "basis": "visual estimate"
+        "density": 0.48,
+        "basis": "Manual visual estimate of foreground coverage within this 3x3 canvas region; background paper grain excluded."
       }
     ],
     "margins": "Approximate; refer to individual spatial envelopes.",
@@ -332,15 +342,15 @@
       "height_px": 989,
       "viewBox": "0 0 736 989"
     },
-    "coordinate_method": "Manual visual estimate from supplied raster; not automated semantic segmentation.",
+    "coordinate_method": "Manual visual estimation from supplied raster; top-left origin; boxes are envelopes, not pixel segmentation.",
     "geometry_status": "corrected_approximate",
     "semantic_overlap_status": "direct_relationships_only",
     "negative_space_status": "protected_regions_mapped_as_approximate_envelopes",
     "human_visual_signoff": "pending",
     "limitations": [
-      "No human side-by-side wireframe sign-off yet.",
-      "Text smaller than legible resolution is marked uncertain.",
-      "Coordinates, palette shares and regional density are approximate."
+      "Coordinates, regional density and palette shares are manual estimates.",
+      "Human side-by-side wireframe review has not occurred.",
+      "Structural validation does not establish semantic visual fidelity."
     ]
   }
 }
