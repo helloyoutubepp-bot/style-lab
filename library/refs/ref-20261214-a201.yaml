@@ -1,0 +1,45 @@
+id: ref-20261214-a201
+schema_version: 1
+type: ref
+title: "Being Funny in a Foreign Language — music scrapbook"
+summary: "Portrait ruled-notebook music scrapbook with handwritten blue lyrics/title, layered concert and band photographs, black-and-white cutouts, kraft frame and blue ribbon banner."
+status: candidate
+school: [editorial, retro-print]
+beats: [setup, transition, title_card]
+mood: [nostalgic, warm, playful]
+spectrum: {density: 8, color_count: 6, contrast: 8, ornament: 7, type_variety: 7, motion_energy: 0}
+color_by_role: true
+source: {ref: "the 1975 page.jpg", kind: web-reference}
+rights: reference-only
+quality: {rating: null, uses: 0}
+derived_from: []
+evidence_notes: "Observed from owner-supplied image; creator and license unknown. Coordinates and palette shares estimated. No identities inferred."
+created: 2026-12-14
+image_path: ""
+image_stored: tier3
+image_upload_status: pending_owner_upload
+blob_sha: null
+asset_layout: per-reference-directory-v1
+source_url: ""
+source_title: "the 1975 page.jpg"
+creator: unknown
+license: unknown
+decode_mode: standard
+visual_brief:
+  identity: "Portrait ruled-notebook music scrapbook with handwritten blue lyrics/title, layered concert and band photographs, black-and-white cutouts, kraft frame and blue ribbon banner."
+  medium: "Photographic and printed-paper collage; physical scrapbook cues."
+  purpose: "Editorial visual-storytelling reference; specific narrative context unconfirmed."
+  elements: ["Notebook paper", "Upper-left title and metadata", "Crowned cutout", "Upper-right photo", "Central photo montage", "Tracklist", "Lower lyric headline", "Band cutout", "Bottom quote strip"]
+  exact_text: ["Being Funny in a Foreign Language","Other small text partly unclear; see decode-analysis.md"]
+  palette: [{hex: "#F0E9D8", role: "aged notebook paper", share: 0.48, measurement: estimated}, {hex: "#243C9B", role: "cobalt handwritten ink", share: 0.16, measurement: estimated}, {hex: "#77766F", role: "grayscale photographic imagery", share: 0.15, measurement: estimated}, {hex: "#B58B55", role: "kraft-paper frame", share: 0.1, measurement: estimated}, {hex: "#202020", role: "dark photo and text", share: 0.07, measurement: estimated}, {hex: "#A7B9C8", role: "blue ruled lines", share: 0.04, measurement: estimated}]
+  lighting: "Photographic inserts retain mixed original lighting; collage ground is broadly flat-lit."
+  composition: "Portrait ruled-notebook music scrapbook with handwritten blue lyrics/title, layered concert and band photographs, black-and-white cutouts, kraft frame and blue ribbon banner."
+  positive_space_map: "See assets/plates/ref-20261214-a201/visual-blueprint.json"
+  negative_space_map: "See assets/plates/ref-20261214-a201/visual-blueprint.json"
+  density_and_geometry: {occupied_empty_ratio: "approximately 70% occupied / 30% open or low-detail", regional_density: "See visual blueprint", margins_and_spacing: "Manual estimates in visual blueprint", alignment_axes: ["photo and paper edges"], focal_hierarchy: "See visual blueprint"}
+  camera_language: "Mixed source photography and crops; no single camera perspective."
+  design_philosophy: "Narrative scrapbook layering with a clear focal hierarchy and preserved breathing room."
+  transfer_notes: ["Adapt hierarchy, collage layering, handwriting and paper texture.", "Do not reproduce original photographs, logos, identities or exact protected text."]
+  reconstruction_artifacts: {analysis: "assets/plates/ref-20261214-a201/decode-analysis.md", visual_blueprint: "assets/plates/ref-20261214-a201/visual-blueprint.json", reconstruction_prompt: "", fidelity_audit: "", correction_prompt: ""}
+overlays_excluded: []
+privacy_review: passed
