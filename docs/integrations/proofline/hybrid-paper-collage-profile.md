@@ -5,7 +5,7 @@
 **Owner decision:** pending
 
 ## Purpose
-Translate the channel's locked visual direction into Style Lab's Style Bible vocabulary so the library can support, but never overrule, PROOFLINE production.
+Translate the channel's visual direction into Style Lab's Style Bible vocabulary so the library can support, but never overrule, PROOFLINE production.
 
 ## System boundary
 - Style Lab owns visual references, analysis, palette roles, composition, layer relationships, visual profile and provenance.
@@ -23,6 +23,9 @@ Style Lab guidance is visual-only. It must not write or revise the Engine, fact 
 
 The current channel pointer identifies Swiss Clean 1.0.0 as a draft candidate pending owner confirmation. This new candidate does not alter that pointer.
 
+## Engine prompt compatibility
+The PROOFLINE Production Engine v1.0 mandatory STYLE BLOCK and CLOSER are immutable. The mandatory STYLE BLOCK specifies tan, ink black, halftone gray, one hot-red signal accent and a restrained mustard secondary. Those Engine instructions override conflicting optional Style Lab palette suggestions, including archive-blue use in a production prompt. Style Lab may guide composition, hierarchy, paper layers and negative space only. It must not change Engine wording, prompt order, labels, representation rules, beat quotas, or 16:9 output. The Engine source file is not modified by this integration.
+
 ## Adapter use
 The existing Visual Blueprint adapter remains a separate capability. It exports a specific reference analysis with source ID, SHA-256 and rights classification. This generic channel Bible candidate is not a reference-backed Visual Blueprint export and must not be mislabeled as one.
 
@@ -33,9 +36,9 @@ For a real reference, use the adapter only with a matching Visual Blueprint and 
 2. Use synthetic, fictional examples to test the seven standard beats.
 3. Retrieve relevant Style Lab cards only when a test specifically requires reference comparison; record source ID, SHA-256 and rights classification.
 4. Classify every source as reusable or reference-only. Refuse direct reuse of reference-only material.
-5. Adapt composition, spacing, palette roles and paper-layer principles to the test frame.
+5. Adapt composition, spacing, palette roles and paper-layer principles to the actual beat, subject to Engine precedence.
 6. Insert visual-profile guidance after the beat's SCENE description and before the Engine's mandatory verbatim STYLE BLOCK.
-7. Preserve the Engine's mandatory CLOSER, evidence rules, beat quotas, representation law and 16:9 canvas.
+7. Preserve the Engine's mandatory STYLE BLOCK, CLOSER, evidence rules, beat quotas, representation law and 16:9 canvas exactly.
 8. Compare resulting frames against the pinned Bible and record failures and revisions.
 9. Do not approve, lock or activate the Bible. Owner review is required.
 
@@ -49,4 +52,4 @@ For a real reference, use the adapter only with a matching Visual Blueprint and 
 - Owner can inspect test evidence before approving or deferring.
 
 ## Current result
-**IN PROGRESS.** A synthetic seven-beat contact-sheet screening has been completed. Full-resolution 16:9 frames, 9:16 safe-area checks and owner review remain outstanding.
+**TESTED, REVISE.** Seven synthetic 16:9 SVG beat frames and seven portrait center-crop derivatives are recorded. The 16:9 safe-area check passes. Four of seven portrait crops lose part of the focal composition and require intentional responsive re-composition if portrait output is needed. Contrast ratios and font fallback resolution are recorded in the test report. The candidate remains draft and inactive pending owner decision.
