@@ -50,6 +50,10 @@ def build_profile(
     reference_id = card.get("id")
     if not isinstance(reference_id, str) or not reference_id.startswith("ref-"):
         raise ValueError("Reference card has no valid reference ID.")
+    if Path(card_path).stem != reference_id:
+        raise ValueError("Reference card path does not match the card ID.")
+    if Path(blueprint_path).parent.name != reference_id:
+        raise ValueError("Visual Blueprint directory does not match the reference card ID.")
     rights = card.get("rights")
     if rights not in {"reusable", "reference-only"}:
         raise ValueError("Reference card rights must be reusable or reference-only.")
