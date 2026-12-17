@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+ <rect width="1280" height="720" fill="#EDE6D6"/>
+ <g transform="scale(1 1)"><rect x="110" y="100" width="1060" height="520" fill="#1F3A5F" stroke="#1A1A1A" stroke-width="5"/><rect x="200" y="390" width="500" height="130" fill="#EDE6D6" stroke="#1A1A1A" stroke-width="8"/><rect x="250" y="350" width="500" height="130" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="8"/><path d="M780 220 h180 l70 140 h-320 z" fill="#1A1A1A"/><path d="M870 360 V500" stroke="#1A1A1A" stroke-width="22"/><ellipse cx="870" cy="510" rx="110" ry="20" fill="#B85C38"/></g>
+ <text x="80" y="70" font-family="monospace" font-size="24" font-weight="bold" fill="#1A1A1A">END CARD</text>
+ <path d="M40 660 H1240" stroke="#B85C38" stroke-width="8"/>
+ </svg>
