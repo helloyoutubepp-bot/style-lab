@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+ <rect width="1280" height="720" fill="#EDE6D6"/>
+ <g transform="scale(1 1)"><rect x="100" y="90" width="1080" height="540" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="5"/><rect x="160" y="150" width="260" height="420" fill="#1F3A5F"/><rect x="190" y="180" width="200" height="360" fill="#EDE6D6"/><path d="M500 260 H1060 M500 350 H990" stroke="#1A1A1A" stroke-width="18"/><rect x="500" y="410" width="350" height="18" fill="#B85C38"/><text x="500" y="220" font-size="64" font-family="Georgia,serif" font-weight="bold" fill="#1A1A1A">THE RECORD</text></g>
+ <text x="80" y="70" font-family="monospace" font-size="24" font-weight="bold" fill="#1A1A1A">THE RECORD</text>
+ <path d="M40 660 H1240" stroke="#B85C38" stroke-width="8"/>
+ </svg>

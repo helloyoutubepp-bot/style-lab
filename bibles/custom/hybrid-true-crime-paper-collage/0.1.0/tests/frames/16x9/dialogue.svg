@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+ <rect width="1280" height="720" fill="#EDE6D6"/>
+ <g transform="scale(1 1)"><rect x="120" y="100" width="1040" height="520" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="5"/><path d="M380 580 Q300 350 450 220 Q580 110 720 220 Q840 340 770 580 Z" fill="#1A1A1A"/><rect x="390" y="290" width="380" height="58" fill="#1A1A1A"/><path d="M820 190 h250 v220 h-250 z" fill="#EDE6D6" stroke="#1F3A5F" stroke-width="8"/><path d="M860 245 h170 M860 285 h140 M860 325 h180" stroke="#1A1A1A" stroke-width="8"/></g>
+ <text x="80" y="70" font-family="monospace" font-size="24" font-weight="bold" fill="#1A1A1A">DIALOGUE</text>
+ <path d="M40 660 H1240" stroke="#B85C38" stroke-width="8"/>
+ </svg>
