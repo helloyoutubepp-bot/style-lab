@@ -1,0 +1,68 @@
+schema_version: 1
+bible: hybrid-true-crime-paper-collage
+version: 0.1.0
+status: draft
+extends: null
+spectrum: {density: 6, color_count: 4, contrast: 8, ornament: 5, type_variety: 3, motion_energy: 3}
+palette_roles:
+  bg: "#EDE6D6"
+  surface: "#F4F1EA"
+  text: "#1A1A1A"
+  primary: "#1F3A5F"
+  accent: "#B85C38"
+  shadow: "#1A1A1A"
+  highlight: "#F2C94C"
+palette_source: estimated
+color_ratios: {bg: 52, surface: 18, text: 18, primary: 8, accent: 4}
+forbidden_pairs:
+  - "Do not use terracotta red and mustard as equally dominant accents."
+  - "Do not place small text over textured or low-contrast paper."
+  - "Do not pair neon or highly saturated colors with the archival palette."
+type:
+  heading: {family: "Libre Baskerville", weight: 700, fallback: ["Georgia", "serif"]}
+  body: {family: "Source Sans 3", weight: 400, fallback: ["Arial", "sans-serif"]}
+  accent: {family: "IBM Plex Mono", weight: 500, fallback: ["Courier New", "monospace"]}
+  scale: [12, 14, 18, 24, 36, 48, 64]
+  line_height: 1.25
+composition:
+  grid: "Asymmetrical editorial grid; one dominant subject, one clue, protected negative space."
+  title_card: {focal_count: 1, title_words: "1-4", negative_space: "generous"}
+  lower_third: {style: "Small typewriter strip or restrained editorial label", max_lines: 2, avoid_evidence_overlap: true}
+  scene_frame: {aspect_ratio: "16:9", subject_count: "one dominant subject", clue_count: "one supporting clue", texture: "flat 2D paper collage, risograph, halftone, matte"}
+  thumbnail: {focal_count: 1, clue_count: 1, title_words: "1-4", readability: "high at small size"}
+  safe_area:
+    "16:9": {essential_content: "central 90% width, 84% height", output_policy: "mandatory long-form canvas"}
+    "9:16": {essential_content: "central 80% width, 70% height", output_policy: "responsive crop test only; not a replacement for 16:9"}
+shot_light:
+  shot_sizes: ["wide editorial scene", "medium artifact composition", "close evidence detail"]
+  angles: ["flat lay", "straight-on collage", "simple architectural elevation"]
+  lighting: "flat printed appearance with matte paper separation; no photographic lighting"
+  depth: "2D layered paper depth only; no 3D or depth-of-field"
+motion:
+  style: "restrained paper reveal, measured push-in, gentle layer parallax"
+  easing: "slow and deliberate"
+  transition_rules:
+    - "Reveal only evidence relevant to the narration."
+    - "No glitch, shake, whip zoom or decorative kinetic typography."
+    - "Maintain the flat editorial collage appearance."
+beat_map:
+  hook: "One striking artifact or place; minimal label; strong focal hierarchy."
+  dialogue: "Obscured silhouette or document-led dialogue; no identifiable face recreation."
+  action: "Simple editorial diagram showing only supported action or spatial relation."
+  emotional: "Quiet object/place metaphor; reduced density; no victim suffering imagery."
+  reveal: "Evidence artifact dominates; red marks only a verified discovery or contradiction."
+  title_card: "Short title, one focal subject, generous negative space."
+  end_card: "Quiet archival close; one concluding visual motif."
+do:
+  - "Use one dominant subject and one supporting clue."
+  - "Keep analysis dominant over decorative collage."
+  - "Use real exhibits only when rights-cleared and recorded in the Rights Ledger."
+  - "Keep long-form output at 16:9."
+  - "Use restrained English/Latin labels only."
+dont:
+  - "No crime-scene imagery, gore, wounds, bodies, autopsy imagery or minors."
+  - "No identifiable real-person face recreation."
+  - "No invented readable document text, seals, logos, labels or dates."
+  - "No glossy photography, 3D rendering or depth-of-field."
+  - "No crowded generic crime-board or scrapbook composition."
+  - "No paper arrows or decorative red strips."
