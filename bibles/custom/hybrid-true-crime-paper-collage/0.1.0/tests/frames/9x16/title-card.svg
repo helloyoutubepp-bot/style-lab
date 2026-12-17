@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="437.5 0 405 720">
- <rect x="437.5" y="0" width="405" height="720" fill="#EDE6D6"/>
- <!-- Center crop from original 1280x720 master; original geometry preserved without stretching. -->
- <rect x="100" y="90" width="1080" height="540" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="5"/><rect x="160" y="150" width="260" height="420" fill="#1F3A5F"/><rect x="190" y="180" width="200" height="360" fill="#EDE6D6"/><path d="M500 260 H1060 M500 350 H990" stroke="#1A1A1A" stroke-width="18"/><rect x="500" y="410" width="350" height="18" fill="#B85C38"/><text x="500" y="220" font-size="64" font-family="Georgia,serif" font-weight="bold" fill="#1A1A1A">THE RECORD</text>
- <text x="455" y="70" font-family="monospace" font-size="24" font-weight="bold" fill="#1A1A1A">THE RECORD</text>
- <path d="M445 660 H835" stroke="#B85C38" stroke-width="8"/>
- </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="437.5 0 405 720"><rect x="437.5" y="0" width="405" height="720" fill="#EDE6D6"/><rect x="100" y="90" width="1080" height="540" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="5"/><rect x="160" y="150" width="260" height="420" fill="#1F3A5F"/><rect x="190" y="180" width="200" height="360" fill="#EDE6D6"/><path d="M500 260 H1060 M500 350 H990" stroke="#1A1A1A" stroke-width="18"/><rect x="500" y="410" width="350" height="18" fill="#B85C38"/><text x="500" y="220" font-size="64" font-family="Georgia,serif" font-weight="bold" fill="#1A1A1A">THE RECORD</text><text x="455" y="70" font-family="monospace" font-size="24" font-weight="bold" fill="#1A1A1A">THE RECORD</text><path d="M445 660 H835" stroke="#B85C38" stroke-width="8"/></svg>
