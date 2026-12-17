@@ -52,7 +52,10 @@ jobs:
       - name: Validate visual blueprint schema and analysis dependencies
         run: python -m compileall -q tools/visual_analysis && python tools/visual_analysis/test_schema.py && python tools/visual_analysis/test_layout_fidelity_gate.py
 
-      - name: Test PROOFLINE style profile adapter\n        run: python -m compileall -q tools/proofline && python tools/proofline/test_translate_visual_blueprint.py\n\n      - name: Run Layout Fidelity Gate
+      - name: Test PROOFLINE style profile adapter
+        run: python -m compileall -q tools/proofline && python tools/proofline/test_translate_visual_blueprint.py
+
+      - name: Run Layout Fidelity Gate
         env:
           LAYOUT_FIDELITY_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before || github.event.repository.default_branch }}
         run: python tools/visual_analysis/layout_fidelity_gate.py
