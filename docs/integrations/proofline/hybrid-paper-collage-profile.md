@@ -52,4 +52,4 @@ For a real reference, use the adapter only with a matching Visual Blueprint and 
 - Owner can inspect test evidence before approving or deferring.
 
 ## Current result
-**TESTED, REVISE.** Seven synthetic 16:9 SVG beat frames and seven portrait center-crop derivatives are recorded. The 16:9 safe-area check passes. Four of seven portrait crops lose part of the focal composition and require intentional responsive re-composition if portrait output is needed. Contrast ratios and font fallback resolution are recorded in the test report. The candidate remains draft and inactive pending owner decision.
+**TESTED, PASS WITH LIMITS.** Seven synthetic 16:9 SVG beat frames and seven 9:16 responsive derivatives are recorded. Both aspect formats retain their primary subjects. Contrast ratios and font fallback resolution are recorded in the test report. Terracotta is not approved for normal-size text, and primary brand fonts still require installation/license verification. The candidate remains draft and inactive pending owner decision.
