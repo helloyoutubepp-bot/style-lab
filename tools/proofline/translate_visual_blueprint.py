@@ -31,7 +31,7 @@ TRANSLATION_RULES = [
 def _validate(instance: dict[str, Any], schema_path: Path, label: str) -> None:
     schema = json.loads(schema_path.read_text(encoding="utf-8"))
     Draft202012Validator.check_schema(schema)
-    errors = sorted(Draft202012Validator(schema).iter_errors(instance), key=lambda e: list(e.path))
+    errors = sorted(Draft202012Validator(schema).iter_errors(instance), key=lambda e: str(list(e.path)))
     if errors:
         details = "; ".join(f"{'.'.join(map(str, e.path)) or '<root>'}: {e.message}" for e in errors)
         raise ValueError(f"{label} validation failed: {details}")
