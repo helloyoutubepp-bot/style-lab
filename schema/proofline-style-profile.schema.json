@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://style-lab.local/schema/proofline-style-profile.schema.json",
+  "title": "Style Lab to PROOFLINE Style Profile Export",
+  "description": "A visual-only, provenance-carrying export. It does not contain or authorize documentary facts.",
+  "type": "object",
+  "required": ["schema_version", "producer", "consumer", "source", "canvas", "composition", "palette", "layer_stack", "confidence_notes", "translation_rules"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "producer": { "const": "Style Lab" },
+    "consumer": {
+      "type": "object",
+      "required": ["name", "version"],
+      "properties": {
+        "name": { "const": "PROOFLINE Production Engine" },
+        "version": { "const": "1.0" }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": ["reference_id", "title", "card_path", "blueprint_path", "blueprint_sha256", "rights"],
+      "properties": {
+        "reference_id": { "type": "string", "pattern": "^ref-[0-9]{8}-[0-9a-f]{4}$" },
+        "title": { "type": "string", "minLength": 1 },
+        "card_path": { "type": "string", "minLength": 1 },
+        "blueprint_path": { "type": "string", "minLength": 1 },
+        "blueprint_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "rights": { "enum": ["reusable", "reference-only"] }
+      },
+      "additionalProperties": false
+    },
+    "canvas": {
+      "type": "object",
+      "required": ["source_width_px", "source_height_px", "source_aspect_ratio", "source_orientation", "target_aspect_ratio", "target_policy"],
+      "properties": {
+        "source_width_px": { "type": "integer", "minimum": 1 },
+        "source_height_px": { "type": "integer", "minimum": 1 },
+        "source_aspect_ratio": { "type": "number", "exclusiveMinimum": 0 },
+        "source_orientation": { "enum": ["landscape", "portrait", "square"] },
+        "target_aspect_ratio": { "const": "16:9" },
+        "target_policy": { "const": "PROOFLINE output remains 16:9. Source geometry is compositional reference only and must not change the engine canvas." }
+      },
+      "additionalProperties": false
+    },
+    "composition": {
+      "type": "object",
+      "required": ["positive_space_map", "negative_space_map", "density_and_geometry"],
+      "properties": {
+        "positive_space_map": { "type": "array", "items": { "type": "object" } },
+        "negative_space_map": { "type": "array", "items": { "type": "object" } },
+        "density_and_geometry": { "type": "object" }
+      },
+      "additionalProperties": false
+    },
+    "palette": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["hex", "role", "measurement"],
+        "properties": {
+          "hex": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+          "role": { "type": "string", "minLength": 1 },
+          "measurement": { "enum": ["sampled", "estimated"] },
+          "share_estimate": { "type": ["number", "null"], "minimum": 0, "maximum": 1 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "layer_stack": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["z_order", "element", "relationship", "confidence"],
+        "properties": {
+          "z_order": { "type": "integer", "minimum": 0 },
+          "element": { "type": "string", "minLength": 1 },
+          "relationship": { "type": "string" },
+          "confidence": { "enum": ["high", "medium", "low", "unknown"] }
+        },
+        "additionalProperties": false
+      }
+    },
+    "confidence_notes": { "type": "array", "items": { "type": "string" } },
+    "translation_rules": {
+      "type": "array",
+      "minItems": 6,
+      "items": { "type": "string", "minLength": 1 }
+    }
+  },
+  "additionalProperties": false
+}
