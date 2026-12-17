@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#EDE6D6"/><rect x="58" y="54" width="1164" height="612" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="3"/>
+<text x="94" y="92" font-family="monospace" font-size="18" fill="#1A1A1A">PROOFLINE / VISUAL BIBLE CANDIDATE 0.1.0</text>
+<path d="M90 112 H1190" stroke="#1A1A1A" stroke-width="2"/>
+<rect x="94" y="145" width="650" height="420" fill="#EDE6D6" stroke="#1A1A1A" stroke-width="2"/>
+<rect x="126" y="178" width="420" height="320" fill="#1F3A5F"/><rect x="154" y="205" width="364" height="264" fill="#F4F1EA"/>
+<rect x="182" y="235" width="308" height="190" fill="#EDE6D6" stroke="#1A1A1A" stroke-width="2"/>
+<text x="206" y="290" font-family="Georgia,serif" font-size="36" font-weight="bold" fill="#1A1A1A">THE</text><text x="206" y="334" font-family="Georgia,serif" font-size="36" font-weight="bold" fill="#1A1A1A">RECORD</text>
+<path d="M206 360 H450" stroke="#B85C38" stroke-width="7"/>
+<rect x="568" y="205" width="136" height="204" fill="#F2C94C" stroke="#1A1A1A" stroke-width="2"/>
+<text x="584" y="247" font-family="monospace" font-size="14" fill="#1A1A1A">EXHIBIT</text><path d="M584 273 H688 M584 291 H676 M584 309 H690 M584 327 H664" stroke="#1A1A1A" stroke-width="3"/>
+<rect x="782" y="145" width="396" height="420" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="2"/>
+<text x="816" y="195" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#1A1A1A">PAPER / INK</text>
+<g font-family="monospace" font-size="18" fill="#1A1A1A"><text x="816" y="255">WARM PAPER</text><text x="816" y="307">LIGHT PAPER</text><text x="816" y="359">ARCHIVE BLUE</text><text x="816" y="411">TERRACOTTA</text><text x="816" y="463">MUSTARD</text></g>
+<g><rect x="1050" y="231" width="76" height="30" fill="#EDE6D6" stroke="#1A1A1A"/><rect x="1050" y="283" width="76" height="30" fill="#F4F1EA" stroke="#1A1A1A"/><rect x="1050" y="335" width="76" height="30" fill="#1F3A5F"/><rect x="1050" y="387" width="76" height="30" fill="#B85C38"/><rect x="1050" y="439" width="76" height="30" fill="#F2C94C"/></g>
+<text x="94" y="620" font-family="monospace" font-size="16" fill="#1A1A1A">DRAFT ONLY — NOT APPROVED / NOT ACTIVE / NOT A PRODUCTION TEMPLATE</text>
+</svg>
