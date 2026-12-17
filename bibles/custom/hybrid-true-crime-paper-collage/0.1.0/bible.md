@@ -83,4 +83,4 @@ These are draft design judgments, not measured outcomes.
 **Don't:** use generic scrapbook layouts or crowded crime boards; use glossy photography, 3D, depth-of-field or cinematic photo lighting; invent readable document text, logos, seals, evidence labels or dates; depict gore, bodies, wounds, autopsy material or minors; identify real people from faces; let this Bible alter facts, chronology, beat quotas, Engine prompt structure or animation constraints.
 
 ## 10. Governance
-This is a Style Lab draft candidate. It does not replace or edit the PROOFLINE Production Engine. It is not approved, locked or active. Owner review is required after representative seven-beat frames and the EP-002 integration test are available.
+This is a Style Lab draft candidate. It does not replace or edit the PROOFLINE Production Engine. Seven synthetic beat-frame masters and portrait crop tests are recorded in the test pack. The test report identifies portrait revisions and typography/contrast limits. This candidate is not approved, locked or active. Owner review is required before production use.
