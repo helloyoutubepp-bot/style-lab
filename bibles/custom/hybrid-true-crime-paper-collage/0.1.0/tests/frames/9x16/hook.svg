@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280">
- <rect width="720" height="1280" fill="#EDE6D6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="437.5 0 405 720">
+ <rect x="437.5" y="0" width="405" height="720" fill="#EDE6D6"/>
+ <!-- Center crop from the original 1280x720 master. No stretching or redesign. -->
  <g transform="scale(0.5625 1.7777778)"><rect x="110" y="100" width="1060" height="520" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="5"/><path d="M180 530 L990 150" stroke="#1A1A1A" stroke-width="44" stroke-linecap="round"/><circle cx="1010" cy="160" r="100" fill="none" stroke="#1A1A1A" stroke-width="38"/><path d="M180 500 l-70 0 0 70 70 0 0 -70" fill="#B85C38"/><rect x="190" y="175" width="250" height="320" fill="#EDE6D6" stroke="#1A1A1A" stroke-width="4" transform="rotate(-8 315 335)"/></g>
- <text x="60" y="100" font-family="monospace" font-size="28" font-weight="bold" fill="#1A1A1A">HOOK</text>
- <path d="M40 1180 H680" stroke="#B85C38" stroke-width="8"/>
+ <text x="455" y="70" font-family="monospace" font-size="24" font-weight="bold" fill="#1A1A1A">HOOK</text>
+ <path d="M445 660 H835" stroke="#B85C38" stroke-width="8"/>
  </svg>
