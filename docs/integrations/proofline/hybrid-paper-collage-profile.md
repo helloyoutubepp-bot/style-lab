@@ -28,18 +28,15 @@ The existing Visual Blueprint adapter remains a separate capability. It exports 
 
 For a real reference, use the adapter only with a matching Visual Blueprint and reference card. Reference-only material can inform abstract principles only; it cannot be reused as production artwork.
 
-## EP-002 integration test
-The EP-002 script has previously received editorial approval. Its earlier storyboard and image prompts were discarded; a replacement storyboard has not yet been created. This branch therefore prepares the integration procedure but does not fabricate an episode-specific storyboard, facts, names or evidence exhibits.
-
-When the replacement storyboard exists:
+## Story-agnostic integration test
 1. Pin this exact draft Bible version for the test only; do not activate it channel-wide.
-2. Select representative beats from the approved EP-002 storyboard.
-3. Retrieve no more than five relevant Style Lab cards and two images, following the retrieve skill.
+2. Use synthetic, fictional examples to test the seven standard beats.
+3. Retrieve relevant Style Lab cards only when a test specifically requires reference comparison; record source ID, SHA-256 and rights classification.
 4. Classify every source as reusable or reference-only. Refuse direct reuse of reference-only material.
-5. Adapt composition, spacing, palette roles and paper-layer principles to the actual beat.
+5. Adapt composition, spacing, palette roles and paper-layer principles to the test frame.
 6. Insert visual-profile guidance after the beat's SCENE description and before the Engine's mandatory verbatim STYLE BLOCK.
 7. Preserve the Engine's mandatory CLOSER, evidence rules, beat quotas, representation law and 16:9 canvas.
-8. Compare resulting frames against the pinned Bible and approved storyboard; record failures and revisions.
+8. Compare resulting frames against the pinned Bible and record failures and revisions.
 9. Do not approve, lock or activate the Bible. Owner review is required.
 
 ## Pass criteria
@@ -52,4 +49,4 @@ When the replacement storyboard exists:
 - Owner can inspect test evidence before approving or deferring.
 
 ## Current result
-**INCOMPLETE.** Candidate profile and test procedure prepared. The EP-002 frame test is blocked until its replacement storyboard and approved beat content exist.
+**IN PROGRESS.** A synthetic seven-beat contact-sheet screening has been completed. Full-resolution 16:9 frames, 9:16 safe-area checks and owner review remain outstanding.
